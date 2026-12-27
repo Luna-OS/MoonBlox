@@ -3,12 +3,15 @@ name: MoonBlox bauen
 on:
   push:
     branches: [main]
-    paths-ignore: &ignored
+    paths-ignore:
       - "android/**"
       - "assets/news/**"
       - "**/*.md"
   pull_request:
-    paths-ignore: *ignored
+    paths-ignore:
+      - "android/**"
+      - "assets/news/**"
+      - "**/*.md"
   workflow_dispatch:
     inputs:
       release:
