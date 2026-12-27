@@ -7559,7 +7559,7 @@ MoonBlox athugar allar skrár gegn bókasafninu áður en þær eru settar upp o
     <value>Innskráningin virkaði ekki: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Birtu þetta mod á MoonBlox mods bókasafnið</value>
+    <value>Birtu þetta mod á Voidstrap mods bókasafnið</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Gefðu út {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox o'rnatishdan oldin har bir faylni kutubxona bilan taqqoslaydi va modni 
     <value>Kirish ishlamadi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ushbu modni MoonBlox mods kutubxonasida nashr qiling</value>
+    <value>Ushbu modni Voidstrap mods kutubxonasida nashr qiling</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}nashri</value>

@@ -7865,7 +7865,7 @@ MoonBlox จะตรวจสอบทุกไฟล์กับคลัง�
     <value>ลงชื่อเข้าใช้ไม่สำเร็จ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>เผยแพร่ม็อดนี้ไปยังคลังม็อดของ MoonBlox</value>
+    <value>เผยแพร่ม็อดนี้ไปยังคลังม็อดของ Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>เผยแพร่ {0}</value>

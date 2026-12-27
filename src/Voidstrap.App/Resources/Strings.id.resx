@@ -7865,7 +7865,7 @@ MoonBlox memeriksa setiap file terhadap pustaka sebelum memasangnya, dan bertany
     <value>Gagal masuk: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publikasikan mod ini ke pustaka mod MoonBlox</value>
+    <value>Publikasikan mod ini ke pustaka mod Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publikasikan {0}</value>

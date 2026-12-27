@@ -7865,7 +7865,7 @@ A MoonBlox telepítés előtt minden fájlt összevet a könyvtárral, és bekap
     <value>A bejelentkezés nem sikerült: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>A mod közzététele a MoonBlox modkönyvtárban</value>
+    <value>A mod közzététele a Voidstrap modkönyvtárban</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} közzététele</value>

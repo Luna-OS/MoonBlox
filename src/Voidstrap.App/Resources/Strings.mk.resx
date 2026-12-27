@@ -7559,7 +7559,7 @@ MoonBlox ја проверува секоја датотека во библио
     <value>Пријавувањето не функционираше: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Објавете го овој мод во библиотеката со модови MoonBlox</value>
+    <value>Објавете го овој мод во библиотеката со модови Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Објавете го {0}</value>

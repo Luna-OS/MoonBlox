@@ -7864,7 +7864,7 @@ MoonBlox vérifie chaque fichier par rapport à la bibliothèque avant de l'inst
     <value>La connexion n'a pas fonctionné : {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publier ce mod dans la bibliothèque de mods MoonBlox</value>
+    <value>Publier ce mod dans la bibliothèque de mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publier {0}</value>

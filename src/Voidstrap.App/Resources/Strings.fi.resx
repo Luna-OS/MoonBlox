@@ -7865,7 +7865,7 @@ MoonBlox tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy 
     <value>Kirjautuminen ei onnistunut: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Julkaise tämä modi MoonBloxin modikirjastoon</value>
+    <value>Julkaise tämä modi Voidstrapin modikirjastoon</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Julkaise {0}</value>

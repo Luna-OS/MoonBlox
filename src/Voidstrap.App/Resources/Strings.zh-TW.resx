@@ -7865,7 +7865,7 @@ MoonBlox 會在安裝前依照模組庫核對每個檔案,並在啟用模組前�
     <value>登入失敗:{0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>將這個模組發布到 MoonBlox 模組庫</value>
+    <value>將這個模組發布到 Voidstrap 模組庫</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>發布 {0}</value>

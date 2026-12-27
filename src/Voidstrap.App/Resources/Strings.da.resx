@@ -7559,7 +7559,7 @@ MoonBlox tjekker hver fil mod biblioteket, før den installeres, og spørger, f�
     <value>Log ind virkede ikke: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Udgiv denne mod til MoonBlox mods biblioteket</value>
+    <value>Udgiv denne mod til Voidstrap mods biblioteket</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Udgiv {0}</value>

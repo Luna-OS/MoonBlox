@@ -7865,7 +7865,7 @@ MoonBlox verifică fiecare fișier cu biblioteca înainte de instalare și te î
     <value>Conectarea nu a reușit: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publică acest mod în biblioteca de moduri MoonBlox</value>
+    <value>Publică acest mod în biblioteca de moduri Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publică {0}</value>

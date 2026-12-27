@@ -7865,7 +7865,7 @@ MoonBlox controlla ogni file con la libreria prima di installarlo e chiede prima
     <value>Accesso non riuscito: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Pubblica questa mod nella libreria di mod di MoonBlox</value>
+    <value>Pubblica questa mod nella libreria di mod di Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Pubblica {0}</value>

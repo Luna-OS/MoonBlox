@@ -7559,7 +7559,7 @@ MoonBlox ਲਾਇਬ੍ਰੇਰੀ ਨੂੰ ਸਥਾਪਿਤ ਕਰਨ ਤ�
     <value>ਸਾਈਨ ਇਨ ਨੇ ਕੰਮ ਨਹੀਂ ਕੀਤਾ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ਇਸ ਮੋਡ ਨੂੰ MoonBlox ਮੋਡਸ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ</value>
+    <value>ਇਸ ਮੋਡ ਨੂੰ Voidstrap ਮੋਡਸ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ</value>

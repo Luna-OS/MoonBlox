@@ -7559,7 +7559,7 @@ MoonBlox , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açmaz
     <value>Giriş işlemedi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bu modany MoonBlox mods kitaphanasyna çap ediň</value>
+    <value>Bu modany Voidstrap mods kitaphanasyna çap ediň</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}çap ediň</value>

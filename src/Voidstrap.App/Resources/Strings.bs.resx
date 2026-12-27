@@ -7559,7 +7559,7 @@ MoonBlox provjerava svaku datoteku u odnosu na biblioteku prije nego što je ins
     <value>Prijava nije uspjela: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Objavite ovaj mod u biblioteci modova MoonBlox</value>
+    <value>Objavite ovaj mod u biblioteci modova Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Objavite {0}</value>

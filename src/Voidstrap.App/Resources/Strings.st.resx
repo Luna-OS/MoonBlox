@@ -7553,7 +7553,7 @@ MoonBlox e hlahloba faele e 'ngoe le e' ngoe khahlanong le laebrari pele e e ken
     <value>Ho kena ha hoa sebetsa: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Phatlalatsa mokhoa ona ho laeborari ea li-mods tsa MoonBlox</value>
+    <value>Phatlalatsa mokhoa ona ho laeborari ea li-mods tsa Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Hlahisa {0}</value>

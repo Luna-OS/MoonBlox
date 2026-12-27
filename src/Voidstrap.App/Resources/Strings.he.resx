@@ -7553,7 +7553,7 @@ MoonBlox בודק כל קובץ מול הספרייה לפני התקנתו, ו�
     <value>הכניסה לא עבדה: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>פרסם את המוד הזה לספריית המודים של MoonBlox</value>
+    <value>פרסם את המוד הזה לספריית המודים של Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>פרסם את {0}</value>

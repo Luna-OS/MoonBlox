@@ -7865,7 +7865,7 @@
     <value>لم ينجح تسجيل الدخول: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>انشر هذا التعديل في مكتبة تعديلات MoonBlox</value>
+    <value>انشر هذا التعديل في مكتبة تعديلات Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>نشر {0}</value>

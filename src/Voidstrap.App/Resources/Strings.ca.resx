@@ -7559,7 +7559,7 @@ MoonBlox comprova tots els fitxers amb la biblioteca abans d'instal·lar-lo i pr
     <value>L'inici de sessió no ha funcionat: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publiqueu aquest mod a la biblioteca de modificacions MoonBlox</value>
+    <value>Publiqueu aquest mod a la biblioteca de modificacions Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicar {0}</value>

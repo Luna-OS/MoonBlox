@@ -7865,7 +7865,7 @@ MoonBlox проверява всеки файл спрямо библиотек�
     <value>Входът не беше успешен: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Публикувайте този мод в библиотеката с модове на MoonBlox</value>
+    <value>Публикувайте този мод в библиотеката с модове на Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Публикуване на {0}</value>

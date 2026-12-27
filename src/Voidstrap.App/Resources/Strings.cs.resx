@@ -7865,7 +7865,7 @@ MoonBlox před instalací ověří každý soubor podle knihovny a před zapnut�
     <value>Přihlášení se nezdařilo: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publikovat tento mod do knihovny modů MoonBlox</value>
+    <value>Publikovat tento mod do knihovny modů Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publikovat {0}</value>

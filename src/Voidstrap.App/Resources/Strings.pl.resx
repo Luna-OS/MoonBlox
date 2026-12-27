@@ -7865,7 +7865,7 @@ MoonBlox przed instalacją sprawdza każdy plik z biblioteką i pyta przed włą
     <value>Logowanie nie powiodło się: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Opublikuj tego moda w bibliotece modów MoonBlox</value>
+    <value>Opublikuj tego moda w bibliotece modów Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Opublikuj {0}</value>

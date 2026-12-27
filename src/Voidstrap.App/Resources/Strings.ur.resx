@@ -7559,7 +7559,7 @@ MoonBlox لائبریری کے خلاف ہر فائل کو انسٹال کرنے
     <value>سائن ان نے کام نہیں کیا: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>اس موڈ کو MoonBlox موڈز لائبریری میں شائع کریں۔</value>
+    <value>اس موڈ کو Voidstrap موڈز لائبریری میں شائع کریں۔</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}شائع کریں۔</value>

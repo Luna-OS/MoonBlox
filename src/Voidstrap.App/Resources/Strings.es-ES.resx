@@ -7865,7 +7865,7 @@ MoonBlox comprueba cada archivo con la biblioteca antes de instalarlo y te pregu
     <value>No se pudo iniciar sesión: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publica este mod en la biblioteca de mods de MoonBlox</value>
+    <value>Publica este mod en la biblioteca de mods de Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicar {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox pred inštaláciou porovná každý súbor s knižnicou a pred zapnutí
     <value>Prihlásenie nefungovalo: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Zverejnite tento mod do knižnice modov MoonBlox</value>
+    <value>Zverejnite tento mod do knižnice modov Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Zverejniť {0}</value>

@@ -7864,7 +7864,7 @@ MoonBlox kontrollerar varje fil mot biblioteket innan den installeras och fråga
     <value>Inloggningen fungerade inte: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publicera den här modden i MoonBloxs modbibliotek</value>
+    <value>Publicera den här modden i Voidstraps modbibliotek</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicera {0}</value>

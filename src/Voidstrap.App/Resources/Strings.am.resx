@@ -7559,7 +7559,7 @@ MoonBlox ከመጫንዎ በፊት እያንዳንዱን ፋይል ወደ ላይ
     <value>መግቢያው አልሰራም: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ይህንን ሞጁል ወደ MoonBlox mods ቤተ-መጽሐፍት ያትሙት</value>
+    <value>ይህንን ሞጁል ወደ Voidstrap mods ቤተ-መጽሐፍት ያትሙት</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}አትም</value>

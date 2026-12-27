@@ -7865,7 +7865,7 @@ MoonBlox prieš įdiegdama patikrina kiekvieną failą pagal biblioteką ir pakl
     <value>Prisijungti nepavyko: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Paskelbti šį modą MoonBlox modų bibliotekoje</value>
+    <value>Paskelbti šį modą Voidstrap modų bibliotekoje</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Paskelbti {0}</value>

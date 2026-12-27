@@ -7625,7 +7625,7 @@ MoonBlox checks every file against the library before installing it, and asks be
     <value>The sign in did not work: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publish this mod to the MoonBlox mods library</value>
+    <value>Publish this mod to the Voidstrap mods library</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publish {0}</value>

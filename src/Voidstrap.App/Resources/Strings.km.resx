@@ -7559,7 +7559,7 @@ MoonBlox ពិនិត្យរាល់ឯកសារប្រឆាំង�
     <value>ការចូលមិនដំណើរការទេ៖ {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>បោះផ្សាយ mod នេះទៅបណ្ណាល័យ mods MoonBlox</value>
+    <value>បោះផ្សាយ mod នេះទៅបណ្ណាល័យ mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>បោះពុម្ព {0}</value>

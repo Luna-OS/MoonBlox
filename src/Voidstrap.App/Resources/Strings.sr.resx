@@ -7559,7 +7559,7 @@ MoonBlox проверава сваку датотеку у односу на б�
     <value>Пријављивање није успело: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Објавите овај мод на MoonBlox библиотека модова</value>
+    <value>Објавите овај мод на Voidstrap библиотека модова</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Објавите {0}</value>

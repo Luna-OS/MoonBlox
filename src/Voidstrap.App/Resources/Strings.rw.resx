@@ -7559,7 +7559,7 @@ MoonBlox igenzura buri dosiye irwanya isomero mbere yo kuyishiraho, ikabaza mber
     <value>Kwinjira ntabwo byakoze: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Tangaza ubu buryo kububiko bwibitabo bwa MoonBlox</value>
+    <value>Tangaza ubu buryo kububiko bwibitabo bwa Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Tangaza {0}</value>

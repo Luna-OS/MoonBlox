@@ -7559,7 +7559,7 @@ MoonBlox jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaqs
     <value>Is-sinjal ma ħadimx: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ippubblika dan il-mod fil-librerija tal-mods MoonBlox</value>
+    <value>Ippubblika dan il-mod fil-librerija tal-mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Ippubblika {0}</value>

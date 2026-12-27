@@ -7559,7 +7559,7 @@ MoonBlox yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn 
     <value>Ni weithiodd y mewngofnodi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Cyhoeddwch y mod hwn i lyfrgell mods MoonBlox</value>
+    <value>Cyhoeddwch y mod hwn i lyfrgell mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Cyhoeddi {0}</value>

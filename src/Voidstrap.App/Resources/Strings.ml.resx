@@ -7559,7 +7559,7 @@ MoonBlox ഇൻസ്റ്റാളുചെയ്യുന്നതിന് �
     <value>സൈൻ ഇൻ പ്രവർത്തിച്ചില്ല: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ഈ മോഡ് MoonBlox മോഡ്സ് ലൈബ്രറിയിലേക്ക് പ്രസിദ്ധീകരിക്കുക</value>
+    <value>ഈ മോഡ് Voidstrap മോഡ്സ് ലൈബ്രറിയിലേക്ക് പ്രസിദ്ധീകരിക്കുക</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}പ്രസിദ്ധീകരിക്കുക</value>

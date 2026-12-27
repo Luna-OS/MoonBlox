@@ -7559,7 +7559,7 @@ MoonBlox նախքան այն տեղադրելը ստուգում է յուրաք
     <value>Մուտքը չաշխատեց՝ {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Հրապարակեք այս ռեժիմը MoonBlox mods գրադարանում</value>
+    <value>Հրապարակեք այս ռեժիմը Voidstrap mods գրադարանում</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Հրապարակեք {0}</value>

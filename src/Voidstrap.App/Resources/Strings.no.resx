@@ -7559,7 +7559,7 @@ MoonBlox sjekker hver fil mot biblioteket før du installerer den, og spør før
     <value>Påloggingen fungerte ikke: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publiser denne moden til MoonBlox mods-biblioteket</value>
+    <value>Publiser denne moden til Voidstrap mods-biblioteket</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publiser {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox kontrollon çdo skedar në lidhje me bibliotekën përpara se ta instal
     <value>Hyrja nuk funksionoi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publikoni këtë mod në bibliotekën e modave MoonBlox</value>
+    <value>Publikoni këtë mod në bibliotekën e modave Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publikoni {0}</value>

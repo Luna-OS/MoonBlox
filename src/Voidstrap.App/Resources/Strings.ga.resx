@@ -7559,7 +7559,7 @@ MoonBlox gach comhad i gcoinne na leabharlainne sula ndéantar é a shuiteáil, 
     <value>Níor oibrigh an síniú isteach: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Foilsigh an mod seo chuig leabharlann mods MoonBlox</value>
+    <value>Foilsigh an mod seo chuig leabharlann mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Foilsigh {0}</value>

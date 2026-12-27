@@ -7559,7 +7559,7 @@ MoonBlox ελέγχει κάθε αρχείο σε σχέση με τη βιβλ
     <value>Η είσοδος δεν λειτούργησε: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Δημοσιεύστε αυτό το mod στη βιβλιοθήκη mods MoonBlox</value>
+    <value>Δημοσιεύστε αυτό το mod στη βιβλιοθήκη mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Δημοσιεύστε το {0}</value>

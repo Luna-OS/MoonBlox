@@ -7559,7 +7559,7 @@ MoonBlox هر فائل کي انسٽال ڪرڻ کان پهريان لائبري
     <value>سائن ان ڪم نه ڪيو: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>هن موڊ کي MoonBlox موڊس لائبريري ۾ شايع ڪريو</value>
+    <value>هن موڊ کي Voidstrap موڊس لائبريري ۾ شايع ڪريو</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}شايع ڪريو</value>

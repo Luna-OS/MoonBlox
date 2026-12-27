@@ -7865,7 +7865,7 @@ MoonBlox перед установкой сверяет каждый файл с
     <value>Не удалось войти: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Опубликовать этот мод в библиотеке модов MoonBlox</value>
+    <value>Опубликовать этот мод в библиотеке модов Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Опубликовать {0}</value>

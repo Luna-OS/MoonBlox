@@ -7559,7 +7559,7 @@ MoonBlox fitxategi guztiak liburutegiarekin egiaztatzen ditu instalatu aurretik,
     <value>Saio-hasierak ez du funtzionatu: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Argitaratu mod hau MoonBlox mods liburutegian</value>
+    <value>Argitaratu mod hau Voidstrap mods liburutegian</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Argitaratu {0}</value>

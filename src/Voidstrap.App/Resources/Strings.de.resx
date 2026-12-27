@@ -7864,7 +7864,7 @@ MoonBlox prüft vor der Installation jede Datei gegen die Bibliothek und fragt, 
     <value>Die Anmeldung hat nicht funktioniert: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Diesen Mod in der MoonBlox-Mod-Bibliothek veröffentlichen</value>
+    <value>Diesen Mod in der Voidstrap-Mod-Bibliothek veröffentlichen</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} veröffentlichen</value>

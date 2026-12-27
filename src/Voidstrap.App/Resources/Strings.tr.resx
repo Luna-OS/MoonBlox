@@ -7865,7 +7865,7 @@ MoonBlox yüklemeden önce her dosyayı kitaplıkla karşılaştırır ve modu a
     <value>Giriş yapılamadı: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bu modu MoonBlox mod kitaplığında yayımlayın</value>
+    <value>Bu modu Voidstrap mod kitaplığında yayımlayın</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} yayımla</value>

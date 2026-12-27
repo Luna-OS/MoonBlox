@@ -7864,7 +7864,7 @@ Sinusuri ng MoonBlox ang bawat file laban sa library bago ito i-install, at nagt
     <value>Hindi gumana ang pag-sign in: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>I-publish ang mod na ito sa MoonBlox mods library</value>
+    <value>I-publish ang mod na ito sa Voidstrap mods library</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>I-publish ang {0}</value>

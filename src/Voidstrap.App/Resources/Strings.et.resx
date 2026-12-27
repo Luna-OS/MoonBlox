@@ -7559,7 +7559,7 @@ MoonBlox kontrollib enne installimist iga faili teegi vastavust ja küsib enne m
     <value>Sisselogimine ei töötanud: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Avaldage see modifikatsioon MoonBlox modifikatsioonide teegis</value>
+    <value>Avaldage see modifikatsioon Voidstrap modifikatsioonide teegis</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Avaldage {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox kontroleer elke lêer teen die biblioteek voordat dit geïnstalleer wor
     <value>Die aanmelding het nie gewerk nie: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publiseer hierdie mod na die MoonBlox mods-biblioteek</value>
+    <value>Publiseer hierdie mod na die Voidstrap mods-biblioteek</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publiseer {0}</value>

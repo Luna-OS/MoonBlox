@@ -7559,7 +7559,7 @@ MoonBlox د کتابتون په وړاندې هره فایل د نصبولو د�
     <value>ننوتل کار نه کوي: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>دا موډ د MoonBlox موډ کتابتون ته خپور کړئ</value>
+    <value>دا موډ د Voidstrap موډ کتابتون ته خپور کړئ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}خپور کړئ</value>

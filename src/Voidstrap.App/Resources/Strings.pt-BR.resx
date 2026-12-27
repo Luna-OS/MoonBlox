@@ -7865,7 +7865,7 @@ O MoonBlox confere cada arquivo com a biblioteca antes de instalar e pergunta an
     <value>Não foi possível entrar: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publique este mod na biblioteca de mods do MoonBlox</value>
+    <value>Publique este mod na biblioteca de mods do Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicar {0}</value>

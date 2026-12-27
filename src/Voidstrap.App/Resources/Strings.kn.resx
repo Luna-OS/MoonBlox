@@ -7559,7 +7559,7 @@ MoonBlox ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಸೈನ್ ಇನ್ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ಈ ಮೋಡ್ ಅನ್ನು MoonBlox ಮೋಡ್ಸ್ ಲೈಬ್ರರಿಗೆ ಪ್ರಕಟಿಸಿ</value>
+    <value>ಈ ಮೋಡ್ ಅನ್ನು Voidstrap ಮೋಡ್ಸ್ ಲೈಬ್ರರಿಗೆ ಪ್ರಕಟಿಸಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ಅನ್ನು ಪ್ರಕಟಿಸಿ</value>

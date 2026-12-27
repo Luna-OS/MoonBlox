@@ -7559,7 +7559,7 @@ MoonBlox ప్రతి ఫైల్ను ఇన్స్టాల్ చే�
     <value>సైన్ ఇన్ పని చేయలేదు: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ఈ మోడ్ను MoonBlox మోడ్స్ లైబ్రరీకి ప్రచురించండి</value>
+    <value>ఈ మోడ్ను Voidstrap మోడ్స్ లైబ్రరీకి ప్రచురించండి</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ని ప్రచురించండి</value>

@@ -7559,7 +7559,7 @@ MoonBlox әрбір файлды орнатпас бұрын оны кітапх
     <value>Жүйеге кіру жұмыс істемеді: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Бұл модты MoonBlox модульдер кітапханасына жариялаңыз</value>
+    <value>Бұл модты Voidstrap модульдер кітапханасына жариялаңыз</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}жариялау</value>

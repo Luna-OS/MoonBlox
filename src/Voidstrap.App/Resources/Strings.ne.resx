@@ -7559,7 +7559,7 @@ MoonBlox ले प्रत्येक फाइललाई लाइब्�
     <value>साइन इनले काम गरेन: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>यो मोडलाई MoonBlox मोड्स लाइब्रेरीमा प्रकाशित गर्नुहोस्</value>
+    <value>यो मोडलाई Voidstrap मोड्स लाइब्रेरीमा प्रकाशित गर्नुहोस्</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}प्रकाशित गर्नुहोस्</value>

@@ -7559,7 +7559,7 @@ MoonBlox દરેક ફાઇલને ઇન્સ્ટોલ કરતા �
     <value>સાઇન ઇન કામ કરતું નથી: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>આ મોડને MoonBlox મોડ્સ લાઇબ્રેરીમાં પ્રકાશિત કરો</value>
+    <value>આ મોડને Voidstrap મોડ્સ લાઇબ્રેરીમાં પ્રકાશિત કરો</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}પ્રકાશિત કરો</value>

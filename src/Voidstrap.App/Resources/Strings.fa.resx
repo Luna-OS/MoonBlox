@@ -7865,7 +7865,7 @@ MoonBlox پیش از نصب هر فایل را با کتابخانه مقایس�
     <value>ورود انجام نشد: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>این ماد را در کتابخانه مادهای MoonBlox منتشر کنید</value>
+    <value>این ماد را در کتابخانه مادهای Voidstrap منتشر کنید</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>انتشار {0}</value>

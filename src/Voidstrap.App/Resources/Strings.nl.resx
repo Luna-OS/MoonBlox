@@ -7865,7 +7865,7 @@ MoonBlox controleert elk bestand met de bibliotheek voordat het wordt geïnstall
     <value>Inloggen is niet gelukt: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publiceer deze mod in de MoonBlox-modbibliotheek</value>
+    <value>Publiceer deze mod in de Voidstrap-modbibliotheek</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} publiceren</value>

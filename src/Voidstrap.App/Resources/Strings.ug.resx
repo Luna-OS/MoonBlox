@@ -7559,7 +7559,7 @@ MoonBlox قاچىلاشتىن بۇرۇن ھەر بىر ھۆججەتنى كۈتۈ
     <value>تىزىملىتىپ كىرمىدى: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>بۇ مودېلنى MoonBlox مودېل ئامبىرىغا ئېلان قىلىڭ</value>
+    <value>بۇ مودېلنى Voidstrap مودېل ئامبىرىغا ئېلان قىلىڭ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}نى ئېلان قىلىڭ</value>

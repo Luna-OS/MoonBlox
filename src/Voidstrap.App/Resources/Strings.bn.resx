@@ -7559,7 +7559,7 @@ MoonBlox লাইব্রেরি ইনস্টল করার আগে �
     <value>সাইন ইন কাজ করেনি: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>এই মোডটি MoonBlox মোড লাইব্রেরিতে প্রকাশ করুন</value>
+    <value>এই মোডটি Voidstrap মোড লাইব্রেরিতে প্রকাশ করুন</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}প্রকাশ করুন</value>

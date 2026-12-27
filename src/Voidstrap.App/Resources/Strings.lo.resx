@@ -7559,7 +7559,7 @@ MoonBlox ກວດເບິ່ງທຸກໆໄຟລ໌ຕໍ່ກັບຫ�
     <value>ການເຂົ້າສູ່ລະບົບບໍ່ໄດ້ຜົນ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ເຜີຍແຜ່ mod ນີ້ໃສ່ຫ້ອງສະຫມຸດ mods MoonBlox</value>
+    <value>ເຜີຍແຜ່ mod ນີ້ໃສ່ຫ້ອງສະຫມຸດ mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>ເຜີຍແຜ່ {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox preveri vsako datoteko glede na knjižnico, preden jo namesti, in vpra�
     <value>Prijava ni uspela: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Objavite ta mod v knjižnici modov MoonBlox</value>
+    <value>Objavite ta mod v knjižnici modov Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Objavi {0}</value>

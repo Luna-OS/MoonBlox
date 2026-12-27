@@ -7559,7 +7559,7 @@ MoonBlox लायब्ररी स्थापित करण्यापू
     <value>साइन इन कार्य करत नाही: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>हा मोड MoonBlox mods लायब्ररीमध्ये प्रकाशित करा</value>
+    <value>हा मोड Voidstrap mods लायब्ररीमध्ये प्रकाशित करा</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}प्रकाशित करा</value>

@@ -7559,7 +7559,7 @@ MoonBlox kontrolas ĉiun dosieron kontraŭ la biblioteko antaŭ ol instali ĝin,
     <value>La ensaluto ne funkciis: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Eldonu ĉi tiun modon al la biblioteko de mods MoonBlox</value>
+    <value>Eldonu ĉi tiun modon al la biblioteko de mods Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Eldoni {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox ஒவ்வொரு கோப்பையும் நூலகத்
     <value>உள்நுழைவு வேலை செய்யவில்லை: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>இந்த மோடை MoonBlox மோட்ஸ் லைப்ரரியில் வெளியிடவும்</value>
+    <value>இந்த மோடை Voidstrap மோட்ஸ் லைப்ரரியில் வெளியிடவும்</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ஐ வெளியிடவும்</value>

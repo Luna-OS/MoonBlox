@@ -7865,7 +7865,7 @@ MoonBlox은 설치 전에 모든 파일을 라이브러리와 대조하고, 모�
     <value>로그인하지 못했습니다: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>이 모드를 MoonBlox 모드 라이브러리에 게시합니다</value>
+    <value>이 모드를 Voidstrap 모드 라이브러리에 게시합니다</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} 게시</value>

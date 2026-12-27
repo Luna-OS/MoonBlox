@@ -7559,7 +7559,7 @@ MoonBlox ස්ථාපනය කිරීමට පෙර පුස්තක�
     <value>පුරනය වීම ක්‍රියා කළේ නැත: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>මෙම මෝඩය MoonBlox mods පුස්තකාලයට ප්‍රකාශ කරන්න</value>
+    <value>මෙම මෝඩය Voidstrap mods පුස්තකාලයට ප්‍රකාශ කරන්න</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ප්‍රකාශනය කරන්න</value>

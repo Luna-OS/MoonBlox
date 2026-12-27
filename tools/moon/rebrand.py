@@ -67,12 +67,13 @@ KEEP_RESOURCES = {
     "Ui.Main.SupportVoidstrap",
     "Ui.Misc2.ModGeneratorDescription",
     "Ui.Misc3.ThankYouToEveryoneWhoHelps",
+    "Ui.VoidstrapMods.PublishTooltip",
 }
 
 URL = re.compile(r"[a-z][a-z0-9+.-]*://[^\s\"'<>)\]]+", re.IGNORECASE)
-WORD = re.compile(r"(?<![A-Za-z0-9])Voidstrap(?![A-Za-z0-9])(?!\.[A-Z])(?!\.(?:png|ico)\b)(?! Emoji)")
+WORD = re.compile(r"(?<![A-Za-z0-9])Voidstrap(?![A-Za-z0-9])(?!\.[A-Z])(?!\.(?:png|ico)\b)(?! Emoji)(?! mods library)")
 LOWER = re.compile(r"(?<![A-Za-z0-9_])voidstrap(?![A-Za-z0-9_])")
-UPPER = re.compile(r"(?<![A-Za-z0-9])VOIDSTRAP(?![A-Za-z0-9_])")
+UPPER = re.compile(r"(?<![A-Za-z0-9])VOIDSTRAP(?![A-Za-z0-9_])(?! MODS LIBRARY)")
 TEXT = re.compile(r"(?<![A-Za-z0-9/])Voidstrap")
 NAMESPACE_PREFIX = "Voidstrap."
 THEME_LINE = re.compile(r"\"(?:UltraGray|Berry)\"|ThemePalette\(")

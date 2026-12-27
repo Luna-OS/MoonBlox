@@ -7559,7 +7559,7 @@ MoonBlox ဖိုင်တိုင်းကို ၎င်းကိုမထ�
     <value>လက်မှတ်ထိုးဝင်ခြင်းသည် အလုပ်မလုပ်ပါ- {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ဤ mod ကို MoonBlox mods စာကြည့်တိုက်သို့ထုတ်ဝေပါ။</value>
+    <value>ဤ mod ကို Voidstrap mods စာကြည့်တိုက်သို့ထုတ်ဝေပါ။</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ကိုထုတ်ဝေပါ။</value>

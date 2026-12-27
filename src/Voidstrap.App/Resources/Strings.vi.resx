@@ -7865,7 +7865,7 @@ MoonBlox kiểm tra từng tệp với thư viện trước khi cài đặt và 
     <value>Đăng nhập không thành công: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Xuất bản mod này lên thư viện mod của MoonBlox</value>
+    <value>Xuất bản mod này lên thư viện mod của Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Xuất bản {0}</value>

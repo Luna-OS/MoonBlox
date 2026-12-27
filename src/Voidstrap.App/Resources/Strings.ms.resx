@@ -7865,7 +7865,7 @@ MoonBlox menyemak setiap fail dengan pustaka sebelum memasangnya, dan bertanya s
     <value>Log masuk tidak berjaya: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Terbitkan mod ini ke pustaka mod MoonBlox</value>
+    <value>Terbitkan mod ini ke pustaka mod Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Terbitkan {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox इंस्टॉल करने से पहले प्रत्�
     <value>साइन इन काम नहीं किया: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>इस मॉड को MoonBlox मॉड लाइब्रेरी में प्रकाशित करें</value>
+    <value>इस मॉड को Voidstrap मॉड लाइब्रेरी में प्रकाशित करें</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}प्रकाशित करें</value>

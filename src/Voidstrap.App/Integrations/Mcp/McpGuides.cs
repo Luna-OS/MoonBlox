@@ -515,7 +515,7 @@ public static class McpGuides
 		""";
 
     public const string LibraryPr = """
-		PUBLISHING TO THE MOONBLOX MODS LIBRARY WITHOUT A RED X
+		PUBLISHING TO THE VOIDSTRAP MODS LIBRARY WITHOUT A RED X
 
 		WHAT A RED X IS
 		Pull requests to the voidstrap mods library run an automated gate and an AI review. Any failing check shows a red X and the

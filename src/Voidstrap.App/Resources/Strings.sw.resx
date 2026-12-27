@@ -7553,7 +7553,7 @@ MoonBlox hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza k
     <value>Kuingia hakukufanya kazi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Chapisha mod hii kwenye maktaba ya mods za MoonBlox</value>
+    <value>Chapisha mod hii kwenye maktaba ya mods za Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Chapisha {0}</value>

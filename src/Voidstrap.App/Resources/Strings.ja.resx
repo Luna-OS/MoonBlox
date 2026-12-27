@@ -7865,7 +7865,7 @@ MoonBlox はインストール前にすべてのファイルをライブラリ�
     <value>サインインできませんでした: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>この Mod を MoonBlox Mod ライブラリに公開します</value>
+    <value>この Mod を Voidstrap Mod ライブラリに公開します</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} を公開</value>

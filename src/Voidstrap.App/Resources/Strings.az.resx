@@ -7559,7 +7559,7 @@ MoonBlox quraşdırmadan əvvəl hər bir faylı kitabxanaya qarşı yoxlayır v
     <value>Giriş işləmədi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bu modu MoonBlox mods kitabxanasında dərc edin</value>
+    <value>Bu modu Voidstrap mods kitabxanasında dərc edin</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}nəşr edin</value>

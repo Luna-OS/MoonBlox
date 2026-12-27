@@ -7559,7 +7559,7 @@ MoonBlox пеш аз насб кардани он ҳар як файлро бо 
     <value>Воридшавӣ кор накард: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ин модулро дар китобхонаи mods MoonBlox нашр кунед</value>
+    <value>Ин модулро дар китобхонаи mods Voidstrap нашр кунед</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}нашр кунед</value>

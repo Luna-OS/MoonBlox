@@ -7559,7 +7559,7 @@ MoonBlox pirms instalēšanas pārbauda katru failu atbilstību bibliotēkā un 
     <value>Pierakstīšanās nedarbojās: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publicējiet šo modifikāciju MoonBlox modifikāciju bibliotēkā</value>
+    <value>Publicējiet šo modifikāciju Voidstrap modifikāciju bibliotēkā</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicēt {0}</value>

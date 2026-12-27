@@ -7559,7 +7559,7 @@ MoonBlox файл бүрийг суулгахаасаа өмнө номын са
     <value>Нэвтрэх нь ажиллахгүй байна: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Энэ горимыг MoonBlox mods санд нийтлээрэй</value>
+    <value>Энэ горимыг Voidstrap mods санд нийтлээрэй</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}нийтлэх</value>

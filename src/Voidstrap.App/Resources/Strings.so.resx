@@ -7553,7 +7553,7 @@ MoonBlox waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la rak
     <value>Saxiixadu ma shaqayn: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ku daabac qaabkan maktabadda mods-ka ee MoonBlox</value>
+    <value>Ku daabac qaabkan maktabadda mods-ka ee Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Daabac {0}</value>

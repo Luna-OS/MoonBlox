@@ -7559,7 +7559,7 @@ MoonBlox kontrolléiert all Datei géint d'Bibliothéik ier se installéiert ass
     <value>D'Umeldung huet net geschafft: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Verëffentlechen dëse Mod an d' MoonBlox Mods Bibliothéik</value>
+    <value>Verëffentlechen dëse Mod an d' Voidstrap Mods Bibliothéik</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Verëffentlechen {0}</value>

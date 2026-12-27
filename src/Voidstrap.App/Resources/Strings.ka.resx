@@ -7559,7 +7559,7 @@ MoonBlox ამოწმებს ყველა ფაილს ბიბლ�
     <value>შესვლამ არ იმუშავა: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>გამოაქვეყნეთ ეს რეჟიმი MoonBlox mods ბიბლიოთეკაში</value>
+    <value>გამოაქვეყნეთ ეს რეჟიმი Voidstrap mods ბიბლიოთეკაში</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>გამოაქვეყნეთ {0}</value>

@@ -7559,7 +7559,7 @@ MoonBlox comproba todos os ficheiros coa biblioteca antes de instalalo e pregunt
     <value>O inicio de sesión non funcionou: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publica este mod na biblioteca de modificacións MoonBlox</value>
+    <value>Publica este mod na biblioteca de modificacións Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicar {0}</value>

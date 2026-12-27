@@ -7559,7 +7559,7 @@ MoonBlox правярае кожны файл з бібліятэкай пера
     <value>Не атрымалася ўвайсці: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Апублікуйце гэты мод у бібліятэцы модаў MoonBlox</value>
+    <value>Апублікуйце гэты мод у бібліятэцы модаў Voidstrap</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Апублікаваць {0}</value>

@@ -219,7 +219,7 @@ public static partial class McpTools
 		  };
 
 		SHARING IN THE LIBRARY
-		The MoonBlox mods library (https://github.com/KloBraticc/voidstrap-mods-library) holds community mods. library_search lists them, library_install asks the user to install one.
+		The Voidstrap mods library (https://github.com/KloBraticc/voidstrap-mods-library) holds community mods. library_search lists them, library_install asks the user to install one.
 		To share a mod: validate and test it, raise its version for an update, run preflight and fix every X item, then call publish with mod and optional notes. Publish refuses while preflight fails, so never retry a blocked publish, fix the listed items. MoonBlox opens a window where the user signs in to GitHub and presses Publish for review; it then opens a pull request from the user's own account.
 		Library rules: readable code only (no eval, Function, encoded or minified code), nothing that touches Roblox logins or cheats, every contacted host listed in plugin.json network. Only the account that first published a mod can update it. Read get_guide topic library_pr for the full red X checklist.
 		""";

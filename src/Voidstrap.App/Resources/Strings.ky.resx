@@ -7559,7 +7559,7 @@ MoonBlox ар бир файлды орнотуудан мурун китепка
     <value>Кирүү иштеген жок: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Бул режимди MoonBlox mods китепканасына жарыялаңыз</value>
+    <value>Бул режимди Voidstrap mods китепканасына жарыялаңыз</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}жарыялоо</value>
