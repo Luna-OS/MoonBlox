@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vs_launcher_background">#FF110D1C</color>
+
+    <color name="vs_p_primary">#FF6B47A3</color>
+    <color name="vs_p_on_primary">#FFFFFFFF</color>
+    <color name="vs_p_window">#FFF6F5F8</color>
+    <color name="vs_p_sidebar">#FFFFFFFF</color>
+    <color name="vs_p_card">#FFFFFFFF</color>
+    <color name="vs_p_menu">#FFFFFFFF</color>
+    <color name="vs_p_input">#FFECEAF0</color>
+    <color name="vs_p_text_primary">#FF1B1A1F</color>
+    <color name="vs_p_text_secondary">#FF56535E</color>
+    <color name="vs_p_text_tertiary">#FF74717C</color>
+
+    <color name="vs_accent">@color/vs_p_primary</color>
+    <color name="vs_accent_text">@color/vs_p_primary</color>
+    <color name="vs_on_accent">@color/vs_p_on_primary</color>
+
+    <color name="vs_window">@color/vs_p_window</color>
+    <color name="vs_sidebar">@color/vs_p_sidebar</color>
+    <color name="vs_card">@color/vs_p_card</color>
+    <color name="vs_menu">@color/vs_p_menu</color>
+    <color name="vs_input">@color/vs_p_input</color>
+    <color name="vs_text_primary">@color/vs_p_text_primary</color>
+    <color name="vs_text_secondary">@color/vs_p_text_secondary</color>
+    <color name="vs_text_tertiary">@color/vs_p_text_tertiary</color>
+
+    <color name="vs_card_stroke">#FFE3E0E9</color>
+    <color name="vs_control_stroke">#FF8A8693</color>
+    <color name="vs_news_surface">#FF0E1015</color>
+    <color name="vs_subtle">#0F1B1A1F</color>
+    <color name="vs_subtle_pressed">#1C1B1A1F</color>
+    <color name="vs_divider">#FFE3E0E9</color>
+    <color name="vs_success">#FF1E7B34</color>
+    <color name="vs_caution">#FF9D5D00</color>
+    <color name="vs_critical">#FFBA1A1A</color>
+    <color name="vs_glass">#33FFFFFF</color>
+    <color name="vs_info_fill">#0F1B1A1F</color>
+
+    <color name="vs_scroll_thumb">#72000000</color>
+    <color name="vs_scroll_highlight">#9E000000</color>
+    <color name="vs_scroll_panel">#B3FFFFFF</color>
+    <color name="vs_scroll_stroke">#0F000000</color>
+</resources>

@@ -1,0 +1,156 @@
+name: MoonBlox bauen
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "android/**"
+      - "assets/news/**"
+      - "**/*.md"
+  pull_request:
+    paths-ignore:
+      - "android/**"
+      - "assets/news/**"
+      - "**/*.md"
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Als neue Version unter Releases veröffentlichen
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  CARGO_NET_RETRY: 10
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  windows:
+    name: Windows
+    runs-on: windows-latest
+    timeout-minutes: 60
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
+        with:
+          dotnet-version: |
+            10.0.403
+            11.0.100
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        with:
+          path: |
+            ~/.nuget/packages
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+          key: deps-${{ runner.os }}-${{ hashFiles('**/*.csproj', '**/Directory.Build.*', 'native/**/Cargo.lock') }}
+          restore-keys: deps-${{ runner.os }}-
+      - name: Version lesen
+        id: version
+        shell: pwsh
+        run: |
+          [xml]$props = Get-Content Directory.Build.props
+          $version = $props.SelectSingleNode('/Project/PropertyGroup/VoidstrapVersion').InnerText
+          if ($version -notmatch '\A\d+\.\d+\.\d+\.\d+\z') { throw "Ungültige Version: $version" }
+          "version=$version" >> $env:GITHUB_OUTPUT
+      - name: Natives Entpacken testen
+        shell: pwsh
+        run: |
+          cargo test --manifest-path native/voidpkg/Cargo.toml --locked --target x86_64-pc-windows-msvc --target-dir "$env:RUNNER_TEMP/native-tests/voidpkg"
+          exit $LASTEXITCODE
+      - name: Alle Projekte ohne Warnungen bauen
+        run: dotnet build Voidstrap.sln -c Debug -warnaserror
+      - name: App veröffentlichen
+        shell: pwsh
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          $publishDir = Join-Path $env:RUNNER_TEMP 'moonblox-publish'
+          dotnet publish src/Voidstrap.App/Voidstrap.csproj -c Release -r win-x64 --self-contained false "-p:Version=$env:VERSION" -p:PublishProfile=FolderProfile -p:PublishReadyToRun=false -p:IncludeAllContentForSelfExtract=false -p:PublishSingleFile=true -p:UseAppHost=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -p:DebugSymbols=false -p:ContinuousIntegrationBuild=true -p:IncludeSourceRevisionInInformationalVersion=false -p:RestoreUseStaticGraphEvaluation=true -p:TreatWarningsAsErrors=true -p:EnableWindowsTargeting=true -o $publishDir
+          if ($LASTEXITCODE -ne 0) { throw 'Die App konnte nicht gebaut werden.' }
+          $exe = Join-Path $publishDir 'MoonBlox.exe'
+          if (-not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'MoonBlox.exe fehlt.' }
+          $info = [System.Diagnostics.FileVersionInfo]::GetVersionInfo($exe)
+          if ($info.ProductName -ne 'MoonBlox' -or $info.ProductVersion -ne $env:VERSION) {
+            throw "Unerwartete Dateiangaben: $($info.ProductName) $($info.ProductVersion)"
+          }
+      - name: Starter bauen
+        shell: pwsh
+        working-directory: native/voidlauncher
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          rustup target add x86_64-pc-windows-msvc
+          $env:VOIDSTRAP_LAUNCHER_PAYLOAD = Join-Path $env:RUNNER_TEMP 'moonblox-publish/MoonBlox.exe'
+          $env:VOIDSTRAP_VERSION = $env:VERSION
+          $targetDir = Join-Path $env:RUNNER_TEMP 'voidlauncher-target'
+          cargo build --release --locked --target x86_64-pc-windows-msvc --target-dir $targetDir
+          if ($LASTEXITCODE -ne 0) { throw 'Der Starter konnte nicht gebaut werden.' }
+          $exe = Join-Path $targetDir 'x86_64-pc-windows-msvc/release/MoonBlox.exe'
+          $info = [System.Diagnostics.FileVersionInfo]::GetVersionInfo($exe)
+          if ($info.ProductName -ne 'MoonBlox' -or $info.OriginalFilename -ne 'MoonBlox.exe' -or $info.ProductVersion -ne $env:VERSION) {
+            throw "Unerwartete Dateiangaben: $($info.ProductName) $($info.OriginalFilename) $($info.ProductVersion)"
+          }
+          $outputDir = Join-Path $env:RUNNER_TEMP 'moonblox'
+          New-Item -ItemType Directory -Path $outputDir -Force | Out-Null
+          Copy-Item -LiteralPath $exe -Destination (Join-Path $outputDir 'MoonBlox.exe')
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: MoonBlox-Windows
+          path: ${{ runner.temp }}/moonblox/MoonBlox.exe
+          if-no-files-found: error
+
+  linux:
+    name: Linux
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Namen prüfen
+        run: python3 tools/moon/rebrand.py --check
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
+        with:
+          dotnet-version: |
+            10.0.403
+            11.0.100
+      - name: Natives Entpacken testen
+        run: cargo test --manifest-path native/voidpkg/Cargo.toml --locked --target-dir "$RUNNER_TEMP/native-tests/voidpkg"
+      - run: dotnet build src/Voidstrap.Cross/Voidstrap.Cross.csproj -c Debug -warnaserror -p:BaseIntermediateOutputPath=obj-linux-ci-cross/
+      - run: dotnet build src/Voidstrap.Desktop.Linux/Voidstrap.Desktop.Linux.csproj -c Debug -warnaserror -p:BaseIntermediateOutputPath=obj-linux-ci-experimental/
+
+  release:
+    name: Release
+    if: github.event_name == 'workflow_dispatch' && inputs.release && github.ref == 'refs/heads/main'
+    needs: [windows, linux]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: MoonBlox-Windows
+          path: release
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: v${{ needs.windows.outputs.version }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::error::$TAG gibt es schon. Erhöhe VoidstrapVersion in Directory.Build.props."
+            exit 1
+          fi
+          gh release create "$TAG" release/MoonBlox.exe --target "$GITHUB_SHA" --title "MoonBlox ${TAG#v}" --generate-notes

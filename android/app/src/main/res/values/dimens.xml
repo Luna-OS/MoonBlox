@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="vs_page_inset">16dp</dimen>
+    <dimen name="vs_touch">48dp</dimen>
+    <dimen name="vs_radius_control">12dp</dimen>
+    <dimen name="vs_radius_card">20dp</dimen>
+    <dimen name="vs_radius_overlay">28dp</dimen>
+    <dimen name="vs_page_max">760dp</dimen>
+    <dimen name="vs_tile">208dp</dimen>
+    <dimen name="vs_icon_tile">40dp</dimen>
+    <dimen name="vs_hero">232dp</dimen>
+</resources>

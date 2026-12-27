@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.voidstrap.android.ScrollPane xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:maxWidth="@dimen/vs_page_max">
+
+    <LinearLayout style="@style/Voidstrap.Page">
+
+        <TextView
+            android:id="@+id/matchmaker_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:minHeight="40dp"
+            android:paddingStart="4dp"
+            android:paddingEnd="8dp"
+            android:textAppearance="@style/TextAppearance.Voidstrap.RowSummary" />
+
+        <LinearLayout
+            android:id="@+id/matchmaker_sections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+</com.voidstrap.android.ScrollPane>

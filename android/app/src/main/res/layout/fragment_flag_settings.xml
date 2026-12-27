@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/flag_settings_chips"
+        layout="@layout/view_chips" />
+
+    <com.voidstrap.android.ScrollPane
+        android:id="@+id/flag_settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:maxWidth="@dimen/vs_page_max">
+
+        <LinearLayout style="@style/Voidstrap.Page">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:id="@+id/flag_settings_head"
+                    style="@style/Voidstrap.CardBody"
+                    android:padding="4dp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <FrameLayout
+                android:id="@+id/flag_settings_presets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.voidstrap.android.ScrollPane>
+</LinearLayout>
