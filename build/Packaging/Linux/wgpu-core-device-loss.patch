@@ -1,0 +1,295 @@
+diff --git a/wgpu-core/src/binding_model.rs b/wgpu-core/src/binding_model.rs
+index bf74207..e1a5a68 100644
+--- a/wgpu-core/src/binding_model.rs
++++ b/wgpu-core/src/binding_model.rs
+@@ -631,6 +631,8 @@ pub struct PipelineLayout<A: HalApi> {
+     pub(crate) info: ResourceInfo<PipelineLayoutId>,
+     pub(crate) bind_group_layouts: ArrayVec<Arc<BindGroupLayout<A>>, { hal::MAX_BIND_GROUPS }>,
+     pub(crate) push_constant_ranges: ArrayVec<wgt::PushConstantRange, { SHADER_STAGE_COUNT }>,
++    /// Made up for one pipeline that was created without a layout.
++    pub(crate) derived: bool,
+ }
+ 
+ impl<A: HalApi> Drop for PipelineLayout<A> {
+diff --git a/wgpu-core/src/device/global.rs b/wgpu-core/src/device/global.rs
+index 334c370..1eaff8f 100644
+--- a/wgpu-core/src/device/global.rs
++++ b/wgpu-core/src/device/global.rs
+@@ -35,6 +35,21 @@ use std::{
+ 
+ use super::{ImplicitPipelineIds, InvalidDevice, UserClosures};
+ 
++/// A layout that was derived for a pipeline has no owner who would let go of it. It stayed registered after its pipeline
++/// was gone, and kept the device and all of its memory around with it.
++fn unregister_derived_layout<A: HalApi>(
++    hub: &crate::hub::Hub<A>,
++    layout: &crate::binding_model::PipelineLayout<A>,
++) {
++    if !layout.derived {
++        return;
++    }
++    hub.pipeline_layouts.unregister(layout.as_info().id());
++    for group in &layout.bind_group_layouts {
++        hub.bind_group_layouts.unregister(group.as_info().id());
++    }
++}
++
+ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+     pub fn adapter_is_surface_supported<A: HalApi>(
+         &self,
+@@ -1664,6 +1679,8 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+                 .suspected_resources
+                 .pipeline_layouts
+                 .insert(layout_id, pipeline.layout.clone());
++            drop(life_lock);
++            unregister_derived_layout(hub, &pipeline.layout);
+         }
+     }
+ 
+@@ -1798,6 +1815,8 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+                 .suspected_resources
+                 .pipeline_layouts
+                 .insert(layout_id, pipeline.layout.clone());
++            drop(life_lock);
++            unregister_derived_layout(hub, &pipeline.layout);
+         }
+     }
+ 
+@@ -2095,7 +2114,7 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+     ) -> Result<bool, WaitIdleError> {
+         api_log!("Device::poll");
+ 
+-        let (closures, queue_empty) = {
++        let (closures, queue_empty, lost) = {
+             if let wgt::Maintain::WaitForSubmissionIndex(submission_index) = maintain {
+                 if submission_index.queue_id != device_id {
+                     return Err(WaitIdleError::WrongSubmissionIndex(
+@@ -2112,10 +2131,14 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+                 .map_err(|_| DeviceError::Invalid)?;
+             let fence = device.fence.read();
+             let fence = fence.as_ref().unwrap();
+-            device.maintain(fence, maintain)?
++            let (closures, queue_empty) = device.maintain(fence, maintain)?;
++            (closures, queue_empty, device.lost.load(Ordering::Acquire))
+         };
+ 
+         closures.fire();
++        if lost {
++            return Err(DeviceError::Lost.into());
++        }
+ 
+         Ok(queue_empty)
+     }
+@@ -2239,10 +2262,28 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+             // need to wait for submissions or triage them. We know we were
+             // just polled, so `life_tracker.free_resources` is empty.
+             debug_assert!(device.lock_life().queue_empty());
+-            {
++            let unsent = {
+                 let mut pending_writes = device.pending_writes.lock();
+                 let pending_writes = pending_writes.as_mut().unwrap();
+                 pending_writes.deactivate();
++                // Writes that never got submitted hold on to their resources, and those hold on to the device.
++                (
++                    std::mem::take(&mut pending_writes.temp_resources),
++                    std::mem::take(&mut pending_writes.dst_buffers),
++                    std::mem::take(&mut pending_writes.dst_textures),
++                )
++            };
++            drop(unsent);
++
++            // What the user let go of in the meantime was kept back for the next submission, which never came.
++            device.lock_life().post_submit();
++            let closures = device
++                .fence
++                .read()
++                .as_ref()
++                .and_then(|fence| device.maintain(fence, wgt::Maintain::Poll).ok());
++            if let Some((closures, _)) = closures {
++                closures.fire();
+             }
+ 
+             drop(device);
+diff --git a/wgpu-core/src/device/queue.rs b/wgpu-core/src/device/queue.rs
+index be5c202..13cb5ff 100644
+--- a/wgpu-core/src/device/queue.rs
++++ b/wgpu-core/src/device/queue.rs
+@@ -1098,7 +1098,7 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+         profiling::scope!("Queue::submit");
+         api_log!("Queue::submit {queue_id:?}");
+ 
+-        let (submit_index, callbacks) = {
++        let (submit_index, callbacks, lost) = {
+             let hub = A::hub(self);
+ 
+             let queue = hub
+@@ -1449,13 +1449,20 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+                         .flat_map(|pool_execution| pool_execution.cmd_buffers.iter()),
+                 )
+                 .collect::<Vec<_>>();
+-            unsafe {
++            if device.lost.load(Ordering::Acquire) {
++                return Err(DeviceError::Lost.into());
++            }
++            let submitted = unsafe {
+                 queue
+                     .raw
+                     .as_ref()
+                     .unwrap()
+                     .submit(&refs, Some((fence, submit_index)))
+-                    .map_err(DeviceError::from)?;
++            };
++            if let Err(error) = submitted {
++                log::error!("Submission {submit_index} failed: {error}");
++                device.give_up(fence, submit_index - 1);
++                return Err(DeviceError::Lost.into());
+             }
+ 
+             profiling::scope!("cleanup");
+@@ -1489,11 +1496,14 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+             pending_writes.temp_resources = pending_write_resources;
+             device.lock_life().post_submit();
+ 
+-            (submit_index, closures)
++            (submit_index, closures, device.lost.load(Ordering::Acquire))
+         };
+ 
+         // the closures should execute with nothing locked!
+         callbacks.fire();
++        if lost {
++            return Err(DeviceError::Lost.into());
++        }
+ 
+         Ok(WrappedSubmissionIndex {
+             queue_id,
+diff --git a/wgpu-core/src/device/resource.rs b/wgpu-core/src/device/resource.rs
+index c179c8d..0db3bc0 100644
+--- a/wgpu-core/src/device/resource.rs
++++ b/wgpu-core/src/device/resource.rs
+@@ -111,6 +111,9 @@ pub struct Device<A: HalApi> {
+     /// using ref-counted references for internal access.
+     pub(crate) valid: AtomicBool,
+ 
++    /// Set once the driver reported the device as lost.
++    pub(crate) lost: AtomicBool,
++
+     /// All live resources allocated with this [`Device`].
+     ///
+     /// Has to be locked temporarily only (locked last)
+@@ -261,6 +264,7 @@ impl<A: HalApi> Device<A> {
+             fence: RwLock::new(Some(fence)),
+             snatchable_lock: unsafe { SnatchLock::new() },
+             valid: AtomicBool::new(true),
++            lost: AtomicBool::new(false),
+             trackers: Mutex::new(Tracker::new()),
+             life_tracker: Mutex::new(life::LifetimeTracker::new()),
+             temp_suspected: Mutex::new(Some(life::ResourceMaps::new())),
+@@ -300,6 +304,28 @@ impl<A: HalApi> Device<A> {
+         self.life_tracker.lock()
+     }
+ 
++    /// Nothing that was submitted to a lost device will ever finish. Counting all of it as done lets go of everything it
++    /// used, otherwise the device and all of its memory would stay around for good.
++    fn done_index(
++        &self,
++        result: Result<SubmissionIndex, hal::DeviceError>,
++    ) -> Result<SubmissionIndex, DeviceError> {
++        match result {
++            Err(hal::DeviceError::Lost) => {
++                self.lost.store(true, Ordering::Release);
++                Ok(self.active_submission_index.load(Ordering::Relaxed))
++            }
++            other => other.map_err(DeviceError::from),
++        }
++    }
++
++    /// The fence never reaches a submission that failed, so every wait for it would run into the timeout. The device
++    /// counts as lost from here on, once the work that did get through is done.
++    pub(crate) fn give_up(&self, fence: &A::Fence, last_submitted: SubmissionIndex) {
++        let _ = unsafe { self.raw().wait(fence, last_submitted, CLEANUP_WAIT_MS) };
++        self.lost.store(true, Ordering::Release);
++    }
++
+     /// Check this device for completed commands.
+     ///
+     /// The `maintain` argument tells how the maintence function should behave, either
+@@ -319,7 +345,9 @@ impl<A: HalApi> Device<A> {
+         maintain: wgt::Maintain<queue::WrappedSubmissionIndex>,
+     ) -> Result<(UserClosures, bool), WaitIdleError> {
+         profiling::scope!("Device::maintain");
+-        let last_done_index = if maintain.is_wait() {
++        let last_done_index = if self.lost.load(Ordering::Acquire) {
++            self.active_submission_index.load(Ordering::Relaxed)
++        } else if maintain.is_wait() {
+             let index_to_wait_for = match maintain {
+                 wgt::Maintain::WaitForSubmissionIndex(submission_index) => {
+                     // We don't need to check to see if the queue id matches
+@@ -328,22 +356,16 @@ impl<A: HalApi> Device<A> {
+                 }
+                 _ => self.active_submission_index.load(Ordering::Relaxed),
+             };
+-            unsafe {
++            let waited = unsafe {
+                 self.raw
+                     .as_ref()
+                     .unwrap()
+                     .wait(fence, index_to_wait_for, CLEANUP_WAIT_MS)
+-                    .map_err(DeviceError::from)?
+             };
+-            index_to_wait_for
++            self.done_index(waited.map(|_| index_to_wait_for))?
+         } else {
+-            unsafe {
+-                self.raw
+-                    .as_ref()
+-                    .unwrap()
+-                    .get_fence_value(fence)
+-                    .map_err(DeviceError::from)?
+-            }
++            let reached = unsafe { self.raw.as_ref().unwrap().get_fence_value(fence) };
++            self.done_index(reached)?
+         };
+ 
+         let mut life_tracker = self.lock_life();
+@@ -2460,6 +2482,7 @@ impl<A: HalApi> Device<A> {
+             info: ResourceInfo::new(desc.label.borrow_or_default()),
+             bind_group_layouts,
+             push_constant_ranges: desc.push_constant_ranges.iter().cloned().collect(),
++            derived: false,
+         })
+     }
+ 
+@@ -2499,7 +2522,8 @@ impl<A: HalApi> Device<A> {
+             bind_group_layouts: Cow::Borrowed(&ids.group_ids[..group_count]),
+             push_constant_ranges: Cow::Borrowed(&[]), //TODO?
+         };
+-        let layout = self.create_pipeline_layout(&layout_desc, bgl_registry)?;
++        let mut layout = self.create_pipeline_layout(&layout_desc, bgl_registry)?;
++        layout.derived = true;
+         pipeline_layout_registry.force_replace(ids.root_id, layout);
+         Ok(pipeline_layout_registry.get(ids.root_id).unwrap())
+     }
+diff --git a/wgpu-core/src/present.rs b/wgpu-core/src/present.rs
+index d7b3449..3b23dfa 100644
+--- a/wgpu-core/src/present.rs
++++ b/wgpu-core/src/present.rs
+@@ -141,7 +141,7 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+         let (device, config) = if let Some(ref present) = *surface.presentation.lock() {
+             match present.device.downcast_clone::<A>() {
+                 Some(device) => {
+-                    if !device.is_valid() {
++                    if !device.is_valid() || device.lost.load(Ordering::Acquire) {
+                         return Err(DeviceError::Lost.into());
+                     }
+                     (device, present.config.clone())
+@@ -337,6 +337,10 @@ impl<G: GlobalIdentityHandlerFactory> Global<G> {
+                         if surface_id != *parent_id {
+                             log::error!("Presented frame is from a different surface");
+                             Err(hal::SurfaceError::Lost)
++                        } else if device.lost.load(Ordering::Acquire) {
++                            // Showing it would wait for work that never got submitted.
++                            unsafe { suf.unwrap().raw.discard_texture(raw.take().unwrap()) };
++                            Err(hal::SurfaceError::Device(hal::DeviceError::Lost))
+                         } else if !has_work.load(Ordering::Relaxed) {
+                             log::error!("No work has been submitted for this frame");
+                             unsafe { suf.unwrap().raw.discard_texture(raw.take().unwrap()) };

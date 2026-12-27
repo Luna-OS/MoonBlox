@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="vs_p_primary">#FFC6A5EA</color>
+    <color name="vs_p_on_primary">#FF24113A</color>
+    <color name="vs_p_window">#FF151517</color>
+    <color name="vs_p_sidebar">#FF1B1B1E</color>
+    <color name="vs_p_card">#FF212124</color>
+    <color name="vs_p_menu">#FF2A2A2E</color>
+    <color name="vs_p_input">#FF313136</color>
+    <color name="vs_p_text_primary">#FFF4F3F7</color>
+    <color name="vs_p_text_secondary">#FFB9B7C2</color>
+    <color name="vs_p_text_tertiary">#FF9390A0</color>
+
+    <color name="vs_card_stroke">#FF35353A</color>
+    <color name="vs_control_stroke">#FF85828F</color>
+    <color name="vs_subtle">#12FFFFFF</color>
+    <color name="vs_subtle_pressed">#1FFFFFFF</color>
+    <color name="vs_divider">#FF303035</color>
+    <color name="vs_success">#FF6CCB5F</color>
+    <color name="vs_caution">#FFFCE100</color>
+    <color name="vs_critical">#FFFFB4AB</color>
+    <color name="vs_info_fill">#12FFFFFF</color>
+
+    <color name="vs_scroll_thumb">#8BFFFFFF</color>
+    <color name="vs_scroll_highlight">#C5FFFFFF</color>
+    <color name="vs_scroll_panel">#0FFFFFFF</color>
+    <color name="vs_scroll_stroke">#12FFFFFF</color>
+</resources>

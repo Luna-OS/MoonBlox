@@ -1,0 +1,1213 @@
+using System;
+using System.Collections.Generic;
+using System.Collections.ObjectModel;
+using System.ComponentModel;
+using System.IO;
+using System.Linq;
+using System.Text.RegularExpressions;
+using System.Threading;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Input;
+using System.Windows.Threading;
+using CommunityToolkit.Mvvm.Input;
+using Microsoft.Win32;
+using Voidstrap.Extensions;
+using Voidstrap.Models;
+using Voidstrap.Models.APIs.Roblox;
+using Voidstrap.Models.Persistable;
+using Voidstrap.RobloxInterfaces;
+using Voidstrap.UI.Elements.Settings;
+using Voidstrap.Utility;
+
+namespace Voidstrap.UI.ViewModels.Settings;
+
+public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
+{
+    [GeneratedRegex("\"NetworkStreamingEnabled\"\\s*:\\s*\"?\\d+\"?")]
+    private static partial Regex NetworkStreamingEnabledPattern { get; }
+
+    public sealed record RenderBackendOption(string Value, string Display);
+
+    public IReadOnlyList<RenderBackendOption> RenderBackendChoices { get; } =
+    [
+        new RenderBackendOption("Auto", "Automatic (recommended)"),
+        new RenderBackendOption("Vulkan", "Vulkan"),
+        new RenderBackendOption("OpenGL", "OpenGL"),
+        new RenderBackendOption("Software", "Software (slowest, most compatible)"),
+    ];
+
+    public RenderBackendOption RenderBackendChoice
+    {
+        get
+        {
+            string current = App.Settings.Prop.LinuxRenderBackend ?? "Auto";
+            foreach (RenderBackendOption option in RenderBackendChoices)
+            {
+                if (string.Equals(option.Value, current, StringComparison.OrdinalIgnoreCase))
+                    return option;
+            }
+
+            return RenderBackendChoices[0];
+        }
+        set
+        {
+            string selected = value?.Value ?? "Auto";
+            if (string.Equals(App.Settings.Prop.LinuxRenderBackend, selected, StringComparison.Ordinal))
+                return;
+
+            App.Settings.Prop.LinuxRenderBackend = selected;
+            App.Settings.SaveDeferred();
+            OnPropertyChanged(nameof(RenderBackendChoice));
+        }
+    }
+
+    private const int MaximumLocalStorageBytes = 4 * 1024 * 1024;
+
+    private const string HardwareAccelerationRestartKey = "application.hardwareAcceleration";
+
+    private CancellationTokenSource? _loadChannelCts;
+
+    private readonly CancellationTokenSource _lifetimeCts = new();
+
+    private bool _disposed;
+
+    private bool _showLoadingError;
+
+    private bool _showChannelWarning;
+
+    private DeployInfo? _channelDeployInfo;
+
+    private string _channelInfoLoadingText = string.Empty;
+
+    private string _selectedPriority;
+
+    private string _viewChannel = null!;
+
+    private ICommand? _applyChannelCommand;
+
+    private MirrorChoice? _selectedMirror;
+
+    private bool _networkStreamingEnabled;
+
+    private bool _hardwareAccelerationDisabled;
+
+    private readonly string _robloxLocalStorage = Path.Combine(Voidstrap.Utility.RobloxLocalReset.Root, "LocalStorage");
+
+    private string? _installLocationText;
+
+    private ICommand? _browseInstallLocationCommand;
+
+    private ICommand? _applyInstallLocationCommand;
+
+    public string EfficiencyModeDescription =>
+        Voidstrap.Utility.Platform.UsesLinuxHost
+            ? "Gives Roblox the smallest CPU share while another app is active. This helps battery life and background apps but lowers Roblox performance while it is unfocused."
+            : "Runs Roblox in Windows efficiency mode. This lowers its priority and power use, which helps battery life and background play but reduces performance in game";
+
+    public string RobloxPriorityDescription =>
+        Voidstrap.Utility.Platform.UsesLinuxHost
+            ? "Choose how much CPU share Roblox gets compared to your other apps. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable."
+            : "Choose a safe Windows scheduling priority for Roblox. High and Above Normal stay applied while Roblox is unfocused, background efficiency settings only lower Normal and below. Realtime is intentionally unavailable.";
+
+    public bool RobloxEfficiencyMode
+    {
+        get { return App.Settings.Prop.RobloxEfficiencyMode; }
+        set
+        {
+            if (App.Settings.Prop.RobloxEfficiencyMode != value)
+            {
+                App.Settings.Prop.RobloxEfficiencyMode = value;
+                OnPropertyChanged(nameof(RobloxEfficiencyMode));
+                App.Settings.SaveDeferred();
+            }
+        }
+    }
+
+    public bool RobloxMemoryLimitEnabled
+    {
+        get => App.Settings.Prop.RobloxMemoryLimitEnabled;
+        set
+        {
+            if (App.Settings.Prop.RobloxMemoryLimitEnabled == value)
+                return;
+            App.Settings.Prop.RobloxMemoryLimitEnabled = value;
+            App.Settings.Prop.RobloxMemoryLimitMb = RobloxMemoryLimit.Clamp(App.Settings.Prop.RobloxMemoryLimitMb);
+            App.Settings.SaveDeferred();
+            OnPropertyChanged(nameof(RobloxMemoryLimitEnabled));
+            RefreshMemoryLimit();
+        }
+    }
+
+    public double RobloxMemoryLimitMb
+    {
+        get => RobloxMemoryLimit.Clamp(App.Settings.Prop.RobloxMemoryLimitMb);
+        set
+        {
+            int clamped = RobloxMemoryLimit.Clamp((int)Math.Round(value));
+            if (App.Settings.Prop.RobloxMemoryLimitMb == clamped)
+                return;
+            App.Settings.Prop.RobloxMemoryLimitMb = clamped;
+            App.Settings.SaveDeferred();
+            RefreshMemoryLimit();
+        }
+    }
+
+    public double MemoryLimitMinimumMb => RobloxMemoryLimit.MinimumMb;
+
+    public double MemoryLimitMaximumMb => RobloxMemoryLimit.MaximumMb;
+
+    public double MemoryLimitStepMb => RobloxMemoryLimit.StepMb;
+
+    public string MemoryLimitText => RobloxMemoryLimit.Format((int)RobloxMemoryLimitMb);
+
+    public string MemoryTotalText => "~" + RobloxMemoryLimit.Format(RobloxMemoryLimit.SystemMemory().TotalMb);
+
+    public string MemoryMinimumText => RobloxMemoryLimit.Format(RobloxMemoryLimit.MinimumMb);
+
+    public string MemoryMaximumText => RobloxMemoryLimit.Format(RobloxMemoryLimit.MaximumMb);
+
+    public string MemoryFreeText =>
+        "You have " + RobloxMemoryLimit.Format(RobloxMemoryLimit.SystemMemory().AvailableMb) + " free to allocate.";
+
+    public void RefreshMemoryLimit()
+    {
+        OnPropertyChanged(nameof(RobloxMemoryLimitMb));
+        OnPropertyChanged(nameof(MemoryLimitMaximumMb));
+        OnPropertyChanged(nameof(MemoryLimitText));
+        OnPropertyChanged(nameof(MemoryTotalText));
+        OnPropertyChanged(nameof(MemoryMaximumText));
+        OnPropertyChanged(nameof(MemoryFreeText));
+    }
+
+    public bool NotifyUpdates
+    {
+        get => App.Settings.Prop.NotifyUpdates;
+        set
+        {
+            if (App.Settings.Prop.NotifyUpdates == value)
+                return;
+            App.Settings.Prop.NotifyUpdates = value;
+            OnPropertyChanged(nameof(NotifyUpdates));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public bool NotifyRoblox
+    {
+        get => App.Settings.Prop.NotifyRoblox;
+        set
+        {
+            if (App.Settings.Prop.NotifyRoblox == value)
+                return;
+            App.Settings.Prop.NotifyRoblox = value;
+            OnPropertyChanged(nameof(NotifyRoblox));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public bool NotifyRecovery
+    {
+        get => App.Settings.Prop.NotifyRecovery;
+        set
+        {
+            if (App.Settings.Prop.NotifyRecovery == value)
+                return;
+            App.Settings.Prop.NotifyRecovery = value;
+            OnPropertyChanged(nameof(NotifyRecovery));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public bool NotifyErrors
+    {
+        get => App.Settings.Prop.NotifyErrors;
+        set
+        {
+            if (App.Settings.Prop.NotifyErrors == value)
+                return;
+            App.Settings.Prop.NotifyErrors = value;
+            OnPropertyChanged(nameof(NotifyErrors));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public bool NotifyGameJoins
+    {
+        get => App.Settings.Prop.NotifyGameJoins;
+        set
+        {
+            if (App.Settings.Prop.NotifyGameJoins == value)
+                return;
+            App.Settings.Prop.NotifyGameJoins = value;
+            OnPropertyChanged(nameof(NotifyGameJoins));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public ObservableCollection<string> PriorityOptions { get; set; }
+
+    public string SelectedPriority
+    {
+        get { return _selectedPriority; }
+        set
+        {
+            string normalized = NormalizePriority(value);
+            if (_selectedPriority != normalized)
+            {
+                _selectedPriority = normalized;
+                OnPropertyChanged(nameof(SelectedPriority));
+                App.Settings.Prop.PriorityLimit = normalized;
+                App.Settings.SaveDeferred();
+            }
+        }
+    }
+
+    public bool UpdateCheckingEnabled
+    {
+        get { return App.Settings.Prop.CheckForUpdates; }
+        set { App.Settings.Prop.CheckForUpdates = value; }
+    }
+
+    public bool CloseSettingsToLauncherMenu
+    {
+        get { return App.Settings.Prop.CloseSettingsToLauncherMenu; }
+        set { App.Settings.Prop.CloseSettingsToLauncherMenu = value; }
+    }
+
+    public ObservableCollection<MirrorChoice> MirrorChoices { get; } = BuildMirrorChoices();
+
+    public MirrorChoice SelectedMirrorChoice
+    {
+        get
+        {
+            if (_selectedMirror == null)
+            {
+                string saved = App.Settings.Prop.PreferredMirror ?? string.Empty;
+                _selectedMirror =
+                    MirrorChoices.FirstOrDefault(choice => string.Equals(choice.Url, saved, StringComparison.OrdinalIgnoreCase))
+                    ?? MirrorChoices[0];
+                if (!string.Equals(_selectedMirror.Url, saved, StringComparison.Ordinal))
+                {
+                    App.Settings.Prop.PreferredMirror = _selectedMirror.Url;
+                    Deployment.PreferredBaseUrl = _selectedMirror.Url;
+                    App.Settings.SaveDeferred();
+                }
+            }
+            return _selectedMirror;
+        }
+        set
+        {
+            if (value == null || value == _selectedMirror)
+            {
+                return;
+            }
+            _selectedMirror = value;
+            OnPropertyChanged(nameof(SelectedMirrorChoice));
+            try
+            {
+                App.Settings.Prop.PreferredMirror = value.Url;
+                Deployment.PreferredBaseUrl = value.Url;
+                App.Settings.SaveDeferred();
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteLine("ChannelViewModel::SelectedMirrorChoice", "Could not save the download server: " + ex.Message);
+            }
+        }
+    }
+
+    private static ObservableCollection<MirrorChoice> BuildMirrorChoices()
+    {
+        ObservableCollection<MirrorChoice> choices = new ObservableCollection<MirrorChoice>
+        {
+            new MirrorChoice("Auto (fastest responding server)", string.Empty),
+        };
+        foreach (string url in Deployment.Mirrors)
+        {
+            choices.Add(new MirrorChoice(MirrorChoice.Describe(url), url));
+        }
+        return choices;
+    }
+
+    public int RobloxWindowBehaviorIndex
+    {
+        get => (App.Settings.Prop.KeepVoidstrapOpenAfterRobloxLaunch ? 1 : 0) + (App.Settings.Prop.ReopenAfterRobloxCloses ? 2 : 0);
+        set
+        {
+            if (value is < 0 or > 3 || value == RobloxWindowBehaviorIndex)
+                return;
+
+            App.Settings.Prop.KeepVoidstrapOpenAfterRobloxLaunch = value is 1 or 3;
+            App.Settings.Prop.ReopenAfterRobloxCloses = value is 2 or 3;
+            OnPropertyChanged(nameof(RobloxWindowBehaviorIndex));
+        }
+    }
+
+    public bool AllowPreReleaseUpdates
+    {
+        get { return App.Settings?.Prop?.AllowPreReleaseUpdates == true; }
+        set
+        {
+            if (App.Settings?.Prop != null && App.Settings.Prop.AllowPreReleaseUpdates != value)
+            {
+                App.Settings.Prop.AllowPreReleaseUpdates = value;
+                OnPropertyChanged(nameof(AllowPreReleaseUpdates));
+            }
+        }
+    }
+
+    public bool IsChannelEnabled
+    {
+        get { return App.Settings.Prop.IsChannelEnabled; }
+        set
+        {
+            if (App.Settings.Prop.IsChannelEnabled != value)
+            {
+                App.Settings.Prop.IsChannelEnabled = value;
+                OnPropertyChanged(nameof(IsChannelEnabled));
+                OnPropertyChanged(nameof(EffectiveChannel));
+                OnPropertyChanged(nameof(ChannelApplyPending));
+            }
+        }
+    }
+
+    public bool ShowLoadingError
+    {
+        get { return _showLoadingError; }
+        private set
+        {
+            if (_showLoadingError != value)
+            {
+                _showLoadingError = value;
+                OnPropertyChanged(nameof(ShowLoadingError));
+            }
+        }
+    }
+
+    public bool ShowChannelWarning
+    {
+        get { return _showChannelWarning; }
+        private set
+        {
+            if (_showChannelWarning != value)
+            {
+                _showChannelWarning = value;
+                OnPropertyChanged(nameof(ShowChannelWarning));
+            }
+        }
+    }
+
+    public DeployInfo? ChannelDeployInfo
+    {
+        get { return _channelDeployInfo; }
+        private set
+        {
+            if (_channelDeployInfo != value)
+            {
+                _channelDeployInfo = value;
+                OnPropertyChanged(nameof(ChannelDeployInfo));
+            }
+        }
+    }
+
+    public string ChannelInfoLoadingText
+    {
+        get { return _channelInfoLoadingText; }
+        private set
+        {
+            if (_channelInfoLoadingText != value)
+            {
+                _channelInfoLoadingText = value;
+                OnPropertyChanged(nameof(ChannelInfoLoadingText));
+            }
+        }
+    }
+
+    public bool VoidNotify
+    {
+        get { return App.Settings.Prop.VoidNotify; }
+        set
+        {
+            if (App.Settings.Prop.VoidNotify == value)
+                return;
+            App.Settings.Prop.VoidNotify = value;
+            OnPropertyChanged(nameof(VoidNotify));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public string BufferSizeKbte
+    {
+        get { return App.Settings.Prop.BufferSizeKbte; }
+        set { App.Settings.Prop.BufferSizeKbte = value; }
+    }
+
+    public string BufferSizeKbtes
+    {
+        get { return App.Settings.Prop.BufferSizeKbtes; }
+        set { App.Settings.Prop.BufferSizeKbtes = value; }
+    }
+
+    public IReadOnlyList<int> DownloadBufferOptions => DownloadConfiguration.BufferChoices;
+
+    public int DownloadBufferKb
+    {
+        get { return App.Settings.Prop.DownloadBufferKb; }
+        set
+        {
+            int normalized = DownloadConfiguration.NormalizeBuffer(value);
+            if (App.Settings.Prop.DownloadBufferKb == normalized)
+                return;
+            App.Settings.Prop.DownloadBufferKb = normalized;
+            OnPropertyChanged(nameof(DownloadBufferKb));
+            OnPropertyChanged(nameof(DownloadConfigurationSummary));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public IReadOnlyList<int> ConcurrentDownloadOptions => DownloadConfiguration.ConcurrentChoices;
+
+    public int MaxConcurrentDownloads
+    {
+        get { return App.Settings.Prop.MaxConcurrentDownloads; }
+        set
+        {
+            int normalized = DownloadConfiguration.NormalizeConcurrent(value);
+            if (App.Settings.Prop.MaxConcurrentDownloads == normalized)
+                return;
+            App.Settings.Prop.MaxConcurrentDownloads = normalized;
+            OnPropertyChanged(nameof(MaxConcurrentDownloads));
+            OnPropertyChanged(nameof(DownloadConfigurationSummary));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public IReadOnlyList<int> DownloadSegmentOptions => DownloadConfiguration.SegmentChoices;
+
+    public int MaxDownloadSegments
+    {
+        get { return App.Settings.Prop.MaxDownloadSegments; }
+        set
+        {
+            int normalized = DownloadConfiguration.NormalizeSegments(value);
+            if (App.Settings.Prop.MaxDownloadSegments == normalized)
+                return;
+            App.Settings.Prop.MaxDownloadSegments = normalized;
+            OnPropertyChanged(nameof(MaxDownloadSegments));
+            OnPropertyChanged(nameof(DownloadConfigurationSummary));
+            App.Settings.SaveDeferred();
+        }
+    }
+
+    public string DownloadConfigurationSummary =>
+        $"{MaxConcurrentDownloads} package workers, {MaxDownloadSegments} parts per large package, {DownloadConfiguration.ResolveSegmentRequestLimit(App.Settings.Prop)} maximum ranged requests";
+
+    public bool StaticDirectory
+    {
+        get { return App.Settings.Prop.StaticDirectory; }
+        set
+        {
+            if (App.Settings.Prop.StaticDirectory == value)
+                return;
+            App.Settings.Prop.StaticDirectory = value;
+            new Voidstrap.AppData.RobloxPlayerData().TryMigrateInstallDirectory(value);
+            new Voidstrap.AppData.RobloxStudioData().TryMigrateInstallDirectory(value);
+            OnPropertyChanged(nameof(StaticDirectory));
+            App.Settings.Save();
+        }
+    }
+
+    private const string LaunchWithoutVoidstrapWarning =
+        "Roblox will open straight from your browser, without Voidstrap starting first. Launching from Voidstrap still updates Roblox and applies your mods, then Voidstrap closes as soon as Roblox starts.\n\n"
+        + "These stop working:\n"
+        + "•  Overlays, including the FPS counter, crosshair, classic topbar and homepage background\n"
+        + "•  RiShade shaders, anti aliasing, frame generation and fake fullscreen\n"
+        + "•  Discord Rich Presence\n"
+        + "•  Game history, server location and Smart Join\n"
+        + "•  Custom window title, game icon and borderless window\n"
+        + "•  Process priority and the other performance boosts\n"
+        + "•  Double movement, and Snap Tap while Voidstrap is closed\n"
+        + "•  Custom integrations that open or close apps with Roblox\n"
+        + "•  Multiple Roblox instances\n"
+        + "•  Roblox updates, so launch through Voidstrap now and then to update it\n"
+        + "•  Relaunching after a startup crash, and install compression\n"
+        + "•  The Voidstrap launch screen\n\n"
+        + "Your FastFlags and mods keep working as they were at your last launch through Voidstrap. New changes to them only apply after you launch through Voidstrap again.\n\n"
+        + "Turn this on?";
+
+    public bool LaunchWithoutVoidstrap
+    {
+        get { return App.Settings.Prop.LaunchWithoutVoidstrap; }
+        set
+        {
+            if (App.Settings.Prop.LaunchWithoutVoidstrap == value)
+                return;
+            if (
+                value
+                && Frontend.ShowMessageBox(
+                    LaunchWithoutVoidstrapWarning,
+                    MessageBoxImage.Warning,
+                    MessageBoxButton.YesNo,
+                    MessageBoxResult.No
+                ) != MessageBoxResult.Yes
+            )
+            {
+                Application.Current?.Dispatcher.BeginInvoke(new Action(RaiseLaunchWithoutVoidstrap));
+                return;
+            }
+            App.Settings.Prop.LaunchWithoutVoidstrap = value;
+            App.Settings.Save();
+            OnPropertyChanged(nameof(LaunchWithoutVoidstrap));
+            _ = ApplyLaunchWithoutVoidstrapAsync(value);
+        }
+    }
+
+    private void RaiseLaunchWithoutVoidstrap()
+    {
+        OnPropertyChanged(nameof(LaunchWithoutVoidstrap));
+    }
+
+    private static async Task ApplyLaunchWithoutVoidstrapAsync(bool enabled)
+    {
+        if (Voidstrap.Utility.Platform.IsMacOS)
+        {
+            Voidstrap.Platform.OperationResult result = Voidstrap.Platform.MacOS.MacOSProtocolRegistration.SetPlayerHandler(enabled);
+            App.Logger.WriteLine(
+                "ChannelViewModel::LaunchWithoutVoidstrap",
+                result.Succeeded
+                    ? (enabled ? "Game links now open Roblox directly" : "Game links open through Voidstrap again")
+                    : "The game link handler could not be changed: " + result.Failure?.Message
+            );
+            if (
+                enabled
+                && !Directory.Exists("/Applications/Roblox.app")
+                && !Directory.Exists(
+                    Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Applications", "Roblox.app")
+                )
+            )
+                Frontend.ShowMessageBox(
+                    "Roblox is not installed yet. Launch it once through Voidstrap, after that it opens without Voidstrap.",
+                    MessageBoxImage.Information
+                );
+            return;
+        }
+        WindowsRegistry.RegisterPlayer();
+        if (enabled && WindowsRegistry.DirectPlayerExecutable() == null)
+            Frontend.ShowMessageBox(
+                "Roblox is not installed yet. Launch it once through Voidstrap, after that it opens without Voidstrap.",
+                MessageBoxImage.Information
+            );
+    }
+
+    public string ViewChannel
+    {
+        get { return _viewChannel ?? App.Settings?.Prop?.Channel ?? Deployment.DefaultChannel; }
+        set
+        {
+            string incoming = value ?? string.Empty;
+            if (_viewChannel == incoming)
+            {
+                return;
+            }
+            _viewChannel = incoming;
+            OnPropertyChanged(nameof(ViewChannel));
+            OnPropertyChanged(nameof(ChannelApplyPending));
+        }
+    }
+
+    public string EffectiveChannel
+    {
+        get
+        {
+            if (App.Settings?.Prop?.IsChannelEnabled != true)
+            {
+                return Deployment.DefaultChannel;
+            }
+            string typed = (_viewChannel ?? App.Settings?.Prop?.Channel ?? Deployment.DefaultChannel).Trim();
+            return (typed.Length == 0) ? Deployment.DefaultChannel : typed;
+        }
+    }
+
+    public bool ChannelApplyPending =>
+        !string.Equals(EffectiveChannel, App.Settings?.Prop?.Channel ?? Deployment.DefaultChannel, StringComparison.OrdinalIgnoreCase);
+
+    public ICommand ApplyChannelCommand => _applyChannelCommand ?? (_applyChannelCommand = new RelayCommand(ApplyChannel));
+
+    private void ApplyChannel()
+    {
+        string channel = EffectiveChannel;
+        bool changed = !string.Equals(
+            channel,
+            App.Settings?.Prop?.Channel ?? Deployment.DefaultChannel,
+            StringComparison.OrdinalIgnoreCase
+        );
+
+        _viewChannel = channel;
+        OnPropertyChanged(nameof(ViewChannel));
+
+        try
+        {
+            if (App.Settings?.Prop != null)
+            {
+                App.Settings.Prop.Channel = channel;
+            }
+        }
+        catch (Exception ex)
+        {
+            App.Logger.WriteLine("ChannelViewModel::ApplyChannel", "Could not save the channel: " + ex.Message);
+        }
+
+        if (changed)
+        {
+            try
+            {
+                DeleteDirectorySafe(Paths.Versions);
+                DeleteDirectorySafe(Paths.Downloads);
+                DeleteRobloxLocalStorageFiles();
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteLine("ChannelViewModel::ApplyChannel", "Could not clear the previous channel files: " + ex.Message);
+            }
+        }
+
+        OnPropertyChanged(nameof(ChannelApplyPending));
+        RunSafeAsync(() => LoadChannelDeployInfoAsync(channel));
+    }
+
+    public bool NetworkStreamingEnabled
+    {
+        get { return _networkStreamingEnabled; }
+        set
+        {
+            if (!_disposed && _networkStreamingEnabled != value)
+            {
+                _networkStreamingEnabled = value;
+                OnPropertyChanged(nameof(NetworkStreamingEnabled));
+                RunSafeAsync(() => SaveNetworkStreamingStateAsync(value, _lifetimeCts.SafeToken()));
+            }
+        }
+    }
+
+    public string ChannelHash
+    {
+        get { return App.Settings.Prop.ChannelHash; }
+        set
+        {
+            if (string.IsNullOrEmpty(value) || VersionHashPattern.IsMatch(value))
+            {
+                App.Settings.Prop.ChannelHash = value;
+            }
+        }
+    }
+
+    public bool ForceRobloxReinstallation
+    {
+        get { return App.Settings.Prop.ForceRobloxReinstall; }
+        set
+        {
+            if (App.Settings.Prop.ForceRobloxReinstall == value)
+                return;
+
+            App.Settings.Prop.ForceRobloxReinstall = value;
+            App.Settings.Save();
+            App.Logger.WriteLine(
+                "ChannelViewModel::ForceRobloxReinstallation",
+                value ? "Roblox will be reinstalled on the next launch" : "Reinstall on next launch cancelled"
+            );
+            OnPropertyChanged(nameof(ForceRobloxReinstallation));
+        }
+    }
+
+    public bool HWAccelEnabled
+    {
+        get { return !_hardwareAccelerationDisabled; }
+        set { SetHardwareAccelerationDisabled(!value); }
+    }
+
+    public bool HWAccelDisabled
+    {
+        get { return _hardwareAccelerationDisabled; }
+        set { SetHardwareAccelerationDisabled(value); }
+    }
+
+    private void SetHardwareAccelerationDisabled(bool value)
+    {
+        if (_hardwareAccelerationDisabled == value)
+        {
+            return;
+        }
+
+        _hardwareAccelerationDisabled = value;
+        OnPropertyChanged(nameof(HWAccelDisabled));
+        OnPropertyChanged(nameof(HWAccelEnabled));
+        RestartNotificationService.TrackApplicationSetting(
+            HardwareAccelerationRestartKey,
+            value,
+            "Hardware acceleration changed",
+            value ? Resources.Strings.Menu_Channel_HWAccel_DisableRestart : Resources.Strings.Menu_Channel_HWAccel_EnableRestart,
+            value ? ApplyHardwareAccelerationDisabled : ApplyHardwareAccelerationEnabled
+        );
+    }
+
+    private static void ApplyHardwareAccelerationDisabled()
+    {
+        App.Settings.Prop.WPFSoftwareRender = true;
+        App.Settings.SaveDeferred();
+    }
+
+    private static void ApplyHardwareAccelerationEnabled()
+    {
+        App.Settings.Prop.WPFSoftwareRender = false;
+        App.Settings.SaveDeferred();
+    }
+
+    public bool VoidRPC
+    {
+        get { return App.Settings.Prop.VoidRPC; }
+        set
+        {
+            if (App.Settings.Prop.VoidRPC == value)
+            {
+                return;
+            }
+            App.Settings.Prop.VoidRPC = value;
+            try
+            {
+                Voidstrap.Integrations.VoidstrapDiscordStatus.SetEnabled(value);
+            }
+            catch (Exception ex)
+            {
+                App.Logger.WriteLine("ChannelViewModel", "Live RPC toggle failed: " + ex.Message);
+            }
+            OnPropertyChanged(nameof(VoidRPC));
+        }
+    }
+
+    public string CurrentInstallLocation => Paths.Base;
+
+    public string InstallLocationText
+    {
+        get { return _installLocationText ?? (_installLocationText = MaskUserName(Paths.Base)); }
+        set
+        {
+            if (_installLocationText != value)
+            {
+                _installLocationText = value;
+                OnPropertyChanged(nameof(InstallLocationText));
+                OnPropertyChanged(nameof(MoveButtonVisibility));
+            }
+        }
+    }
+
+    public Visibility MoveButtonVisibility
+    {
+        get
+        {
+            string text = UnmaskUserName((InstallLocationText ?? string.Empty).Trim());
+            if (string.IsNullOrWhiteSpace(text))
+            {
+                return Visibility.Collapsed;
+            }
+            if (!string.Equals(text.TrimEnd('\\'), Paths.Base.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase))
+            {
+                return Visibility.Visible;
+            }
+            return Visibility.Collapsed;
+        }
+    }
+
+    public ICommand BrowseInstallLocationCommand =>
+        _browseInstallLocationCommand ?? (_browseInstallLocationCommand = new RelayCommand(BrowseInstallLocation));
+
+    public ICommand ApplyInstallLocationCommand =>
+        _applyInstallLocationCommand ?? (_applyInstallLocationCommand = new RelayCommand(ApplyInstallLocation));
+
+    private static readonly char[] trimChars = new char[4] { '}', ' ', '\n', '\r' };
+
+    public event PropertyChangedEventHandler? PropertyChanged;
+
+    protected void OnPropertyChanged(string propertyName)
+    {
+        this.PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+    }
+
+    public ChannelViewModel()
+    {
+        bool savedHardwareAccelerationDisabled = App.Settings.Prop.WPFSoftwareRender;
+        RestartNotificationService.RegisterSetting(HardwareAccelerationRestartKey, savedHardwareAccelerationDisabled);
+        _hardwareAccelerationDisabled = RestartNotificationService.TryGetPendingValue(
+            HardwareAccelerationRestartKey,
+            out bool pendingHardwareAccelerationDisabled
+        )
+            ? pendingHardwareAccelerationDisabled
+            : savedHardwareAccelerationDisabled;
+        if (DownloadConfiguration.Normalize(App.Settings.Prop))
+        {
+            App.Settings.SaveDeferred();
+        }
+        LoadDisplays();
+        WatchDisplays(true);
+        StartInGameResolution();
+        if (CompressRobloxInstalls)
+            RunSafeAsync(RefreshInstallCompressionAsync);
+        RunSafeAsync(() => LoadNetworkStreamingStateAsync(_lifetimeCts.SafeToken()));
+        PriorityOptions = new ObservableCollection<string> { "High", "Above Normal", "Normal", "Below Normal", "Low" };
+        _selectedPriority = NormalizePriority(App.Settings.Prop.PriorityLimit);
+        if (!string.Equals(App.Settings.Prop.PriorityLimit, _selectedPriority, StringComparison.Ordinal))
+        {
+            App.Settings.Prop.PriorityLimit = _selectedPriority;
+            App.Settings.SaveDeferred();
+        }
+        _ = LoadChannelDeployInfoSafeAsync(App.Settings.Prop.Channel);
+    }
+
+    private static string NormalizePriority(string? priority)
+    {
+        if (
+            priority?.Equals("High", StringComparison.OrdinalIgnoreCase) == true
+            || priority?.Equals("Realtime", StringComparison.OrdinalIgnoreCase) == true
+            || priority?.Equals("RealTime", StringComparison.OrdinalIgnoreCase) == true
+        )
+        {
+            return "High";
+        }
+        if (
+            priority?.Equals("Above Normal", StringComparison.OrdinalIgnoreCase) == true
+            || priority?.Equals("AboveNormal", StringComparison.OrdinalIgnoreCase) == true
+        )
+        {
+            return "Above Normal";
+        }
+        if (
+            priority?.Equals("Below Normal", StringComparison.OrdinalIgnoreCase) == true
+            || priority?.Equals("BelowNormal", StringComparison.OrdinalIgnoreCase) == true
+        )
+        {
+            return "Below Normal";
+        }
+        if (
+            priority?.Equals("Low", StringComparison.OrdinalIgnoreCase) == true
+            || priority?.Equals("Idle", StringComparison.OrdinalIgnoreCase) == true
+        )
+        {
+            return "Low";
+        }
+        return "Normal";
+    }
+
+    private bool _suspended;
+
+    private int _suspendedSettingsRevision;
+
+    public void Suspend()
+    {
+        if (_suspended || _disposed)
+        {
+            return;
+        }
+        _suspended = true;
+        _suspendedSettingsRevision = App.Settings.Revision;
+        WatchDisplays(false);
+    }
+
+    public void Resume()
+    {
+        if (!_suspended || _disposed)
+        {
+            return;
+        }
+        _suspended = false;
+        WatchDisplays(true);
+        if (App.Settings.Revision != _suspendedSettingsRevision)
+        {
+            OnPropertyChanged(string.Empty);
+        }
+        LoadDisplays();
+    }
+
+    private static void DeleteRobloxLocalStorageFiles()
+    {
+        try
+        {
+            string path = Path.Combine(Voidstrap.Utility.RobloxLocalReset.Root, "LocalStorage");
+            if (!Directory.Exists(path))
+            {
+                return;
+            }
+            string[] files = Directory.GetFiles(path, "memProfStorage*.json", SearchOption.TopDirectoryOnly);
+            foreach (string path2 in files)
+            {
+                try
+                {
+                    File.Delete(path2);
+                }
+                catch (Exception) { }
+            }
+        }
+        catch (Exception) { }
+    }
+
+    private static void DeleteDirectorySafe(string? path)
+    {
+        if (string.IsNullOrWhiteSpace(path) || !Directory.Exists(path))
+        {
+            return;
+        }
+        try
+        {
+            Directory.Delete(path, recursive: true);
+        }
+        catch (Exception) { }
+    }
+
+    private async Task LoadNetworkStreamingStateAsync(CancellationToken token)
+    {
+        try
+        {
+            token.ThrowIfCancellationRequested();
+            if (!Directory.Exists(_robloxLocalStorage))
+            {
+                SetNetworkStreamingState(false);
+                return;
+            }
+            string[] files = Directory.GetFiles(_robloxLocalStorage, "memProfStorage*.json", SearchOption.TopDirectoryOnly);
+            if (files.Length == 0)
+            {
+                SetNetworkStreamingState(false);
+                return;
+            }
+            bool? foundValue = null;
+            string[] array = files;
+            foreach (string path in array)
+            {
+                try
+                {
+                    token.ThrowIfCancellationRequested();
+                    Match match = NetworkStreamingEnabledValuePattern.Match(
+                        await JsonFile.ReadTextAsync(path, MaximumLocalStorageBytes, token)
+                    );
+                    if (match.Success && int.TryParse(match.Groups[1].Value, out var result))
+                    {
+                        foundValue = result == 1;
+                        break;
+                    }
+                }
+                catch (IOException) { }
+            }
+            SetNetworkStreamingState(foundValue == true);
+        }
+        catch (OperationCanceledException) when (token.IsCancellationRequested) { }
+        catch (Exception)
+        {
+            SetNetworkStreamingState(false);
+        }
+    }
+
+    private void SetNetworkStreamingState(bool value)
+    {
+        if (_disposed || _networkStreamingEnabled == value)
+        {
+            return;
+        }
+        _networkStreamingEnabled = value;
+        OnPropertyChanged(nameof(NetworkStreamingEnabled));
+    }
+
+    private async Task SaveNetworkStreamingStateAsync(bool isEnabled, CancellationToken token)
+    {
+        try
+        {
+            token.ThrowIfCancellationRequested();
+            if (!Directory.Exists(_robloxLocalStorage))
+            {
+                return;
+            }
+            string[] files = Directory.GetFiles(_robloxLocalStorage, "memProfStorage*.json", SearchOption.TopDirectoryOnly);
+            string[] array = files;
+            foreach (string file in array)
+            {
+                try
+                {
+                    token.ThrowIfCancellationRequested();
+                    string text = await JsonFile.ReadTextAsync(file, MaximumLocalStorageBytes, token);
+                    if (text.Contains("\"NetworkStreamingEnabled\""))
+                    {
+                        text = NetworkStreamingEnabledPattern.Replace(text, $"\"NetworkStreamingEnabled\":\"{(isEnabled ? 1 : 0)}\"");
+                    }
+                    else
+                    {
+                        text = text.TrimEnd(trimChars);
+                        text += $", \"NetworkStreamingEnabled\":\"{(isEnabled ? 1 : 0)}\" }}";
+                    }
+                    await Task.Run(() => JsonFile.WriteAtomicText(file, text, false), token);
+                }
+                catch (IOException) { }
+            }
+        }
+        catch (OperationCanceledException) when (token.IsCancellationRequested) { }
+        catch (Exception) { }
+    }
+
+    private static string MaskUserName(string path)
+    {
+        try
+        {
+            string userProfile = Paths.UserProfile;
+            if (!string.IsNullOrEmpty(userProfile) && path.StartsWith(userProfile, StringComparison.OrdinalIgnoreCase))
+            {
+                string? text = Directory.GetParent(userProfile)?.FullName;
+                if (!string.IsNullOrEmpty(text))
+                {
+                    return string.Concat(text, "\\user", path.AsSpan(userProfile.Length));
+                }
+            }
+        }
+        catch { }
+        return path;
+    }
+
+    private static string UnmaskUserName(string path)
+    {
+        try
+        {
+            string userProfile = Paths.UserProfile;
+            string? text = Directory.GetParent(userProfile)?.FullName;
+            if (string.IsNullOrEmpty(text))
+            {
+                return path;
+            }
+            string text2 = text + "\\user";
+            if (path.Equals(text2, StringComparison.OrdinalIgnoreCase))
+            {
+                return userProfile;
+            }
+            if (path.StartsWith(text2 + "\\", StringComparison.OrdinalIgnoreCase))
+            {
+                return string.Concat(userProfile, path.AsSpan(text2.Length));
+            }
+        }
+        catch { }
+        return path;
+    }
+
+    private void BrowseInstallLocation()
+    {
+        OpenFolderDialog openFolderDialog = new OpenFolderDialog { Title = Strings.Ui_ChooseInstallLocation, Multiselect = false };
+        if (openFolderDialog.ShowDialog() == true && !string.IsNullOrWhiteSpace(openFolderDialog.FolderName))
+        {
+            InstallLocationText = MaskUserName(Path.Combine(openFolderDialog.FolderName, "Voidstrap"));
+        }
+    }
+
+    private void ApplyInstallLocation()
+    {
+        string text = UnmaskUserName((InstallLocationText ?? string.Empty).Trim());
+        if (!string.IsNullOrWhiteSpace(text))
+        {
+            if (string.Equals(text.TrimEnd('\\'), Paths.Base.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase))
+            {
+                Frontend.ShowMessageBox("Voidstrap is already installed at that location.", MessageBoxImage.Asterisk);
+            }
+            else if (
+                Frontend.ShowMessageBox(
+                    "Voidstrap will be moved to:\n"
+                        + text
+                        + "\n\nIt will restart automatically when done. Close Roblox first if it is running.\n\nContinue?",
+                    MessageBoxImage.Question,
+                    MessageBoxButton.YesNo,
+                    MessageBoxResult.No
+                ) == MessageBoxResult.Yes
+            )
+            {
+                Voidstrap.Installer.RelocateInstall(text);
+            }
+        }
+    }
+
+    private async Task LoadChannelDeployInfoSafeAsync(string channel)
+    {
+        try
+        {
+            await LoadChannelDeployInfoAsync(channel);
+        }
+        catch (Exception) { }
+    }
+
+    private async Task LoadChannelDeployInfoAsync(string channel)
+    {
+        if (_disposed)
+        {
+            return;
+        }
+        _loadChannelCts?.Cancel();
+        _loadChannelCts?.Dispose();
+        _loadChannelCts = CancellationTokenSource.CreateLinkedTokenSource(_lifetimeCts.SafeToken());
+        CancellationToken token = _loadChannelCts.Token;
+        ShowLoadingError = false;
+        ChannelDeployInfo = null;
+        ChannelInfoLoadingText = "Fetching latest deploy info, please wait...";
+        ShowChannelWarning = false;
+        try
+        {
+            ClientVersion clientVersion = await Deployment.GetInfo(channel);
+            token.ThrowIfCancellationRequested();
+            if (!token.IsCancellationRequested)
+            {
+                ShowChannelWarning = clientVersion.IsBehindDefaultChannel;
+                ChannelDeployInfo = new DeployInfo { Version = clientVersion.Version, VersionGuid = clientVersion.VersionGuid };
+                App.State.Prop.IgnoreOutdatedChannel = true;
+            }
+        }
+        catch (OperationCanceledException) { }
+        catch (Exception ex2)
+        {
+            if (!token.IsCancellationRequested)
+            {
+                ShowLoadingError = true;
+                ChannelInfoLoadingText =
+                    ex2 is HttpRequestException requestError && Deployment.BadChannelCodes.Contains(requestError.StatusCode)
+                        ? "The channel is unavailable or private. Please change the channel or try again later.\nError: " + ex2.Message
+                        : "Roblox deployment services could not be reached. Please check your connection and try again.\nError: "
+                            + ex2.Message;
+            }
+        }
+    }
+
+    private async void RunSafeAsync(Func<Task> asyncFunc)
+    {
+        try
+        {
+            await asyncFunc().ConfigureAwait(continueOnCapturedContext: false);
+        }
+        catch (OperationCanceledException) when (_lifetimeCts.IsCancellationRequested) { }
+        catch (Exception value)
+        {
+            Console.Error.WriteLine($"Error in background task: {value}");
+        }
+    }
+
+    public void Dispose()
+    {
+        if (_disposed)
+        {
+            return;
+        }
+        StopInGameResolution();
+        WatchDisplays(false);
+        _loadChannelCts?.Cancel();
+        _lifetimeCts.Cancel();
+        _loadChannelCts?.Dispose();
+        _loadChannelCts = null;
+        _lifetimeCts.Dispose();
+        _disposed = true;
+        GC.SuppressFinalize(this);
+    }
+
+    [GeneratedRegex("version-(.*)")]
+    private static partial Regex VersionHashPattern { get; }
+
+    [GeneratedRegex("\"NetworkStreamingEnabled\"\\s*:\\s*\"?(\\d+)\"?")]
+    private static partial Regex NetworkStreamingEnabledValuePattern { get; }
+}
