@@ -144,7 +144,7 @@ internal static unsafe partial class MacSnapTap
                 _tap = CGEventTapCreate(1, 0, 0, (1UL << 10) | (1UL << 11), &OnEvent, GCHandle.ToIntPtr(handle));
                 if (_tap == 0)
                 {
-                    Report("macOS could not create the Snap Tap keyboard filter. Check Accessibility access and restart Voidstrap");
+                    Report("macOS could not create the Snap Tap keyboard filter. Check Accessibility access and restart MoonBlox");
                     return;
                 }
                 CGEventTapEnable(_tap, false);

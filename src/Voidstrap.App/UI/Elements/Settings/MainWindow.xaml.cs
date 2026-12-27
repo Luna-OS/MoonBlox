@@ -380,14 +380,14 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         ["ShortcutsPage"] = "Shortcuts",
         ["ChannelPage"] = "Settings",
         ["ReleasesPage"] = "Releases",
-        ["DonoPage"] = "Support Voidstrap",
+        ["DonoPage"] = "Support MoonBlox",
         ["HelpPage"] = "Help",
         ["AppearancePage"] = "Appearance",
         ["BootstrapperPage"] = "Bootstrapper",
         ["LibraryPage"] = "Library",
         ["PrivateServersPage"] = "Private Servers",
         ["NewsPage"] = "News",
-        ["VoidstrapModsPage"] = "Voidstrap Mods",
+        ["VoidstrapModsPage"] = "MoonBlox Mods",
         ["FriendsPage"] = "Friends",
         ["AccountsPage"] = "Account Manager",
         ["AvatarPage"] = "Avatar Customization",
@@ -4311,7 +4311,7 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
             App.Logger.WriteLine("MainWindow::CheckForUpdates", "Local: " + currentText + " | Remote: " + latestTag);
             if (latest <= current)
             {
-                Frontend.ShowMessageBox("You are already running the latest version of Voidstrap (" + currentText + ").");
+                Frontend.ShowMessageBox("You are already running the latest version of MoonBlox (" + currentText + ").");
                 return;
             }
             App.Logger.WriteLine("MainWindow::CheckForUpdates", "Installing " + latestTag + " requested from the app menu");
@@ -4574,7 +4574,7 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         catch (Exception ex)
         {
             App.Logger.WriteException("MainWindow::AppMenuRestart", ex);
-            Frontend.ShowMessageBox("Voidstrap could not restart: " + ex.Message, MessageBoxImage.Error);
+            Frontend.ShowMessageBox("MoonBlox could not restart: " + ex.Message, MessageBoxImage.Error);
         }
     }
 
@@ -7889,17 +7889,17 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         catch (Exception ex)
         {
             App.Logger.WriteException("MainWindow::RestartNotification", ex);
-            ShowRestartNotificationFailure("Voidstrap could not restart. Check the logs and try again.");
+            ShowRestartNotificationFailure("MoonBlox could not restart. Check the logs and try again.");
         }
     }
 
     private static void RestartVoidstrapFromSettings()
     {
-        App.Logger.WriteLine("MainWindow::RestartNotification", "Restarting Voidstrap from settings");
+        App.Logger.WriteLine("MainWindow::RestartNotification", "Restarting MoonBlox from settings");
         RestartNotificationService.ClearAll();
         if (!App.RestartApplication(["-settings", "-elevatedwait", Environment.ProcessId.ToString()], closeRuntime: false))
         {
-            throw new InvalidOperationException("The Voidstrap restart process did not start");
+            throw new InvalidOperationException("The MoonBlox restart process did not start");
         }
     }
 

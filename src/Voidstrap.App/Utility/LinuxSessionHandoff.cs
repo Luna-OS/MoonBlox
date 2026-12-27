@@ -16,7 +16,7 @@ internal static class LinuxSessionHandoff
         {
             string? runtime = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR");
             string parent = !string.IsNullOrWhiteSpace(runtime) && Path.IsPathRooted(runtime) ? runtime : Paths.Temp;
-            return Path.Combine(parent, "voidstrap-session");
+            return Path.Combine(parent, "moonblox-session");
         }
     }
 
@@ -86,7 +86,7 @@ internal static class LinuxSessionHandoff
             return false;
         }
 
-        App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "Asking the Voidstrap session " + processId + " to hand the Roblox session over");
+        App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "Asking the MoonBlox session " + processId + " to hand the Roblox session over");
         try
         {
             Write(RequestFile, resident);
@@ -102,7 +102,7 @@ internal static class LinuxSessionHandoff
         {
             if (Environment.TickCount64 >= deadline)
             {
-                App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "The previous Voidstrap session did not finish in time, continuing anyway");
+                App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "The previous MoonBlox session did not finish in time, continuing anyway");
                 TryDelete(RequestFile, resident);
                 return false;
             }
@@ -110,7 +110,7 @@ internal static class LinuxSessionHandoff
         }
 
         TryDelete(RequestFile, resident);
-        App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "The previous Voidstrap session handed the Roblox session over");
+        App.Logger.WriteLine("LinuxSessionHandoff::RequestHandoff", "The previous MoonBlox session handed the Roblox session over");
         return true;
     }
 

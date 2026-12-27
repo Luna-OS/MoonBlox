@@ -47,7 +47,7 @@ namespace Voidstrap.Integrations.RiShade
                 "library_path": "./libvoidstrap_reshade.so",
                 "api_version": "1.3.223",
                 "implementation_version": "1",
-                "description": "Voidstrap ReShade layer with the in-game menu",
+                "description": "MoonBlox ReShade layer with the in-game menu",
                 "functions": {
                   "vkGetInstanceProcAddr": "vkBasalt_GetInstanceProcAddr",
                   "vkGetDeviceProcAddr": "vkBasalt_GetDeviceProcAddr"
@@ -62,7 +62,7 @@ namespace Voidstrap.Integrations.RiShade
             #!/bin/sh
             target=/usr/lib/extensions/vulkan/VoidstrapReShade
             if ! { mkdir -p "$target" && cp -f "$VOIDSTRAP_RESHADE_LAYER_SOURCE/libvoidstrap_reshade.so" "$VOIDSTRAP_RESHADE_LAYER_SOURCE/voidstrap_reshade.json" "$target/"; }; then
-                echo "Voidstrap: ReShade could not be copied to $target, starting Sober without it" >&2
+                echo "MoonBlox: ReShade could not be copied to $target, starting Sober without it" >&2
                 unset VK_LOADER_LAYERS_ENABLE
             fi
             if [ "${VOIDSTRAP_MANGOHUD:-0}" = "1" ] && [ -x /usr/lib/extensions/vulkan/MangoHud/bin/mangohud ]; then
@@ -492,7 +492,7 @@ namespace Voidstrap.Integrations.RiShade
         private static HttpClient CreateHttpClient()
         {
             HttpClient client = new() { Timeout = TimeSpan.FromMinutes(10) };
-            client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
             return client;
         }
 

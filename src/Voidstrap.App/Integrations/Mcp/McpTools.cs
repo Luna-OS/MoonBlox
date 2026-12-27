@@ -377,7 +377,7 @@ public static partial class McpTools
     {
         IReadOnlyList<KeyValuePair<string, IMcpEditor>> all = McpEditorRegistry.Snapshot();
         if (all.Count == 0)
-            return "No Voidstrap editor window or page is currently open. Call open_editor with type 'bootstrapper', 'keystroke', or 'fastflags' to open one automatically.";
+            return "No MoonBlox editor window or page is currently open. Call open_editor with type 'bootstrapper', 'keystroke', or 'fastflags' to open one automatically.";
 
         string ids = string.Join(", ", all.Select(e => $"{e.Key} ({e.Value.DisplayName})"));
         return $"Editor '{requested}' is not open. Open editors: {ids}. Or call open_editor to open it.";

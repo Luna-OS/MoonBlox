@@ -275,7 +275,7 @@ internal static partial class FleasionCleanup
         if (!TryDeleteDirectory(ConfigDirectory(localAppData)))
             problems.Add("Fleasion's settings and cache folder");
         if (!TryDeleteDirectory(Paths.Fleasion))
-            problems.Add("the Fleasion copy Voidstrap downloaded");
+            problems.Add("the Fleasion copy MoonBlox downloaded");
         foreach (string executable in executables)
         {
             if (IsFleasionExecutable(executable) && !TryDelete(executable))
@@ -290,7 +290,7 @@ internal static partial class FleasionCleanup
         );
         return problems.Count == 0
             ? "Fleasion was removed completely, and its cache and the Roblox asset cache were reset."
-            : "Fleasion was removed, but Voidstrap could not remove:\n\n" + string.Join("\n", problems);
+            : "Fleasion was removed, but MoonBlox could not remove:\n\n" + string.Join("\n", problems);
     }
 
     private static bool RunElevatedHelper(string localAppData)
@@ -446,7 +446,7 @@ internal static partial class FleasionCleanup
         string[] versionRoots =
         [
             Path.Combine(localAppData, "Roblox", "Versions"),
-            Path.Combine(localAppData, "Voidstrap", "RblxVersions"),
+            Path.Combine(localAppData, "MoonBlox", "RblxVersions"),
             Path.Combine(localAppData, "Corestrap", "Versions"),
             Path.Combine(localAppData, "Bloxstrap", "Versions"),
             Path.Combine(localAppData, "Fishstrap", "Versions"),

@@ -14,13 +14,13 @@ internal static partial class AssetWarpLegacyCleanup
 {
     private const string LogIdent = "AssetWarpLegacyCleanup";
 
-    private const string HostsMarker = "Voidstrap AssetWarp entry";
+    private const string HostsMarker = "MoonBlox AssetWarp entry";
 
-    private const string LegacyPresenceMarker = "# VOIDSTRAP-PRESENCEOFF";
+    private const string LegacyPresenceMarker = "# MOONBLOX-PRESENCEOFF";
 
-    private const string RecoveryTaskName = "Voidstrap\\AssetWarpCleanup";
+    private const string RecoveryTaskName = "MoonBlox\\AssetWarpCleanup";
 
-    private const string CaSubject = "CN=Voidstrap Proxy CA";
+    private const string CaSubject = "CN=MoonBlox Proxy CA";
 
     private static readonly string HostsPath = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.System),

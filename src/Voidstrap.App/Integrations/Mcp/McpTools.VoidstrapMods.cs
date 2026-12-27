@@ -37,9 +37,9 @@ public static partial class McpTools
     private static partial Regex ModNamePattern { get; }
 
     internal const string ModLayoutGuide = """
-		VOIDSTRAP MODS
-		Use manage_voidstrap_mods for features inside Voidstrap: widgets, cursor sprites, pages, panels, sidebar changes and automation. This is different from manage_mods, which manages Roblox content files applied on the next launch.
-		Mods run on Windows, Linux and macOS inside a sandbox. They cannot access files, processes or .NET directly. Use the $ API from action types. This is not a browser: there is no document, window, DOM, CSS, React, requestAnimationFrame, setInterval or Node.js API. JSX describes native Voidstrap controls.
+		MOONBLOX MODS
+		Use manage_voidstrap_mods for features inside MoonBlox: widgets, cursor sprites, pages, panels, sidebar changes and automation. This is different from manage_mods, which manages Roblox content files applied on the next launch.
+		Mods run on Windows, Linux and macOS inside a sandbox. They cannot access files, processes or .NET directly. Use the $ API from action types. This is not a browser: there is no document, window, DOM, CSS, React, requestAnimationFrame, setInterval or Node.js API. JSX describes native MoonBlox controls.
 
 		WORKFLOW, FOLLOW IT IN ORDER
 		1. manage_voidstrap_mods action list: see existing mods and their problems. Edit an existing mod instead of making a near duplicate.
@@ -48,7 +48,7 @@ public static partial class McpTools
 		4. action write_file writes full file contents. Supply mod, path and content, for example { "action": "write_file", "mod": "my-mod", "path": "hooks/hooks.json", "content": "{\"modules\":[\"./register.tsx\"]}" }. A new mod needs all three files below.
 		5. action validate checks that the manifest and register module load. It does not execute every event or prove the UI renders. Fix every reported error.
 		6. action test runs *.test.ts, *.test.tsx, *.test.js, *.test.jsx or *.test.mjs files in a sandbox. Test the events and render tree your feature uses.
-		7. action reload applies changed mods; unchanged mods keep their runtime, timers and UI. If an edit fails to load, the last working runtime stays active and problems explains the rejected edit. Call list to confirm loaded true and state on. A new mod needs the user's approval in Voidstrap. Do not repeatedly call enable: it resets consent and asks again.
+		7. action reload applies changed mods; unchanged mods keep their runtime, timers and UI. If an edit fails to load, the last working runtime stays active and problems explains the rejected edit. Call list to confirm loaded true and state on. A new mod needs the user's approval in MoonBlox. Do not repeatedly call enable: it resets consent and asks again.
 		8. Exercise the feature in the live window, then action problems with mod. No problems does not prove the mod loaded or that the UI is visible. Report separately what was saved, tested, loaded and seen.
 
 		THE THREE FILES
@@ -98,7 +98,7 @@ public static partial class McpTools
 			$.state is session state. $.store persists across app restarts. Keep related fast changing values in one state object so one event performs one update. A plain variable change does not request a redraw.
 
 			MOD PAGES IN THE TOP BAR
-			A mod page is a full page that opens behind its own button in the top left of Voidstrap, next to the Pages button. The button appears only while at least one loaded mod has added a page, so an unused mod never clutters the interface.
+			A mod page is a full page that opens behind its own button in the top left of MoonBlox, next to the Pages button. The button appears only while at least one loaded mod has added a page, so an unused mod never clutters the interface.
 			In session.start: $.modpages.add({ id: 'shop', title: 'My Shop', icon: 'Cart24' }); then draw it like any page:
 			  on('ui.render', { component: 'Page', requestId: 'shop' }, ($) => { ... });
 			$.modpages.remove('shop') takes the page away and $.modpages.list() returns the pages the mod added. Open a mod page from code with $.nav.open('mod:<modName>:<id>').
@@ -121,21 +121,21 @@ public static partial class McpTools
 		Sprite sheets: use Sprite with src, frameWidth and frameHeight in source pixels. Cells run left to right, then top to bottom. Set frameIndex for one zero based cell, or omit it to loop; fps controls playback. Image accepts the same props. Keep movement on cursor events rather than repeat timers.
 		All custom image bytes are checked locally before display, including every GIF frame and sprite cell. The fixed content checker and its license files download on first use; images are never uploaded. Checking is asynchronous, so initial renders can be blank. Failed checks, unavailable checking and unsupported or oversized media stay hidden. Limits are 16 MB encoded, 48 MB decoded and 180 frames or cells. This targets sexual imagery and can make mistakes; it is not a general harmful content classifier.
 
-		PLACING UI ANYWHERE IN VOIDSTRAP
+		PLACING UI ANYWHERE IN MOONBLOX
 		For any theme, call $.ui.style('glass') or $.ui.style({ preset, accent, ... }) in session.start, one line, not long rule lists. To restyle, hide, move, click or redesign UI in any window, read get_guide topic mod_ui and use action ui_tree.
-		Call manage_voidstrap_mods action ui_map first. It returns every named element in the live Voidstrap window: name, type, visible text, parent, x, y, width, height (pixels from the window's top left) and attachable.
+		Call manage_voidstrap_mods action ui_map first. It returns every named element in the live MoonBlox window: name, type, visible text, parent, x, y, width, height (pixels from the window's top left) and attachable.
 		Pick an element near where the user wants the new UI, then attach a widget next to it in session.start:
 		  $.ui.attach({ id: 'friends', anchor: 'TopNavBack', placement: 'before' });   placement is before, after, start or end
 		Draw it with on('ui.render', { component: 'Widget', requestId: 'friends' }, ...). It redraws whenever the mod's state changes.
 		Only elements with attachable true can take a widget; if yours is false, use a neighbour or its parent from ui_map. $.ui.anchors() returns the same list at runtime.
-		Well known spots: TopNavBack and TopNavForward are the Back and Next arrows at the top right of the title bar, TopNavPanel is the top left menu (Home, Library, Servers, Voidstrap mods, Global), with Extensions and Manager buttons next to it.
+		Well known spots: TopNavBack and TopNavForward are the Back and Next arrows at the top right of the title bar, TopNavPanel is the top left menu (Home, Library, Servers, MoonBlox mods, Global), with Extensions and Manager buttons next to it.
 		Attachment and rendering are asynchronous. An isPlaced true result means the request was accepted, not that pixels are already on screen. Read reason and inspect the live result.
 
 		CURSOR SPRITES AND TIMING
 		$.clock.every(ms, fn) has no fixed minimum and suits animation, keep callbacks short. $.clock.after is a one shot callback, not an animation frame API; do not chain it into a busy animation loop. There are at most 32 timers per mod, and unloading disposes them.
 		Use cursor.move for pointer tracking. The host dispatches moves at most once per 16 ms and skips dispatch while a move hook is busy. This is a rate limit, not a guaranteed 60 fps clock. Events stop when the pointer stops moving. Keep handlers short, with no network calls, logging or expensive calculations in this path.
 		Use event x and y for placement in the window. These are logical window coordinates, not screen pixels. screenX and screenY are screen coordinates and must not be used for Canvas placement. $.cursor.get() returns the last captured position; polling it faster cannot create new pointer events.
-		Cursor events come from Voidstrap windows. A mod cannot draw a desktop overlay or follow the pointer outside those windows. Handle cursor.leave to hide the sprite. Handle cursor.down and cursor.up for click feedback even while the pointer is stationary.
+		Cursor events come from MoonBlox windows. A mod cannot draw a desktop overlay or follow the pointer outside those windows. Handle cursor.leave to hide the sprite. Handle cursor.down and cursor.up for click feedback even while the pointer is stationary.
 		For exact tracking, copy event coordinates into state. Easing only on cursor.move leaves a gap when the pointer stops, because no more events arrive to finish that easing.
 		For a full window overlay, attach to WindowRoot with placement end and return a root Canvas with hitTestVisible false. Put left and top on its direct children. Keep that root Canvas when hidden so the widget retains its overlay layout.
 
@@ -191,7 +191,7 @@ public static partial class McpTools
 
 		USING THE ROBLOX ACCOUNT SAFELY
 		A mod never reads the Roblox login cookie. Add "permissions": ["roblox-account"] to plugin.json, then use:
-		  const r = await $.roblox.request('https://friends.roblox.com/v1/my/friends/count');   Voidstrap adds the login itself
+		  const r = await $.roblox.request('https://friends.roblox.com/v1/my/friends/count');   MoonBlox adds the login itself
 		  const me = await $.roblox.account();   { signedIn, userId, username, displayName }
 		Only https GET to Roblox API hosts (users, friends, presence, thumbnails, games, groups, badges, catalog, avatar, inventory, economy, followings, develop) and a few read only POST lookups are allowed, at most 60 a minute. The user approves Roblox account access separately. Never put cookies, ROBLOSECURITY or tokens in mod code: the library refuses it.
 
@@ -219,8 +219,8 @@ public static partial class McpTools
 		  };
 
 		SHARING IN THE LIBRARY
-		The Voidstrap mods library (https://github.com/KloBraticc/voidstrap-mods-library) holds community mods. library_search lists them, library_install asks the user to install one.
-		To share a mod: validate and test it, raise its version for an update, run preflight and fix every X item, then call publish with mod and optional notes. Publish refuses while preflight fails, so never retry a blocked publish, fix the listed items. Voidstrap opens a window where the user signs in to GitHub and presses Publish for review; it then opens a pull request from the user's own account.
+		The MoonBlox mods library (https://github.com/KloBraticc/voidstrap-mods-library) holds community mods. library_search lists them, library_install asks the user to install one.
+		To share a mod: validate and test it, raise its version for an update, run preflight and fix every X item, then call publish with mod and optional notes. Publish refuses while preflight fails, so never retry a blocked publish, fix the listed items. MoonBlox opens a window where the user signs in to GitHub and presses Publish for review; it then opens a pull request from the user's own account.
 		Library rules: readable code only (no eval, Function, encoded or minified code), nothing that touches Roblox logins or cheats, every contacted host listed in plugin.json network. Only the account that first published a mod can update it. Read get_guide topic library_pr for the full red X checklist.
 		""";
 
@@ -232,7 +232,7 @@ public static partial class McpTools
             return "not running because its state is " + info.Consent + ", use enable to turn it on";
         if (info.Problems.Count > 0)
             return "turned on but not running, the latest problem explains why: " + info.Problems[^1];
-        return "turned on but not running: a powerful mod waits for the user to approve it in Voidstrap, or the files changed and no reload has run yet. Call reload, then list again";
+        return "turned on but not running: a powerful mod waits for the user to approve it in MoonBlox, or the files changed and no reload has run yet. Call reload, then list again";
     }
 
     public static async Task<McpToolResult> ManageVoidstrapMods(JsonObject args)
@@ -269,7 +269,7 @@ public static partial class McpTools
             case "reload":
                 PluginHost.ReloadNow();
                 return new McpToolResult(
-                    "Requested a reload of changed Voidstrap mod files. Call list to see what loaded and any problems."
+                    "Requested a reload of changed MoonBlox mod files. Call list to see what loaded and any problems."
                 );
             case "ui_tree":
                 return new McpToolResult(PluginRestyle.Tree(new JsonObject { ["depth"] = 12, ["namedOnly"] = true }).ToJsonString());
@@ -280,7 +280,7 @@ public static partial class McpTools
                         new JsonObject
                         {
                             ["note"] =
-                                "Named elements in the live Voidstrap window. Attach a widget next to one whose attachable is true with $.ui.attach({ id, anchor: name, placement }).",
+                                "Named elements in the live MoonBlox window. Attach a widget next to one whose attachable is true with $.ui.attach({ id, anchor: name, placement }).",
                             ["elements"] = map,
                         }.ToJsonString(IndentedJson)
                     );
@@ -458,7 +458,7 @@ public static partial class McpTools
                             + mod
                             + " "
                             + entry.Version
-                            + " from the library. Voidstrap asks the user before turning it on; call list to see whether it loaded."
+                            + " from the library. MoonBlox asks the user before turning it on; call list to see whether it loaded."
                     );
                 }
             case "publish":
@@ -491,7 +491,7 @@ public static partial class McpTools
                     return new McpToolResult(
                         "Preflight passed"
                             + (preflight.Reviews > 0 ? " with " + preflight.Reviews + " item(s) a reviewer will look at" : "")
-                            + ". Voidstrap is now showing the publish window for "
+                            + ". MoonBlox is now showing the publish window for "
                             + mod
                             + ". The user signs in to GitHub there if needed, reviews the checks, and presses Publish for review. Nothing is published until they do. After that the maintainer reviews the pull request on "
                             + ModLibrary.RepositoryUrl

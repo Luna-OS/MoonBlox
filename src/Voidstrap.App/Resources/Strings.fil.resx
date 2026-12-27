@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Hindi maalis ng Voidstrap ang naiwang AssetWarp route mula sa Windows hosts file. Hindi makakapag-load ang Roblox ng mga texture o iba pang asset hangga't hindi ito naaalis. Patakbuhin ang Voidstrap bilang administrator para linisin ito.</value>
+    <value>Hindi maalis ng MoonBlox ang naiwang AssetWarp route mula sa Windows hosts file. Hindi makakapag-load ang Roblox ng mga texture o iba pang asset hangga't hindi ito naaalis. Patakbuhin ang MoonBlox bilang administrator para linisin ito.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Na-patch na ng Roblox ang Fleasion at AssetWarp, kaya hindi na gumagana ang mga ito. Inaalis na ngayon ng Voidstrap ang lahat ng iniwan ng AssetWarp sa iyong system, kasama ang mga config, cache at security certificate nito.
+    <value>Na-patch na ng Roblox ang Fleasion at AssetWarp, kaya hindi na gumagana ang mga ito. Inaalis na ngayon ng MoonBlox ang lahat ng iniwan ng AssetWarp sa iyong system, kasama ang mga config, cache at security certificate nito.
 
 Susunod, hihilingin ng Windows na kumpirmahin mo ang pagbura ng certificate. I-click ang Yes para matapos ang paglilinis at patuloy na gumana nang normal ang Roblox.</value>
   </data>
@@ -129,16 +129,16 @@ Susunod, hihilingin ng Windows na kumpirmahin mo ang pagbura ng certificate. I-c
     <value>Ayon sa Roblox, labag sa Terms of Use nito ang sabay na pagpapatakbo ng higit sa isang Roblox. Maaaring ma-moderate ang account mo dahil dito.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>May pangalawang Roblox na binuksan, kaya isinara ito ng Voidstrap.</value>
+    <value>May pangalawang Roblox na binuksan, kaya isinara ito ng MoonBlox.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Higit sa isang Roblox ang tumatakbo. Isara mo ang sobra.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Hindi binuksan ng Voidstrap ang {0} dahil maaari itong magbukas ng pangalawang Roblox.</value>
+    <value>Hindi binuksan ng MoonBlox ang {0} dahil maaari itong magbukas ng pangalawang Roblox.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Kailangan mo munang i-install ang Voidstrap bago mo ito i-uninstall.</value>
+    <value>Kailangan mo munang i-install ang MoonBlox bago mo ito i-uninstall.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
     <value>Walang sapat na disk space para mag-install ng Roblox. Maaring mag-delete ng mga files upang magkaroon ng disk space at subukan muli.</value>
@@ -313,10 +313,10 @@ Susunod, hihilingin ng Windows na kumpirmahin mo ang pagbura ng certificate. I-c
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Natanggal na ang Voidstrap</value>
+    <value>Natanggal na ang MoonBlox</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Tumatakbo ang Roblox, pero kailangan i-close bago tangalin ang Voidstrap. Gusto mo ba i-sarado ang Roblox ngayon?</value>
+    <value>Tumatakbo ang Roblox, pero kailangan i-close bago tangalin ang MoonBlox. Gusto mo ba i-sarado ang Roblox ngayon?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Kinakailangan ng Roblox na gumamit ng Windows Media Foundation components. Mukhang ang mga components ay nawawala sa iyong system, dahil siguro ikaw ay gumagamit ng N edition ng Windows. Maaring i-install muna ang mga components, tapos i-launch ang Roblox.</value>
@@ -449,7 +449,7 @@ Susunod, hihilingin ng Windows na kumpirmahin mo ang pagbura ng certificate. I-c
     <value>Hindi makasali sa server na iyon</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Mag-sign in sa Settings &gt; Server Matchmaker para mahanap ng Voidstrap ang lokasyon ng bawat server</value>
+    <value>Mag-sign in sa Settings &gt; Server Matchmaker para mahanap ng MoonBlox ang lokasyon ng bawat server</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Hindi mahanap ang lokasyon mo, kaya hindi maiayos ang mga server ayon sa ping</value>
@@ -518,22 +518,22 @@ Susunod, hihilingin ng Windows na kumpirmahin mo ang pagbura ng certificate. I-c
     <value>Error sa koneksyon</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Hindi maka-konek ang Voidstrap sa {0}</value>
+    <value>Hindi maka-konek ang MoonBlox sa {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopyahin ang log contents</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>May exception na nangyari habang pinapatakbo ang Voidstrap</value>
+    <value>May exception na nangyari habang pinapatakbo ang MoonBlox</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Suriin muna ang [Voidstrap Wiki]({0}) upang makita kung itong problema ay meron nang paraan ng pag-aayos.
+    <value>Suriin muna ang [MoonBlox Wiki]({0}) upang makita kung itong problema ay meron nang paraan ng pag-aayos.
 
 Kung hindi, paki ulat itong pagbubukod, gamit ang [GitHub issue]({1}) kasama ang kopya ng log file na nilikha.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Exception sa Voidstrap</value>
+    <value>Exception sa MoonBlox</value>
   </data>
   <data name="Enums.BootstrapperIcon.IconEarly2015" xml:space="preserve">
     <value>Unang bahagi ng 2015</value>
@@ -545,10 +545,10 @@ Kung hindi, paki ulat itong pagbubukod, gamit ang [GitHub issue]({1}) kasama ang
     <value>Pekeng Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasiko)</value>
+    <value>MoonBlox (Klasiko)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Salamin)</value>
+    <value>MoonBlox (Salamin)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Luma (2008 - 2011)</value>
@@ -593,17 +593,17 @@ Kung hindi, paki ulat itong pagbubukod, gamit ang [GitHub issue]({1}) kasama ang
     <value>Light</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Na upgrade ang Voidstrap sa bagong bersyon</value>
+    <value>Na upgrade ang MoonBlox sa bagong bersyon</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Iba ang bersyon ng Voidstrap na binuksan mo sa bersyong kasalukuyang naka install.
+    <value>Iba ang bersyon ng MoonBlox na binuksan mo sa bersyong kasalukuyang naka install.
 Gusto mo bang i upgrade ang kasalukuyang naka install na bersyon?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
     <value>Mga Kontribyutor</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ito ang mga tao na nagbigay ng mahalagang kontribusyon sa Voidstrap, na tumulong upang maging ganito ang Voidstrap.</value>
+    <value>Ito ang mga tao na nagbigay ng mahalagang kontribusyon sa MoonBlox, na tumulong upang maging ganito ang MoonBlox.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Mga tampok na ideya</value>
@@ -637,7 +637,7 @@ Gusto mo bang i upgrade ang kasalukuyang naka install na bersyon?</value>
     <value>Tandaan, hindi lahat ng pagbabago ay agad na maga-apply hangga't hindi pa naisasa ang lahat ng bukas na Roblox instances.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Ang Voidstrap ay kasalukuyang tumatakbo</value>
+    <value>Ang MoonBlox ay kasalukuyang tumatakbo</value>
   </data>
   <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
     <value>Ipasadya ang ibang miscellaneous customisable options na pagpipilian.</value>
@@ -655,7 +655,7 @@ Gusto mo bang i upgrade ang kasalukuyang naka install na bersyon?</value>
     <value>Pamagat</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>I-configure kung paano dapat magmukha ang Voidstrap.</value>
+    <value>I-configure kung paano dapat magmukha ang MoonBlox.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Global na tema</value>
@@ -670,13 +670,13 @@ Gusto mo bang i upgrade ang kasalukuyang naka install na bersyon?</value>
     <value>Hitsura</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Awtomatikong susuriin at ia-update ng Voidstrap ang sarili nito kapag magsisimula na ang Roblox.</value>
+    <value>Awtomatikong susuriin at ia-update ng MoonBlox ang sarili nito kapag magsisimula na ang Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Awtomatikong i-update ang Voidstrap</value>
+    <value>Awtomatikong i-update ang MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>I-configure kung ano ang dapat gawin ng Voidstrap kapag ito'y binubuksan.</value>
+    <value>I-configure kung ano ang dapat gawin ng MoonBlox kapag ito'y binubuksan.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Ang Roblox ay mai-install nang bago sa susunod na bubuksan ito.</value>
@@ -755,10 +755,10 @@ HUWAG gagamitin ito upang mag-import ng mga malalaking "flag lists" na gawa ng i
     <value>Icon file</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Hindi maaring i-install ang Voidstrap dito. Mangyaring pumili ng ibang location, o mapilitang gamitin ang Default location sa pamamagitan ng pagpindot ng reset button.</value>
+    <value>Hindi maaring i-install ang MoonBlox dito. Mangyaring pumili ng ibang location, o mapilitang gamitin ang Default location sa pamamagitan ng pagpindot ng reset button.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Ang iyong piniling folder upang i-install ang Voidstrap ay umiiral na at HINDI walang laman. Ito ay malakas na ni rerecommenda para ma install ang Voidstrap sa kanyang independent na folder.
+    <value>Ang iyong piniling folder upang i-install ang MoonBlox ay umiiral na at HINDI walang laman. Ito ay malakas na ni rerecommenda para ma install ang MoonBlox sa kanyang independent na folder.
 
 Iminumungkahi na palitan ito sa:
 {0}
@@ -771,7 +771,7 @@ Ang pagpili ng 'Hindi' ay hindi papansinin ang babalang ito at itutuloy ang pag-
     <value>Kinakailangan mo mag-set ang install location</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Ang Voidstrap ay walang write access sa iyong install location na pinili. Mangyari pumili ng ibang location.</value>
+    <value>Ang MoonBlox ay walang write access sa iyong install location na pinili. Mangyari pumili ng ibang location.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Pagsubaybay sa aktibidad</value>
@@ -822,7 +822,7 @@ Ang pagpili ng 'Hindi' ay hindi papansinin ang babalang ito at itutuloy ang pag-
     <value>Huwag lumabas sa desktop app</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Pahintulutan ang Voidstrap na matukoy kung anong larong Roblox ang iyong nilalaro. Maaaring kailanganin ito ng ilang partikular na feature.</value>
+    <value>Pahintulutan ang MoonBlox na matukoy kung anong larong Roblox ang iyong nilalaro. Maaaring kailanganin ito ng ilang partikular na feature.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Paganahin ang activity tracking</value>
@@ -898,7 +898,7 @@ Ang pagpili ng 'Hindi' ay hindi papansinin ang babalang ito at itutuloy ang pag-
     <value>Nai-save na ang settings!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Mga setting ng Voidstrap</value>
+    <value>Mga setting ng MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Pumili ng gustong wika</value>
@@ -923,7 +923,7 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <value>Wika ng awtomatikong pagsasalin</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Isalin ang buong interface ng Voidstrap sa kahit anong wika. Unang ginagamit ang mga built in na salin, at ang natitirang teksto ay isinasalin nang live.</value>
+    <value>Isalin ang buong interface ng MoonBlox sa kahit anong wika. Unang ginagamit ang mga built in na salin, at ang natitirang teksto ay isinasalin nang live.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + bagong UI)</value>
@@ -932,7 +932,7 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <value>Rendering at Graphics</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Payagin ang Voidstrap na i-manage ang Fast Flags</value>
+    <value>Payagin ang MoonBlox na i-manage ang Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Sa pag disable nito ay ang mga na-configure dito ay hindi gagana sa Roblox.</value>
@@ -957,7 +957,7 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Walang magagawang log file para sa launch na ito dahil ang Voidstrap ay hindi makapag-gawa nito sa folder na '{0}'</value>
+    <value>Walang magagawang log file para sa launch na ito dahil ang MoonBlox ay hindi makapag-gawa nito sa folder na '{0}'</value>
   </data>
   <data name="Common.Automatic" xml:space="preserve">
     <value>Awtomatiko</value>
@@ -966,7 +966,7 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <value>System default</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap installer</value>
+    <value>MoonBlox installer</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Maligayang pagdating</value>
@@ -997,7 +997,7 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <value>Start Menu na icon</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>I-configure mga Voidstrap settings</value>
+    <value>I-configure mga MoonBlox settings</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>I-tweak ang lahat ng features na inaalok nito</value>
@@ -1009,10 +1009,10 @@ Maaaring hindi pa naisasalin ang ilang teksto sa napili mong wika.</value>
     <value>Ilalagay ka sa loob ng desktop app kapag tapos na lahat</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>I-uninstall ang Voidstrap</value>
+    <value>I-uninstall ang MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Ang pag uninstall ng Voidstrap ay mag aalis nito sa iyong system at ibabalik ang default na Roblox launcher kung naka install pa ito.
+    <value>Ang pag uninstall ng MoonBlox ay mag aalis nito sa iyong system at ibabalik ang default na Roblox launcher kung naka install pa ito.
 
 Ang anumang naka lock o ginagamit ay awtomatikong lilinisin kapag na release na ito.</value>
   </data>
@@ -1020,7 +1020,7 @@ Ang anumang naka lock o ginagamit ay awtomatikong lilinisin kapag na release na 
     <value>I-tabi ang aking settings at mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Matatabi din ito kung saan na-install ang Voidstrap, at mababalik din sa pag-reinstall.</value>
+    <value>Matatabi din ito kung saan na-install ang MoonBlox, at mababalik din sa pag-reinstall.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>I-uninstall</value>
@@ -1029,16 +1029,16 @@ Ang anumang naka lock o ginagamit ay awtomatikong lilinisin kapag na release na 
     <value>I-launch ang Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Hindi kaya ng Voidstrap na gumawa ng shortcuts para sa Desktop at Start Menu. Subukan mong gawin ito sa ibang pagkakataon sa mga settings.</value>
+    <value>Hindi kaya ng MoonBlox na gumawa ng shortcuts para sa Desktop at Start Menu. Subukan mong gawin ito sa ibang pagkakataon sa mga settings.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tumingin sa [Voidstrap Wiki]({0}) muna para makita kung itong problema ay tinutugunan ng pag-aayos.
+    <value>Tumingin sa [MoonBlox Wiki]({0}) muna para makita kung itong problema ay tinutugunan ng pag-aayos.
 
-Kung hindi, I-report mo itong eksepsyon sa maintainers ng fork nito. HUWAG mong i-report ito sa GitHub issues ng Voidstrap, dahil ito ang unofficial build.</value>
+Kung hindi, I-report mo itong eksepsyon sa maintainers ng fork nito. HUWAG mong i-report ito sa GitHub issues ng MoonBlox, dahil ito ang unofficial build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>I-configure kung paano madaling i-launch ang Voidstrap.</value>
+    <value>I-configure kung paano madaling i-launch ang MoonBlox.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Pangkalahatan</value>
@@ -1068,7 +1068,7 @@ Kung hindi, I-report mo itong eksepsyon sa maintainers ng fork nito. HUWAG mong 
     <value>Paki antaying tapusin ang uninstallation.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Tungkol sa Voidstrap</value>
+    <value>Tungkol sa MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Mga lisensya</value>
@@ -1078,7 +1078,7 @@ Kung hindi, I-report mo itong eksepsyon sa maintainers ng fork nito. HUWAG mong 
     <value>Tagapagsalin</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Ang version ng Voidstrap na nabuksan mo ay mas matanda kaysa sa version na install mo ngayon.
+    <value>Ang version ng MoonBlox na nabuksan mo ay mas matanda kaysa sa version na install mo ngayon.
 Mayroong issues na mangyayari at yung settings mo ay maiiba. Ang pag-reinstall ay rekomendado.
 Sigurado kang gusto mo bang ituloy?</value>
   </data>
@@ -1110,9 +1110,9 @@ Sigurado kang gusto mo bang ituloy?</value>
     <value>Pakisubukang muli mamaya.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Ang Voidstrap ay naka install sa isang lokasyon dati at andito pa rin, pero hindi ma-overwrite ng installer ang dating executable.
+    <value>Ang MoonBlox ay naka install sa isang lokasyon dati at andito pa rin, pero hindi ma-overwrite ng installer ang dating executable.
 
-Pakialisin mismo ang Voidstrap.exe sa install location o subukan mong i-restart ang systema, at ulitin mo yung installation pagkatapos.</value>
+Pakialisin mismo ang MoonBlox.exe sa install location o subukan mong i-restart ang systema, at ulitin mo yung installation pagkatapos.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Hindi magagamit</value>
@@ -1127,7 +1127,7 @@ Pakialisin mismo ang Voidstrap.exe sa install location o subukan mong i-restart 
     <value>I-configure ang mga application parameters kagaya ng DPI scaling behaviour at [fullscreen optimizations]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Hindi pa nakainstall ang Roblox. Paki-launch mo yung Roblox gamit ng Voidstrap kahit minsan lang bago subukang gamitin itong option.</value>
+    <value>Hindi pa nakainstall ang Roblox. Paki-launch mo yung Roblox gamit ng MoonBlox kahit minsan lang bago subukang gamitin itong option.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Sigurado ka bang gusto mo i-cancel ang pag install?</value>
@@ -1145,10 +1145,10 @@ Pakialisin mismo ang Voidstrap.exe sa install location o subukan mong i-restart 
     <value>I-extract ang mga icon ng Roblox sa folder</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Binibigyang-daan kang gamitin yung Voidstrap ang mga Roblox icons para sa iyong shortcuts. [Pakita kung paano.]({0})</value>
+    <value>Binibigyang-daan kang gamitin yung MoonBlox ang mga Roblox icons para sa iyong shortcuts. [Pakita kung paano.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Hindi makapagsulat sa Windows Registry ang Voidstrap. Malamang ang antivirus ay nakialam at nagdudulot ng mga isyu. Pakitignan para sigurado na walang anumang bagay na pumipigil sa operasyon ng Voidstrap.</value>
+    <value>Hindi makapagsulat sa Windows Registry ang MoonBlox. Malamang ang antivirus ay nakialam at nagdudulot ng mga isyu. Pakitignan para sigurado na walang anumang bagay na pumipigil sa operasyon ng MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>I-balik lahat sa default</value>
@@ -1195,7 +1195,7 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Baguhin ang deployment at installation settings ng Roblox at Voidstrap.</value>
+    <value>Baguhin ang deployment at installation settings ng Roblox at MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Bersyon</value>
@@ -1231,7 +1231,7 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
     <value>Mensahe</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Salamat sa paggamit ng Bloxshade kasama ang Voidstrap</value>
+    <value>Salamat sa paggamit ng Bloxshade kasama ang MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Naka-enable na ang suporta sa Bloxshade</value>
@@ -1249,16 +1249,16 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
     <value>Kopyahin ang teksto</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Idi-disable ang hardware acceleration sa susunod na pagbukas ng Voidstrap.</value>
+    <value>Idi-disable ang hardware acceleration sa susunod na pagbukas ng MoonBlox.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>I-eenable muli ang hardware acceleration sa susunod na pagbukas ng Voidstrap.</value>
+    <value>I-eenable muli ang hardware acceleration sa susunod na pagbukas ng MoonBlox.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Pinakabagong mga update at anunsyo</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>I-configure ang mga Linux runtime na ginagamit ng Voidstrap para ilunsad ang Roblox. Ang Sober ang nagpapatakbo ng player, ang Vinegar ang nagpapatakbo ng Studio. Binabago lang ng Voidstrap ang mga opsyon na tahasan mong pinalitan.</value>
+    <value>I-configure ang mga Linux runtime na ginagamit ng MoonBlox para ilunsad ang Roblox. Ang Sober ang nagpapatakbo ng player, ang Vinegar ang nagpapatakbo ng Studio. Binabago lang ng MoonBlox ang mga opsyon na tahasan mong pinalitan.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Gamitin ang default ng Sober</value>
@@ -1342,7 +1342,7 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
     <value>Malinaw na font</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Gumagamit ng mas matalas na text rendering pagkatapos i-restart ang Voidstrap.</value>
+    <value>Gumagamit ng mas matalas na text rendering pagkatapos i-restart ang MoonBlox.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Opacity ng gradient</value>
@@ -1367,7 +1367,7 @@ Gusto mo bang i-enable ang "Test Mode"?</value>
 
 Ang unang pag-log in sa Roblox VNG ay maglilipat ng account mo sa VNG. Sinasabi ng Roblox na hindi mo na magagamit ang account na iyon sa global na Roblox app.
 
-Ituring na permanente ang paglipat ng account na ito. Hindi ito mababawi ng Voidstrap. Ang pag-uninstall ng VNG o pag-disable ng opsyong ito ay hindi nagbabalik ng access sa global na account. Malalapat ang mga limitasyon ng VNG sa account at rehiyon.
+Ituring na permanente ang paglipat ng account na ito. Hindi ito mababawi ng MoonBlox. Ang pag-uninstall ng VNG o pag-disable ng opsyong ito ay hindi nagbabalik ng access sa global na account. Malalapat ang mga limitasyon ng VNG sa account at rehiyon.
 
 Ang pag-download lang ng mga file ay hindi naglilipat ng account mo. Ang pag-log in o paglunsad gamit ang umiiral na account ay maaaring maglantad dito sa paglipat.
 
@@ -1377,7 +1377,7 @@ Magpatuloy lang kung tanggap mong mawawalan ng access sa global na app ang anuma
     <value>Sigurado ka ba?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Huling babala: ang pag-log in sa Roblox VNG ay maaaring permanenteng maglipat ng account mo at mag-alis ng access sa global na Roblox app. Hindi ito mababawi ng Voidstrap.
+    <value>Huling babala: ang pag-log in sa Roblox VNG ay maaaring permanenteng maglipat ng account mo at mag-alis ng access sa global na Roblox app. Hindi ito mababawi ng MoonBlox.
 
 I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito at magpatuloy.</value>
   </data>
@@ -1553,7 +1553,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Naka-configure ang crosshair, pero walang nahanap na crosshair window o aktibong compositing crosshair sa prosesong ito.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Naka-configure ang stats, pero walang nahanap na stats window sa prosesong ito. Hindi nito pinapatunayang nabigo ang paggawa at hindi nito isinasantabi ang ibang proseso ng Voidstrap.</value>
+    <value>Naka-configure ang stats, pero walang nahanap na stats window sa prosesong ito. Hindi nito pinapatunayang nabigo ang paggawa at hindi nito isinasantabi ang ibang proseso ng MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Sakop ng borderless client ang monitor nito</value>
@@ -1598,7 +1598,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Na-sample {0:HH:mm:ss.fff zzz}, nire-refresh bawat segundo at kapag nagbago ang window</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Inilalarawan ng mga reading na ito ang prosesong ito ng Voidstrap. Maaaring hindi nakalista ang mga window na pag-aari ng ibang proseso.</value>
+    <value>Inilalarawan ng mga reading na ito ang prosesong ito ng MoonBlox. Maaaring hindi nakalista ang mga window na pag-aari ng ibang proseso.</value>
   </data>
   <data name="OverlayDiagnostics.Teleporting" xml:space="preserve">
     <value>May teleport na isinasagawa sa activity watcher</value>
@@ -1993,7 +1993,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Wala ang pribadong server na ito sa listahan ng server na nakikita ng account mo, kaya hindi mabasa ang bilang ng player nito.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Ibinabahagi lang ng Roblox ang bilang ng player ng pribadong server sa mga naka-sign in na account. Mag-sign in sa Roblox sa Voidstrap para makita ito.</value>
+    <value>Ibinabahagi lang ng Roblox ang bilang ng player ng pribadong server sa mga naka-sign in na account. Mag-sign in sa Roblox sa MoonBlox para makita ito.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Hindi inililista ng Roblox ang mga nakareserbang server, na ginagamit sa mga teleport at party, kaya hindi mabasa ang bilang ng player nito.</value>
@@ -2062,7 +2062,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Pangalan ng profile</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Halimbawa: VoidstrapProfile</value>
+    <value>Halimbawa: MoonBloxProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>I-save ang profile</value>
@@ -2098,10 +2098,10 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Na-save ang "{0}"</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Ilapat ang "{0}"? Papalitan nito ang kasalukuyang mga setting ng Voidstrap at FastFlags mo, pagkatapos ay bubuksan ulit ang mga setting ng Voidstrap.</value>
+    <value>Ilapat ang "{0}"? Papalitan nito ang kasalukuyang mga setting ng MoonBlox at FastFlags mo, pagkatapos ay bubuksan ulit ang mga setting ng MoonBlox.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Nailapat ang profile. I-restart ang Voidstrap para ma-reload ang lahat ng pahina ng setting.</value>
+    <value>Nailapat ang profile. I-restart ang MoonBlox para ma-reload ang lahat ng pahina ng setting.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>I-restart ngayon</value>
@@ -2188,7 +2188,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Walang na-verify na Windows installer para sa computer na ito ang pinakabagong release ng SwiftTunnel</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Piliin kung saan ise-save ang data ng Voidstrap</value>
+    <value>Piliin kung saan ise-save ang data ng MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Gumagana lang ito sa dark mode ng Roblox.</value>
@@ -2230,10 +2230,10 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Isara</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>I-restart ang Voidstrap para mailapat ang pagbabagong ito.</value>
+    <value>I-restart ang MoonBlox para mailapat ang pagbabagong ito.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Na-save ng Voidstrap at nailunsad ang Roblox!</value>
+    <value>Na-save ng MoonBlox at nailunsad ang Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Na-save ang mga pagbabago.</value>
@@ -2254,7 +2254,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Wala kang bagong notification</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Dito lumalabas ang mga crash, error at mahahalagang update mula sa Voidstrap.</value>
+    <value>Dito lumalabas ang mga crash, error at mahahalagang update mula sa MoonBlox.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Pasulong</value>
@@ -2269,7 +2269,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Buksan ang folder ng log</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Mga log ng Voidstrap</value>
+    <value>Mga log ng MoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Mga log ng Roblox</value>
@@ -2284,7 +2284,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Suportahan ang Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>I-restart ang Voidstrap</value>
+    <value>I-restart ang MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Pangunahing tutorial</value>
@@ -2296,7 +2296,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Mga palabas sa bahay na itinatampok at inirerekomendang mga larong Roblox. Piliin ang Maglaro sa isang laro upang ilunsad ito.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Gamitin ang sidebar upang lumipat sa pagitan ng mga pangunahing pahina ng mga setting. Kinokontrol ng deployment kung paano ilulunsad ang Roblox, at binabago ng Hitsura ang hitsura ng Voidstrap.</value>
+    <value>Gamitin ang sidebar upang lumipat sa pagitan ng mga pangunahing pahina ng mga setting. Kinokontrol ng deployment kung paano ilulunsad ang Roblox, at binabago ng Hitsura ang hitsura ng MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Gamitin ang button na ito upang i-collapse ang sidebar sa mga icon o palawakin ito upang ipakita ang mga pangalan ng pahina.</value>
@@ -2305,7 +2305,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Pinagpangkat-pangkat ng library ang iyong mga na-save at kamakailang nilaro na laro ng Roblox. Buksan ito mula sa menu ng Mga Pahina sa tuktok na bar.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Hinahayaan ka ng Voidstrap Mods na mag-browse ng mga mod ng komunidad. Gamitin ang menu ng Mga Pahina sa tuktok na bar upang bumalik dito.</value>
+    <value>Hinahayaan ka ng MoonBlox Mods na mag-browse ng mga mod ng komunidad. Gamitin ang menu ng Mga Pahina sa tuktok na bar upang bumalik dito.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Sa «Mga mod», piliin ang «I-customize» at buksan ang «Mga overlay» para ma-customize mo ang mga ito. Session dock, background ng homepage, kulay ng screen at mga tool sa loob ng laro.</value>
@@ -2410,7 +2410,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Larawan sa background</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Mag-import ng larawan, video o GIF bilang background ng Voidstrap.</value>
+    <value>Mag-import ng larawan, video o GIF bilang background ng MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Itinatakda batay sa liwanag ng larawan sa pag-import. Puwede mo itong baguhin pagkatapos.</value>
@@ -2422,7 +2422,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Ipakita ang background kahit saan</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Ginagamit ang background sa likod ng bawat window ng Voidstrap, hindi lang sa pangunahin.</value>
+    <value>Ginagamit ang background sa likod ng bawat window ng MoonBlox, hindi lang sa pangunahin.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Niyebe</value>
@@ -2440,7 +2440,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Mga sulok ng window</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kung gaano kabilog ang mga sulok ng bawat window ng Voidstrap.</value>
+    <value>Kung gaano kabilog ang mga sulok ng bawat window ng MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Bilog ng mga sulok</value>
@@ -2464,13 +2464,13 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Backdrop ng window</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Piliin ang materyal sa likod ng mga window ng Voidstrap.</value>
+    <value>Piliin ang materyal sa likod ng mga window ng MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Font ng application</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Palitan ang font na ginagamit sa buong Voidstrap.</value>
+    <value>Palitan ang font na ginagamit sa buong MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Pumili ng font...</value>
@@ -2725,7 +2725,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Skybox manager</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Pumili ng skybox nang isang beses. Dina-download at ligtas itong inilalapat ng Voidstrap kapag nagsimula ang Roblox.</value>
+    <value>Pumili ng skybox nang isang beses. Dina-download at ligtas itong inilalapat ng MoonBlox kapag nagsimula ang Roblox.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Custom na skybox</value>
@@ -3244,7 +3244,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Ang NVIDIA FFlags ay para lang sa mga advanced na user</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Binabago ng mga setting na ito ang profile ng NVIDIA driver na ginagamit ng Roblox. Ang maling value ay maaaring magpababa ng FPS, magdagdag ng input lag, pagka utal, graphics error, o crash, at maaari pang pigilan ang pagbukas ng Roblox. Naka save ang mga pagbabago sa NVIDIA driver mo, kaya nananatili ang mga ito kahit isara o i uninstall mo ang Voidstrap.</value>
+    <value>Binabago ng mga setting na ito ang profile ng NVIDIA driver na ginagamit ng Roblox. Ang maling value ay maaaring magpababa ng FPS, magdagdag ng input lag, pagka utal, graphics error, o crash, at maaari pang pigilan ang pagbukas ng Roblox. Naka save ang mga pagbabago sa NVIDIA driver mo, kaya nananatili ang mga ito kahit isara o i uninstall mo ang MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Para i undo ang mga ito, buksan ang advanced editor at gamitin ang Reset NIP, na ibinabalik ang bawat NVIDIA setting para sa Roblox sa default ng driver. Kung hindi mo lang talaga ma reset dito, i update o i reinstall ang NVIDIA drivers mo para maibalik ang mga default.</value>
@@ -3277,7 +3277,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Panlinis</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Buburahin ng Voidstrap ang lumang data para makatipid ng espasyo</value>
+    <value>Buburahin ng MoonBlox ang lumang data para makatipid ng espasyo</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kailan buburahin ang mga file</value>
@@ -3298,10 +3298,10 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Buburahin ang mga lumang log file.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Mga log ng Voidstrap</value>
+    <value>Mga log ng MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Buburahin ang mga log ng Voidstrap.</value>
+    <value>Buburahin ang mga log ng MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Linisin ang cache ng Roblox</value>
@@ -3328,7 +3328,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Bawasan ang resources kapag hindi naka focus ang Roblox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>I enable</value>
@@ -3340,7 +3340,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Ano ang sasalihan</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Paano pumipili ang Voidstrap sa mga server na nahanap nito</value>
+    <value>Paano pumipili ang MoonBlox sa mga server na nahanap nito</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Magtanong bago lumipat ng server</value>
@@ -3358,7 +3358,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Paboritong datacenter</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Laging susubukan muna ito ng Voidstrap at lilipat lang kapag puno na</value>
+    <value>Laging susubukan muna ito ng MoonBlox at lilipat lang kapag puno na</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Mga datacenter</value>
@@ -3379,7 +3379,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Kapag sumali ka sa isang kaibigan, panatilihin ang server niya sa halip na ilipat ka sa mas malapit</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Patayin ang isa para hindi ka kailanman mailagay doon. Kapag inilagay ka ng Roblox sa naka block na datacenter, ililipat ka ng Voidstrap.</value>
+    <value>Patayin ang isa para hindi ka kailanman mailagay doon. Kapag inilagay ka ng Roblox sa naka block na datacenter, ililipat ka ng MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Maghanap ayon sa lungsod, rehiyon, o bansa</value>
@@ -3397,7 +3397,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Mga nilaktawang laro</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Idagdag sila rito at sasali ang Voidstrap nang normal at hindi ka kailanman ililipat.</value>
+    <value>Idagdag sila rito at sasali ang MoonBlox nang normal at hindi ka kailanman ililipat.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Maghanap ng laro ayon sa pangalan, o mag paste ng place id</value>
@@ -3406,13 +3406,13 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Laktawan</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Huwag kailanman hayaan ang Voidstrap na pumili ng server para sa larong ito</value>
+    <value>Huwag kailanman hayaan ang MoonBlox na pumili ng server para sa larong ito</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Place id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Hayaan muli ang Voidstrap na pumili ng server para sa larong ito</value>
+    <value>Hayaan muli ang MoonBlox na pumili ng server para sa larong ito</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Advanced</value>
@@ -3430,13 +3430,13 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Limitasyon sa muling pagkonekta</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Titigil ang Voidstrap pagkatapos ng ganitong dami ng muling pagkonekta para hindi ito umikot nang walang hanggan.</value>
+    <value>Titigil ang MoonBlox pagkatapos ng ganitong dami ng muling pagkonekta para hindi ito umikot nang walang hanggan.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Sumali sa API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Aling Roblox join endpoint ang tinatanong ng Voidstrap para sa lokasyon ng server. Palitan lang kung hindi na gumagana ang pagsali.</value>
+    <value>Aling Roblox join endpoint ang tinatanong ng MoonBlox para sa lokasyon ng server. Palitan lang kung hindi na gumagana ang pagsali.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Mode na fullscreen</value>
@@ -3580,10 +3580,10 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Paghiwalayin ang mga grupo gamit ang kuwit at ang mga key gamit ang espasyo.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Sa Linux, kinukuha ng Snap Tap ang keyboard habang naka focus lang ang Sober at ibinabalik ito kapag lumipat ka. Nagsisimula ang Sober sa X11 habang naka on ang Snap Tap para malaman ng Voidstrap kung kailan ito naka focus.</value>
+    <value>Sa Linux, kinukuha ng Snap Tap ang keyboard habang naka focus lang ang Sober at ibinabalik ito kapag lumipat ka. Nagsisimula ang Sober sa X11 habang naka on ang Snap Tap para malaman ng MoonBlox kung kailan ito naka focus.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Sa macOS, payagan ang Accessibility access para sa Voidstrap. Sinusunod ng Snap Tap ang layout ng keyboard mo, binabago ang magkapares na key habang naka focus lang ang Roblox, at ibinabalik ang normal na input kapag lumipat ka o pinatay ito.</value>
+    <value>Sa macOS, payagan ang Accessibility access para sa MoonBlox. Sinusunod ng Snap Tap ang layout ng keyboard mo, binabago ang magkapares na key habang naka focus lang ang Roblox, at ibinabalik ang normal na input kapag lumipat ka o pinatay ito.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Startup at tray</value>
@@ -3643,7 +3643,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Lokasyon ng install</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Inililipat kung saan naka install ang Voidstrap. Awtomatikong magre restart ang app kapag tapos na.</value>
+    <value>Inililipat kung saan naka install ang MoonBlox. Awtomatikong magre restart ang app kapag tapos na.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Mag browse...</value>
@@ -3655,10 +3655,10 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Nag a update sa mga test build kapag nailabas na. Mas kaunti ang test sa mga ito kaysa sa normal na release at puwedeng masira, kaya iwanang naka off maliban kung gusto mo ng maagang build.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Ilunsad ang Roblox nang walang Voidstrap</value>
+    <value>Ilunsad ang Roblox nang walang MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ang pagsali sa laro mula sa browser ay direktang nagbubukas ng Roblox, at ang paglunsad mula sa Voidstrap ay nagsasara rito kapag nagsimula na ang Roblox. Hihinto ang mga overlay at lahat ng iba pang feature ng Voidstrap sa laro.</value>
+    <value>Ang pagsali sa laro mula sa browser ay direktang nagbubukas ng Roblox, at ang paglunsad mula sa MoonBlox ay nagsasara rito kapag nagsimula na ang Roblox. Hihinto ang mga overlay at lahat ng iba pang feature ng MoonBlox sa laro.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tukuyin</value>
@@ -3685,13 +3685,13 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Pagpapabilis gamit ang hardware</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Ginagamit ang GPU para i render ang Voidstrap. Patayin para sa compatibility o mas mababang paggamit ng video memory.</value>
+    <value>Ginagamit ang GPU para i render ang MoonBlox. Patayin para sa compatibility o mas mababang paggamit ng video memory.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Ipinapakita ang Discord RPC ng Voidstrap.</value>
+    <value>Ipinapakita ang Discord RPC ng MoonBlox.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Pag reset sa factory</value>
@@ -3775,7 +3775,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Backend ng renderer</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Pinipili ang graphics backend na ginagamit ng Voidstrap para iguhit ang sarili nito. Pinipili ng Awtomatiko ang pinakamabilis na sinusuportahan ng system mo. Magkakabisa ang pagbabago sa susunod na pagbukas ng Voidstrap.</value>
+    <value>Pinipili ang graphics backend na ginagamit ng MoonBlox para iguhit ang sarili nito. Pinipili ng Awtomatiko ang pinakamabilis na sinusuportahan ng system mo. Magkakabisa ang pagbabago sa susunod na pagbukas ng MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Overlay</value>
@@ -3799,7 +3799,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Test na notification</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Ganito ang hitsura ng mga notification ng Voidstrap.</value>
+    <value>Ganito ang hitsura ng mga notification ng MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Magpadala ng test na notification</value>
@@ -3868,7 +3868,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Bilis ng paglabas</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Header ng Voidstrap</value>
+    <value>Header ng MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Sumusunod sa Server ang mga badge at paalala ng shortcut</value>
@@ -4303,7 +4303,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Maghanap ng tab</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Session ng Voidstrap</value>
+    <value>Session ng MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Mga kaibigan sa server na ito</value>
@@ -4465,7 +4465,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Buksan sa ibang editor</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Agad na ina update ang Voidstrap kapag nag save doon.</value>
+    <value>Agad na ina update ang MoonBlox kapag nag save doon.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Mga opsyon sa paghahanap</value>
@@ -4549,7 +4549,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Session ng Studio</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Ilapat ang Voidstrap FastFlags</value>
+    <value>Ilapat ang MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Isinusulat ang FastFlags mula sa editor papunta sa Vinegar Studio configuration.</value>
@@ -4633,7 +4633,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Idagdag ang larong ito sa library mo</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Walang laman ang library mo. Maglaro gamit ang Voidstrap o magdagdag gamit ang PlaceId mula sa sidebar.</value>
+    <value>Walang laman ang library mo. Maglaro gamit ang MoonBlox o magdagdag gamit ang PlaceId mula sa sidebar.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Mga event</value>
@@ -4843,13 +4843,13 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Kinokontrol ang lakas ng NVIDIA SILK frame smoothing.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Mag browse at mamahala ng mga extension para sa Voidstrap at sa komunidad nito.</value>
+    <value>Mag browse at mamahala ng mga extension para sa MoonBlox at sa komunidad nito.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Maghanap ng extension</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Mga Asset ng Voidstrap</value>
+    <value>Mga Asset ng MoonBlox</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Buksan ang source page</value>
@@ -5005,7 +5005,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Rojo, buksan sa Extensions</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio plugin, buksan sa Extensions</value>
+    <value>MoonBlox Studio plugin, buksan sa Extensions</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Palitan ang lokasyon ng install</value>
@@ -5020,7 +5020,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Pangunahing kontribyutor</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ang mga taong nagpasimula sa Voidstrap.</value>
+    <value>Ang mga taong nagpasimula sa MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Mahalin ang lahat nang may layunin.</value>
@@ -5044,7 +5044,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Mga paunawa ng third party</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Binubuo muli ng classic topbar option ang dalawang community mod. Ang itsura at kilos ng topbar at game menu mula 2014 hanggang 2015 ay galing sa "2014 2015 Topbar and Menu (Improvised GUI)" ni HockuTM. Ang pagtatago ng modernong topbar ay gumagamit ng "NoGuiRBX, Hide TopBar!" ni Einshine. Parehong ginagamit nang may pasasalamat sa ilalim ng kanilang Creative Commons BY NC ND 4.0 na tuntunin, direktang dina download ang mga file mula sa GameBanana sa halip na isama, at walang kaugnayan sa Voidstrap ang alinmang may akda.</value>
+    <value>Binubuo muli ng classic topbar option ang dalawang community mod. Ang itsura at kilos ng topbar at game menu mula 2014 hanggang 2015 ay galing sa "2014 2015 Topbar and Menu (Improvised GUI)" ni HockuTM. Ang pagtatago ng modernong topbar ay gumagamit ng "NoGuiRBX, Hide TopBar!" ni Einshine. Parehong ginagamit nang may pasasalamat sa ilalim ng kanilang Creative Commons BY NC ND 4.0 na tuntunin, direktang dina download ang mga file mula sa GameBanana sa halip na isama, at walang kaugnayan sa MoonBlox ang alinmang may akda.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Topbar at menu ng 2014 2015 ni HockuTM</value>
@@ -5053,7 +5053,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Mga community mod</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Inililista ng Community Mods ang mga Roblox submission mula sa GameBanana at Kliko's Mods, na pinapanatili ni TheKliko para sa modloader ni Kliko. Hindi kaugnay o ini endorse ng alinman sa kanila ang Voidstrap. Pag aari ng mga may akda ang lahat ng mod, larawan, at paglalarawan, na binabanggit sa bawat listing. Binabasa lang ng Voidstrap ang kanilang pampublikong data at hindi kailanman nag a upload ng kahit ano para sa iyo.</value>
+    <value>Inililista ng Community Mods ang mga Roblox submission mula sa GameBanana at Kliko's Mods, na pinapanatili ni TheKliko para sa modloader ni Kliko. Hindi kaugnay o ini endorse ng alinman sa kanila ang MoonBlox. Pag aari ng mga may akda ang lahat ng mod, larawan, at paglalarawan, na binabanggit sa bawat listing. Binabasa lang ng MoonBlox ang kanilang pampublikong data at hindi kailanman nag a upload ng kahit ano para sa iyo.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5242,7 +5242,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Wala pang balita</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Lalabas dito ang mga bagong update at anunsyo ng Voidstrap</value>
+    <value>Lalabas dito ang mga bagong update at anunsyo ng MoonBlox</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Mas maaga</value>
@@ -5464,7 +5464,7 @@ I-type nang eksakto ang pariralang nasa ibaba para tanggapin ang limitasyong ito
     <value>Integrasyon sa Linux desktop</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Idadagdag ang Voidstrap sa application menu at irerehistro para sa mga Roblox link. Puwede ka ring gumawa ng launcher sa desktop.</value>
+    <value>Idadagdag ang MoonBlox sa application menu at irerehistro para sa mga Roblox link. Puwede ka ring gumawa ng launcher sa desktop.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Gumawa ng desktop launcher</value>
@@ -5655,7 +5655,7 @@ Subukan ulit ang pag alis?</value>
     <value>Hinihintay matapos ang mod na ginagawa na</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Kailangan ng background ng homepage ang access sa Screen Recording sa macOS para makita ang home screen ng Roblox. Payagan ang Voidstrap sa System Settings, Privacy and Security, Screen Recording, pagkatapos ay i-restart ang Voidstrap. Binabasa lang nito ang window ng Roblox at hindi kailanman nagre-record o nagse-save ng kahit ano.</value>
+    <value>Kailangan ng background ng homepage ang access sa Screen Recording sa macOS para makita ang home screen ng Roblox. Payagan ang MoonBlox sa System Settings, Privacy and Security, Screen Recording, pagkatapos ay i-restart ang MoonBlox. Binabasa lang nito ang window ng Roblox at hindi kailanman nagre-record o nagse-save ng kahit ano.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mga pahina ng mod</value>
@@ -5712,7 +5712,7 @@ Error: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Hindi nagawa ang shortcut.
 
-Hindi makasulat ang Voidstrap sa desktop folder.</value>
+Hindi makasulat ang MoonBlox sa desktop folder.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Nagawa ang shortcut:
@@ -6363,7 +6363,7 @@ Error: {0}</value>
     <value>Berry</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="Menu.About.Contributors.Code" xml:space="preserve">
     <value>Code</value>
@@ -6597,7 +6597,7 @@ Error: {0}</value>
     <value>Ang global na pagkuha ng input sa Linux ay nangangailangan ng access sa pagbasa sa /dev/input/event*. Kung hindi magrehistro ang mga key, idagdag ang iyong user sa grupong 'input': sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>I-enable ang Voidstrap sa System Settings, Privacy &amp; Security, Input Monitoring, at buksan ulit ang Voidstrap. Hanggang doon, sa mga click ng mouse lang tumutugon ang overlay.</value>
+    <value>I-enable ang MoonBlox sa System Settings, Privacy &amp; Security, Input Monitoring, at buksan ulit ang MoonBlox. Hanggang doon, sa mga click ng mouse lang tumutugon ang overlay.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Estilo ng overlay</value>
@@ -6726,7 +6726,7 @@ Error: {0}</value>
     <value>Naka-install ang Rosemary {0}</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Hindi pa naka-install, ii-install ng Voidstrap ang Rosemary kapag naglunsad ka</value>
+    <value>Hindi pa naka-install, ii-install ng MoonBlox ang Rosemary kapag naglunsad ka</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Handa na ang macOS na Roblox {0}</value>
@@ -6816,7 +6816,7 @@ Error: {0}</value>
     <value>Ipakita ang mga paborito sa Roblox sa Library</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Idinadagdag sa iyong Voidstrap Library ang mga larong ginawa mong paborito sa Roblox.</value>
+    <value>Idinadagdag sa iyong MoonBlox Library ang mga larong ginawa mong paborito sa Roblox.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Mga alerto sa update ng paboritong laro</value>
@@ -6854,7 +6854,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Nilo-load ang iyong mga private server</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Mag-sign in sa Roblox sa Voidstrap para makita ang iyong mga private server.</value>
+    <value>Mag-sign in sa Roblox sa MoonBlox para makita ang iyong mga private server.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Hindi ipinadala ng Roblox ang iyong mga private server. Subukan ulit mamaya.</value>
@@ -7100,7 +7100,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Mag-sign in sa Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Mag-log in o gumawa ng account. Ise-save ito ng Voidstrap kapag naka-sign in ka na.</value>
+    <value>Mag-log in o gumawa ng account. Ise-save ito ng MoonBlox kapag naka-sign in ka na.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Mag-log in</value>
@@ -7250,7 +7250,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Hindi maisara ang Roblox. Isara mo ito at subukan ulit.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Alisin ang {0} sa Voidstrap? Hindi maaapektuhan ang iyong Roblox account.</value>
+    <value>Alisin ang {0} sa MoonBlox? Hindi maaapektuhan ang iyong Roblox account.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Naka-sign out na sa Roblox</value>
@@ -7268,7 +7268,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Wala</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Mag-sign in o mag-sign up sa window ng Roblox. Ise-save ng Voidstrap ang account kapag naka-sign in ka na.</value>
+    <value>Mag-sign in o mag-sign up sa window ng Roblox. Ise-save ng MoonBlox ang account kapag naka-sign in ka na.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pindutin ang isang key, kinakansela ng Esc</value>
@@ -7313,7 +7313,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Hindi ma-load ang mga review ngayon.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Mag-sign in sa Roblox sa Voidstrap para mag-like, mag-review at mag-publish ng mga plugin.</value>
+    <value>Mag-sign in sa Roblox sa MoonBlox para mag-like, mag-review at mag-publish ng mga plugin.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Na-post na ang iyong review.</value>
@@ -7442,7 +7442,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Hayaan ang anumang AI app na sumusuporta sa MCP na basahin at i-edit ito nang real time</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Piliin kung aling AI app ang ikokonekta sa Voidstrap</value>
+    <value>Piliin kung aling AI app ang ikokonekta sa MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Nakakonekta</value>
@@ -7463,10 +7463,10 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Kumokonekta...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Nakakonekta na sa {0}. I-restart ang {0} para ma-load nito ang Voidstrap.</value>
+    <value>Nakakonekta na sa {0}. I-restart ang {0} para ma-load nito ang MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Hindi makakonekta sa {0}. Baka sira ang config file nito, tingnan ang log ng Voidstrap.</value>
+    <value>Hindi makakonekta sa {0}. Baka sira ang config file nito, tingnan ang log ng MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Nakopya na ang setup. I-paste ito sa MCP settings ng iyong AI app.</value>
@@ -7475,7 +7475,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Hindi makopya sa clipboard, subukan ulit.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>Ginagamit ng {0} ang Voidstrap</value>
+    <value>Ginagamit ng {0} ang MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Binabasa ang {0}</value>
@@ -7505,7 +7505,7 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Ina-undo ang huling pagbabago</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>kasalukuyang estado ng Voidstrap</value>
+    <value>kasalukuyang estado ng MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>mga setting</value>
@@ -7526,10 +7526,10 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>mga naka-save na account</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>mga problema ng Voidstrap</value>
+    <value>mga problema ng MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>itsura ng Voidstrap</value>
+    <value>itsura ng MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>mga log</value>
@@ -7613,17 +7613,17 @@ Ipadala mo ang file na iyon sa tumutulong sa iyo. Inalis dito ang mga personal n
     <value>Hindi ma-import ang icon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>I-on ang mod ng Voidstrap na "{0}"?
+    <value>I-on ang mod ng MoonBlox na "{0}"?
 
 {1}
 
-Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang mga setting nito. I-on lang ang mga mod na pinagkakatiwalaan mo.</value>
+Kayang baguhin ng mga mod ng MoonBlox kung paano gumagana ang MoonBlox at ang mga setting nito. I-on lang ang mga mod na pinagkakatiwalaan mo.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mga mod ng Voidstrap</value>
+    <value>Mga mod ng MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Wala pang mod ng Voidstrap na nagbukas ng pane. Ilagay ang mga mod sa folder ng mga mod at awtomatiko silang maglo-load.</value>
+    <value>Wala pang mod ng MoonBlox na nagbukas ng pane. Ilagay ang mga mod sa folder ng mga mod at awtomatiko silang maglo-load.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Buksan ang folder ng mga mod</value>
@@ -7641,10 +7641,10 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
     <value>Bagong mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Gumawa ng Voidstrap mod</value>
+    <value>Gumawa ng MoonBlox mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Pumili ng template, maglagay ng pangalan at simulang baguhin agad ang Voidstrap.</value>
+    <value>Pumili ng template, maglagay ng pangalan at simulang baguhin agad ang MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Panimulang template</value>
@@ -7686,7 +7686,7 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
     <value>Patakbuhin ang mga test</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Burahin ang Voidstrap mod na &quot;{0}&quot; at lahat ng file nito?</value>
+    <value>Burahin ang MoonBlox mod na &quot;{0}&quot; at lahat ng file nito?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Editor ng mod: {0}</value>
@@ -7743,7 +7743,7 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
     <value>Mga icon file (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Mga Voidstrap mod (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>Mga MoonBlox mod (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Hindi valid na .ico icon ang file na iyon.</value>
@@ -7766,7 +7766,7 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
     <value>Pane na may counter at mga button para sa mabilis na pag-navigate.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Nagdadagdag ng sariling page sa sidebar ng Voidstrap.</value>
+    <value>Nagdadagdag ng sariling page sa sidebar ng MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Binabago nang live ang kulay ng buong app, ang zoom at ang mga banner.</value>
@@ -7775,7 +7775,7 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
     <value>Pinapalitan ang pangalan, itinatago at pinapalitan ang icon ng mga item sa sidebar.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Ine-edit ang FastFlags at mga setting ng Voidstrap mula sa isang pane.</value>
+    <value>Ine-edit ang FastFlags at mga setting ng MoonBlox mula sa isang pane.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Tumutugon sa pagsali sa mga laro sa Roblox at naglulunsad ng mga place.</value>
@@ -7824,7 +7824,7 @@ Kayang baguhin ng mga mod ng Voidstrap kung paano gumagana ang Voidstrap at ang 
 
 {3}
 
-Sinusuri ng Voidstrap ang bawat file laban sa library bago ito i-install, at nagtatanong bago buksan ang mod.</value>
+Sinusuri ng MoonBlox ang bawat file laban sa library bago ito i-install, at nagtatanong bago buksan ang mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Hindi ma-install ang &quot;{0}&quot;:
@@ -7837,7 +7837,7 @@ Sinusuri ng Voidstrap ang bawat file laban sa library bago ito i-install, at nag
     <value>Mag-sign out</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Malapit ka nang mag-sign out sa Voidstrap (@{0}). Sigurado ka bang gusto mong magpatuloy?</value>
+    <value>Malapit ka nang mag-sign out sa MoonBlox (@{0}). Sigurado ka bang gusto mong magpatuloy?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Mag-sign in gamit ang GitHub para mag-publish ng sarili mong mod. Hindi kailangan ng account para mag-install.</value>
@@ -7849,7 +7849,7 @@ Sinusuri ng Voidstrap ang bawat file laban sa library bago ito i-install, at nag
     <value>Mag-sign in gamit ang GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Buksan ang GitHub, ilagay ang code na ito at aprubahan ang Voidstrap. Humihingi lang ang Voidstrap ng access sa mga public repository mo para makapagbukas ito ng pull request para sa iyo.</value>
+    <value>Buksan ang GitHub, ilagay ang code na ito at aprubahan ang MoonBlox. Humihingi lang ang MoonBlox ng access sa mga public repository mo para makapagbukas ito ng pull request para sa iyo.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopyahin ang code</value>
@@ -7864,13 +7864,13 @@ Sinusuri ng Voidstrap ang bawat file laban sa library bago ito i-install, at nag
     <value>Hindi gumana ang pag-sign in: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>I-publish ang mod na ito sa Voidstrap mods library</value>
+    <value>I-publish ang mod na ito sa MoonBlox mods library</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>I-publish ang {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Ia-upload ng Voidstrap ang mod na ito mula sa GitHub account mo na @{0} at magbubukas ng pull request. Rerepasuhin ito ng maintainer bago ito ma-install ng iba, at account mo lang ang makakapag-update nito.</value>
+    <value>Ia-upload ng MoonBlox ang mod na ito mula sa GitHub account mo na @{0} at magbubukas ng pull request. Rerepasuhin ito ng maintainer bago ito ma-install ng iba, at account mo lang ang makakapag-update nito.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Sinusuri ang mod</value>
@@ -7930,7 +7930,7 @@ Sinusuri ng Voidstrap ang bawat file laban sa library bago ito i-install, at nag
     <value>Pangalan</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Inalis sa library ang mga Voidstrap mod na ito at in-off na:
+    <value>Inalis sa library ang mga MoonBlox mod na ito at in-off na:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7976,7 +7976,7 @@ I-install pa rin?</value>
     <value>I-uninstall</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Gustong gamitin ng mod na ito ang Roblox account mo. Ipinapadala ng Voidstrap ang mga request nito sa Roblox para sa kanya, kaya hindi kailanman nakikita ng mod ang login cookie mo at hindi niya ito maipapadala kahit saan. Pagbasa lang ng impormasyon ang kaya nito, hindi pagbili, pag-trade o pagpalit ng setting. Payagan lang kung pinagkakatiwalaan mo ang mod.</value>
+    <value>Gustong gamitin ng mod na ito ang Roblox account mo. Ipinapadala ng MoonBlox ang mga request nito sa Roblox para sa kanya, kaya hindi kailanman nakikita ng mod ang login cookie mo at hindi niya ito maipapadala kahit saan. Pagbasa lang ng impormasyon ang kaya nito, hindi pagbili, pag-trade o pagpalit ng setting. Payagan lang kung pinagkakatiwalaan mo ang mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Ginagamit ang Roblox account mo (pagbasa lang, hindi nakikita ang login mo)</value>
@@ -7989,7 +7989,7 @@ I-install pa rin?</value>
 
 {0}
 
-Ang magkakapatong na mod ay maaaring magdulot ng kakaibang hitsura o gawi sa Roblox, ngunit hindi ito magiging sanhi ng pag crash ng Voidstrap. I disable ang isa sa mga ito kung may mali.</value>
+Ang magkakapatong na mod ay maaaring magdulot ng kakaibang hitsura o gawi sa Roblox, ngunit hindi ito magiging sanhi ng pag crash ng MoonBlox. I disable ang isa sa mga ito kung may mali.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Mga setting ng mod</value>
@@ -8001,13 +8001,13 @@ Ang magkakapatong na mod ay maaaring magdulot ng kakaibang hitsura o gawi sa Rob
     <value>I-clear ang mga problema</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Code ng mga Voidstrap Mod</value>
+    <value>Code ng mga MoonBlox Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Code ng Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>I-browse at i-edit ang code ng iyong mga Voidstrap mod</value>
+    <value>I-browse at i-edit ang code ng iyong mga MoonBlox mod</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>file</value>
@@ -8097,9 +8097,9 @@ Ang magkakapatong na mod ay maaaring magdulot ng kakaibang hitsura o gawi sa Rob
     <value>Mga larawan|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Humihingi ang mod na ito ng dagdag na pahintulot. Maaari nitong patakbuhin ang sarili nitong code sa loob ng Voidstrap, mag-imbak ng mga file sa sarili nitong folder, o magbukas ng mga web window.
+    <value>Humihingi ang mod na ito ng dagdag na pahintulot. Maaari nitong patakbuhin ang sarili nitong code sa loob ng MoonBlox, mag-imbak ng mga file sa sarili nitong folder, o magbukas ng mga web window.
 
-Hinaharang ng Voidstrap ang mga program, ibang folder, at ang iyong Roblox login, pero walang perpektong proteksyon. Magpatuloy lang kung lubos mong pinagkakatiwalaan ang gumawa ng mod. Tatanungin ka ulit tuwing magbabago ang mod.
+Hinaharang ng MoonBlox ang mga program, ibang folder, at ang iyong Roblox login, pero walang perpektong proteksyon. Magpatuloy lang kung lubos mong pinagkakatiwalaan ang gumawa ng mod. Tatanungin ka ulit tuwing magbabago ang mod.
 
 Payagan ba?</value>
   </data>
@@ -8302,7 +8302,7 @@ Payagan ba?</value>
     <value>Kailan dapat magsimula ang Spotify engine?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Piliin kung kailan sinisimula ng Voidstrap ang naka-embed na player. Palaging sinisimula ito ng Start button.</value>
+    <value>Piliin kung kailan sinisimula ng MoonBlox ang naka-embed na player. Palaging sinisimula ito ng Start button.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Kapag pinindot ko lang ang Start</value>
@@ -8314,7 +8314,7 @@ Payagan ba?</value>
     <value>Kapag binuksan ko ang music player</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Kapag bumukas ang Voidstrap</value>
+    <value>Kapag bumukas ang MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Isinasara ng Stop ang naka-embed na player at itinitigil ang anumang Spotify music na pinapatugtog nito.</value>
@@ -8359,7 +8359,7 @@ Payagan ba?</value>
     <value>Simulan ang Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Ang Void Edit ay isang alpha na extension para sa Voidstrap at patuloy pa itong ginagawa.</value>
+    <value>Ang Void Edit ay isang alpha na extension para sa MoonBlox at patuloy pa itong ginagawa.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Buksan ang mga recording sa Void Edit</value>
@@ -8623,7 +8623,7 @@ Payagan ba?</value>
     <value>Ayaw</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Mag-sign in sa iyong Roblox account sa Voidstrap para bumoto</value>
+    <value>Mag-sign in sa iyong Roblox account sa MoonBlox para bumoto</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Laruin muna ang larong ito bago mo ito i-rate</value>
@@ -8731,10 +8731,10 @@ Payagan ba?</value>
     <value>Piliin ang settings ng {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Na import ang {0} settings at {1} FastFlags mula sa {2}. Walang katugmang Voidstrap setting ang {3} settings.</value>
+    <value>Na import ang {0} settings at {1} FastFlags mula sa {2}. Walang katugmang MoonBlox setting ang {3} settings.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ilalapat ang settings na ito kapag nag install ka ng Voidstrap.</value>
+    <value>Ilalapat ang settings na ito kapag nag install ka ng MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Hindi ma import ang settings: {0}</value>
@@ -8763,7 +8763,7 @@ Mga player: {2}</value>
     <value>Alamin pa</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>I-follow ang Voidstrap, humingi ng tulong at suportahan ang proyekto.</value>
+    <value>I-follow ang MoonBlox, humingi ng tulong at suportahan ang proyekto.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Mga kaibigan</value>
@@ -8841,7 +8841,7 @@ Mga player: {2}</value>
     <value>Walang maipakitang kaibigan</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Mag-sign in sa Roblox sa Voidstrap upang makita ang iyong mga kaibigan</value>
+    <value>Mag-sign in sa Roblox sa MoonBlox upang makita ang iyong mga kaibigan</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Hindi tumugon si Roblox, subukang muli sa ilang sandali</value>
@@ -9030,7 +9030,7 @@ Mga player: {2}</value>
     <value>Gamitin ang icon ng laro kapag sumasali</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Ipakita ang icon ng larong sinasalihan mo sa launch window sa halip na ang icon ng Voidstrap.</value>
+    <value>Ipakita ang icon ng larong sinasalihan mo sa launch window sa halip na ang icon ng MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Itago ang title bar sa fullscreen</value>
@@ -9054,14 +9054,14 @@ Mga player: {2}</value>
     <value>Ginagawa ng iyong FastFlags na mas gusto ng Roblox ang Vulkan, ngunit gumagana lang ang Roblox VR sa DirectX 11. Ilunsad pa rin sa VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Ini-install ng Voidstrap ang SteamVR sa pamamagitan ng Steam at inilunsad ang Roblox sa iyong headset, ngunit hindi maabot ng ilang feature ng Voidstrap ang SteamVR:
+    <value>Ini-install ng MoonBlox ang SteamVR sa pamamagitan ng Steam at inilunsad ang Roblox sa iyong headset, ngunit hindi maabot ng ilang feature ng MoonBlox ang SteamVR:
 
 • Ang mga overlay gaya ng FPS counter, crosshair, keystroke at impormasyon ng server ay hindi lumalabas sa loob ng headset
 • Ang RiShade at iba pang mga shader ay hindi nalalapat sa VR
 • Ang dobleng paggalaw, Snap Tap at ang virtual na controller ay hindi gumagana sa mga VR controller
 • Ang title bar guard, window tweaks at fullscreen na mga opsyon ay nakakaapekto lang sa desktop mirror
 • Ang FPS unlock ay hindi nalalapat, ang iyong headset ang nagtatakda ng frame rate
-• Ang mga setting ng SteamVR, mga update at sarili nitong mga overlay ay pinamamahalaan ng Steam, hindi Voidstrap
+• Ang mga setting ng SteamVR, mga update at sarili nitong mga overlay ay pinamamahalaan ng Steam, hindi MoonBlox
 
 I-install ang SteamVR ngayon?</value>
   </data>
@@ -9312,13 +9312,13 @@ I-install ang SteamVR ngayon?</value>
     <value>Ang pagpilit sa FRM quality level ay maaaring magdulot ng mga visual na problema sa ilang laro. Gamitin ito nang may pag-iingat.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Gawi ng window ng Voidstrap</value>
+    <value>Gawi ng window ng MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Panatilihing bukas ang Voidstrap matapos buksan ang Roblox</value>
+    <value>Panatilihing bukas ang MoonBlox matapos buksan ang Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Buksan muli ang Voidstrap pagkasara ng Roblox</value>
+    <value>Buksan muli ang MoonBlox pagkasara ng Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Lisensya ng GNU GPL 3.0</value>
@@ -9456,7 +9456,7 @@ I-install ang SteamVR ngayon?</value>
     <value>Paganahin ang Roblox haptic feedback</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Maaaring i-overwrite ng Roblox at Voidstrap ang feedback ng controller ng isa&#x27;t isa kapag naka-enable ang dalawa.</value>
+    <value>Maaaring i-overwrite ng Roblox at MoonBlox ang feedback ng controller ng isa&#x27;t isa kapag naka-enable ang dalawa.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>I-configure ang controller vibration at adaptive trigger.</value>
@@ -9474,7 +9474,7 @@ I-install ang SteamVR ngayon?</value>
     <value>Maaaring matagalan ang pag-load nito</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Panatilihing bukas ang Voidstrap kapag inilunsad ang Roblox, buksan muli ito sa Home page kapag nagsara ang Roblox, o gawin ang pareho.</value>
+    <value>Panatilihing bukas ang MoonBlox kapag inilunsad ang Roblox, buksan muli ito sa Home page kapag nagsara ang Roblox, o gawin ang pareho.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Heneral</value>
@@ -9693,7 +9693,7 @@ I-install ang SteamVR ngayon?</value>
     <value>Walang limitasyon</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap high performance engine (zero pagkawala ng kalidad)</value>
+    <value>MoonBlox high performance engine (zero pagkawala ng kalidad)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Paganahin ang High Performance Engine</value>
@@ -9720,7 +9720,7 @@ I-install ang SteamVR ngayon?</value>
     <value>Gumagamit ng triple buffering ng Mailbox nang walang VSync stall at nililimitahan ang NVIDIA pre-render na frame queuing sa 1 frame.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Session at Display</value>
+    <value>MoonBlox Linux Session at Display</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Opsyonal na command prefix gaya ng mangohud o gamemoderun na inilagay sa harap ng Mocktail kapag inilunsad.</value>
@@ -9750,7 +9750,7 @@ I-install ang SteamVR ngayon?</value>
     <value>Agad-agad</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Hindi natapos ng Voidstrap ang pag-install sa lokasyong ito.{0}
+    <value>Hindi natapos ng MoonBlox ang pag-install sa lokasyong ito.{0}
 
 Pumili ng ibang folder at subukang muli.</value>
   </data>
@@ -9839,16 +9839,16 @@ Pumili ng ibang folder at subukang muli.</value>
     <value>Hindi maalis ang Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Lumipat sa Desktop Mode upang idagdag ang Roblox at Voidstrap sa iyong Steam library, ang Steam ay kailangang magsara sandali habang ina-update ang library nito.</value>
+    <value>Lumipat sa Desktop Mode upang idagdag ang Roblox at MoonBlox sa iyong Steam library, ang Steam ay kailangang magsara sandali habang ina-update ang library nito.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Nagdaragdag ng Roblox at Voidstrap sa iyong Steam library na may artwork, kaya nagbubukas ang mga ito mula sa Game Mode sa SteamOS at sa Steam Deck.</value>
+    <value>Nagdaragdag ng Roblox at MoonBlox sa iyong Steam library na may artwork, kaya nagbubukas ang mga ito mula sa Game Mode sa SteamOS at sa Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Handa na ang accessibility access. Binabago lang ng Snap Tap ang mga ipinares na key habang nakatutok ang Roblox.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Paganahin ang Voidstrap sa Mga Setting ng System, Privacy at Seguridad, Accessibility. Bumalik dito at paganahin ang Snap Tap pagkatapos magbigay ng access.</value>
+    <value>Paganahin ang MoonBlox sa Mga Setting ng System, Privacy at Seguridad, Accessibility. Bumalik dito at paganahin ang Snap Tap pagkatapos magbigay ng access.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Bigyan ng access nang isang beses upang mahawakan ng Snap Tap ang keyboard habang nakatutok ang Roblox.</value>
@@ -9866,7 +9866,7 @@ Pumili ng ibang folder at subukang muli.</value>
     <value>Walang nakitang keyboard</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Hindi pa magamit ng Voidstrap ang keyboard mo</value>
+    <value>Hindi pa magamit ng MoonBlox ang keyboard mo</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Magbigay ng access sa keyboard ngayon? Isang beses lang hihingin ang password mo.</value>
@@ -10308,7 +10308,7 @@ I-enable ang RiShade?</value>
     <value>Pumili ng background na larawan</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Pumili ng bagong lokasyon ng pag-install ng Voidstrap</value>
+    <value>Pumili ng bagong lokasyon ng pag-install ng MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Naglo-load ng mga mod mula sa {0}</value>
@@ -10362,7 +10362,7 @@ I-enable ang RiShade?</value>
     <value>Inililipat</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Hanapin ang iyong VoidstrapClient folder</value>
+    <value>Hanapin ang iyong MoonBloxClient folder</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Pumili ng folder ng Rojo project</value>
@@ -10371,7 +10371,7 @@ I-enable ang RiShade?</value>
     <value>Pinapanatili muna ng Roblox ang sarili nitong mga texture dahil naka-off ang Fast Flags o para lang sa Roblox Studio ang mga ito.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Sinisimulan ang Voidstrap</value>
+    <value>Sinisimulan ang MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Pumili ng custom na tunog ng pagkamatay</value>
@@ -10542,7 +10542,7 @@ I-enable ang RiShade?</value>
     <value>Kumakabit ang ReShade sa Vulkan render pass ng Roblox at kinukuha ang depth buffer kasama ng swapchain image, kaya gumagana ang depth effect nang hindi ginagalaw ang shader ng Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Dina-download ng Voidstrap ang opisyal na ReShade shader pack sa unang pag-on mo. Piliin ang effect sa ibaba, magagamit ito sa susunod na pagbukas ng Roblox. Sa laro, pindutin ang Home para buksan ang ReShade menu at ang Scroll Lock para i-on o i-off ang mga effect.</value>
+    <value>Dina-download ng MoonBlox ang opisyal na ReShade shader pack sa unang pag-on mo. Piliin ang effect sa ibaba, magagamit ito sa susunod na pagbukas ng Roblox. Sa laro, pindutin ang Home para buksan ang ReShade menu at ang Scroll Lock para i-on o i-off ang mga effect.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Pagkuha ng depth</value>
@@ -10581,7 +10581,7 @@ I-enable ang RiShade?</value>
     <value>Inspirasyon at mga kredito</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap ay hindi iiral kung wala ang mga proyekto at mga tao sa ibaba. Salamat sa inyong lahat.</value>
+    <value>MoonBlox ay hindi iiral kung wala ang mga proyekto at mga tao sa ibaba. Salamat sa inyong lahat.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Inspirasyon</value>
@@ -10620,7 +10620,7 @@ I-enable ang RiShade?</value>
     <value>Ni returnrqt, na ang lisensya ay napanatili.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Sa pamamagitan ng lepoco, ang UI library sa likod ng bawat Voidstrap window, na ginagamit sa pamamagitan ng aming sariling tinidor.</value>
+    <value>Sa pamamagitan ng lepoco, ang UI library sa likod ng bawat MoonBlox window, na ginagamit sa pamamagitan ng aming sariling tinidor.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Sa pamamagitan ng crosire, tumatakbo ang shader runtime RiShade.</value>
@@ -10662,10 +10662,10 @@ I-enable ang RiShade?</value>
     <value>Mga aksyon sa account</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Alisin mula sa Voidstrap</value>
+    <value>Alisin mula sa MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tinatanggal nito ang naka-save na login mula sa Voidstrap. Ang iyong Roblox account ay hindi nabago.</value>
+    <value>Tinatanggal nito ang naka-save na login mula sa MoonBlox. Ang iyong Roblox account ay hindi nabago.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Mga transaksyon</value>
@@ -10788,7 +10788,7 @@ I-enable ang RiShade?</value>
     <value>Bumalik sa launcher menu kapag isinara</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Kapag isinara mo ang settings gamit ang Isara o ang X button, babalik ka sa launcher menu ng Voidstrap sa halip na lumabas.</value>
+    <value>Kapag isinara mo ang settings gamit ang Isara o ang X button, babalik ka sa launcher menu ng MoonBlox sa halip na lumabas.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Walang available na DualSense o Xbox controller. Magkonekta ng isa at isara ang ibang controller tool kung abala ito.</value>
@@ -10851,13 +10851,13 @@ I-enable ang RiShade?</value>
     <value>Handa na ang lahat</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Naka-install na ang Voidstrap. Mada-download ang Roblox sa unang beses na ilunsad mo ito.</value>
+    <value>Naka-install na ang MoonBlox. Mada-download ang Roblox sa unang beses na ilunsad mo ito.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Dito rin naka-install ang Roblox.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Dito itinatago ng Voidstrap ang mga setting at mod nito.</value>
+    <value>Dito itinatago ng MoonBlox ang mga setting at mod nito.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>para pumili</value>
@@ -11106,7 +11106,7 @@ I-enable ang RiShade?</value>
     <value>May nangyaring mali sa RoReview, subukan muli mamaya</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Mag-sign in sa iyong Roblox account sa Voidstrap para magamit ang RoReview</value>
+    <value>Mag-sign in sa iyong Roblox account sa MoonBlox para magamit ang RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Burahin ang iyong review? Hindi na ito maibabalik.</value>
@@ -11355,7 +11355,7 @@ I-enable ang RiShade?</value>
     <value>Walang maipapakita rito.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Mag-sign in sa Roblox sa Voidstrap para makita ang mga kaibigan, badge at online status.</value>
+    <value>Mag-sign in sa Roblox sa MoonBlox para makita ang mga kaibigan, badge at online status.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Hindi ma-load ang ilang bahagi ng profile na ito.</value>
@@ -11385,7 +11385,7 @@ I-enable ang RiShade?</value>
     <value>Naka-on ang mga abiso sa pagsali</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Makatanggap ng notification mula sa Voidstrap tuwing sasali ang user na ito sa kahit anong laro. Gumagana ito habang bukas ang Voidstrap o Roblox, at kung ibinabahagi lang ng user sa iyo ang nilalaro niya.</value>
+    <value>Makatanggap ng notification mula sa MoonBlox tuwing sasali ang user na ito sa kahit anong laro. Gumagana ito habang bukas ang MoonBlox o Roblox, at kung ibinabahagi lang ng user sa iyo ang nilalaro niya.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Sumali sa {0}</value>
@@ -11400,6 +11400,6 @@ I-enable ang RiShade?</value>
     <value>Wala ngayon si {0} sa larong puwede mong salihan.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Naka-off ang mga notification ng Voidstrap. I-on ang mga ito sa Mga setting para makatanggap ng mga abiso sa pagsali.</value>
+    <value>Naka-off ang mga notification ng MoonBlox. I-on ang mga ito sa Mga setting para makatanggap ng mga abiso sa pagsali.</value>
   </data>
 </root>

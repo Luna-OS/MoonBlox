@@ -13,7 +13,7 @@ public static class NvidiaNip
         App.RobloxStudioAppName.ToLowerInvariant() + ".exe",
     ];
 
-    public static string DefaultPath => Path.Combine(Paths.NipProfiles, "Voidstrap.nip");
+    public static string DefaultPath => Path.Combine(Paths.NipProfiles, "MoonBlox.nip");
 
     public static List<NvidiaEditorEntry> LoadDefault()
     {
@@ -97,7 +97,7 @@ public static class NvidiaNip
                 "ArrayOfProfile",
                 new XElement(
                     "Profile",
-                    new XElement("ProfileName", "Voidstrap"),
+                    new XElement("ProfileName", "MoonBlox"),
                     new XElement("Executeables", Executables.Select(executable => new XElement("string", executable))),
                     new XElement(
                         "Settings",

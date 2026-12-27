@@ -102,7 +102,7 @@ internal static class LinuxApplicationIdentity
             int applied = 0;
             foreach (nint handle in handles)
             {
-                if (LinuxWindowInterop.TrySetApplicationIdentity(handle, "voidstrap", "Voidstrap", native))
+                if (LinuxWindowInterop.TrySetApplicationIdentity(handle, "moonblox", "MoonBlox", native))
                     applied++;
             }
 

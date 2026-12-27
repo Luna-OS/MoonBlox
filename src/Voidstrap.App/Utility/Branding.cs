@@ -9,11 +9,11 @@ namespace Voidstrap.Utility;
 
 internal static class Branding
 {
-    public const string DefaultName = "Voidstrap";
+    public const string DefaultName = "MoonBlox";
 
     public const int MaxNameLength = 32;
 
-    private const string UpperName = "VOIDSTRAP";
+    private const string UpperName = "MOONBLOX";
 
     private const string LOG_IDENT = "Branding";
 

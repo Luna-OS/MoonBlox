@@ -31,7 +31,7 @@ public sealed record LinuxInstallationInfo(
 
 public static partial class LinuxInstallationUpdates
 {
-	public const string ApplicationId = "io.github.KloBraticc.Voidstrap";
+	public const string ApplicationId = "io.github.luna_os.MoonBlox";
 
 	public const string AuthorizationCancelledCode = "AuthorizationCancelled";
 
@@ -39,7 +39,7 @@ public static partial class LinuxInstallationUpdates
 
 	public static bool IsOstreeSystem => File.Exists("/run/ostree-booted");
 
-	public const string ArchRecipeAssetName = "Voidstrap_AUR_metadata.tar.gz";
+	public const string ArchRecipeAssetName = "MoonBlox_AUR_metadata.tar.gz";
 
 	public static async Task<OperationResult> InstallFlatpakPrerequisiteAsync(IProcessService processes, CancellationToken cancellationToken = default)
 	{
@@ -48,7 +48,7 @@ public static partial class LinuxInstallationUpdates
 		if (LinuxFlatpakHost.TryCreateCommand(processes, [], out _))
 			return OperationResult.Success();
 		if (LinuxFlatpakHost.IsSandboxed)
-			return OperationResult.Fail("FlatpakUnavailable", "Voidstrap could not reach Flatpak on the host");
+			return OperationResult.Fail("FlatpakUnavailable", "MoonBlox could not reach Flatpak on the host");
 		if (IsOstreeSystem)
 		{
 			List<ProcessCommand> stagedCommands = [];
@@ -224,9 +224,9 @@ public static partial class LinuxInstallationUpdates
 
 	private static readonly HashSet<string> PackageNames = new(StringComparer.Ordinal)
 	{
-		"voidstrap",
-		"voidstrap-bin",
-		"voidstrap-git"
+		"moonblox",
+		"moonblox-bin",
+		"moonblox-git"
 	};
 
 	[LibraryImport("libc", EntryPoint = "geteuid")]
@@ -487,12 +487,12 @@ public static partial class LinuxInstallationUpdates
 		if (string.IsNullOrWhiteSpace(rpmOstree))
 			return OperationResult.Fail("PackageToolUnavailable", "This is an image based system but rpm-ostree is unavailable");
 
-		string packageName = string.IsNullOrWhiteSpace(installation.PackageName) ? "voidstrap" : installation.PackageName;
+		string packageName = string.IsNullOrWhiteSpace(installation.PackageName) ? "moonblox" : installation.PackageName;
 		OperationResult<ProcessExecution> result = await processes.ExecuteAsync(
 			new ProcessCommand(rpmOstree, ["uninstall", packageName, "--install", packagePath]),
 			cancellationToken).ConfigureAwait(false);
 		if (!result.Succeeded || result.Value is not { ExitCode: 0 })
-			return FailureFromExecution("PackageUpdateFailed", "rpm-ostree could not stage the Voidstrap update", result);
+			return FailureFromExecution("PackageUpdateFailed", "rpm-ostree could not stage the MoonBlox update", result);
 		return OperationResult.Fail(RestartRequiredCode, "The update is staged, restart the computer to finish installing it");
 	}
 
@@ -515,7 +515,7 @@ public static partial class LinuxInstallationUpdates
 		string? env = processes.FindExecutable("env");
 		string? makepkg = processes.FindExecutable("makepkg");
 		if (string.IsNullOrWhiteSpace(env) || string.IsNullOrWhiteSpace(makepkg))
-			return OperationResult.Fail("PackageToolUnavailable", "makepkg is unavailable, install the base-devel group so Voidstrap can update itself");
+			return OperationResult.Fail("PackageToolUnavailable", "makepkg is unavailable, install the base-devel group so MoonBlox can update itself");
 
 		string directory = Path.GetFullPath(recipeDirectory);
 		string output = Path.Combine(directory, "packages");
@@ -528,12 +528,12 @@ public static partial class LinuxInstallationUpdates
 				WorkingDirectory: directory),
 			cancellationToken).ConfigureAwait(false);
 		if (!build.Succeeded || build.Value is not { ExitCode: 0 })
-			return FailureFromExecution("ArchBuildFailed", "The Voidstrap package could not be built", build);
+			return FailureFromExecution("ArchBuildFailed", "The MoonBlox package could not be built", build);
 
 		string? package = Directory.EnumerateFiles(output, "*.pkg.tar*")
 			.FirstOrDefault(path => !path.EndsWith(".sig", StringComparison.Ordinal));
 		if (package is null)
-			return OperationResult.Fail("ArchBuildFailed", "makepkg finished without producing a Voidstrap package");
+			return OperationResult.Fail("ArchBuildFailed", "makepkg finished without producing a MoonBlox package");
 
 		List<ProcessCommand> commands = [];
 		AddElevatedCommand(processes, commands, "pacman", ["--upgrade", "--noconfirm", package]);

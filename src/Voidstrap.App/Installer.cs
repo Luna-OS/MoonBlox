@@ -54,9 +54,9 @@ internal sealed partial class Installer
 
     public bool IsImplicitInstall { get; }
 
-    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Voidstrap" + Voidstrap.Utility.Shortcut.Suffix);
+    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "MoonBlox" + Voidstrap.Utility.Shortcut.Suffix);
 
-    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk");
+    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "MoonBlox.lnk");
 
     public bool ExistingDataPresent => File.Exists(Path.Combine(InstallLocation, "Settings.json"));
 
@@ -76,7 +76,7 @@ internal sealed partial class Installer
             if (host.Paths is Voidstrap.Platform.Linux.LinuxPaths linuxPaths && !string.IsNullOrWhiteSpace(InstallLocation))
             {
                 linuxPaths.RelocateData(InstallLocation);
-                App.Logger.WriteLine("Installer::DoInstall", "Voidstrap data will live in " + linuxPaths.Storage.Data);
+                App.Logger.WriteLine("Installer::DoInstall", "MoonBlox data will live in " + linuxPaths.Storage.Data);
             }
             Voidstrap.Platform.OperationResult directoryResult = host.Paths.EnsureDirectoriesAsync().GetAwaiter().GetResult();
             if (!directoryResult.Succeeded)
@@ -120,10 +120,10 @@ internal sealed partial class Installer
                 delegate
                 {
                     using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey(
-                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap"
+                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox"
                     );
                     registryKey.SetValueSafe("DisplayIcon", Paths.Application + ",0");
-                    registryKey.SetValueSafe("DisplayName", "Voidstrap");
+                    registryKey.SetValueSafe("DisplayName", "MoonBlox");
                     registryKey.SetValueSafe("DisplayVersion", App.Version);
                     if (registryKey.GetValue("InstallDate") == null)
                     {
@@ -131,7 +131,7 @@ internal sealed partial class Installer
                     }
                     registryKey.SetValueSafe("InstallLocation", Paths.Base);
                     registryKey.SetValueSafe("NoRepair", 1);
-                    registryKey.SetValueSafe("Publisher", "Voidstrap");
+                    registryKey.SetValueSafe("Publisher", "MoonBlox");
                     registryKey.SetValueSafe("ModifyPath", "\"" + Paths.Application + "\" -settings");
                     registryKey.SetValueSafe("QuietUninstallString", "\"" + Paths.Application + "\" -uninstall -quiet");
                     registryKey.SetValueSafe("UninstallString", "\"" + Paths.Application + "\" -uninstall");
@@ -204,7 +204,7 @@ internal sealed partial class Installer
         {
             return host.Paths.Storage.ApplicationSupport;
         }
-        return Path.Combine(Paths.LocalAppData, "Voidstrap");
+        return Path.Combine(Paths.LocalAppData, "MoonBlox");
     }
 
     private bool ValidateLocation()
@@ -247,7 +247,7 @@ internal sealed partial class Installer
                 Voidstrap.Utility.Platform.UsesLinuxHost
                 && string.Equals(
                     Path.GetFileName(Path.TrimEndingDirectorySeparator(InstallLocation)),
-                    "voidstrap",
+                    "moonblox",
                     StringComparison.OrdinalIgnoreCase
                 )
             )
@@ -332,12 +332,12 @@ internal sealed partial class Installer
         {
             if (
                 !IsImplicitInstall
-                && !InstallLocation.EndsWith("Voidstrap", StringComparison.InvariantCultureIgnoreCase)
+                && !InstallLocation.EndsWith("MoonBlox", StringComparison.InvariantCultureIgnoreCase)
                 && Directory.Exists(InstallLocation)
                 && Directory.EnumerateFileSystemEntries(InstallLocation).Any()
             )
             {
-                string text = Path.Combine(InstallLocation, "Voidstrap");
+                string text = Path.Combine(InstallLocation, "MoonBlox");
                 switch (
                     Frontend.ShowMessageBox(
                         string.Format(Strings.Menu_InstallLocation_NotEmpty, text),
@@ -374,7 +374,7 @@ internal sealed partial class Installer
         return string.IsNullOrEmpty(InstallLocationError);
     }
 
-    private static readonly string[] PreservedFolders = ["Config", "VoidstrapMods", "AppMods", "AppModData", "ModWeb", "Themes", "Modifications"];
+    private static readonly string[] PreservedFolders = ["Config", "MoonBloxMods", "AppMods", "AppModData", "ModWeb", "Themes", "Modifications"];
 
     private static readonly string[] CloudEnvVars = ["OneDrive", "OneDriveConsumer", "OneDriveCommercial"];
 
@@ -739,10 +739,10 @@ internal sealed partial class Installer
             }
             TrySafe("protocol handlers", RestoreRobloxHandlers);
             TrySafe(
-                "registry Software\\Voidstrap",
+                "registry Software\\MoonBlox",
                 delegate
                 {
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Voidstrap", throwOnMissingSubKey: false);
+                    Registry.CurrentUser.DeleteSubKeyTree("Software\\MoonBlox", throwOnMissingSubKey: false);
                 }
             );
         }
@@ -755,7 +755,7 @@ internal sealed partial class Installer
         {
             if (!Directory.Exists(path))
                 return null;
-            string aside = Path.Combine(Path.GetTempPath(), "VoidstrapLogs" + Environment.ProcessId);
+            string aside = Path.Combine(Path.GetTempPath(), "MoonBloxLogs" + Environment.ProcessId);
             if (Directory.Exists(aside))
                 Directory.Delete(aside, recursive: true);
             Directory.Move(path, aside);
@@ -769,7 +769,7 @@ internal sealed partial class Installer
 
     private static void RestoreRobloxHandlers()
     {
-        WindowsRegistry.Unregister("voidstrap");
+        WindowsRegistry.Unregister("moonblox");
         using RegistryKey? registryKey = Registry.CurrentUser.OpenSubKey(
             "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\roblox-player"
         );
@@ -916,7 +916,7 @@ internal sealed partial class Installer
         list2.Add(
             delegate
             {
-                ForceDeleteDirectory(Path.Combine(Path.GetTempPath(), "Voidstrap"));
+                ForceDeleteDirectory(Path.Combine(Path.GetTempPath(), "MoonBlox"));
             }
         );
 
@@ -925,7 +925,7 @@ internal sealed partial class Installer
             {
                 if (Voidstrap.Utility.Platform.IsWindows)
                     Registry.CurrentUser.DeleteSubKeyTree(
-                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap",
+                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox",
                         throwOnMissingSubKey: false
                     );
             }
@@ -1005,7 +1005,7 @@ internal sealed partial class Installer
             )
                 throw new InvalidOperationException("The deferred cleanup target is not an owned install path");
 
-            string markerName = ".Voidstrap.cleanup." + Guid.NewGuid().ToString("N");
+            string markerName = ".MoonBlox.cleanup." + Guid.NewGuid().ToString("N");
             string markerPath = Path.Combine(root, markerName);
             using Process current = Process.GetCurrentProcess();
             var payload = new DeferredCleanupPayload
@@ -1045,7 +1045,7 @@ internal sealed partial class Installer
         try
         {
             FileInfo marker = new(Path.GetFullPath(markerArgument));
-            if (!marker.Exists || marker.Length > 16384 || !marker.Name.StartsWith(".Voidstrap.cleanup.", StringComparison.Ordinal))
+            if (!marker.Exists || marker.Length > 16384 || !marker.Name.StartsWith(".MoonBlox.cleanup.", StringComparison.Ordinal))
                 return;
             payload = JsonSerializer.Deserialize<DeferredCleanupPayload>(File.ReadAllBytes(marker.FullName));
             if (payload == null || !string.Equals(payload.MarkerName, marker.Name, StringComparison.Ordinal))
@@ -1068,15 +1068,15 @@ internal sealed partial class Installer
             if (
                 !IsOwnedInstallRoot(root)
                 || Path.GetFileName(payload.MarkerName) != payload.MarkerName
-                || !payload.MarkerName.StartsWith(".Voidstrap.cleanup.", StringComparison.Ordinal)
+                || !payload.MarkerName.StartsWith(".MoonBlox.cleanup.", StringComparison.Ordinal)
             )
                 return;
             if (!payload.DeleteDirectory)
             {
                 string fileName = Path.GetFileName(fullTarget);
                 if (
-                    !string.Equals(fileName, "Voidstrap.exe", StringComparison.OrdinalIgnoreCase)
-                    && !string.Equals(fileName, "Voidstrap", StringComparison.OrdinalIgnoreCase)
+                    !string.Equals(fileName, "MoonBlox.exe", StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(fileName, "MoonBlox", StringComparison.OrdinalIgnoreCase)
                 )
                     return;
             }
@@ -1143,7 +1143,7 @@ internal sealed partial class Installer
     }
 
     private static string LauncherBinDirectory =>
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Voidstrap", "Bin");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MoonBlox", "Bin");
 
     private static bool IsOwnedInstallRoot(string root)
     {
@@ -1158,10 +1158,10 @@ internal sealed partial class Installer
             )
         )
             return false;
-        return File.Exists(Path.Combine(fullRoot, "Voidstrap.exe")) || File.Exists(Path.Combine(fullRoot, "Voidstrap"));
+        return File.Exists(Path.Combine(fullRoot, "MoonBlox.exe")) || File.Exists(Path.Combine(fullRoot, "MoonBlox"));
     }
 
-    private static string CleanupHelperRoot => Path.Combine(Path.GetTempPath(), "VoidstrapCleanup");
+    private static string CleanupHelperRoot => Path.Combine(Path.GetTempPath(), "MoonBloxCleanup");
 
     internal static void CleanupOldHelpers()
     {
@@ -1195,16 +1195,16 @@ internal sealed partial class Installer
             return;
         List<string> inUse = CurrentBundleDirectories();
         int removed = 0;
-        foreach (string directory in Directory.EnumerateDirectories(root, "Voidstrap*"))
+        foreach (string directory in Directory.EnumerateDirectories(root, "MoonBlox*"))
         {
             string name = Path.GetFileName(directory);
-            if (name.StartsWith("VoidstrapCleanup.", StringComparison.OrdinalIgnoreCase))
+            if (name.StartsWith("MoonBloxCleanup.", StringComparison.OrdinalIgnoreCase))
             {
                 removed += TryDeleteExtraction(directory, inUse);
             }
             else if (
-                name.Equals("Voidstrap", StringComparison.OrdinalIgnoreCase)
-                || name.StartsWith("Voidstrap (", StringComparison.OrdinalIgnoreCase)
+                name.Equals("MoonBlox", StringComparison.OrdinalIgnoreCase)
+                || name.StartsWith("MoonBlox (", StringComparison.OrdinalIgnoreCase)
             )
             {
                 foreach (string version in Directory.EnumerateDirectories(directory))
@@ -1231,7 +1231,7 @@ internal sealed partial class Installer
         List<string> inUse = CurrentBundleDirectories();
         EnumerationOptions options = new() { MatchCasing = MatchCasing.CaseInsensitive };
         int removed = 0;
-        foreach (string directory in Directory.EnumerateDirectories(root, "Voidstrap*", options))
+        foreach (string directory in Directory.EnumerateDirectories(root, "MoonBlox*", options))
         {
             foreach (string version in Directory.EnumerateDirectories(directory))
             {
@@ -1289,7 +1289,7 @@ internal sealed partial class Installer
         {
             try
             {
-                if (process.Id != self && process.ProcessName.StartsWith("Voidstrap", StringComparison.OrdinalIgnoreCase))
+                if (process.Id != self && process.ProcessName.StartsWith("MoonBlox", StringComparison.OrdinalIgnoreCase))
                     found.Add(process.Id);
             }
             catch { }
@@ -1433,10 +1433,10 @@ internal sealed partial class Installer
         if (Voidstrap.Utility.Platform.SupportsRegistry)
         {
             using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey(
-                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap"
+                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox"
             );
             registryKey.SetValueSafe("DisplayVersion", App.Version);
-            registryKey.SetValueSafe("Publisher", "Voidstrap");
+            registryKey.SetValueSafe("Publisher", "MoonBlox");
             registryKey.SetValueSafe("HelpLink", App.ProjectHelpLink);
             registryKey.SetValueSafe("URLInfoAbout", Voidstrap.Utility.GitHubCache.PreferredRepository + "/issues/new");
             registryKey.SetValueSafe("URLUpdateInfo", Voidstrap.Utility.GitHubCache.PreferredRepository + "/releases");
@@ -1462,8 +1462,8 @@ internal sealed partial class Installer
         {
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "upgrade:" + newVersion,
-                "Voidstrap updated",
-                "Voidstrap was updated to version " + newVersion + "."
+                "MoonBlox updated",
+                "MoonBlox was updated to version " + newVersion + "."
             );
         }
         if (productVersion2 != null && !flag)
@@ -1570,8 +1570,8 @@ internal sealed partial class Installer
         if (linuxVersion != null && linuxVersion != ReleaseVersion(installedVersion))
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "upgrade:" + linuxVersion,
-                "Voidstrap updated",
-                "Voidstrap was updated to version " + linuxVersion + "."
+                "MoonBlox updated",
+                "MoonBlox was updated to version " + linuxVersion + "."
             );
         if (!flag)
         {
@@ -1679,7 +1679,7 @@ internal sealed partial class Installer
             "legacy start menu folder",
             delegate
             {
-                string legacyFolder = Path.Combine(Paths.WindowsStartMenu, "Voidstrap");
+                string legacyFolder = Path.Combine(Paths.WindowsStartMenu, "MoonBlox");
                 if (!Directory.Exists(legacyFolder))
                 {
                     return;
@@ -1702,7 +1702,7 @@ internal sealed partial class Installer
                 "legacy registry cleanup",
                 delegate
                 {
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Voidstrap", throwOnMissingSubKey: false);
+                    Registry.CurrentUser.DeleteSubKeyTree("Software\\MoonBlox", throwOnMissingSubKey: false);
                 }
             );
         }
@@ -1716,7 +1716,7 @@ internal sealed partial class Installer
     {
         string directory =
             Path.GetDirectoryName(Paths.Application) ?? throw new InvalidOperationException("The install directory is unavailable");
-        string stagedPath = Path.Combine(directory, ".Voidstrap.update." + Guid.NewGuid().ToString("N"));
+        string stagedPath = Path.Combine(directory, ".MoonBlox.update." + Guid.NewGuid().ToString("N"));
         try
         {
             File.Copy(Paths.Process, stagedPath, overwrite: false);
@@ -1805,7 +1805,7 @@ internal sealed partial class Installer
                     LOG_IDENT,
                     owners.Count > 0
                         ? $"{kept.Count} replaced executable(s) still run as process {string.Join(", ", owners)}, they are removed on the first start after those close"
-                        : $"Could not remove {kept.Count} replaced executable(s), Windows error {lastError}. Voidstrap tries again on the next start"
+                        : $"Could not remove {kept.Count} replaced executable(s), Windows error {lastError}. MoonBlox tries again on the next start"
                 );
             }
             if (!Directory.EnumerateFileSystemEntries(RetiredDirectory).Any())
@@ -1914,13 +1914,13 @@ internal sealed partial class Installer
         }
         string text = Paths.Base;
         string text2 = newLocation.TrimEnd([Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar]);
-        if (!text2.EndsWith("Voidstrap", StringComparison.InvariantCultureIgnoreCase))
+        if (!text2.EndsWith("MoonBlox", StringComparison.InvariantCultureIgnoreCase))
         {
-            text2 = Path.Combine(text2, "Voidstrap");
+            text2 = Path.Combine(text2, "MoonBlox");
         }
         if (string.Equals(text2, text, StringComparison.OrdinalIgnoreCase))
         {
-            Frontend.ShowMessageBox("Voidstrap is already installed at that location.", MessageBoxImage.Asterisk);
+            Frontend.ShowMessageBox("MoonBlox is already installed at that location.", MessageBoxImage.Asterisk);
             return false;
         }
         if (
@@ -1954,7 +1954,7 @@ internal sealed partial class Installer
         try
         {
             Directory.CreateDirectory(targetParent);
-            string path = Path.Combine(targetParent, ".Voidstrap.write." + Guid.NewGuid().ToString("N"));
+            string path = Path.Combine(targetParent, ".MoonBlox.write." + Guid.NewGuid().ToString("N"));
             File.WriteAllText(path, "");
             File.Delete(path);
         }
@@ -1964,7 +1964,7 @@ internal sealed partial class Installer
             Frontend.ShowMessageBox(Strings.Menu_InstallLocation_NoWritePerms, MessageBoxImage.Hand);
             return false;
         }
-        string stagingPath = Path.Combine(targetParent, ".Voidstrap.staging." + Guid.NewGuid().ToString("N"));
+        string stagingPath = Path.Combine(targetParent, ".MoonBlox.staging." + Guid.NewGuid().ToString("N"));
         string? replacedTarget = null;
         try
         {
@@ -1981,7 +1981,7 @@ internal sealed partial class Installer
             }
             if (Directory.Exists(text2))
             {
-                replacedTarget = Path.Combine(targetParent, ".Voidstrap.previous." + Guid.NewGuid().ToString("N"));
+                replacedTarget = Path.Combine(targetParent, ".MoonBlox.previous." + Guid.NewGuid().ToString("N"));
                 Directory.Move(text2, replacedTarget);
             }
             try
@@ -2001,7 +2001,7 @@ internal sealed partial class Installer
         {
             TryDeleteRelocationDirectory(stagingPath, targetParent);
             App.Logger.WriteException("Installer::RelocateInstall", ex2);
-            Frontend.ShowMessageBox("Failed to move Voidstrap to the new location.", MessageBoxImage.Hand);
+            Frontend.ShowMessageBox("Failed to move MoonBlox to the new location.", MessageBoxImage.Hand);
             return false;
         }
         Paths.Initialize(text2);
@@ -2036,7 +2036,7 @@ internal sealed partial class Installer
         catch (Exception ex4)
         {
             App.Logger.WriteException("Installer::RelocateInstall", ex4);
-            Frontend.ShowMessageBox("Failed to start Voidstrap from the new location.", MessageBoxImage.Hand);
+            Frontend.ShowMessageBox("Failed to start MoonBlox from the new location.", MessageBoxImage.Hand);
             Paths.Initialize(text);
             InstallLocationResolver.Repair(Paths.Base);
             return false;
@@ -2076,7 +2076,7 @@ internal sealed partial class Installer
             if (
                 Directory.Exists(fullPath)
                 && string.Equals(parent, Path.GetFullPath(expectedParent), StringComparison.OrdinalIgnoreCase)
-                && Path.GetFileName(fullPath).StartsWith(".Voidstrap.", StringComparison.Ordinal)
+                && Path.GetFileName(fullPath).StartsWith(".MoonBlox.", StringComparison.Ordinal)
             )
             {
                 Directory.Delete(fullPath, recursive: true);

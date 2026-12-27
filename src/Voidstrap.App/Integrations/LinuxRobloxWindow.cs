@@ -12,7 +12,7 @@ namespace Voidstrap.Integrations;
 internal sealed class LinuxRobloxWindow : IDisposable
 {
     private const string LOG_IDENT = "LinuxRobloxWindow";
-    private const string DefaultTitle = "Voidstrap";
+    private const string DefaultTitle = "MoonBlox";
     private const int PollIntervalMs = 1000;
     private const int WindowScanIntervalMs = 5000;
     private const int GameIconMaxBytes = 2 * 1024 * 1024;

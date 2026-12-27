@@ -35,7 +35,7 @@ public static class ExtensionCatalog
             new ExtensionEntry("rishade", () => vm.rishadeenabler, value => vm.rishadeenabler = value)
             {
                 Name = "RiShade",
-                Author = "Voidstrap",
+                Author = "MoonBlox",
                 AuthorIcon = RiShadeIcon,
                 Type = ExtensionViewModel.TypeExtensions,
                 WorksWith = Voidstrap.Utility.Platform.UsesLinuxHost ? ["Mocktail"] : ["Roblox Player"],
@@ -61,7 +61,7 @@ public static class ExtensionCatalog
                 Description =
                 [
                     "Rojo lets you write Luau in your own editor and keeps Roblox Studio in sync as you save. Your project lives on disk, so you can use Git, code review and every other tool your editor has.",
-                    "Voidstrap installs the Rojo command line for you and adds project tools: create a project, start or stop syncing, build a place file and install the Studio plugin, all from this page.",
+                    "MoonBlox installs the Rojo command line for you and adds project tools: create a project, start or stop syncing, build a place file and install the Studio plugin, all from this page.",
                 ],
                 Icon = RojoIcon,
                 Source = "https://github.com/rojo-rbx/rojo",
@@ -71,21 +71,21 @@ public static class ExtensionCatalog
             },
             new ExtensionEntry("studioplugin", () => vm.studiopluginenabler, value => vm.studiopluginenabler = value)
             {
-                Name = "Voidstrap Studio plugin",
-                Author = "Voidstrap",
+                Name = "MoonBlox Studio plugin",
+                Author = "MoonBlox",
                 AuthorIcon = VoidstrapIcon,
                 Type = ExtensionViewModel.TypeStudio,
                 WorksWith = ["Roblox Studio"],
                 Tags = ["Discord", "Rich presence", "Studio"],
-                Summary = "A Voidstrap panel in Studio. Shows what you are building on Discord.",
+                Summary = "A MoonBlox panel in Studio. Shows what you are building on Discord.",
                 Description =
                 [
-                    "Adds a Voidstrap panel inside Roblox Studio and reports what you are working on to Discord rich presence: the place name, the script you have open and whether you are testing or building.",
-                    "Nothing is uploaded anywhere. The plugin only talks to the Voidstrap running on your PC.",
+                    "Adds a MoonBlox panel inside Roblox Studio and reports what you are working on to Discord rich presence: the place name, the script you have open and whether you are testing or building.",
+                    "Nothing is uploaded anywhere. The plugin only talks to the MoonBlox running on your PC.",
                 ],
                 Icon = VoidstrapIcon,
                 CanOpen = false,
-                SearchText = "Voidstrap Studio plugin panel Discord rich presence rpc place script",
+                SearchText = "MoonBlox Studio plugin panel Discord rich presence rpc place script",
             },
         };
         if (Voidstrap.Utility.Platform.IsWindows)
@@ -102,9 +102,9 @@ public static class ExtensionCatalog
                         "Runs ReShade inside Roblox Studio. Press Home in Studio to open it.",
                     Description =
                     [
-                        "Voidstrap places the official ReShade runtime next to Roblox Studio every time you open Studio through Voidstrap, so shaders keep working after Studio updates.",
+                        "MoonBlox places the official ReShade runtime next to Roblox Studio every time you open Studio through MoonBlox, so shaders keep working after Studio updates.",
                         "Studio gives ReShade its real depth buffer, so depth effects like reflections and ambient occlusion are sharper than in the player.",
-                        "If Studio already has its own ReShade, Voidstrap leaves it alone, and turning this off removes only the copy Voidstrap added.",
+                        "If Studio already has its own ReShade, MoonBlox leaves it alone, and turning this off removes only the copy MoonBlox added.",
                     ],
                     Icon = ReShadeIcon,
                     CanOpen = false,

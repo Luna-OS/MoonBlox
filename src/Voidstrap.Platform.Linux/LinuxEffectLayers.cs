@@ -106,7 +106,7 @@ public static class LinuxEffectLayers
 		{
 			string home = Environment.GetEnvironmentVariable("HOME") ?? Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 			string state = Environment.GetEnvironmentVariable("XDG_STATE_HOME") ?? Path.Combine(home, ".local", "state");
-			return Path.Combine(state, "voidstrap", "runtime", "effects");
+			return Path.Combine(state, "moonblox", "runtime", "effects");
 		}
 	}
 

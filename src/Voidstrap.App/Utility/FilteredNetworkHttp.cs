@@ -58,7 +58,7 @@ public static class FilteredNetworkHttp
             DefaultRequestVersion = HttpVersion.Version11,
             DefaultVersionPolicy = HttpVersionPolicy.RequestVersionExact,
         };
-        client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "VoidstrapUpdater/2.0");
+        client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "MoonBloxUpdater/2.0");
         client.DefaultRequestHeaders.TryAddWithoutValidation("Accept", "application/json");
         return client;
     }

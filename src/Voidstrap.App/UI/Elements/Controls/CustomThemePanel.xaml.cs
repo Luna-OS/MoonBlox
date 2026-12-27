@@ -24,6 +24,7 @@ public partial class CustomThemePanel : UserControl
 
     private static readonly string[] BuiltInThemes =
     [
+        "Moon",
         "Dark",
         "UltraGray",
         "Light",
@@ -925,7 +926,7 @@ public partial class CustomThemePanel : UserControl
         Microsoft.Win32.SaveFileDialog dialog = new Microsoft.Win32.SaveFileDialog
         {
             Filter = "Theme files|*.xaml",
-            FileName = (_activeProfile ?? "Voidstrap theme") + ".xaml",
+            FileName = (_activeProfile ?? "MoonBlox theme") + ".xaml",
             Title = "Export the theme",
         };
         if (dialog.ShowDialog(OwnerWindow) != true)
@@ -1152,7 +1153,7 @@ public partial class CustomThemePanel : UserControl
             return;
         }
         StartWatching();
-        ShowStatus("Editing in " + dialog.SelectedEditor.Name + ", saving there updates Voidstrap right away", isError: false);
+        ShowStatus("Editing in " + dialog.SelectedEditor.Name + ", saving there updates MoonBlox right away", isError: false);
     }
 
     private void StartWatching()

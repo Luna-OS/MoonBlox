@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>I-Voidstrap ayikwazanga ukususa indlela eshiyekileyo ye-AssetWarp kwifayile ye- Windows yenginginya. Roblox ayizukwazi ukulayisha textures okanye ezinye asethi de isuswe. Sebenzisa i-Voidstrap njengomlawuli ukuze uyicime.</value>
+    <value>I-MoonBlox ayikwazanga ukususa indlela eshiyekileyo ye-AssetWarp kwifayile ye- Windows yenginginya. Roblox ayizukwazi ukulayisha textures okanye ezinye asethi de isuswe. Sebenzisa i-MoonBlox njengomlawuli ukuze uyicime.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>I-Roblox ifake i-Fleasion kunye ne-AssetWarp, ngoko ayisasebenzi. I-Voidstrap ngoku isusa yonke into ye-AssetWarp eshiyekileyo kwisixokelelwano sakho, kuquka uqwalaselo, indawo efihlakeleyo kunye nesatifikethi sokhuseleko. I-
+    <value>I-Roblox ifake i-Fleasion kunye ne-AssetWarp, ngoko ayisasebenzi. I-MoonBlox ngoku isusa yonke into ye-AssetWarp eshiyekileyo kwisixokelelwano sakho, kuquka uqwalaselo, indawo efihlakeleyo kunye nesatifikethi sokhuseleko. I-
 
 Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa u-Ewe ukugqiba ukucoca ukuze i-Roblox iqhubeke isebenza ngokwesiqhelo.</value>
   </data>
@@ -138,13 +138,13 @@ Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa
     <value>IVoidstrap ayiqalisanga {0} kuba isenokuvula iRoblox yesibini.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Kufuneka uqale ufake i-Voidstrap ngaphambi kokuba uyikhuphe.</value>
+    <value>Kufuneka uqale ufake i-MoonBlox ngaphambi kokuba uyikhuphe.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>I-Voidstrap ayinayo indawo yedisk eyaneleyo yokukhuphela kunye nokufaka i-Roblox. Nceda ukhulule isithuba sedisk uze uzame kwakhona.</value>
+    <value>I-MoonBlox ayinayo indawo yedisk eyaneleyo yokukhuphela kunye nokufaka i-Roblox. Nceda ukhulule isithuba sedisk uze uzame kwakhona.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Kusetyenziswa uhlengahlengiso lwe-Voidstrap...</value>
+    <value>Kusetyenziswa uhlengahlengiso lwe-MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Kuqwalaselwa i- {product}...</value>
@@ -337,10 +337,10 @@ Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>I-Voidstrap ikhutshiwe ngempumelelo</value>
+    <value>I-MoonBlox ikhutshiwe ngempumelelo</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>I-Roblox iyasebenza ngoku, kodwa kufuneka ivalwe phambi kokuba kukhutshwe i-Voidstrap. Ngaba ungathanda ukuvala i-Roblox ngoku?</value>
+    <value>I-Roblox iyasebenza ngoku, kodwa kufuneka ivalwe phambi kokuba kukhutshwe i-MoonBlox. Ngaba ungathanda ukuvala i-Roblox ngoku?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>I-Roblox idinga ukusetyenziswa kwamacandelo e- Windows Media Foundation. Ubonakala uzikhumbula, kuba usebenzisa uhlelo lwe-N lwe- Windows. Nceda uzifake kuqala, kwaye emva koko uqalise i-Roblox.</value>
@@ -488,7 +488,7 @@ Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa
     <value>Ayikwazanga ukujoyina lo mncedisi</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Sayina ungene usebenzisa iiSetingi&gt; I-Server Matchmaker ukuze i-Voidstrap ikwazi ukufumana apho umncedisi ngamnye ukhoyo</value>
+    <value>Sayina ungene usebenzisa iiSetingi&gt; I-Server Matchmaker ukuze i-MoonBlox ikwazi ukufumana apho umncedisi ngamnye ukhoyo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Indawo okuyo ayifunyenwanga, ngoko ke iiseva azinakulinganiswa nge-ping</value>
@@ -557,7 +557,7 @@ Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa
     <value>Impazamo yoqhagamshelwano</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>I-Voidstrap ayikwazi ukuqhagamshela kwi- {0}</value>
+    <value>I-MoonBlox ayikwazi ukuqhagamshela kwi- {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows iya kukucela ukuba uqinisekise ukucima isatifikethi ngokulandelayo. Cofa
     <value>Kubekho umkhethe owenzekileyo ngelixa usebenzisa iCorestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Khangela i [Voidstrap Wiki]({0}) kuqala ukuze ubone ukuba le ngxaki sele isonjululwe ngokulungiswa na.
+    <value>Khangela i [MoonBlox Wiki]({0}) kuqala ukuze ubone ukuba le ngxaki sele isonjululwe ngokulungiswa na.
 
 Ukuba akunjalo, ngoko nceda uxele oku kungafaniyo ngo [GitHub umba]({1}) kunye nekopi yefayile yelog eyenziweyo.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Impazamo ye-Voidstrap</value>
+    <value>Impazamo ye-MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Isiko</value>
@@ -587,10 +587,10 @@ Ukuba akunjalo, ngoko nceda uxele oku kungafaniyo ngo [GitHub umba]({1}) kunye n
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>I-Voidstrap (Eyakudala)</value>
+    <value>I-MoonBlox (Eyakudala)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (iglasi)</value>
+    <value>MoonBlox (iglasi)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Ilifa (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Ukuba akunjalo, ngoko nceda uxele oku kungafaniyo ngo [GitHub umba]({1}) kunye n
     <value>Luhlaza</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>I-Voidstrap iphuculwe kwinguqulelo entsha</value>
+    <value>I-MoonBlox iphuculwe kwinguqulelo entsha</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Inguqulelo ye-Voidstrap oyiphehleleleyo yahlukile kuhlobo olufakile ngoku.
+    <value>Inguqulelo ye-MoonBlox oyiphehleleleyo yahlukile kuhlobo olufakile ngoku.
 Ingaba unqwenela ukuphucula inguqulelo efakelwe ngoku?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Ingaba unqwenela ukuphucula inguqulelo efakelwe ngoku?</value>
     <value>Nceda uqaphele ukuba ayilulo lonke utshintsho lwakho oluya kusebenza ngoko nangoko de uvale zonke iimeko ezivuliweyo ngoku ze-Roblox.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>I-Voidstrap sele iqhuba</value>
+    <value>I-MoonBlox sele iqhuba</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>I-Bootstrapper</value>
@@ -790,7 +790,7 @@ Ingaba unqwenela ukuphucula inguqulelo efakelwe ngoku?</value>
     <value>Isihloko</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Qwalasela ukuba i Voidstrap kufuneka ijongeke njani.</value>
+    <value>Qwalasela ukuba i MoonBlox kufuneka ijongeke njani.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Global Umxholo</value>
@@ -808,13 +808,13 @@ Ingaba unqwenela ukuphucula inguqulelo efakelwe ngoku?</value>
     <value>Imbonakalo</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>I-Voidstrap iya kuzijonga ngokuzenzekelayo kwaye izihlaziye xa izisa i-Roblox.</value>
+    <value>I-MoonBlox iya kuzijonga ngokuzenzekelayo kwaye izihlaziye xa izisa i-Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Hlaziya i-Voidstrap ngokuzenzekela</value>
+    <value>Hlaziya i-MoonBlox ngokuzenzekela</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Qwalasela ukuba i Voidstrap kufuneka yenze ntoni xa uzisa i-Roblox.</value>
+    <value>Qwalasela ukuba i MoonBlox kufuneka yenze ntoni xa uzisa i-Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>I-Roblox iza kufakwa intsha kuphehlelelo olulandelayo.</value>
@@ -893,10 +893,10 @@ SUKU kusebenzisa oku ukungenisa "uluhlu lweeflegi" ezinkulu ezenziwe ngabanye ab
     <value>Iifayile ze icon</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap ayinakufakwa apha. Nceda ukhethe indawo eyahlukileyo, okanye ubhenele ekusebenziseni indawo emiselweyo ngokucofa iqhosha lokuseta ngokutsha.</value>
+    <value>MoonBlox ayinakufakwa apha. Nceda ukhethe indawo eyahlukileyo, okanye ubhenele ekusebenziseni indawo emiselweyo ngokucofa iqhosha lokuseta ngokutsha.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Ifolda oyikhethileyo ukuyifaka i-Voidstrap ukuba sele ikhona kwaye AKUKHO nto. Kucetyiswa ngamandla ukuba i-Voidstrap ifakwe kwifolda yayo ezimeleyo.
+    <value>Ifolda oyikhethileyo ukuyifaka i-MoonBlox ukuba sele ikhona kwaye AKUKHO nto. Kucetyiswa ngamandla ukuba i-MoonBlox ifakwe kwifolda yayo ezimeleyo.
 
 Ukutshintshela kule ndawo ilandelayo kuyacetyiswa:
 {0}
@@ -909,7 +909,7 @@ Ukukhetha 'Hayi' akuyi kuhoya esi silumkiso kwaye iqhubeke nofakelo.</value>
     <value>Kufuneka usete indawo yokuhlohla</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>I-Voidstrap ayinafikelelo lokubhala kwindawo yokuhlohla oyikhethileyo. Nceda ukhethe enye indawo.</value>
+    <value>I-MoonBlox ayinafikelelo lokubhala kwindawo yokuhlohla oyikhethileyo. Nceda ukhethe enye indawo.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Ukulandelela umsebenzi</value>
@@ -960,7 +960,7 @@ Ukukhetha 'Hayi' akuyi kuhoya esi silumkiso kwaye iqhubeke nofakelo.</value>
     <value>Musa ukuphuma kwi-desktop app</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ivumela i-Voidstrap ukuba ibone ukuba ngowuphi umdlalo we-Roblox owudlalayo. Iimpawu ezithile zinokufuna oku.</value>
+    <value>Ivumela i-MoonBlox ukuba ibone ukuba ngowuphi umdlalo we-Roblox owudlalayo. Iimpawu ezithile zinokufuna oku.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Vula umsebenzi wokulandela umkhondo</value>
@@ -1033,10 +1033,10 @@ Ukukhetha 'Hayi' akuyi kuhoya esi silumkiso kwaye iqhubeke nofakelo.</value>
     <value>Utshintsho luya kusebenza kwixesha elizayo xa usungula i-Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Izicwangciso ze-Voidstrap zigciniwe!</value>
+    <value>Izicwangciso ze-MoonBlox zigciniwe!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Izicwangciso ze-Voidstrap</value>
+    <value>Izicwangciso ze-MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Khetha ulwimi olukhethwayo</value>
@@ -1061,7 +1061,7 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <value>Ukuguqulela ngokuzenzekela ulwimi</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Guqulela yonke i-Voidstrap interface kulo naluphi na ulwimi. Kusetyenziswa iinguqulelo zomthonyama kuqala, yaye umbhalo oseleyo uguqulelwa ngokoqobo.</value>
+    <value>Guqulela yonke i-MoonBlox interface kulo naluphi na ulwimi. Kusetyenziswa iinguqulelo zomthonyama kuqala, yaye umbhalo oseleyo uguqulelwa ngokoqobo.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI entsha)</value>
@@ -1070,7 +1070,7 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <value>Unikezelo kunye nemizobo</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Vumela i-Voidstrap ilawule i- Fast Flags</value>
+    <value>Vumela i-MoonBlox ilawule i- Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ukukhubaza oku kuya kuthintela nantoni na eqwalaselweyo apha ekubeni isetyenziswe kwi Roblox.</value>
@@ -1101,7 +1101,7 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Akukho fayile yelog iya kubhalwa kolu phehlelelo kuba Voidstrap ayikwazi ukubhala kwincwadi eneenkcukacha '{0}'</value>
+    <value>Akukho fayile yelog iya kubhalwa kolu phehlelelo kuba MoonBlox ayikwazi ukubhala kwincwadi eneenkcukacha '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Ukuhlala kukho</value>
@@ -1113,7 +1113,7 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <value>Inkqubo eMiselweyo</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Isifaki</value>
+    <value>MoonBlox Isifaki</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Wamkelekile</value>
@@ -1144,7 +1144,7 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <value>Qala i icon yeMenu</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Qwalasela imimiselo ye Voidstrap</value>
+    <value>Qwalasela imimiselo ye MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Lungelelanisa nazo zonke iimpawu enazo</value>
@@ -1156,10 +1156,10 @@ Omnye umbhalo unokungaguqulelwa kulwimi olukhethwayo.</value>
     <value>Iza kukuwisa kwi-desktop app nje ukuba yonke into yenziwe</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Khipha i-Voidstrap</value>
+    <value>Khipha i-MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Ukukhupha i-Voidstrap kuya kuyisusa kwisixokelelwano sakho kwaye kubuyisele isiqalisi esingagqibekanga se-Roblox ukuba isafakelwe.
+    <value>Ukukhupha i-MoonBlox kuya kuyisusa kwisixokelelwano sakho kwaye kubuyisele isiqalisi esingagqibekanga se-Roblox ukuba isafakelwe.
 
 Nantoni na etshixiweyo okanye esetyenziswayo iya kucocwa ngokuzenzekelayo yakuba ikhutshiwe.</value>
   </data>
@@ -1167,7 +1167,7 @@ Nantoni na etshixiweyo okanye esetyenziswayo iya kucocwa ngokuzenzekelayo yakuba
     <value>Gcina iisetingi zam kunye neemodi</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ziya kugcinwa apho i-Voidstrap ifakwe khona, kwaye ziya kubuyiselwa ngokuzenzekelayo xa kuphinda kufakwe.</value>
+    <value>Ziya kugcinwa apho i-MoonBlox ifakwe khona, kwaye ziya kubuyiselwa ngokuzenzekelayo xa kuphinda kufakwe.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Khipha</value>
@@ -1176,16 +1176,16 @@ Nantoni na etshixiweyo okanye esetyenziswayo iya kucocwa ngokuzenzekelayo yakuba
     <value>Qalisa i-Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap ayikwazanga ukwenza iindlela ezimfutshane zeDesktop kunye nemenyu yokuQala. Zama ukuyidala kamva ngokusebenzisa iisetingi.</value>
+    <value>MoonBlox ayikwazanga ukwenza iindlela ezimfutshane zeDesktop kunye nemenyu yokuQala. Zama ukuyidala kamva ngokusebenzisa iisetingi.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Khangela i [Voidstrap Wiki]({0}) kuqala ukuze ubone ukuba le ngxaki sele isonjululwe ngokulungiswa na.
+    <value>Khangela i [MoonBlox Wiki]({0}) kuqala ukuze ubone ukuba le ngxaki sele isonjululwe ngokulungiswa na.
 
-Ukuba akunjalo, ngoko nceda uxele oku ngaphandle kubagcini bale folokhwe. Sukuxela oku kwimiba ye-Voidstrap ye- GitHub, njengoko esi sisakhiwo esingekho mthethweni.</value>
+Ukuba akunjalo, ngoko nceda uxele oku ngaphandle kubagcini bale folokhwe. Sukuxela oku kwimiba ye-MoonBlox ye- GitHub, njengoko esi sisakhiwo esingekho mthethweni.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Qwalasela indlela i-Voidstrap enokusungulwa ngayo ngokulula.</value>
+    <value>Qwalasela indlela i-MoonBlox enokusungulwa ngayo ngokulula.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Ngokubanzi</value>
@@ -1215,7 +1215,7 @@ Ukuba akunjalo, ngoko nceda uxele oku ngaphandle kubagcini bale folokhwe. Sukuxe
     <value>Nceda ulinde ukukhutshwa kugqitywe.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Malunga ne-Voidstrap</value>
+    <value>Malunga ne-MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Iilayisensi</value>
@@ -1225,7 +1225,7 @@ Ukuba akunjalo, ngoko nceda uxele oku ngaphandle kubagcini bale folokhwe. Sukuxe
     <value>Abaguquleli</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Inguqulelo ye-Voidstrap oyiphehleleleyo indala kunenguqulelo oyifakileyo ngoku. Imiba ye-
+    <value>Inguqulelo ye-MoonBlox oyiphehleleleyo indala kunenguqulelo oyifakileyo ngoku. Imiba ye-
 ingenzeka kwaye useto lwakho lunokutshintshwa. Ukufakela kwakhona kuyacetyiswa.
 Uqinisekile ukuba ufuna ukuqhubeka?</value>
   </data>
@@ -1257,9 +1257,9 @@ Uqinisekile ukuba ufuna ukuqhubeka?</value>
     <value>Nceda uzame kwakhona mva.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>I-Voidstrap ifakwe kule ndawo ngaphambili kwaye isekho, nangona kunjalo i-installer ayikwazi ukubhala ngaphezulu i-executable endala.
+    <value>I-MoonBlox ifakwe kule ndawo ngaphambili kwaye isekho, nangona kunjalo i-installer ayikwazi ukubhala ngaphezulu i-executable endala.
 
-Nceda ucime i-Voidstrap.exe ngesandla kwindawo yokuhlohla okanye uzame ukuyiqalisa kwakhona inkqubo yakho, uze uphinde uzame ukuyifakela emva koko.</value>
+Nceda ucime i-MoonBlox.exe ngesandla kwindawo yokuhlohla okanye uzame ukuyiqalisa kwakhona inkqubo yakho, uze uphinde uzame ukuyifakela emva koko.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ayifumaneki</value>
@@ -1274,7 +1274,7 @@ Nceda ucime i-Voidstrap.exe ngesandla kwindawo yokuhlohla okanye uzame ukuyiqali
     <value>Qwalasela iiparamitha zesicelo ezifana nokuziphatha kokulinganisa kwe- DPI kunye [nolungiselelo lwescreen esigcweleyo]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>I-Roblox ayikafakwa. Nceda uqalise i-Roblox usebenzisa i-Voidstrap nokuba kanye phambi kokuba uzame ukusebenzisa olu khetho.</value>
+    <value>I-Roblox ayikafakwa. Nceda uqalise i-Roblox usebenzisa i-MoonBlox nokuba kanye phambi kokuba uzame ukusebenzisa olu khetho.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Uqinisekile ufuna ukulurhoxisa olufakelo?</value>
@@ -1292,10 +1292,10 @@ Nceda ucime i-Voidstrap.exe ngesandla kwindawo yokuhlohla okanye uzame ukuyiqali
     <value>Khipha ii-icon ze-Roblox kwifolda</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ikuvumela ukuba usebenzise uluhlu lwe-Voidstrap lwee-ayikhoni ze-Roblox kwiindlela ezimfutshane zakho. [Jonga ukuba njani.]({0})</value>
+    <value>Ikuvumela ukuba usebenzise uluhlu lwe-MoonBlox lwee-ayikhoni ze-Roblox kwiindlela ezimfutshane zakho. [Jonga ukuba njani.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>I-Voidstrap ayikwazi ukubhalela kwi- Windows Registry. I-antivirus kunokwenzeka ukuba iphazamise kwaye ibangele imiba. Nceda ujonge ukuqiniseka ukuba akukho nto inokuthintela ukusebenza kwe-Voidstrap.</value>
+    <value>I-MoonBlox ayikwazi ukubhalela kwi- Windows Registry. I-antivirus kunokwenzeka ukuba iphazamise kwaye ibangele imiba. Nceda ujonge ukuqiniseka ukuba akukho nto inokuthintela ukusebenza kwe-MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Seta kwakhona yonke into kokungagqibekanga</value>
@@ -1355,7 +1355,7 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Tshintsha usebenziso kunye nezicwangciso zofakelo lwe-Roblox &amp; Voidstrap.</value>
+    <value>Tshintsha usebenziso kunye nezicwangciso zofakelo lwe-Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Inguqulelo</value>
@@ -1406,7 +1406,7 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
     <value>Umyalezo</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Enkosi ngokusebenzisa iBloxshade ene Voidstrap</value>
+    <value>Enkosi ngokusebenzisa iBloxshade ene MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Inkxaso yeBloxshade yenziwe yasebenza</value>
@@ -1424,10 +1424,10 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
     <value>Khuphela umbhalo</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Isantya sezixhobo zekhompyutha siya kucinywa kwixesha elizayo i Voidstrap iqala.</value>
+    <value>Isantya sezixhobo zekhompyutha siya kucinywa kwixesha elizayo i MoonBlox iqala.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Ukukhawulezisa izixhobo zekhompuyutha kuya kwenziwa ukuba kusebenze kwakhona kwixesha elizayo i-Voidstrap iqala.</value>
+    <value>Ukukhawulezisa izixhobo zekhompuyutha kuya kwenziwa ukuba kusebenze kwakhona kwixesha elizayo i-MoonBlox iqala.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Uhlaziyo lwamva nje kunye nezibhengezo</value>
@@ -1436,7 +1436,7 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Qwalasela ixesha le- Linux le-Voidstrap isungula i-Roblox nge. I- Sober iqhuba umdlali, i- Vinegar iqhuba i-Studio. I-Voidstrap itshintsha kuphela iinketho ozibhala ngaphezulu ngokucacileyo.</value>
+    <value>Qwalasela ixesha le- Linux le-MoonBlox isungula i-Roblox nge. I- Sober iqhuba umdlali, i- Vinegar iqhuba i-Studio. I-MoonBlox itshintsha kuphela iinketho ozibhala ngaphezulu ngokucacileyo.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Sebenzisa i- Sober ehlala ikho</value>
@@ -1544,7 +1544,7 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
     <value>Coca ifonti</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Isebenzisa unikezelo lombhalo olubukhali emva kokuba i-Voidstrap iqale ngokutsha.</value>
+    <value>Isebenzisa unikezelo lombhalo olubukhali emva kokuba i-MoonBlox iqale ngokutsha.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Ukungafihli kwegradient</value>
@@ -1569,7 +1569,7 @@ Ngaba ungathanda ukwenza imo yovavanyo isebenze?</value>
 
 Ukungena kwi-Roblox VNG okokuqala ngqa ufudusa iakhawunti yakho ukuya kwi- VNG. I-Roblox ithi awusayi kuphinda ube nakho ukusebenzisa loo akhawunti kwi-app ye-Roblox yehlabathi.
 
-Yiphathe le akhawunti imfuduko njengesigxina. Voidstrap ayikwazi ukuyibuyisela umva. Ukukhupha i- VNG okanye ukuvala olu khetho akubuyiseli ufikelelo kwiakhawunti yehlabathi. I-akhawunti ye- VNG kunye nezithintelo zengingqi ziya kusebenza.
+Yiphathe le akhawunti imfuduko njengesigxina. MoonBlox ayikwazi ukuyibuyisela umva. Ukukhupha i- VNG okanye ukuvala olu khetho akubuyiseli ufikelelo kwiakhawunti yehlabathi. I-akhawunti ye- VNG kunye nezithintelo zengingqi ziya kusebenza.
 
 Ukukhuphela iifayile kukodwa akuyifudusi iakhawunti yakho. Ukungena okanye ukuqaliswa nge-akhawunti ekhoyo kunokuveza loo akhawunti ekufudukeni.
 
@@ -1579,7 +1579,7 @@ Qhubeka kuphela ukuba wamkela ukuphulukana nofikelelo lwe-app yehlabathi kuyo na
     <value>Ingaba uqinisekile?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Isilumkiso sokugqibela: ukungena kwi-Roblox VNG kunokufuduka ngokusisigxina iakhawunti yakho kwaye ususe ukufikelela kwi-app ye-Roblox yehlabathi. Voidstrap ayikwazi ukubuyisela umva le.
+    <value>Isilumkiso sokugqibela: ukungena kwi-Roblox VNG kunokufuduka ngokusisigxina iakhawunti yakho kwaye ususe ukufikelela kwi-app ye-Roblox yehlabathi. MoonBlox ayikwazi ukubuyisela umva le.
 
 Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithintelo kwaye uqhubeke.</value>
   </data>
@@ -1767,7 +1767,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>I-Crosshair iqwalaselwe, kodwa akukho festile ye-crosshair okanye i-crosshair yomqambi esebenzayo efunyenweyo kule nkqubo.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Izibalo ziqwalaselwe, kodwa akukho festile yezibalo ifunyenwe kule nkqubo. Oku akuseki ukusilela kokudala okanye kukhuphe enye inkqubo ye-Voidstrap.</value>
+    <value>Izibalo ziqwalaselwe, kodwa akukho festile yezibalo ifunyenwe kule nkqubo. Oku akuseki ukusilela kokudala okanye kukhuphe enye inkqubo ye-MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Umxhasi ongenamda ugubungela iliso layo</value>
@@ -1812,7 +1812,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Isampuli ye- {0:HH:mm:ss.fff zzz}, ihlaziywe rhoqo ngesekhondi kunye neenguqu zefestile</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ezi zifundo zichaza le nkqubo ye-Voidstrap. I- Windows eyenye inkqubo ayinakudweliswa.</value>
+    <value>Ezi zifundo zichaza le nkqubo ye-MoonBlox. I- Windows eyenye inkqubo ayinakudweliswa.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Amanani angaphezulu</value>
@@ -2054,7 +2054,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Le seva yabucala ayikho kuluhlu lweseva enokubonwa yiakhawunti yakho, ngoko ke inani labadlali bayo alinakufundeka.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>I-Roblox yabelana kuphela ngamanani omdlali weseva yabucala ene-akhawunti esayiniweyo. Sayina ungene kwi-Roblox kwi-Voidstrap ukuze uyibone.</value>
+    <value>I-Roblox yabelana kuphela ngamanani omdlali weseva yabucala ene-akhawunti esayiniweyo. Sayina ungene kwi-Roblox kwi-MoonBlox ukuze uyibone.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>I-Roblox ayidwelisi iiseva ezigciniweyo, ezisetyenziselwa i-teleports kunye namaqela, ngoko ke inani labo lomdlali alikwazi ukufundwa.</value>
@@ -2087,7 +2087,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Iiseva zaBucala</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Iiprofayili zezicwangciso</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Igama leprofayile</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Umzekelo: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Umzekelo: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Gcina iprofayile</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Iiprofayile ezigciniweyo</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Faka iprofayile</value></data>
@@ -2099,8 +2099,8 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Iprofayile ayikwazanga ukusetyenziswa kwaye nezicwangciso zangaphambili azikwazanga kubuyiselwa.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Faka endaweni yeprofayile egciniweyo "{0}" ngezicwangciso zakho zangoku?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Igciniwe "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Faka "{0}"? Oku kungena endaweni yemimiselo yakho yangoku ye-Voidstrap kunye ne- FastFlags, emva koko ivule kwakhona i-Voidstrap izicwangciso.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Iprofayile iye yasetyenziswa. Qala kwakhona i-Voidstrap ukuze uhlaziye zonke iisetingi zamaphepha.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Faka "{0}"? Oku kungena endaweni yemimiselo yakho yangoku ye-MoonBlox kunye ne- FastFlags, emva koko ivule kwakhona i-MoonBlox izicwangciso.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Iprofayile iye yasetyenziswa. Qala kwakhona i-MoonBlox ukuze uhlaziye zonke iisetingi zamaphepha.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Qalela ngoku</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Cima iprofayile egciniweyo "{0}"? Iisetingi zakho zangoku ziya kuhlala zinje.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Icinyiwe "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>I-SwiftTunnel ibhalisiwe kodwa iifayile zayo zosetyenziso azikho. Yikhuphe kwaye uyifake kwakhona ukuyilungisa</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Ukukhutshwa kwe- SwiftTunnel yamva nje akunasifakeli esiqinisekisiweyo se- Windows kule khompyutha</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Khetha apho ungayigcina khona idatha ye-Voidstrap</value>
+    <value>Khetha apho ungayigcina khona idatha ye-MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Oku kusebenza kuphela kwimo emnyama ye Roblox.</value>
@@ -2183,10 +2183,10 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Vala</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Qala kwakhona i-Voidstrap ukuze usebenzise olu tshintsho.</value>
+    <value>Qala kwakhona i-MoonBlox ukuze usebenzise olu tshintsho.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>I-Voidstrap igciniwe kwaye yaziswa ngokusesikweni i-Roblox!</value>
+    <value>I-MoonBlox igciniwe kwaye yaziswa ngokusesikweni i-Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Utshintsho lugciniwe.</value>
@@ -2207,7 +2207,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Nonke nibambekile</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Ukuwa, iimpazamo kunye nohlaziyo olubalulekileyo oluvela kwi-Voidstrap lubonisa apha.</value>
+    <value>Ukuwa, iimpazamo kunye nohlaziyo olubalulekileyo oluvela kwi-MoonBlox lubonisa apha.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Phambili</value>
@@ -2222,7 +2222,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Vula isiqulathi seefayili zeelog</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Iimpawu ze Voidstrap</value>
+    <value>Iimpawu ze MoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Iimpawu ze Roblox</value>
@@ -2237,7 +2237,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Inkxaso Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Qalisa kwakhona i-Voidstrap</value>
+    <value>Qalisa kwakhona i-MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Isifundo esisisiseko</value>
@@ -2249,7 +2249,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Imiboniso yasekhaya ibonisiwe kwaye icetyisiwe imidlalo ye Roblox. Khetha Dlala kumdlalo ukuwusungula.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Sebenzisa ibar esecaleni ukutshintsha phakathi kwamaphepha eesethingi eziphambili. Ukuthunyelwa kulawula indlela i Roblox eqalisa ngayo, kwaye imbonakalo iyatshintsha indlela i Voidstrap ekhangeleka ngayo.</value>
+    <value>Sebenzisa ibar esecaleni ukutshintsha phakathi kwamaphepha eesethingi eziphambili. Ukuthunyelwa kulawula indlela i Roblox eqalisa ngayo, kwaye imbonakalo iyatshintsha indlela i MoonBlox ekhangeleka ngayo.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Sebenzisa eli qhosha ukuvala ibar esecaleni kwi icon okanye ukuyandisa ukubonisa amagama ephepha.</value>
@@ -2258,7 +2258,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Amaqela ethala leencwadi owagcinileyo kwaye wadlala kutshanje imidlalo ye Roblox. Yivule kwimenyu yaMaphepha kwibar ephezulu.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>IiMods ze Voidstrap zikuvumela ukuba ukhangele iimod zabahlali. Sebenzisa imenyu yaMaphepha kwibar ephezulu ukubuyela apha.</value>
+    <value>IiMods ze MoonBlox zikuvumela ukuba ukhangele iimod zabahlali. Sebenzisa imenyu yaMaphepha kwibar ephezulu ukubuyela apha.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Ku «IiMods», khetha «Lungiselela», uze uvule «Izigqubuthelo» ukuze ulungise ezi zinto ngendlela oyithandayo. Idokhi yeseshoni, imvelaphi yephepha lasekhaya, umbala wesikrini kunye nezixhobo zomdlalo.</value>
@@ -2363,7 +2363,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Umfanekiso ongasemva</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Thatha ngaphandle umfanekiso, ividiyo okanye i-GIF njengemvelaphi ye-Voidstrap.</value>
+    <value>Thatha ngaphandle umfanekiso, ividiyo okanye i-GIF njengemvelaphi ye-MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Cwangcisa ukusuka kumfanekiso ukulayita ekuthathweni ngaphandle. Ungayitshintsha emva koko.</value>
@@ -2375,7 +2375,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Bonisa imvelaphi kuyo yonke indawo</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Isebenzisa imvelaphi ngasemva kwefestile nganye ye-Voidstrap, hayi eyona iphambili kuphela.</value>
+    <value>Isebenzisa imvelaphi ngasemva kwefestile nganye ye-MoonBlox, hayi eyona iphambili kuphela.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Ikhephu</value>
@@ -2393,7 +2393,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Iikona zefestile</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Zijikeleze kangakanani iikona zefestile nganye ye-Voidstrap.</value>
+    <value>Zijikeleze kangakanani iikona zefestile nganye ye-MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Umjikelo wekona</value>
@@ -2417,13 +2417,13 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Umva wefestile</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Khetha izinto emva Voidstrap windows.</value>
+    <value>Khetha izinto emva MoonBlox windows.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Ifonti Yesicelo</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Guqula ifonti esetyenziswe kuyo yonke i-Voidstrap.</value>
+    <value>Guqula ifonti esetyenziswe kuyo yonke i-MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Khetha ifonti...</value>
@@ -2678,7 +2678,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Umphathi weSkybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Khetha i-skybox kube kanye. I-Voidstrap ikhuphela kwaye iyisebenzise ngokukhuselekileyo xa i-Roblox iqala.</value>
+    <value>Khetha i-skybox kube kanye. I-MoonBlox ikhuphela kwaye iyisebenzise ngokukhuselekileyo xa i-Roblox iqala.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>skybox Custom</value>
@@ -3197,7 +3197,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>NVIDIA FFlags zezabasebenzisi abaphambili kuphela</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Olu seto lutshintsha i NVIDIA iprofayile yomqhubi Roblox ibaleka ne. Ixabiso elingalunganga linokuthoba eyakho FPS, yongeza ukulibaziseka kokufakwayo, kubangela i-stutters, i-glitches ebonakalayo okanye ukuphazamiseka, kwaye unokuyeka Roblox ukusuka ekuqaleni. Utshintsho lugcinwa kwifowuni yakho NVIDIA umqhubi, ngoko bahlala emva kokuba uvale okanye ukhuphe Voidstrap.</value>
+    <value>Olu seto lutshintsha i NVIDIA iprofayile yomqhubi Roblox ibaleka ne. Ixabiso elingalunganga linokuthoba eyakho FPS, yongeza ukulibaziseka kokufakwayo, kubangela i-stutters, i-glitches ebonakalayo okanye ukuphazamiseka, kwaye unokuyeka Roblox ukusuka ekuqaleni. Utshintsho lugcinwa kwifowuni yakho NVIDIA umqhubi, ngoko bahlala emva kokuba uvale okanye ukhuphe MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Ukuyihlehlisa, vula uMhleli oPhezulu kwaye usebenzise Seta kwakhona i-NIP, ebeka zonke iisetingi ze- NVIDIA ze-Roblox zibuyele kumqhubi ongagqibekanga. Kuphela ukuba awukwazi ukuziseta kwakhona apha, hlaziya okanye ubuyisele abaqhubi bakho be- NVIDIA ukubuyisela okungagqibekanga.</value>
@@ -3230,7 +3230,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Umcoci</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>I-Voidstrap iya kususa idatha endala ukugcina kwindawo</value>
+    <value>I-MoonBlox iya kususa idatha endala ukugcina kwindawo</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kufuneka zicinywe nini iifayile</value>
@@ -3251,10 +3251,10 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Iifayile zelog endala ziya kucinywa.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Iimpawu ze-Voidstrap</value>
+    <value>Iimpawu ze-MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Iilogi ze-Voidstrap ziya kucinywa.</value>
+    <value>Iilogi ze-MoonBlox ziya kucinywa.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Coca i-cache ye-Roblox</value>
@@ -3281,7 +3281,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Ukunciphisa izixhobo xa i-Roblox ingagxilwanga</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>I-Voidstrap iMatchmaker</value>
+    <value>I-MoonBlox iMatchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Vulela</value>
@@ -3293,7 +3293,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Yintoni yokujoyina</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>I-Voidstrap ikhetha njani phakathi kweeseva ezifumanayo</value>
+    <value>I-MoonBlox ikhetha njani phakathi kweeseva ezifumanayo</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Buza phambi kokuba uhambise iiseva</value>
@@ -3311,7 +3311,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Iziko ledatha elikhethwayo</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>I-Voidstrap iya kuhlala izama le yokuqala kwaye ibuyele emva kuphela xa ingenayo indawo</value>
+    <value>I-MoonBlox iya kuhlala izama le yokuqala kwaye ibuyele emva kuphela xa ingenayo indawo</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Amaziko edatha</value>
@@ -3332,7 +3332,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Xa ujoyina umhlobo, gcina iseva yakhe endaweni yokukususela kwekufutshane</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Cima enye ukuze ungaze ubekwe apho. Ukuba i-Roblox ikubeka kwindawo evaliweyo yedatha, i-Voidstrap ikukhupha.</value>
+    <value>Cima enye ukuze ungaze ubekwe apho. Ukuba i-Roblox ikubeka kwindawo evaliweyo yedatha, i-MoonBlox ikukhupha.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Khangela ngesixeko, ummandla, okanye ilizwe</value>
@@ -3350,7 +3350,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Utsibe imidlalo</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Yongeza ezi apha kwaye i-Voidstrap ijoyina ngokwesiqhelo kwaye ayisoze ikushukumise.</value>
+    <value>Yongeza ezi apha kwaye i-MoonBlox ijoyina ngokwesiqhelo kwaye ayisoze ikushukumise.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Khangela umdlalo ngegama, okanye uncamathisele id yendawo</value>
@@ -3359,13 +3359,13 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Tsiba</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Ungaze uvumele i-Voidstrap ikhethe iseva yalo mdlalo</value>
+    <value>Ungaze uvumele i-MoonBlox ikhethe iseva yalo mdlalo</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Indawo id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Vumela i-Voidstrap ikhethe iiseva zalo mdlalo kwakhona</value>
+    <value>Vumela i-MoonBlox ikhethe iiseva zalo mdlalo kwakhona</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Ikwinqanaba eliphezulu</value>
@@ -3383,13 +3383,13 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Ukuqhagamshela kwakhona umda</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>I-Voidstrap iyeka ukuzama emva koku kuphinda kuqhagamshelwe kwakhona ukuze ayinakuze iluphu.</value>
+    <value>I-MoonBlox iyeka ukuzama emva koku kuphinda kuqhagamshelwe kwakhona ukuze ayinakuze iluphu.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Joyina i- API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Yiyiphi i-Roblox edibanisa i-endpoint Voidstrap icela iindawo zeseva. Guqula kuphela ukuba ukujoyina kuyeka ukusebenza.</value>
+    <value>Yiyiphi i-Roblox edibanisa i-endpoint MoonBlox icela iindawo zeseva. Guqula kuphela ukuba ukujoyina kuyeka ukusebenza.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Imo yesikrini esigcweleyo</value>
@@ -3533,10 +3533,10 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Yahlula amaqela anekoma kunye nezitshixo ezinezithuba.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Kwi- Linux, i-Snap Tap ithatha ikhibhodi kuphela ngelixa i- Sober igxininise kwaye iyibuyisele umva xa usuka. I- Sober iqala kwi-X11 ngelixa i-Snap Tap ivuliwe ukuze i-Voidstrap ikwazi ukuxela xa igxile.</value>
+    <value>Kwi- Linux, i-Snap Tap ithatha ikhibhodi kuphela ngelixa i- Sober igxininise kwaye iyibuyisele umva xa usuka. I- Sober iqala kwi-X11 ngelixa i-Snap Tap ivuliwe ukuze i-MoonBlox ikwazi ukuxela xa igxile.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Kwi macOS, vumela ufikelelo loFikelelo lwe Voidstrap. I-Snap Tap ilandela uyilo lwebhodi yakho yebhodi, itshintsha izitshixo ezidityanisiweyo kuphela ngelixa i-Roblox igxile, kwaye ibuyisela igalelo eliqhelekileyo xa ucima okanye uyicimile.</value>
+    <value>Kwi macOS, vumela ufikelelo loFikelelo lwe MoonBlox. I-Snap Tap ilandela uyilo lwebhodi yakho yebhodi, itshintsha izitshixo ezidityanisiweyo kuphela ngelixa i-Roblox igxile, kwaye ibuyisela igalelo eliqhelekileyo xa ucima okanye uyicimile.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Ukuqalisa kunye netreyi</value>
@@ -3596,7 +3596,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Faka Indawo</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Hambisa apho i Voidstrap ifakwe khona. Usetyenziso luziqalela kwakhona xa lugqityiwe.</value>
+    <value>Hambisa apho i MoonBlox ifakwe khona. Usetyenziso luziqalela kwakhona xa lugqityiwe.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Khangela...</value>
@@ -3608,10 +3608,10 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Uhlaziyo lokuvavanya ukwakha ngokukhawuleza nje ukuba lupapashwe. Ezi zivavanywa kancinci kunokukhutshwa okuqhelekileyo kwaye zinokophuka, ke yiyeke le nto ngaphandle kokuba ufuna ukwakha kwangoko.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Qalisa i-Roblox ngaphandle kwe-Voidstrap</value>
+    <value>Qalisa i-Roblox ngaphandle kwe-MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ukujoyina umdlalo kwisikhangeli sakho kuvula i-Roblox ngokuthe ngqo, kwaye ukuyivula kwi-Voidstrap kuyivale nje ukuba i-Roblox iqalile. Ukwaleka kunye nayo yonke enye into kumdlalo we-Voidstrap yokuyeka ukusebenza.</value>
+    <value>Ukujoyina umdlalo kwisikhangeli sakho kuvula i-Roblox ngokuthe ngqo, kwaye ukuyivula kwi-MoonBlox kuyivale nje ukuba i-Roblox iqalile. Ukwaleka kunye nayo yonke enye into kumdlalo we-MoonBlox yokuyeka ukusebenza.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Chonga</value>
@@ -3638,13 +3638,13 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Ukukhawulezisa izixhobo</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Isebenzisa i- GPU ukunika i-Voidstrap. Cima oku ukuhambelana okanye ukusetyenziswa kwememori yevidiyo esezantsi.</value>
+    <value>Isebenzisa i- GPU ukunika i-MoonBlox. Cima oku ukuhambelana okanye ukusetyenziswa kwememori yevidiyo esezantsi.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Ibonisa i Voidstraps discord RPC.</value>
+    <value>Ibonisa i MoonBloxs discord RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>I-Voidstrap RPC</value>
+    <value>I-MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Ukuphindisela kwisetingi sefetri</value>
@@ -3728,7 +3728,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Umnikezeli ngasemva</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Ikhetha umva wemizobo Voidstrap izizoba ngayo. Okuzenzekelayo ukhetha eyona ikhawulezayo ixhaswa yinkqubo yakho. Ukutshintsha oku kusebenza kwixesha elizayo xa i-Voidstrap iqala.</value>
+    <value>Ikhetha umva wemizobo MoonBlox izizoba ngayo. Okuzenzekelayo ukhetha eyona ikhawulezayo ixhaswa yinkqubo yakho. Ukutshintsha oku kusebenza kwixesha elizayo xa i-MoonBlox iqala.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Ukwaleka</value>
@@ -3752,7 +3752,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Isaziso sovavanyo</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Le yindlela yezaziso ze-Voidstrap ezijongeka ngayo.</value>
+    <value>Le yindlela yezaziso ze-MoonBlox ezijongeka ngayo.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Thumela isaziso sovavanyo</value>
@@ -3821,7 +3821,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Isantya sokuphuma</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap isihloko</value>
+    <value>MoonBlox isihloko</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Iibheji kunye nesikhumbuzi esinqumlayo silandela iSeva</value>
@@ -4256,7 +4256,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Khangela iithebhu</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Iseshoni ye-Voidstrap</value>
+    <value>Iseshoni ye-MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Abahlobo kule seva</value>
@@ -4469,7 +4469,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Vula komnye umhleli</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Ukugcina apho kuhlaziya i-Voidstrap ngoko nangoko.</value>
+    <value>Ukugcina apho kuhlaziya i-MoonBlox ngoko nangoko.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Phendla ukhetho</value>
@@ -4553,7 +4553,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Iseshoni yesitudiyo</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Faka i-Voidstrap FastFlags</value>
+    <value>Faka i-MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Ubhala i- FastFlags ukusuka kumhleli kuqwalaselo lwe- Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Yongeza lo mdlalo kwithala lakho</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Ithala lakho alinanto. Dlala umdlalo nge-Voidstrap okanye wongeze enye nge-PlaceId ukusuka kwibar esecaleni.</value>
+    <value>Ithala lakho alinanto. Dlala umdlalo nge-MoonBlox okanye wongeze enye nge-PlaceId ukusuka kwibar esecaleni.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Iziganeko</value>
@@ -4847,13 +4847,13 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Ilawula ukuqina kwesakhelo se- NVIDIA SILK.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Khangela kwaye ulawule izandiso ze-Voidstrap kunye noluntu lwayo.</value>
+    <value>Khangela kwaye ulawule izandiso ze-MoonBlox kunye noluntu lwayo.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Khangela izandiso</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap iAsethi</value>
+    <value>MoonBlox iAsethi</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Vula iphepha lomthombo</value>
@@ -5009,7 +5009,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Rojo, vula kwiZandiso</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap iplagi yeSitudiyo, ivuleleke kwiZandiso</value>
+    <value>MoonBlox iplagi yeSitudiyo, ivuleleke kwiZandiso</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Guqula indawo yokuhlohla</value>
@@ -5024,7 +5024,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Abaxhasi abaphambili</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Abantu abenze i-Voidstrap yenzeke.</value>
+    <value>Abantu abenze i-MoonBlox yenzeke.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Thanda Wonke Umntu NgeNjongo.</value>
@@ -5048,7 +5048,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Izaziso zeqela lesithathu</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Inketho yebar ephezulu yakha kwakhona iimodyuli ezimbini zoluntu. I-2014 ukuya kwi-2015 topbar kunye nemenyu yomdlalo wobugcisa kunye nokuziphatha zivela "kwi-2014 2015 Topbar kunye neMenu (i-GUI ephuculweyo)" nguHocku TM. Ukufihla i-topbar yangoku kusebenzisa "NoGuiRBX, Fihla i-TopBar!" nguEinshine. Zombini zisetyenziselwa umbulelo phantsi kwemigaqo yazo ye-Creative Commons BY NC ND 4.0, iifayile zabo zikhutshwe ngokuthe ngqo kwi-GameBanana kunokuba zihlanganiswe, kwaye akukho mbhali ohambelana ne-Voidstrap.</value>
+    <value>Inketho yebar ephezulu yakha kwakhona iimodyuli ezimbini zoluntu. I-2014 ukuya kwi-2015 topbar kunye nemenyu yomdlalo wobugcisa kunye nokuziphatha zivela "kwi-2014 2015 Topbar kunye neMenu (i-GUI ephuculweyo)" nguHocku TM. Ukufihla i-topbar yangoku kusebenzisa "NoGuiRBX, Fihla i-TopBar!" nguEinshine. Zombini zisetyenziselwa umbulelo phantsi kwemigaqo yazo ye-Creative Commons BY NC ND 4.0, iifayile zabo zikhutshwe ngokuthe ngqo kwi-GameBanana kunokuba zihlanganiswe, kwaye akukho mbhali ohambelana ne-MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar kunye neMenu nguHockuTM</value>
@@ -5057,7 +5057,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>IiMod zoluntu</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>IiModi zoLuntu zidwelisa ukuhanjiswa kwe-Roblox ukusuka kwi-GameBanana kunye ne-Kliko's Mods, egcinwe yi-TheKliko ye-modloader ye-Kliko. Voidstrap ayidityaniswanga okanye ivunywe yiyo nayiphi na. Zonke iimodyuli, imifanekiso kunye neenkcazo zezababhali bazo, abazuzwa kulo lonke uluhlu. I-Voidstrap ifunda kuphela idatha yabo yoluntu kwaye ayifaki nantoni na egameni lakho.</value>
+    <value>IiModi zoLuntu zidwelisa ukuhanjiswa kwe-Roblox ukusuka kwi-GameBanana kunye ne-Kliko's Mods, egcinwe yi-TheKliko ye-modloader ye-Kliko. MoonBlox ayidityaniswanga okanye ivunywe yiyo nayiphi na. Zonke iimodyuli, imifanekiso kunye neenkcazo zezababhali bazo, abazuzwa kulo lonke uluhlu. I-MoonBlox ifunda kuphela idatha yabo yoluntu kwaye ayifaki nantoni na egameni lakho.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Akukho ndaba okwangoku</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Uhlaziyo olutsha lwe-Voidstrap kunye nezibhengezo ziya kuvela apha</value>
+    <value>Uhlaziyo olutsha lwe-MoonBlox kunye nezibhengezo ziya kuvela apha</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Ngaphambili</value>
@@ -5468,7 +5468,7 @@ Chwetheza ibinzana elichanekileyo eliboniswe ngezantsi ukuze wamkele ezi zithint
     <value>Linux indibaniselwano yedesktop</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>I-Voidstrap iya kongezwa kwimenyu yesicelo kwaye ibhaliswe kwiikhonkco ze-Roblox. Unokwenza kwakhona umqalisi kwi-desktop.</value>
+    <value>I-MoonBlox iya kongezwa kwimenyu yesicelo kwaye ibhaliswe kwiikhonkco ze-Roblox. Unokwenza kwakhona umqalisi kwi-desktop.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Yenza umqalisi wedesktop</value>
@@ -5659,7 +5659,7 @@ Zama ukususa kwakhona?</value>
     <value>Ilinde imod esele yenziwe ukuba igqibe</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Imvelaphi yephepha lasekhaya ifuna ukufikelela kwiSkrini sokuRekhoda kwi- macOS ukubona isikrini sasekhaya se-Roblox. Vumela i-Voidstrap kwiiSetingi zeNkqubo, iBucala kunye noKhuseleko, ukuRekhodwa kweSkrini, emva koko uqalise kwakhona i-Voidstrap. Ifunda kuphela iwindow ye-Roblox kwaye ayize irekhode okanye igcine nantoni na.</value>
+    <value>Imvelaphi yephepha lasekhaya ifuna ukufikelela kwiSkrini sokuRekhoda kwi- macOS ukubona isikrini sasekhaya se-Roblox. Vumela i-MoonBlox kwiiSetingi zeNkqubo, iBucala kunye noKhuseleko, ukuRekhodwa kweSkrini, emva koko uqalise kwakhona i-MoonBlox. Ifunda kuphela iwindow ye-Roblox kwaye ayize irekhode okanye igcine nantoni na.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>amaphepha Mod</value>
@@ -5716,7 +5716,7 @@ Imposiso: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Ayiphumelelanga ukwenza indlela emfutshane.
 
-Voidstrap ayikwazanga ukubhala kwifolda yedesktop.</value>
+MoonBlox ayikwazanga ukubhala kwifolda yedesktop.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Indlela emfutshane yenziwe:
@@ -6292,7 +6292,7 @@ Imposiso: {0}</value>
     <value>I-Global input capture kwi- Linux ifuna ukufikelela kokufunda kwi-/dev/input/event*. Ukuba izitshixo azibhalisi, yongeza umsebenzisi wakho kwiqela 'legalelo': sudo usermod -aG igalelo $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Vula i-Voidstrap kwiiSetingi zeNkqubo, uBumfihlo noKhuseleko, uKubekwa kweliso kweGalelo, uze uphinde uvule i-Voidstrap. De kube lelo xesha, isigqubuthelo siphendula kuphela ekucofeni kwemouse.</value>
+    <value>Vula i-MoonBlox kwiiSetingi zeNkqubo, uBumfihlo noKhuseleko, uKubekwa kweliso kweGalelo, uze uphinde uvule i-MoonBlox. De kube lelo xesha, isigqubuthelo siphendula kuphela ekucofeni kwemouse.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Isimbo sokwaleka</value>
@@ -6421,7 +6421,7 @@ Imposiso: {0}</value>
     <value>Rosemary {0} ifakiwe</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Ayifakelwanga okwangoku, i-Voidstrap ifaka i- Rosemary xa usungula</value>
+    <value>Ayifakelwanga okwangoku, i-MoonBlox ifaka i- Rosemary xa usungula</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} sele ilungile</value>
@@ -6511,7 +6511,7 @@ Imposiso: {0}</value>
     <value>Bonisa iintandokazi ze-Roblox kwiThala leencwadi</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Yongeza imidlalo oyithandayo kwi-Roblox kwiThala leeNcwadi lakho le-Voidstrap.</value>
+    <value>Yongeza imidlalo oyithandayo kwi-Roblox kwiThala leeNcwadi lakho le-MoonBlox.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Izilumkiso zohlaziyo lomdlalo owuthandayo</value>
@@ -6549,7 +6549,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Ilayisha iiseva zakho zabucala</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Sayina ungene kwi-Roblox kwi-Voidstrap ukuze ubone iiseva zakho zabucala.</value>
+    <value>Sayina ungene kwi-Roblox kwi-MoonBlox ukuze ubone iiseva zakho zabucala.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ayithumelanga iiseva zakho zabucala. Zama kwakhona emzuzwini.</value>
@@ -6795,7 +6795,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Sayina ungene kwi-Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Ngena okanye wenze i-akhawunti. Voidstrap uyigcina nje ukuba ungene.</value>
+    <value>Ngena okanye wenze i-akhawunti. MoonBlox uyigcina nje ukuba ungene.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Ngema</value>
@@ -6945,7 +6945,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Roblox ayikwazanga ukuvalwa. Yivale ngokwakho kwaye uzame kwakhona.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Susa i- {0} kwi-Voidstrap? Iakhawunti yakho ye-Roblox ayichaphazelekanga.</value>
+    <value>Susa i- {0} kwi-MoonBlox? Iakhawunti yakho ye-Roblox ayichaphazelekanga.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Ikhutshwe kwi-Roblox</value>
@@ -6963,7 +6963,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Akukho nanye</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Sayina ungene okanye ubhalise kwifestile ye-Roblox. Voidstrap igcina i-akhawunti nje ukuba ungene.</value>
+    <value>Sayina ungene okanye ubhalise kwifestile ye-Roblox. MoonBlox igcina i-akhawunti nje ukuba ungene.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Cofa iqhosha, u-Esc uyacima</value>
@@ -7008,7 +7008,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Uphononongo alukwazanga kulayishwa ngoku.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Sayina ungene kwi-Roblox kwi-Voidstrap ukuze uthande, uphonononge kwaye upapashe iiplagi.</value>
+    <value>Sayina ungene kwi-Roblox kwi-MoonBlox ukuze uthande, uphonononge kwaye upapashe iiplagi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Ugxeko ncomo lwakho luthunyelwe.</value>
@@ -7137,7 +7137,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Vumela nayiphi na i-app ye-AI exhasa i-MCP ifunde kwaye ihlele oku ngexesha lokwenyani</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Khetha ukuba yeyiphi i-app ye-AI onokuyiqhagamshela kwi-Voidstrap</value>
+    <value>Khetha ukuba yeyiphi i-app ye-AI onokuyiqhagamshela kwi-MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Iqhagamshelwe</value>
@@ -7158,10 +7158,10 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Iyaqhagamshela...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Iqhagamshele kwi- {0}. Qalisa kwakhona i- {0} ukuze ilayishe i-Voidstrap.</value>
+    <value>Iqhagamshele kwi- {0}. Qalisa kwakhona i- {0} ukuze ilayishe i-MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Ayikwazanga ukuqhagamshela kwi- {0}. Ifayile yayo yoqwalaselo ingonakaliswa, jonga Voidstrap log.</value>
+    <value>Ayikwazanga ukuqhagamshela kwi- {0}. Ifayile yayo yoqwalaselo ingonakaliswa, jonga MoonBlox log.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Khuphela useto. Yincamathisele kwi-AI app's MCP useto.</value>
@@ -7170,7 +7170,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Ayikwazanga ukukhuphela kwibhodi eqhotyoshwayo, zama kwakhona.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>I-{0} isebenzisa i-Voidstrap</value>
+    <value>I-{0} isebenzisa i-MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Ukufunda i- {0}</value>
@@ -7200,7 +7200,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Ukuhlehlisa utshintsho lwayo lokugqibela</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap imeko yangoku</value>
+    <value>MoonBlox imeko yangoku</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>izicwangciso</value>
@@ -7221,10 +7221,10 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>iiakhawunti ezigciniweyo</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap iingxaki</value>
+    <value>MoonBlox iingxaki</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>umfanekiso we Voidstrap</value>
+    <value>umfanekiso we MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>iinkuni</value>
@@ -7308,17 +7308,17 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Ayikwazanga kuthathwa ngaphandle i icon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Layita imodeli ye-Voidstrap "{0}"? Iimodyuli ze-
+    <value>Layita imodeli ye-MoonBlox "{0}"? Iimodyuli ze-
 
 {1}
 
- Voidstrap zinokutshintsha indlela i-Voidstrap esebenza ngayo kwaye itshintshe iisetingi zayo. Vula kuphela iimodys ozithembileyo.</value>
+ MoonBlox zinokutshintsha indlela i-MoonBlox esebenza ngayo kwaye itshintshe iisetingi zayo. Vula kuphela iimodys ozithembileyo.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap iimodeli</value>
+    <value>MoonBlox iimodeli</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Akukho modeli ye-Voidstrap evule ipaneli okwangoku. Beka iimodyuli kwifolda yeemods kwaye zilayisha ngokuzenzekelayo.</value>
+    <value>Akukho modeli ye-MoonBlox evule ipaneli okwangoku. Beka iimodyuli kwifolda yeemods kwaye zilayisha ngokuzenzekelayo.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Vula ifolda yeemod</value>
@@ -7336,10 +7336,10 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Imodeli entsha</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Yenza imodeli ye-Voidstrap</value>
+    <value>Yenza imodeli ye-MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Khetha itemplate, ngenisa igama kwaye uqalise ukwenza i Voidstrap ngokwezifiso ngoko nangoko.</value>
+    <value>Khetha itemplate, ngenisa igama kwaye uqalise ukwenza i MoonBlox ngokwezifiso ngoko nangoko.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Itemplate yokuqalisa</value>
@@ -7381,7 +7381,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Qhuba iimvavanyo</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Cima i-mod ye-Voidstrap "{0}" kunye nazo zonke iifayile zayo?</value>
+    <value>Cima i-mod ye-MoonBlox "{0}" kunye nazo zonke iifayile zayo?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Umhleli weMod: {0}</value>
@@ -7438,7 +7438,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Iifayile ze-Icon (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Iimodyuli ze-Voidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>Iimodyuli ze-MoonBlox (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Loo fayile ayilophawu olusebenzayo lwe-.ico.</value>
@@ -7461,7 +7461,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Iphayini enekhawuntara kunye namaqhosha okukhangela ngokukhawuleza.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Yongeza elalo iphepha kwibar esecaleni ye-Voidstrap.</value>
+    <value>Yongeza elalo iphepha kwibar esecaleni ye-MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Ufaka umbala kwakhona kwi-app yonke kwaye utshintshe ukusondeza kunye neebhena zihlala.</value>
@@ -7470,7 +7470,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
     <value>Ithiya ngokutsha, ifihle kwaye itshintshe ii-iyikhoni zezinto zebar esecaleni.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Hlela i- FastFlags kunye ne-Voidstrap useto kwipaneli.</value>
+    <value>Hlela i- FastFlags kunye ne-MoonBlox useto kwipaneli.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Iphendula kumdlalo we Roblox ujoyina kwaye uqalise iindawo.</value>
@@ -7519,7 +7519,7 @@ Thumela loo fayile kuye nabani na okuncedayo. Iinkcukacha zomntu ezifana negama 
 
 {3}
 
-Voidstrap ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakela, kwaye ibuze phambi kokuba uvule imod.</value>
+MoonBlox ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakela, kwaye ibuze phambi kokuba uvule imod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" ayikwazanga kufakwa:
@@ -7532,7 +7532,7 @@ Voidstrap ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakel
     <value>Phuma</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Umalunga nokuphuma kwi-Voidstrap (@{0}). Uqinisekile ufuna ukuqhubeka?</value>
+    <value>Umalunga nokuphuma kwi-MoonBlox (@{0}). Uqinisekile ufuna ukuqhubeka?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Sayina ungene nge- GitHub ukupapasha iimodyuli zakho. Ukufakela iimods akufuni akhawunti.</value>
@@ -7544,7 +7544,7 @@ Voidstrap ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakel
     <value>Sayina ungene nge- GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Vula GitHub, faka le khowudi kwaye uvume Voidstrap. I-Voidstrap icela kuphela ufikelelo kwiindawo zokugcina zikawonke-wonke, ukuze ikwazi ukukuvulela izicelo zotsalo.</value>
+    <value>Vula GitHub, faka le khowudi kwaye uvume MoonBlox. I-MoonBlox icela kuphela ufikelelo kwiindawo zokugcina zikawonke-wonke, ukuze ikwazi ukukuvulela izicelo zotsalo.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopa ikhowudi</value>
@@ -7559,13 +7559,13 @@ Voidstrap ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakel
     <value>Ukungena akusebenzanga: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Papasha le mod kwilayibrari yeemodeli ze-Voidstrap</value>
+    <value>Papasha le mod kwilayibrari yeemodeli ze-MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Ukupapasha i- {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>I-Voidstrap ilayisha le mod kwiakhawunti yakho ye- GitHub @{0} kwaye ivula isicelo sokutsala. Umlondolozi uyayihlola phambi kokuba nabani na ayifake, kwaye yiakhawunti yakho kuphela enokuyihlaziya kamva.</value>
+    <value>I-MoonBlox ilayisha le mod kwiakhawunti yakho ye- GitHub @{0} kwaye ivula isicelo sokutsala. Umlondolozi uyayihlola phambi kokuba nabani na ayifake, kwaye yiakhawunti yakho kuphela enokuyihlaziya kamva.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Ukujonga imod</value>
@@ -7625,7 +7625,7 @@ Voidstrap ijonga yonke ifayile ngokuchasene nethala leencwadi phambi kokuyifakel
     <value>Igama</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ezi mods ze-Voidstrap ziye zathotywa kwithala leencwadi kwaye ziye zacinywa:
+    <value>Ezi mods ze-MoonBlox ziye zathotywa kwithala leencwadi kwaye ziye zacinywa:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Faka kunjalo?</value>
     <value>Khipha</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Le mod icela ukusebenzisa iakhawunti yakho ye-Roblox. I-Voidstrap ithumela izicelo zayo kwi-Roblox kuyo, ngoko ke imod ayiboni i-cookie yakho yokungena kwaye ayikwazi ukuyithumela naphi na. Inokufunda kuphela ulwazi, ungathengi, urhwebo okanye utshintshe izicwangciso. Vumela oku kuphela ukuba uyayithemba imod.</value>
+    <value>Le mod icela ukusebenzisa iakhawunti yakho ye-Roblox. I-MoonBlox ithumela izicelo zayo kwi-Roblox kuyo, ngoko ke imod ayiboni i-cookie yakho yokungena kwaye ayikwazi ukuyithumela naphi na. Inokufunda kuphela ulwazi, ungathengi, urhwebo okanye utshintshe izicwangciso. Vumela oku kuphela ukuba uyayithemba imod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Isebenzisa i-akhawunti yakho ye-Roblox (funda kuphela, soze yakubona ukungena kwakho)</value>
@@ -7684,7 +7684,7 @@ Faka kunjalo?</value>
 
 {0}
 
-Iimodyuli eziQhubekileyo zinokwenza i-Roblox ibonakale okanye iziphathe ngendlela engaqhelekanga, kodwa oku akunako ukungqubana Voidstrap. Cima enye yazo ukuba kukho into engalunganga.</value>
+Iimodyuli eziQhubekileyo zinokwenza i-Roblox ibonakale okanye iziphathe ngendlela engaqhelekanga, kodwa oku akunako ukungqubana MoonBlox. Cima enye yazo ukuba kukho into engalunganga.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Useto lweMod</value>
@@ -7696,13 +7696,13 @@ Iimodyuli eziQhubekileyo zinokwenza i-Roblox ibonakale okanye iziphathe ngendlel
     <value>Iingxaki ezicacileyo</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Mod ikhowudi</value>
+    <value>MoonBlox Mod ikhowudi</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Ikhowudi yeMod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Khangela kwaye uhlele ikhowudi yeemodyuli zakho ze-Voidstrap</value>
+    <value>Khangela kwaye uhlele ikhowudi yeemodyuli zakho ze-MoonBlox</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Ifayile</value>
@@ -7792,7 +7792,7 @@ Iimodyuli eziQhubekileyo zinokwenza i-Roblox ibonakale okanye iziphathe ngendlel
     <value>Imifanekiso|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Le mod icela amandla ongezelelweyo. Iyakwazi ukuqhuba ikhowudi yayo ngaphakathi Voidstrap, gcina iifayile kwifolda yayo okanye uvule iifestile zewebhu. I-Voidstrap iibhloko iinkqubo, ezinye iifolda kunye nokungena kwakho kwe-Roblox, kodwa akukho khuseleko lugqibeleleyo. Qhubeka kuphela ukuba uthembela ngokupheleleyo ukuba ngubani owenze le mod. Uya kubuzwa kwakhona xa imod itshintsha.
+    <value>Le mod icela amandla ongezelelweyo. Iyakwazi ukuqhuba ikhowudi yayo ngaphakathi MoonBlox, gcina iifayile kwifolda yayo okanye uvule iifestile zewebhu. I-MoonBlox iibhloko iinkqubo, ezinye iifolda kunye nokungena kwakho kwe-Roblox, kodwa akukho khuseleko lugqibeleleyo. Qhubeka kuphela ukuba uthembela ngokupheleleyo ukuba ngubani owenze le mod. Uya kubuzwa kwakhona xa imod itshintsha.
 
 uyayivumela?</value>
   </data>
@@ -7995,7 +7995,7 @@ uyayivumela?</value>
     <value>Injini ye-Spotify kufanele iqale nini?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Khetha ukuba i-Voidstrap iqalise nini umdlali ongaphakathi. Iqhosha loKuqala lihlala liqala umdlali.</value>
+    <value>Khetha ukuba i-MoonBlox iqalise nini umdlali ongaphakathi. Iqhosha loKuqala lihlala liqala umdlali.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Kuphela xa ndicofa uQalisa</value>
@@ -8007,7 +8007,7 @@ uyayivumela?</value>
     <value>Xa ndivula umdlali woMculo</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Xa kuqala i-Voidstrap</value>
+    <value>Xa kuqala i-MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Iqhosha elithi Yeka livala umdlali ongaphakathi kwaye limise nawuphi na umculo we-Spotify odlalayo.</value>
@@ -8052,7 +8052,7 @@ uyayivumela?</value>
     <value>Qalisa i-Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>I-Void Edit sisandiso se-alpha se-Voidstrap kwaye kusasetyenzwa kuso.</value>
+    <value>I-Void Edit sisandiso se-alpha se-MoonBlox kwaye kusasetyenzwa kuso.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Vula iirekhodi kwi-Void Edit</value>
@@ -8286,7 +8286,7 @@ uyayivumela?</value>
     <value>Dlala lo mdlalo phambi kokuwukala</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ngena kwiakhawunti yakho ye Roblox ku Voidstrap ukuze uvote</value>
+    <value>Ngena kwiakhawunti yakho ye Roblox ku MoonBlox ukuze uvote</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Yisa ezantsi</value>
@@ -8424,10 +8424,10 @@ uyayivumela?</value>
     <value>Khetha iisetingi ze {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Kungeniswe iisetingi ezi {0} kunye ne FastFlags ezi {1} ukusuka ku {2}. Iisetingi ezi {3} bezingenayo isetingi efanayo ku Voidstrap.</value>
+    <value>Kungeniswe iisetingi ezi {0} kunye ne FastFlags ezi {1} ukusuka ku {2}. Iisetingi ezi {3} bezingenayo isetingi efanayo ku MoonBlox.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ezi setingi ziya kusetyenziswa xa ufaka i Voidstrap.</value>
+    <value>Ezi setingi ziya kusetyenziswa xa ufaka i MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Iisetingi azikwazanga ukungeniswa: {0}</value>
@@ -8456,7 +8456,7 @@ Abadlali: {2}</value>
     <value>Funda okungakumbi</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Landela i Voidstrap, ufumane uncedo kwaye uxhase iprojekthi.</value>
+    <value>Landela i MoonBlox, ufumane uncedo kwaye uxhase iprojekthi.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Bahlobo</value>
@@ -8534,7 +8534,7 @@ Abadlali: {2}</value>
     <value>Akukho zihlobo zokubonisa</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Sayina ku-Roblox kwi-Voidstrap ukubona abahlobo bakho</value>
+    <value>Sayina ku-Roblox kwi-MoonBlox ukubona abahlobo bakho</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox akaphendulanga, zama kwakhona emzuzwini</value>
@@ -8723,7 +8723,7 @@ Abadlali: {2}</value>
     <value>Sebenzisa uphawu lomdlalo xa ujoyina</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Bonisa uphawu lomdlalo owujoyinayo kwifestile yokuqalisa endaweni yophawu lwe Voidstrap.</value>
+    <value>Bonisa uphawu lomdlalo owujoyinayo kwifestile yokuqalisa endaweni yophawu lwe MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Fihla ibha yesihloko yesikrini esipheleleyo</value>
@@ -8747,14 +8747,14 @@ Abadlali: {2}</value>
     <value>I-FastFlags yakho yenza i-Roblox ikhethe i-Vulkan, kodwa i-Roblox VR isebenza nge-DirectX 11 kuphela. Yazisa ngeVR kunjalo?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>I-Voidstrap ifaka i-SteamVR nge-Steam kwaye yazisa i-Roblox kwi-headset yakho, kodwa ezinye iimpawu ze-Voidstrap azikwazi ukufikelela kwi-SteamVR:
+    <value>I-MoonBlox ifaka i-SteamVR nge-Steam kwaye yazisa i-Roblox kwi-headset yakho, kodwa ezinye iimpawu ze-MoonBlox azikwazi ukufikelela kwi-SteamVR:
 
 • Ukwaleka okunje ngekhawuntara ye-FPS, i-crosshair, ii-keystrokes kunye nolwazi lweseva alubonakali ngaphakathi kweseti yentloko.
 • I-RiShade kunye nezinye iishader azisebenzi kwi-VR
 • Ukuhamba kabini, i-Snap Tap kunye nesilawuli esibonakalayo asisebenzi kunye nabalawuli beVR
 • Umlindi webar yesihloko, ukulungiswa kwefestile kunye neenketho zesikrini esigcweleyo sichaphazela kuphela isipili sedesktop
 • Ukuvula i-FPS akusebenzi, i-headset yakho ibeka ireyithi yesakhelo
-• Iisetingi ze-SteamVR, uhlaziyo kunye nokwaleka kwayo kulawulwa yi-Steam, hayi i-Voidstrap
+• Iisetingi ze-SteamVR, uhlaziyo kunye nokwaleka kwayo kulawulwa yi-Steam, hayi i-MoonBlox
 
 Faka i-SteamVR ngoku?</value>
   </data>
@@ -9005,13 +9005,13 @@ Faka i-SteamVR ngoku?</value>
     <value>Ukunyanzela inqanaba lomgangatho we FRM kunokubangela iingxaki zokubona kweminye imidlalo. Yisebenzise ngononophelo.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Ukuziphatha kwefestile ye Voidstrap</value>
+    <value>Ukuziphatha kwefestile ye MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Gcina i Voidstrap ivuliwe emva kokuvula i Roblox</value>
+    <value>Gcina i MoonBlox ivuliwe emva kokuvula i Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Vula kwakhona i Voidstrap emva kokuvalwa kwe Roblox</value>
+    <value>Vula kwakhona i MoonBlox emva kokuvalwa kwe Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Ilayisensi yeGNU GPL 3.0</value>
@@ -9149,7 +9149,7 @@ Faka i-SteamVR ngoku?</value>
     <value>Yenza impendulo ye Roblox isebenze</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>URoblox kunye ne Voidstrap banokubhala ngaphezulu impendulo yomlawuli omnye xa zombini zivuliwe.</value>
+    <value>URoblox kunye ne MoonBlox banokubhala ngaphezulu impendulo yomlawuli omnye xa zombini zivuliwe.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Qwalasela ukungcangcazela kwesilawuli kunye nezivuseleli eziguqukayo.</value>
@@ -9167,7 +9167,7 @@ Faka i-SteamVR ngoku?</value>
     <value>Ukulayisha kungathatha ixesha elide</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Gcina i Voidstrap ivuliwe xa i Roblox iqalisa, yivule kwakhona kwiphepha laseKhaya xa i Roblox ivala, okanye wenze zombini.</value>
+    <value>Gcina i MoonBlox ivuliwe xa i Roblox iqalisa, yivule kwakhona kwiphepha laseKhaya xa i Roblox ivala, okanye wenze zombini.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Ngokubanzi</value>
@@ -9386,7 +9386,7 @@ Faka i-SteamVR ngoku?</value>
     <value>Unlimited</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap Injini yokuSebenza okuPhakamileyo (iZero iLahleko loMgangatho)</value>
+    <value>MoonBlox Injini yokuSebenza okuPhakamileyo (iZero iLahleko loMgangatho)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Nika amandla iNjini yokuSebenza okuphezulu</value>
@@ -9413,7 +9413,7 @@ Faka i-SteamVR ngoku?</value>
     <value>Isebenzisa Ibhokisi yemeyile kathathu ibuffering ngaphandle kweVSync stall kunye nemida NVIDIA enikezelwe kwangaphambili isakhelo sifola kwisakhelo esi-1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Iseshoni ye-Voidstrap Linux kunye nomboniso</value>
+    <value>Iseshoni ye-MoonBlox Linux kunye nomboniso</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Isimaphambili somyalelo ozikhethelayo esifana ne-mangohud okanye i-gamemoderun ibekwe phambi kwe-Mocktail xa isungulwa.</value>
@@ -9534,16 +9534,16 @@ Khetha isiqulathi seefayili esahlukileyo uze uzame kwakhona.</value>
     <value>Sober ayikwazanga kususwa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Tshintshela kwiMowudi yeDesktop ukongeza i-Roblox kunye ne-Voidstrap kwithala leencwadi lakho le-Steam, i-Steam kufuneka ivale okomzuzwana ngelixa ilayibrari yayo ihlaziywa.</value>
+    <value>Tshintshela kwiMowudi yeDesktop ukongeza i-Roblox kunye ne-MoonBlox kwithala leencwadi lakho le-Steam, i-Steam kufuneka ivale okomzuzwana ngelixa ilayibrari yayo ihlaziywa.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Yongeza i-Roblox kunye ne-Voidstrap kwithala leencwadi lakho le-Steam ngomsebenzi wobugcisa, ukuze zivuleke kwiMowudi yoMdlalo kwi-SteamOS nakwi-Steam Deck.</value>
+    <value>Yongeza i-Roblox kunye ne-MoonBlox kwithala leencwadi lakho le-Steam ngomsebenzi wobugcisa, ukuze zivuleke kwiMowudi yoMdlalo kwi-SteamOS nakwi-Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Ufikelelo lulungile. I-Snap Tap itshintsha kuphela izitshixo ezidityanisiweyo ngelixa i-Roblox igxile.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Yenza i-Voidstrap isebenze kwiiSetingi zeNkqubo, iBucala kunye noKhuseleko, ukuFikelela. Buyela apha kwaye uvule i-Snap Tap emva kokunika ufikelelo.</value>
+    <value>Yenza i-MoonBlox isebenze kwiiSetingi zeNkqubo, iBucala kunye noKhuseleko, ukuFikelela. Buyela apha kwaye uvule i-Snap Tap emva kokunika ufikelelo.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Nika ufikelelo kube kanye ukuze i-Snap Tap ithathe ikhibhodi ngelixa i Roblox igxile.</value>
@@ -9561,7 +9561,7 @@ Khetha isiqulathi seefayili esahlukileyo uze uzame kwakhona.</value>
     <value>Akukho khibhodi ifunyenweyo</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>I-Voidstrap ayikakwazi ukusebenzisa ikhibhodi yakho</value>
+    <value>I-MoonBlox ayikakwazi ukusebenzisa ikhibhodi yakho</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Nika ufikelelo lwekhibhodi ngoku? Iphasiwedi yakho iya kubuzwa kube kanye.</value>
@@ -10003,7 +10003,7 @@ Vula i-RiShade?</value>
     <value>Khetha umfanekiso wemvelaphi</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Khetha indawo entsha yokufaka i-Voidstrap</value>
+    <value>Khetha indawo entsha yokufaka i-MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ilayisha iimod ukusuka {0}</value>
@@ -10057,7 +10057,7 @@ Vula i-RiShade?</value>
     <value>Iyahambisa</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Fumana incwadi yakho ye-VoidstrapClient</value>
+    <value>Fumana incwadi yakho ye-MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Khetha incwadi yeprojekthi ye-Rojo</value>
@@ -10066,7 +10066,7 @@ Vula i-RiShade?</value>
     <value>I-Roblox igcina i-textures zayo okwangoku, kuba i-Fast Flags zicinyiwe okanye zisebenza kwi-Roblox Studio kuphela.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Iyaqalisa i-Voidstrap</value>
+    <value>Iyaqalisa i-MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Khetha isandi sokusweleka esikhethekileyo</value>
@@ -10237,7 +10237,7 @@ Vula i-RiShade?</value>
     <value>I-ReShade iqhagamshela kumanyathelo okuzoba e-Vulkan e-Roblox kwaye ithathe i-buffer yobunzulu kunye nemifanekiso ye-swapchain, ngoko iziphumo zobunzulu zisebenza ngaphandle kokuchukumisa ii-shader ze-Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>I-Voidstrap ikhuphela ipakethe esemthethweni ye-shader ye-ReShade okokuqala xa uyivula. Khetha iziphumo ngezantsi, ziya kusebenza xa i-Roblox iqala kwakhona. Emdlalweni, cofa i-Home ukuvula imenyu ye-ReShade kunye ne-Scroll Lock ukuvula okanye ukucima iziphumo.</value>
+    <value>I-MoonBlox ikhuphela ipakethe esemthethweni ye-shader ye-ReShade okokuqala xa uyivula. Khetha iziphumo ngezantsi, ziya kusebenza xa i-Roblox iqala kwakhona. Emdlalweni, cofa i-Home ukuvula imenyu ye-ReShade kunye ne-Scroll Lock ukuvula okanye ukucima iziphumo.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Ukubamba ubunzulu</value>
@@ -10276,7 +10276,7 @@ Vula i-RiShade?</value>
     <value>Impembelelo kunye neekhredithi</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap ngekhe ibekho ngaphandle kweeprojekthi nabantu abangezantsi. Enkosi lonke.</value>
+    <value>MoonBlox ngekhe ibekho ngaphandle kweeprojekthi nabantu abangezantsi. Enkosi lonke.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Ukuphefumlelwa</value>
@@ -10315,7 +10315,7 @@ Vula i-RiShade?</value>
     <value>Ngu returnrqt, onelayisensi egciniweyo.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Ngo lepoco, ithala leencwadi le-UI ngasemva kwe Voidstrap yonke ifestile, esetyenziswa ngokwefolokhwe yethu.</value>
+    <value>Ngo lepoco, ithala leencwadi le-UI ngasemva kwe MoonBlox yonke ifestile, esetyenziswa ngokwefolokhwe yethu.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Ngo crosire, ixesha lokusebenza le-shader RiShade liyabaleka.</value>
@@ -10357,10 +10357,10 @@ Vula i-RiShade?</value>
     <value>Iintshukumo zeakhawunti</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Susa kwi Voidstrap</value>
+    <value>Susa kwi MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Oku kucima ukungena okugciniweyo kwi Voidstrap. Iakhawunti yakho ye Roblox ayitshintshwanga.</value>
+    <value>Oku kucima ukungena okugciniweyo kwi MoonBlox. Iakhawunti yakho ye Roblox ayitshintshwanga.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Iintengiselwano</value>
@@ -10483,7 +10483,7 @@ Vula i-RiShade?</value>
     <value>Buyela kwimenyu yesiqalisi xa uvala</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Ukuvala iisetingi ngo Vala okanye iqhosha X kukubuyisela kwimenyu yesiqalisi se Voidstrap endaweni yokuphuma.</value>
+    <value>Ukuvala iisetingi ngo Vala okanye iqhosha X kukubuyisela kwimenyu yesiqalisi se MoonBlox endaweni yokuphuma.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Akukho silawuli se DualSense okanye Xbox esikhoyo. Qhagamshela esinye uze uvale ezinye izixhobo zesilawuli ukuba sixakekile.</value>
@@ -10546,13 +10546,13 @@ Vula i-RiShade?</value>
     <value>Konke kulungile</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>I-Voidstrap ifakiwe. I-Roblox iza kukhutshelwa okokuqala xa uyiqalisa.</value>
+    <value>I-MoonBlox ifakiwe. I-Roblox iza kukhutshelwa okokuqala xa uyiqalisa.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>I-Roblox nayo ifakwa apha.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>I-Voidstrap igcina iisetingi zayo kunye neemod apha.</value>
+    <value>I-MoonBlox igcina iisetingi zayo kunye neemod apha.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>ukukhetha</value>
@@ -10801,7 +10801,7 @@ Vula i-RiShade?</value>
     <value>Kukho into engahambanga kakuhle ku RoReview, zama kwakhona kamva kancinci</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Ngena kwiakhawunti yakho ye Roblox ku Voidstrap ukuze usebenzise i RoReview</value>
+    <value>Ngena kwiakhawunti yakho ye Roblox ku MoonBlox ukuze usebenzise i RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Cima uphononongo lwakho? Oku akunakubuyiselwa umva.</value>
@@ -11050,7 +11050,7 @@ Vula i-RiShade?</value>
     <value>Akukho mntu unokuboniswa apha.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Sayina ku-Roblox kwi-Voidstrap ukubona abahlobo, iibheji nobume be-intanethi.</value>
+    <value>Sayina ku-Roblox kwi-MoonBlox ukubona abahlobo, iibheji nobume be-intanethi.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Ezinye iinxalenye zale profayile azikwazanga ukulayishwa.</value>

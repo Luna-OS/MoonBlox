@@ -26,7 +26,7 @@ public partial class Bootstrapper
                 {
                     string label = labels.TryGetValue(current, out string? name) && !string.IsNullOrWhiteSpace(name)
                         ? name
-                        : "VoidstrapMods";
+                        : "MoonBloxMods";
                     detail = label + ": " + Path.GetFileName(current);
                 }
                 string text = FormatModStatus(Strings.Bootstrapper_Status_ApplyingModProgress, Math.Min(done, total), total, detail).TrimEnd();
@@ -245,7 +245,7 @@ public partial class Bootstrapper
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "mods:nativecode",
                 "Some mod files were skipped",
-                "Roblox closes itself as soon as it finds programs or DLL files, like the dxgi.dll that ReShade installs, in its folder. Voidstrap skipped these mod files so Roblox can start: "
+                "Roblox closes itself as soon as it finds programs or DLL files, like the dxgi.dll that ReShade installs, in its folder. MoonBlox skipped these mod files so Roblox can start: "
                     + names
             );
         }

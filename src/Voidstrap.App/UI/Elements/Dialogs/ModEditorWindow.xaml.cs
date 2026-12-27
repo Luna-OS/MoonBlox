@@ -323,7 +323,7 @@ public partial class ModEditorWindow : WpfUiWindow
         try
         {
             string root = file.ConfigsFolder;
-            string assetFolder = Path.Combine(root, "Voidstrap Mods");
+            string assetFolder = Path.Combine(root, "MoonBlox Mods");
             if (!Directory.Exists(assetFolder))
             {
                 return [];

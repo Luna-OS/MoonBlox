@@ -116,7 +116,7 @@ internal static partial class KeystrokeInputService
                 reported = access;
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    access ? "Reading keys through the macOS event tap" : "macOS hides key presses until Voidstrap is allowed under Input Monitoring"
+                    access ? "Reading keys through the macOS event tap" : "macOS hides key presses until MoonBlox is allowed under Input Monitoring"
                 );
             }
             if (!RunMacTap(access, session))

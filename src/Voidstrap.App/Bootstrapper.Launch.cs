@@ -149,7 +149,7 @@ public partial class Bootstrapper
                 App.State.Prop.LastSafeLaunchResult = SafeLaunchCache;
                 App.State.Save();
                 string cacheWorked =
-                    "Roblox started once Voidstrap reset Roblox's local cache in "
+                    "Roblox started once MoonBlox reset Roblox's local cache in "
                     + RobloxLocalReset.Root
                     + ", so a damaged cache there made Roblox crash while starting. Your login and graphics settings were kept, and Roblox rebuilds the cache by itself."
                     + (
@@ -170,11 +170,11 @@ public partial class Bootstrapper
                 App.State.Prop.LastSafeLaunchResult = SafeLaunchWorked;
                 App.State.Save();
                 string safeWorked = Voidstrap.Utility.Platform.UsesLinuxHost
-                    ? "Roblox started once Voidstrap launched it without your mods, FastFlags, matchmaker and launch integrations, so one of those made Roblox crash while starting. They are all back on for your next launch. If Roblox crashes again, turn your mods off in My Mods first, then reset your FastFlags, then turn off AssetWarp, until it starts."
-                    : "Roblox started once Voidstrap launched it without your mods, FastFlags, matchmaker and launch integrations, so one of those made Roblox crash while starting. They are all back on for your next launch. If Roblox crashes again, turn your mods off in My Mods first, then reset your FastFlags, until it starts.";
+                    ? "Roblox started once MoonBlox launched it without your mods, FastFlags, matchmaker and launch integrations, so one of those made Roblox crash while starting. They are all back on for your next launch. If Roblox crashes again, turn your mods off in My Mods first, then reset your FastFlags, then turn off AssetWarp, until it starts."
+                    : "Roblox started once MoonBlox launched it without your mods, FastFlags, matchmaker and launch integrations, so one of those made Roblox crash while starting. They are all back on for your next launch. If Roblox crashes again, turn your mods off in My Mods first, then reset your FastFlags, until it starts.";
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    "Safe launch reached the Roblox renderer, the crash comes from something Voidstrap adds"
+                    "Safe launch reached the Roblox renderer, the crash comes from something MoonBlox adds"
                 );
                 Voidstrap.Utility.AppNotifications.RecordInfo("roblox:safelaunchworked", "Roblox started in a safe launch", safeWorked);
                 Frontend.ShowMessageBox(safeWorked, MessageBoxImage.Information);
@@ -354,7 +354,7 @@ public partial class Bootstrapper
         }
         App.Logger.WriteLine(
             LOG_IDENT,
-            "Checking the launch for the Voidstrap Matchmaker, maximum 20 seconds"
+            "Checking the launch for the MoonBlox Matchmaker, maximum 20 seconds"
         );
         onSearching?.Invoke();
         MatchmakerDispatchTarget result = await ResolveMatchmakerDispatchTargetAsync(
@@ -368,25 +368,25 @@ public partial class Bootstrapper
             case MatchmakerRewriteOutcome.Rewritten:
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    "Voidstrap Matchmaker rewrote launch URL to the closest server JobId."
+                    "MoonBlox Matchmaker rewrote launch URL to the closest server JobId."
                 );
                 break;
             case MatchmakerRewriteOutcome.Unchanged:
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    "Voidstrap Matchmaker did not rewrite launch URL."
+                    "MoonBlox Matchmaker did not rewrite launch URL."
                 );
                 break;
             case MatchmakerRewriteOutcome.Cancelled:
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    "Voidstrap Matchmaker timed out, launching with the original URL."
+                    "MoonBlox Matchmaker timed out, launching with the original URL."
                 );
                 break;
             case MatchmakerRewriteOutcome.Failed:
                 App.Logger.WriteLine(
                     LOG_IDENT,
-                    "Voidstrap Matchmaker error, launching with the original URL: " + result.Error
+                    "MoonBlox Matchmaker error, launching with the original URL: " + result.Error
                 );
                 break;
         }
@@ -480,7 +480,7 @@ public partial class Bootstrapper
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "roblox:startupcrash",
                 "Roblox crashed while starting",
-                "Roblox crashed before it finished loading, so Voidstrap relaunched it automatically."
+                "Roblox crashed before it finished loading, so MoonBlox relaunched it automatically."
             );
             SetStatus("Roblox crashed while starting, trying again");
             existingLogs = GetExistingLogFiles(rbxLogDir);
@@ -750,7 +750,7 @@ public partial class Bootstrapper
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "roblox:cachereset",
                 "Resetting the Roblox cache",
-                "Roblox crashed in a safe launch too, so Voidstrap is moving Roblox's local cache aside and trying once more. Your login and graphics settings are kept."
+                "Roblox crashed in a safe launch too, so MoonBlox is moving Roblox's local cache aside and trying once more. Your login and graphics settings are kept."
             );
             if (App.RestartApplication(App.LaunchSettings.Args))
                 return;
@@ -764,9 +764,9 @@ public partial class Bootstrapper
             App.State.Prop.LastSafeLaunchResult = SafeLaunchCrashed;
             App.State.Save();
             string outside = Voidstrap.Utility.Platform.UsesLinuxHost
-                ? "Roblox still crashes while starting with a fresh install, a reset Roblox cache and everything Voidstrap adds turned off: no mods, no FastFlags, no matchmaker and no launch integrations. The crash is inside the Roblox client or this PC, not in your Voidstrap setup. Update your graphics driver, close overlays and antivirus tools that inject into games, and try launching Roblox without Voidstrap to confirm."
-                : "Roblox still crashes while starting with a fresh install, a reset Roblox cache and everything Voidstrap adds turned off: no mods, no FastFlags, no matchmaker and no launch integrations. The crash is inside the Roblox client or this PC, not in your Voidstrap setup. Update your graphics driver, close overlays and antivirus tools that inject into games, and try launching Roblox without Voidstrap to confirm.";
-            App.Logger.WriteLine(LOG_IDENT, "Safe launch also crashed, the crash is outside anything Voidstrap adds");
+                ? "Roblox still crashes while starting with a fresh install, a reset Roblox cache and everything MoonBlox adds turned off: no mods, no FastFlags, no matchmaker and no launch integrations. The crash is inside the Roblox client or this PC, not in your MoonBlox setup. Update your graphics driver, close overlays and antivirus tools that inject into games, and try launching Roblox without MoonBlox to confirm."
+                : "Roblox still crashes while starting with a fresh install, a reset Roblox cache and everything MoonBlox adds turned off: no mods, no FastFlags, no matchmaker and no launch integrations. The crash is inside the Roblox client or this PC, not in your MoonBlox setup. Update your graphics driver, close overlays and antivirus tools that inject into games, and try launching Roblox without MoonBlox to confirm.";
+            App.Logger.WriteLine(LOG_IDENT, "Safe launch also crashed, the crash is outside anything MoonBlox adds");
             Voidstrap.Utility.AppNotifications.RecordInfo("roblox:safelaunchcrashed", "Roblox crashes even in a safe launch", outside);
             Frontend.ShowMessageBox(outside, MessageBoxImage.Warning);
             return;
@@ -788,16 +788,16 @@ public partial class Bootstrapper
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "roblox:startupcrashreinstall",
                 "Roblox kept crashing while starting",
-                "Voidstrap installed a fresh copy of Roblox because the installed one kept crashing while starting."
+                "MoonBlox installed a fresh copy of Roblox because the installed one kept crashing while starting."
             );
             if (App.RestartApplication(App.LaunchSettings.Args))
                 return;
-            App.Logger.WriteLine(LOG_IDENT, "The automatic reinstall could not restart Voidstrap");
+            App.Logger.WriteLine(LOG_IDENT, "The automatic reinstall could not restart MoonBlox");
         }
         if (App.State.Prop.LastSafeLaunchResult == SafeLaunchCrashed)
         {
             const string confirmed =
-                "Roblox crashed while starting again. A safe launch in the last few hours already crashed the same way with a fresh Roblox install, a reset Roblox cache and nothing from Voidstrap turned on, so this crash is inside the Roblox client or this PC, not your Voidstrap setup. Update your graphics driver from your GPU maker's website, close overlays and antivirus tools that inject into games, and check whether Roblox starts from the official Roblox launcher.";
+                "Roblox crashed while starting again. A safe launch in the last few hours already crashed the same way with a fresh Roblox install, a reset Roblox cache and nothing from MoonBlox turned on, so this crash is inside the Roblox client or this PC, not your MoonBlox setup. Update your graphics driver from your GPU maker's website, close overlays and antivirus tools that inject into games, and check whether Roblox starts from the official Roblox launcher.";
             App.Logger.WriteLine(LOG_IDENT, "Skipping another reinstall, the last safe launch already crashed");
             Voidstrap.Utility.AppNotifications.RecordInfo("roblox:safelaunchcrashed", "Roblox crashes even in a safe launch", confirmed);
             Frontend.ShowMessageBox(confirmed, MessageBoxImage.Warning);
@@ -810,7 +810,7 @@ public partial class Bootstrapper
                 : "Roblox crashed while starting again. A safe launch in the last few hours worked once your mods, FastFlags and launch integrations were turned off, so one of those makes Roblox crash. Turn your mods off in My Mods first, then reset your FastFlags, until Roblox starts.";
             App.Logger.WriteLine(
                 LOG_IDENT,
-                "Skipping another reinstall, the last safe launch worked so the cause is a Voidstrap addition"
+                "Skipping another reinstall, the last safe launch worked so the cause is a MoonBlox addition"
             );
             Voidstrap.Utility.AppNotifications.RecordInfo("roblox:safelaunchworked", "Roblox started in a safe launch", modsCause);
             Frontend.ShowMessageBox(modsCause, MessageBoxImage.Warning);
@@ -818,8 +818,8 @@ public partial class Bootstrapper
         }
         string message =
             disabled.Count == 0
-                ? "Roblox kept crashing while starting, so Voidstrap exhausted every retry. You can install a fresh copy of Roblox, open the startup log, or close this message."
-                : "Roblox crashed while loading your mods, so Voidstrap turned these off:\n\n"
+                ? "Roblox kept crashing while starting, so MoonBlox exhausted every retry. You can install a fresh copy of Roblox, open the startup log, or close this message."
+                : "Roblox crashed while loading your mods, so MoonBlox turned these off:\n\n"
                     + string.Join("\n", disabled.Select(name => "  " + name))
                     + "\n\nYou can turn them back on in the settings. You can also install a fresh copy of Roblox or open the startup log.";
         Voidstrap.Utility.AppNotifications.RecordInfo("roblox:startupcrashrepeated", "Roblox kept crashing while starting", message);
@@ -842,7 +842,7 @@ public partial class Bootstrapper
                 "A fresh Roblox installation was requested after repeated startup crashes"
             );
             if (!App.RestartApplication(App.LaunchSettings.Args))
-                Frontend.ShowMessageBox("Voidstrap could not restart. Launch it again to reinstall Roblox.", MessageBoxImage.Error);
+                Frontend.ShowMessageBox("MoonBlox could not restart. Launch it again to reinstall Roblox.", MessageBoxImage.Error);
         }
         else if (result == MessageBoxResult.No)
         {

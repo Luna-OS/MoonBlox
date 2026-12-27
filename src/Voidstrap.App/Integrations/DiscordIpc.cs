@@ -135,7 +135,7 @@ internal static class DiscordIpc
     );
 
     internal const string ClientWithoutRichPresenceMessage =
-        "Discord is running, but Voidstrap could not reach its Rich Presence connection. If you use Vesktop, Equibop or another modified client, turn on its Rich Presence (arRPC) option, then try again.";
+        "Discord is running, but MoonBlox could not reach its Rich Presence connection. If you use Vesktop, Equibop or another modified client, turn on its Rich Presence (arRPC) option, then try again.";
 
     internal static string MissingPipeMessage =>
         !Voidstrap.Utility.Platform.IsWindows && IsDiscordClientRunning() ? ClientWithoutRichPresenceMessage : "Discord is not running.";

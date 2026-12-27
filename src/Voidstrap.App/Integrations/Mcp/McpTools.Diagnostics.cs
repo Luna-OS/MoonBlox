@@ -67,7 +67,7 @@ public static partial class McpTools
             {
                 ["summary"] =
                     issues.Count == 0
-                        ? "No broken Voidstrap state was found."
+                        ? "No broken MoonBlox state was found."
                         : $"{issues.Count} problem(s) found, apply one with fix_app_issue using its fix and target.",
                 ["issues"] = issueArray,
                 ["recentErrors"] = errors,
@@ -92,7 +92,7 @@ public static partial class McpTools
                         new AppIssue(
                             "custom_app_theme_invalid",
                             "error",
-                            "The custom Voidstrap UI theme does not load: " + string.Join(" ", result.Errors.Take(2)),
+                            "The custom MoonBlox UI theme does not load: " + string.Join(" ", result.Errors.Take(2)),
                             "reset_custom_app_theme"
                         )
                     );
@@ -104,7 +104,7 @@ public static partial class McpTools
                 new AppIssue(
                     "custom_app_theme_unreadable",
                     "error",
-                    "The custom Voidstrap UI theme file cannot be read: " + ex.Message,
+                    "The custom MoonBlox UI theme file cannot be read: " + ex.Message,
                     "reset_custom_app_theme"
                 )
             );
@@ -209,7 +209,7 @@ public static partial class McpTools
                         }
                     );
                     return new McpToolResult(
-                        "Moved the broken custom theme to CustomTheme.xaml.broken and switched Voidstrap to the Dark theme."
+                        "Moved the broken custom theme to CustomTheme.xaml.broken and switched MoonBlox to the Dark theme."
                     );
                 }
             case "reset_bootstrapper_theme":
@@ -298,7 +298,7 @@ public static partial class McpTools
                 }
             case "clear_error_notifications":
                 AppNotifications.Clear();
-                return new McpToolResult("Cleared Voidstrap's error notifications.");
+                return new McpToolResult("Cleared MoonBlox's error notifications.");
             case "move_roblox_cache_aside":
                 {
                     Process[] running = Process.GetProcessesByName(App.RobloxPlayerAppName);

@@ -330,7 +330,7 @@ public static class SpotifyDesktopSession
                 if (!_macDeniedLogged)
                 {
                     _macDeniedLogged = true;
-                    App.Logger.WriteLine(LOG_IDENT, "macOS blocked access to Spotify, allow Voidstrap under System Settings, Privacy and Security, Automation");
+                    App.Logger.WriteLine(LOG_IDENT, "macOS blocked access to Spotify, allow MoonBlox under System Settings, Privacy and Security, Automation");
                 }
             }
             return null;

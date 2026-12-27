@@ -530,7 +530,7 @@ public static partial class RoReviewService
             using HttpRequestMessage req = new(method, url);
             if (body != null)
                 req.Content = new StringContent(body, Encoding.UTF8, "application/json");
-            req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             using HttpResponseMessage res = await RobloxClient.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
             if (res.IsSuccessStatusCode)
                 return JsonDocument.Parse(await Utility.Http.ReadStringBoundedAsync(res.Content, MaxResponseBytes, timeout.Token).ConfigureAwait(false));
@@ -718,7 +718,7 @@ public static partial class RoReviewService
         const string LOG_IDENT = "RoReviewService::GetReviewJsonAsync";
 
         using HttpRequestMessage req = new(HttpMethod.Get, url);
-        req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+        req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
         if (session != null)
             req.Headers.TryAddWithoutValidation("Authorization", "Bearer " + session.Token);
 
@@ -1001,7 +1001,7 @@ public static partial class RoReviewService
                 if (field != null)
                     req.Content = new StringContent(JsonSerializer.Serialize(new Dictionary<string, string?> { [field] = value }), Encoding.UTF8, "application/json");
                 req.Headers.TryAddWithoutValidation("Authorization", "Bearer " + session.Token);
-                req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+                req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
                 using HttpResponseMessage res = await Client.SendAsync(req, HttpCompletionOption.ResponseHeadersRead).ConfigureAwait(false);
                 string? reason = ReadServerError(await Utility.Http.ReadStringBoundedAsync(res.Content, MaxResponseBytes, CancellationToken.None).ConfigureAwait(false));
                 if (res.IsSuccessStatusCode && reason == null)
@@ -1215,7 +1215,7 @@ public static partial class RoReviewService
             }
 
             using HttpRequestMessage statusReq = new(HttpMethod.Get, ApiBase + "/api/roblox/oauth/status/" + Uri.EscapeDataString(challenge.SessionId));
-            statusReq.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            statusReq.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             using HttpResponseMessage statusRes = await Client.SendAsync(statusReq, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
             if (!statusRes.IsSuccessStatusCode)
             {
@@ -1246,7 +1246,7 @@ public static partial class RoReviewService
             }
             if (userId != account.UserId)
             {
-                App.Logger.WriteLine(LOG_IDENT, "RoReview was approved for a different Roblox account than the one signed in to Voidstrap");
+                App.Logger.WriteLine(LOG_IDENT, "RoReview was approved for a different Roblox account than the one signed in to MoonBlox");
                 return false;
             }
 
@@ -1278,7 +1278,7 @@ public static partial class RoReviewService
         const string LOG_IDENT = "RoReviewService::StartOAuthChallengeAsync";
 
         using HttpRequestMessage req = new(HttpMethod.Post, ApiBase + "/api/roblox/oauth/challenge");
-        req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+        req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
         using HttpResponseMessage res = await Client.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
         if (!res.IsSuccessStatusCode)
         {
@@ -1367,7 +1367,7 @@ public static partial class RoReviewService
             callback = new Uri(callback.AbsoluteUri + (callback.Query.Length > 0 ? "&" : "?") + "state=" + Uri.EscapeDataString(challenge.SessionId));
 
         using HttpRequestMessage req = new(HttpMethod.Get, callback);
-        req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+        req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
         using HttpResponseMessage res = await Client.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
         if ((int)res.StatusCode >= 400)
         {

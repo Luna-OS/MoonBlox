@@ -222,7 +222,7 @@ internal static class Filesystem
         }
         if (stubborn.Count > 0)
         {
-            string graveyard = Path.Combine(Path.GetTempPath(), "Voidstrap", "PendingDelete", Guid.NewGuid().ToString("N"));
+            string graveyard = Path.Combine(Path.GetTempPath(), "MoonBlox", "PendingDelete", Guid.NewGuid().ToString("N"));
             foreach (string file in stubborn.ToArray())
             {
                 try

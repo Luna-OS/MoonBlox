@@ -91,7 +91,7 @@ public partial class SessionNotificationSettings : Window
             ?? (
                 shortcut.IsSet
                     ? ShortcutHintText
-                    : "No shortcut, so the overlay cannot be opened. Set one here, or use Reset shortcut on the Mods page in Voidstrap settings."
+                    : "No shortcut, so the overlay cannot be opened. Set one here, or use Reset shortcut on the Mods page in MoonBlox settings."
             );
         ShortcutBox.SetResourceReference(Border.BorderBrushProperty, "ControlStrokeColorDefaultBrush");
     }

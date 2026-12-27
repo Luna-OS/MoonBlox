@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap enweghị ike iwepu ụzọ AssetWarp nke fọdụrụ na faịlụ ndị ọbịa Windows. Roblox agaghị enwe ike ibu textures ma ọ bụ akụ ndị ọzọ ruo mgbe ewepụrụ ya. Gbaa Voidstrap dị ka onye nchịkwa iji kpochapụ ya.</value>
+    <value>MoonBlox enweghị ike iwepu ụzọ AssetWarp nke fọdụrụ na faịlụ ndị ọbịa Windows. Roblox agaghị enwe ike ibu textures ma ọ bụ akụ ndị ọzọ ruo mgbe ewepụrụ ya. Gbaa MoonBlox dị ka onye nchịkwa iji kpochapụ ya.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox emechiela Fleasion na AssetWarp, yabụ na ha anaghịzi arụ ọrụ. Voidstrap na-ewepụ ihe niile AssetWarp hapụrụ na sistemụ gị, gụnyere nhazi ya, cache na akwụkwọ nchekwa.
+    <value>Roblox emechiela Fleasion na AssetWarp, yabụ na ha anaghịzi arụ ọrụ. MoonBlox na-ewepụ ihe niile AssetWarp hapụrụ na sistemụ gị, gụnyere nhazi ya, cache na akwụkwọ nchekwa.
 
 Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee iji mechaa nhichapụ ka Roblox na-aga n'ihu na-agba ọsọ.</value>
   </data>
@@ -129,22 +129,22 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Roblox na-ekwu na ịgba ihe karịrị otu Roblox n'otu oge na-emebi Usoro Ojiji ya. Enwere ike ime ihe megide akaụntụ gị maka ya.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>E mepere Roblox nke abụọ, ya mere Voidstrap mechiri ya.</value>
+    <value>E mepere Roblox nke abụọ, ya mere MoonBlox mechiri ya.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Ihe karịrị otu Roblox na-agba ọsọ. Mechie nke karịrị akarị.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap emepeghị {0} n'ihi na o nwere ike imepe Roblox nke abụọ.</value>
+    <value>MoonBlox emepeghị {0} n'ihi na o nwere ike imepe Roblox nke abụọ.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Ị ga-ebu ụzọ wụnye Voidstrap tupu iwepụ ya.</value>
+    <value>Ị ga-ebu ụzọ wụnye MoonBlox tupu iwepụ ya.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap enweghị ohere diski zuru oke iji budata ma wụnye Roblox. Biko hapụ ohere diski wee nwaa ọzọ.</value>
+    <value>MoonBlox enweghị ohere diski zuru oke iji budata ma wụnye Roblox. Biko hapụ ohere diski wee nwaa ọzọ.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Na-etinye mgbanwe Voidstrap...</value>
+    <value>Na-etinye mgbanwe MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Na-ahazi {product}...</value>
@@ -337,10 +337,10 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Ebupụla Voidstrap nke ọma</value>
+    <value>Ebupụla MoonBlox nke ọma</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox na-agba ọsọ ugbu a, mana a ga-emechirịrị tupu iwepu Voidstrap. Ọ ga-amasị gị imechi Roblox ugbu a?</value>
+    <value>Roblox na-agba ọsọ ugbu a, mana a ga-emechirịrị tupu iwepu MoonBlox. Ọ ga-amasị gị imechi Roblox ugbu a?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox chọrọ iji ngwa Windows Media Foundation. Ọ dị gị ka ọ na-efu ha, ikekwe n'ihi na ị na-eji mbipụta N nke Windows. Biko buru ụzọ wụnye ha, wee malite Roblox.</value>
@@ -488,7 +488,7 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Enweghị ike isonye na ihe nkesa ahụ</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Banye site na Ntọala&gt; Onye Mmekọ nkesa ka Voidstrap wee chọta ebe nkesa ọ bụla dị</value>
+    <value>Banye site na Ntọala&gt; Onye Mmekọ nkesa ka MoonBlox wee chọta ebe nkesa ọ bụla dị</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Enweghị ike ịchọta ọnọdụ gị, yabụ enweghị ike ịhọpụta ihe nkesa site na ping</value>
@@ -557,7 +557,7 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Njehie njikọta</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap enweghị ike ijikọ na {0}</value>
+    <value>MoonBlox enweghị ike ijikọ na {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Mwepu mere mgbe ọ na-agba Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Lelee [Voidstrap Wiki]({0}) buru ụzọ hụ ma e jirila ndozi dozie nsogbu a.
+    <value>Lelee [MoonBlox Wiki]({0}) buru ụzọ hụ ma e jirila ndozi dozie nsogbu a.
 
 Ọ bụrụ na ọ bụghị, biko kọọ akụkọ nke a site na [GitHub mbipụta]({1}) yana nnomi faịlụ ndekọ nke emepụtara.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Njehie Voidstrap</value>
+    <value>Njehie MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Omenala</value>
@@ -587,10 +587,10 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Byfron adịgboroja (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klassị)</value>
+    <value>MoonBlox (Klassị)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (iko)</value>
+    <value>MoonBlox (iko)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Ihe nketa (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Acha anụnụ anụnụ</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Ekwalitela Voidstrap ka ọ bụrụ ụdị ọhụrụ</value>
+    <value>Ekwalitela MoonBlox ka ọ bụrụ ụdị ọhụrụ</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Ụdị Voidstrap ị malitere dị iche na ụdị ị rụnyere ugbu a.
+    <value>Ụdị MoonBlox ị malitere dị iche na ụdị ị rụnyere ugbu a.
 Ọ ga-amasị gị ịkwalite ụdị arụnyere ugbu a?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Biko mara na ọ bụghị mgbanwe gị niile ga-adaba ozugbo ruo mgbe imechiri ihe niile mepere emepe Roblox ugbu a.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap na-agba ọsọ</value>
+    <value>MoonBlox na-agba ọsọ</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Aha</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Hazie ka Voidstrap kwesịrị ịdị.</value>
+    <value>Hazie ka MoonBlox kwesịrị ịdị.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Gburugburu Ụwa</value>
@@ -808,13 +808,13 @@ Windows ga-ajụ gị ka ị gosi na ihichapụ akwụkwọ na-esote. Pịa Ee i
     <value>Ọdịdị</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap ga-elele na-akpaghị aka ma melite onwe ya mgbe ịmalitere Roblox.</value>
+    <value>MoonBlox ga-elele na-akpaghị aka ma melite onwe ya mgbe ịmalitere Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Melite Voidstrap na-akpaghị aka</value>
+    <value>Melite MoonBlox na-akpaghị aka</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Hazie ihe Voidstrap kwesịrị ime mgbe ịmalitere Roblox.</value>
+    <value>Hazie ihe MoonBlox kwesịrị ime mgbe ịmalitere Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>A ga-etinye Roblox ọhụrụ na mbido ọzọ.</value>
@@ -893,10 +893,10 @@ ejila nke a ibubata nnukwu "ndepụta ọkọlọtọ" nke ndị ọzọ mere na
     <value>Akara faịlụ</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Enweghị ike itinye Voidstrap ebe a. Biko họrọ ebe dị iche, ma ọ bụ malite iji ọnọdụ ndabara site na ịpị bọtịnụ nrụpụta.</value>
+    <value>Enweghị ike itinye MoonBlox ebe a. Biko họrọ ebe dị iche, ma ọ bụ malite iji ọnọdụ ndabara site na ịpị bọtịnụ nrụpụta.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mpempe akwụkwọ ị họọrọ ịwụnye Voidstrap ka ọ dị adị ma ọ bụghị ihe efu. A na-atụ aro ka etinye Voidstrap na nchekwa nke onwe ya.
+    <value>Mpempe akwụkwọ ị họọrọ ịwụnye MoonBlox ka ọ dị adị ma ọ bụghị ihe efu. A na-atụ aro ka etinye MoonBlox na nchekwa nke onwe ya.
 
 ka akwadoro ịgbanwe gaa na ebe a:
 {0}
@@ -909,7 +909,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Ị ga-edozi ebe awụnyere</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap enweghị ohere ide ihe na ebe wụnye ị họrọla. Biko họrọ ebe ọzọ.</value>
+    <value>MoonBlox enweghị ohere ide ihe na ebe wụnye ị họrọla. Biko họrọ ebe ọzọ.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Nleba anya ihe omume</value>
@@ -960,7 +960,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Apụla na ngwa desktọpụ</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Na-enye ohere maka Voidstrap ịchọpụta egwuregwu Roblox ị na-egwu. Ụfọdụ atụmatụ nwere ike ịchọ nke a.</value>
+    <value>Na-enye ohere maka MoonBlox ịchọpụta egwuregwu Roblox ị na-egwu. Ụfọdụ atụmatụ nwere ike ịchọ nke a.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Kwado nsochi mmemme</value>
@@ -1033,10 +1033,10 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Mgbanwe ga-amalite oge ọzọ ị malitere Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Echekwara ntọala Voidstrap!</value>
+    <value>Echekwara ntọala MoonBlox!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Ntọala Voidstrap</value>
+    <value>Ntọala MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Họrọ asụsụ ọkacha mmasị</value>
@@ -1061,7 +1061,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Asụsụ Tụgharịa akpaghị aka</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Tụgharịa asụsụ interface Voidstrap niile ka ọ bụrụ asụsụ ọ bụla. A na-ebu ụzọ were ntụgharị asụsụ obodo, ma a na-atụgharịkwa ederede fọdụrụ ndụ.</value>
+    <value>Tụgharịa asụsụ interface MoonBlox niile ka ọ bụrụ asụsụ ọ bụla. A na-ebu ụzọ were ntụgharị asụsụ obodo, ma a na-atụgharịkwa ederede fọdụrụ ndụ.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI ọhụrụ)</value>
@@ -1070,7 +1070,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Ihe ngosi na eserese</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Kwe ka Voidstrap jikwaa Fast Flags</value>
+    <value>Kwe ka MoonBlox jikwaa Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ịkwụsị nke a ga-egbochi ihe ọ bụla ahaziri ebe a ka etinyere ya na Roblox.</value>
@@ -1101,7 +1101,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Enweghị faịlụ ndekọ agaghị ede maka mmalite a n'ihi na Voidstrap enweghị ike ide na nchekwa na '{0}'</value>
+    <value>Enweghị faịlụ ndekọ agaghị ede maka mmalite a n'ihi na MoonBlox enweghị ike ide na nchekwa na '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Ọdabara</value>
@@ -1113,7 +1113,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Sistemụ ndabara</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Ihe nwụnye Voidstrap</value>
+    <value>Ihe nwụnye MoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Nnọọ</value>
@@ -1144,7 +1144,7 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Mmalite akara ngosi</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Hazie ntọala Voidstrap</value>
+    <value>Hazie ntọala MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak na njirimara niile ọ nwere inye</value>
@@ -1156,10 +1156,10 @@ ka akwadoro ịgbanwe gaa na ebe a:
     <value>Ọ ga-atụba gị na ngwa desktọpụ ozugbo emechara ihe niile</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Wepu Voidstrap</value>
+    <value>Wepu MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Iwepu Voidstrap ga-ewepụ ya na sistemụ gị wee weghachi ihe mmalite Roblox ndabara ma ọ bụrụ na etinyere ya.
+    <value>Iwepu MoonBlox ga-ewepụ ya na sistemụ gị wee weghachi ihe mmalite Roblox ndabara ma ọ bụrụ na etinyere ya.
 
 Ihe ọ bụla akpọchiri akpọchi ma ọ bụ na-arụ ọrụ ga-ehicha ya ozugbo ozugbo ewepụtara ya.</value>
   </data>
@@ -1167,7 +1167,7 @@ Ihe ọ bụla akpọchiri akpọchi ma ọ bụ na-arụ ọrụ ga-ehicha ya o
     <value>Debe ntọala m na mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>A ga-edowe ha ebe arụnyere Voidstrap, a ga-eweghachikwa ya ozugbo na ntinyeghachi ya.</value>
+    <value>A ga-edowe ha ebe arụnyere MoonBlox, a ga-eweghachikwa ya ozugbo na ntinyeghachi ya.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Wepu ya</value>
@@ -1176,16 +1176,16 @@ Ihe ọ bụla akpọchiri akpọchi ma ọ bụ na-arụ ọrụ ga-ehicha ya o
     <value>Mwepụta Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap enweghị ike ịmepụta ụzọ mkpirisi maka Desktop na Malite menu. Gbalịa ịmepụta ha ma emechaa site na ntọala.</value>
+    <value>MoonBlox enweghị ike ịmepụta ụzọ mkpirisi maka Desktop na Malite menu. Gbalịa ịmepụta ha ma emechaa site na ntọala.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Lelee [Voidstrap Wiki]({0}) buru ụzọ hụ ma e jirila ndozi dozie nsogbu a.
+    <value>Lelee [MoonBlox Wiki]({0}) buru ụzọ hụ ma e jirila ndozi dozie nsogbu a.
 
-Ọ bụrụ na ọ bụghị, biko kọọrọ ndị na-echekwa ndụdụ a ihe dị iche iche. Akọla nke a na okwu GitHub nke Voidstrap, n'ihi na nke a bụ ihe ewurughị iwu.</value>
+Ọ bụrụ na ọ bụghị, biko kọọrọ ndị na-echekwa ndụdụ a ihe dị iche iche. Akọla nke a na okwu GitHub nke MoonBlox, n'ihi na nke a bụ ihe ewurughị iwu.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Hazie ka enwere ike ịmalite Voidstrap ngwa ngwa.</value>
+    <value>Hazie ka enwere ike ịmalite MoonBlox ngwa ngwa.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Izugbe</value>
@@ -1215,7 +1215,7 @@ Ihe ọ bụla akpọchiri akpọchi ma ọ bụ na-arụ ọrụ ga-ehicha ya o
     <value>Biko chere ka iwepụ ya kwụsị.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Ihe gbasara Voidstrap</value>
+    <value>Ihe gbasara MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Ikikere</value>
@@ -1225,7 +1225,7 @@ Ihe ọ bụla akpọchiri akpọchi ma ọ bụ na-arụ ọrụ ga-ehicha ya o
     <value>Ndị ntụgharị asụsụ</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Ụdị Voidstrap nke i webatara tọrọ mbipute ị rụnyere ugbu a. Okwu
+    <value>Ụdị MoonBlox nke i webatara tọrọ mbipute ị rụnyere ugbu a. Okwu
 nwere ike ime yana enwere ike gbanwee ntọala gị. A na-atụ aro itinyegharị.
 Ị ji n'aka na ị chọrọ ịga n'ihu?</value>
   </data>
@@ -1257,9 +1257,9 @@ nwere ike ime yana enwere ike gbanwee ntọala gị. A na-atụ aro itinyeghar�
     <value>Biko nwaa ọzọ ma emechaa.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Awụnyela Voidstrap n'ebe a na mbụ ma ọ ka dị ugbu a, agbanyeghị, onye nrụnye enweghị ike idegharị ochie executable.
+    <value>Awụnyela MoonBlox n'ebe a na mbụ ma ọ ka dị ugbu a, agbanyeghị, onye nrụnye enweghị ike idegharị ochie executable.
 
-Biko jiri aka hichapụ Voidstrap.exe na ebe awụnyere ma ọ bụ gbalịa malitegharịa sistemụ gị, wee nwaa nrụnye ma emechaa.</value>
+Biko jiri aka hichapụ MoonBlox.exe na ebe awụnyere ma ọ bụ gbalịa malitegharịa sistemụ gị, wee nwaa nrụnye ma emechaa.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Adịghị</value>
@@ -1274,7 +1274,7 @@ Biko jiri aka hichapụ Voidstrap.exe na ebe awụnyere ma ọ bụ gbalịa mal
     <value>Hazie parampat ngwa dị ka omume mkpali DPI na [njikarịcha ihuenyo]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>AwụnyebeghịRoblox. Biko jiri Voidstrap malite Roblox opekata mpe otu ugboro tupu ịgbalị iji nhọrọ a.</value>
+    <value>AwụnyebeghịRoblox. Biko jiri MoonBlox malite Roblox opekata mpe otu ugboro tupu ịgbalị iji nhọrọ a.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Ị ji n'aka na ịchọrọ ịkagbu nrụnye ahụ?</value>
@@ -1292,10 +1292,10 @@ Biko jiri aka hichapụ Voidstrap.exe na ebe awụnyere ma ọ bụ gbalịa mal
     <value>Wepụ akara ngosi Roblox na nchekwa</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Na-enye gị ohere iji akara ngosi Voidstrap nke Roblox maka ụzọ mkpirisi gị. [Lee otú.]({0})</value>
+    <value>Na-enye gị ohere iji akara ngosi MoonBlox nke Roblox maka ụzọ mkpirisi gị. [Lee otú.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap enweghị ike idebanye aha na ndekọ Windows. Antivirus nwere ike ịkpata nsogbu. Biko lelee ka ijide n'aka na ọ nweghị ihe ga-egbochi ọrụVoidstrap.</value>
+    <value>MoonBlox enweghị ike idebanye aha na ndekọ Windows. Antivirus nwere ike ịkpata nsogbu. Biko lelee ka ijide n'aka na ọ nweghị ihe ga-egbochi ọrụMoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Tọgharịa ihe niile na ndabara</value>
@@ -1355,7 +1355,7 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Gbanwee nwụnye na ntọala nwụnye maka Roblox &amp; Voidstrap.</value>
+    <value>Gbanwee nwụnye na ntọala nwụnye maka Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Ụdị</value>
@@ -1406,7 +1406,7 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
     <value>Ozi</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Daalụ maka iji Bloxshade na Voidstrap</value>
+    <value>Daalụ maka iji Bloxshade na MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Agbanyela nkwado Bloxshade</value>
@@ -1424,10 +1424,10 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
     <value>Detuo ederede</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>A ga-enwe nkwarụ ngwa ngwa ngwaike oge ọzọ Voidstrap ga-amalite.</value>
+    <value>A ga-enwe nkwarụ ngwa ngwa ngwaike oge ọzọ MoonBlox ga-amalite.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>A ga-agbanyeghachi ngwangwa ngwaike oge ọzọ Voidstrap ga-amalite.</value>
+    <value>A ga-agbanyeghachi ngwangwa ngwaike oge ọzọ MoonBlox ga-amalite.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Mmelite na ọkwa kacha ọhụrụ</value>
@@ -1436,7 +1436,7 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Hazie Linux runtimes Voidstrap ji malite Roblox. Sober na-agba onye ọkpụkpọ ahụ, Vinegar na-agba Studio. Voidstrap na-agbanwe naanị nhọrọ ị kagburu ozugbo.</value>
+    <value>Hazie Linux runtimes MoonBlox ji malite Roblox. Sober na-agba onye ọkpụkpọ ahụ, Vinegar na-agba Studio. MoonBlox na-agbanwe naanị nhọrọ ị kagburu ozugbo.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Jiri ndabara Sober</value>
@@ -1544,7 +1544,7 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
     <value>Kpochapụ mkpụrụedemede</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Na-eji nsụgharị dị nkọ karịa ka Voidstrap maliteghachiri.</value>
+    <value>Na-eji nsụgharị dị nkọ karịa ka MoonBlox maliteghachiri.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Opacity dị nwayọọ</value>
@@ -1569,7 +1569,7 @@ Mgbe enyere ya aka, ọ ga-amalite na-akpaghị aka Roblox ka emechiri Ntọala,
 
 Ịbanye n'ime Roblox VNG na nke mbụ na-akwaga akaụntụ gị na VNG. Roblox na-ekwu na ị gaghị enwe ike iji akaụntụ ahụ na ngwa Roblox zuru ụwa ọnụ.
 
-Mekwaa mbugharị akaụntụ a ka ọ na-adịgide adịgide. Voidstrap enweghị ike ịtụgharị ya. Iwepụ VNG ma ọ bụ gbanyụọ nhọrọ a anaghị eweghachi ohere ịnweta akaụntụ zuru ụwa ọnụ. Akaụntụ VNG na mmachi mpaghara ga-etinye.
+Mekwaa mbugharị akaụntụ a ka ọ na-adịgide adịgide. MoonBlox enweghị ike ịtụgharị ya. Iwepụ VNG ma ọ bụ gbanyụọ nhọrọ a anaghị eweghachi ohere ịnweta akaụntụ zuru ụwa ọnụ. Akaụntụ VNG na mmachi mpaghara ga-etinye.
 
 nbudata faịlụ naanị anaghị ebuga akaụntụ gị. Iji akaụntụ dị adị banye ma ọ bụ malite ịmalite nwere ike ikpughe akaụntụ ahụ na mbugharị.
 
@@ -1579,7 +1579,7 @@ Gaa n'ihu naanị ma ọ bụrụ na ịnakwere ohere ịnweta ngwa zuru ụwa �
     <value>Ị doro anya?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Ịdọ aka ná ntị ikpeazụ: ịbanye na Roblox VNG nwere ike ịkwaga akaụntụ gị kpamkpam wee wepụ ohere na ngwa Roblox zuru ụwa ọnụ. Voidstrap enweghị ike ịgbanwe nke a.
+    <value>Ịdọ aka ná ntị ikpeazụ: ịbanye na Roblox VNG nwere ike ịkwaga akaụntụ gị kpamkpam wee wepụ ohere na ngwa Roblox zuru ụwa ọnụ. MoonBlox enweghị ike ịgbanwe nke a.
 
 Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n'ihu.</value>
   </data>
@@ -1767,7 +1767,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>A na-ahazi Crosshair, mana ọ nweghị windo crosshair ma ọ bụ crosshair na-eme ihe na-eme ihe na-arụ ọrụ na usoro a.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>A na-ahazi stats, mana ọ nweghị windo stats ahụghị na usoro a. Nke a anaghị ewepụta ọdịda okike ma ọ bụ wepụ usoro Voidstrap ọzọ.</value>
+    <value>A na-ahazi stats, mana ọ nweghị windo stats ahụghị na usoro a. Nke a anaghị ewepụta ọdịda okike ma ọ bụ wepụ usoro MoonBlox ọzọ.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Onye ahịa enweghị oke na-ekpuchi ihe nleba anya ya</value>
@@ -1812,7 +1812,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Atụlere {0:HH:mm:ss.fff zzz}, na-enweta ume ọhụrụ kwa sekọnd ọ bụla na mgbanwe windo</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ọgụgụ ndị a na-akọwa usoro Voidstrap a. Enwere ike agaghị edepụta Windows nke usoro ọzọ nwere.</value>
+    <value>Ọgụgụ ndị a na-akọwa usoro MoonBlox a. Enwere ike agaghị edepụta Windows nke usoro ọzọ nwere.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Stat machie</value>
@@ -2054,7 +2054,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ihe nkesa nkeonwe adịghị na ndepụta nkesa nke akaụntụ gị nwere ike ịhụ, yabụ enweghị ike ịgụ ọnụọgụ ọkpụkpọ ya.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox na-ekekọrịta ọnụ ọgụgụ ihe nkesa nkeonwe yana akaụntụ abanyela. Banye na Roblox na Voidstrap ka ịhụ ya.</value>
+    <value>Roblox na-ekekọrịta ọnụ ọgụgụ ihe nkesa nkeonwe yana akaụntụ abanyela. Banye na Roblox na MoonBlox ka ịhụ ya.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox anaghị edepụta ihe nkesa echekwabara, ejiri maka teleports na nnọkọ oriri na ọṅụṅụ, yabụ enweghị ike ịgụ ọnụ ọgụgụ ọkpụkpọ ha.</value>
@@ -2087,7 +2087,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Sava nkeonwe</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>profaịlụ ntọala</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Aha profaịlụ</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ọmụmaatụ: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ọmụmaatụ: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Chekwa profaịlụ</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Profaịlụ echekwara</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Tinye profaịlụ</value></data>
@@ -2099,8 +2099,8 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Enweghị ike itinye profaịlụ a n'ọrụ yana enweghị ike iweghachi ntọala ndị gara aga.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Dochie profaịlụ echekwara "{0}" na ntọala gị ugbu a?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Echekwara "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Tinye "{0}"? Nke a na-anọchi ntọala Voidstrap gị ugbu a yana FastFlags, wee mepee ntọala Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>E tinyere profaịlụ ahụ. Malitegharịa Voidstrap ka iweghachi ibe ntọala niile.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Tinye "{0}"? Nke a na-anọchi ntọala MoonBlox gị ugbu a yana FastFlags, wee mepee ntọala MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>E tinyere profaịlụ ahụ. Malitegharịa MoonBlox ka iweghachi ibe ntọala niile.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Malitegharịa ekwentị ugbu a</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Hichapụ profaịlụ echekwara "{0}"? Ntọala gị ugbu a ga-adị ka ha dị.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>ehichapụrụ "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>Edebara ahaSwiftTunnel mana faịlụ ngwa ya adịghị. Wepu ma wụnye ya ọzọ iji rụkwaa ya</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Mwepụta SwiftTunnel kacha ọhụrụ enweghị ihe nrụnye Windows akwadoro maka kọmpụta a</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Họrọ ebe ị ga-echekwa data Voidstrap</value>
+    <value>Họrọ ebe ị ga-echekwa data MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Nke a na-arụ ọrụ naanị n'ọnọdụ gbara ọchịchịrị nke Roblox.</value>
@@ -2183,10 +2183,10 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Wepụ</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Malitegharịa Voidstrap ka itinye mgbanwe a.</value>
+    <value>Malitegharịa MoonBlox ka itinye mgbanwe a.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap echekwara wee malite Roblox!</value>
+    <value>MoonBlox echekwara wee malite Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Echekwala mgbanwe.</value>
@@ -2207,7 +2207,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ejidela unu niile</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Mkpọka, mperi na mmelite dị mkpa sitere na Voidstrap na-egosi ebe a.</value>
+    <value>Mkpọka, mperi na mmelite dị mkpa sitere na MoonBlox na-egosi ebe a.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Gawa n'ihu</value>
@@ -2222,7 +2222,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Mepee folda ndekọ</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap ihe ndekọ akụkọ ego</value>
+    <value>MoonBlox ihe ndekọ akụkọ ego</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox ihe ndekọ akụkọ ego</value>
@@ -2237,7 +2237,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Kwado Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Malitegharịa ekwentị Voidstrap</value>
+    <value>Malitegharịa ekwentị MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Nkuzi nkuzi</value>
@@ -2249,7 +2249,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ihe ngosi ụlọ egosipụtara yana egwuregwu Roblox kwadoro. Họrọ Gwuo na egwuregwu iji malite ya.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Jiri akụkụ akụkụ ka ịgbanwee n'etiti ibe ntọala ndị bụ isi. Nbunye na-achịkwa ka Roblox si malite, na ọdịdị na-agbanwe ka Voidstrap si dị.</value>
+    <value>Jiri akụkụ akụkụ ka ịgbanwee n'etiti ibe ntọala ndị bụ isi. Nbunye na-achịkwa ka Roblox si malite, na ọdịdị na-agbanwe ka MoonBlox si dị.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Jiri bọtịnụ a ka ọ daa akụkụ akụkụ ka ọ bụrụ akara ngosi ma ọ bụ gbasaa ya iji gosi aha ibe.</value>
@@ -2258,7 +2258,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Otu ọba akwụkwọ echekwara egwuregwu Roblox gị na nso nso a. Mepee ya site na menu ibe dị n'elu mmanya.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods na-enye gị ohere ịchọgharị mods obodo. Jiri menu peeji nke dị n'elu mmanya ka ịlaghachi ebe a.</value>
+    <value>MoonBlox Mods na-enye gị ohere ịchọgharị mods obodo. Jiri menu peeji nke dị n'elu mmanya ka ịlaghachi ebe a.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Na «Mods», họrọ «Hazie», wee mepee «Mkpuchi» iji hazie ihe ndị a. ọdụ ụgbọ mmiri nnọkọ, ndabere ibe akwụkwọ, agba ihuenyo yana n&apos;ime ngwa egwuregwu.</value>
@@ -2363,7 +2363,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Onyonyo ndabere</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Bubata onyonyo, vidiyo ma ọ bụ GIF dị ka ndabere Voidstrap.</value>
+    <value>Bubata onyonyo, vidiyo ma ọ bụ GIF dị ka ndabere MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Tọọ site na ọkụ onyonyo na mbubata. Ị nwere ike ịgbanwe ya ma emesịa.</value>
@@ -2375,7 +2375,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Gosi ndabere ebe niile</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Na-eji ndabere n'azụ windo Voidstrap ọ bụla, ọ bụghị naanị nke bụ isi.</value>
+    <value>Na-eji ndabere n'azụ windo MoonBlox ọ bụla, ọ bụghị naanị nke bụ isi.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Snow</value>
@@ -2393,7 +2393,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Nkuku windo</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kedu ka akụkụ akuku windo Voidstrap ọ bụla si dị.</value>
+    <value>Kedu ka akụkụ akuku windo MoonBlox ọ bụla si dị.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>okirikiri akụkụ</value>
@@ -2417,13 +2417,13 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ohere Backdrop</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Họrọ ihe dị n'azụ windo Voidstrap.</value>
+    <value>Họrọ ihe dị n'azụ windo MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Font ngwa</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Gbanwee mkpụrụedemede ejiri mee ihe n'ofe Voidstrap niile.</value>
+    <value>Gbanwee mkpụrụedemede ejiri mee ihe n'ofe MoonBlox niile.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Họrọ Font...</value>
@@ -2678,7 +2678,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Onye njikwa Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Họrọ igbe skybox otu ugboro. Voidstrap na-ebudata ma tinye ya n'enweghị nsogbu mgbe Roblox malitere.</value>
+    <value>Họrọ igbe skybox otu ugboro. MoonBlox na-ebudata ma tinye ya n'enweghị nsogbu mgbe Roblox malitere.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Igbe skybox omenala</value>
@@ -3197,7 +3197,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>NVIDIA FFlag bụ maka naanị ndị ọrụ dị elu</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ntọala ndị a na-agbanwe profaịlụ ọkwọ ụgbọ ala NVIDIA Roblox na-eji. Uru na-ezighi ezi nwere ike wedata FPSgị, gbakwunye oge ntinye, mee ka ịsụ nsụ, glitches visual ma ọ bụ mkpọka, na ọbụna kwụsị Roblox ịmalite. A na-echekwa mgbanwe ndị a na ọkwọ ụgbọ ala NVIDIA gị, yabụ ha na-anọ mgbe imechichara ma ọ bụ wepụ Voidstrap.</value>
+    <value>Ntọala ndị a na-agbanwe profaịlụ ọkwọ ụgbọ ala NVIDIA Roblox na-eji. Uru na-ezighi ezi nwere ike wedata FPSgị, gbakwunye oge ntinye, mee ka ịsụ nsụ, glitches visual ma ọ bụ mkpọka, na ọbụna kwụsị Roblox ịmalite. A na-echekwa mgbanwe ndị a na ọkwọ ụgbọ ala NVIDIA gị, yabụ ha na-anọ mgbe imechichara ma ọ bụ wepụ MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Iji megharịa ha, mepee Advanced Editor wee jiri Tọgharịa NIP, nke na-etinye ntọala NVIDIA ọ bụla maka Roblox na ndabara ọkwọ ụgbọala. Naanị ma ọ bụrụ na ịnweghị ike ịtọgharịa ha ebe a, melite ma ọ bụ tinyegharịa ndị ọkwọ ụgbọala NVIDIA gị ka iweghachite ndabara.</value>
@@ -3230,7 +3230,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Nchacha</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap ga-ewepụ data ochie iji chekwaa na oghere</value>
+    <value>MoonBlox ga-ewepụ data ochie iji chekwaa na oghere</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Mgbe kwesịrị ihichapụ faịlụ</value>
@@ -3251,10 +3251,10 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>A ga-ehichapụ faịlụ ndekọ ochie.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap ihe ndekọ akụkọ ego</value>
+    <value>MoonBlox ihe ndekọ akụkọ ego</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>A ga-ehichapụ ndekọVoidstrap.</value>
+    <value>A ga-ehichapụ ndekọMoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Hichaa cache Roblox</value>
@@ -3281,7 +3281,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Belata akụrụngwa mgbe Roblox na-elekwasịghị anya</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Nhọrọ sava Voidstrap</value>
+    <value>Nhọrọ sava MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Kwado</value>
@@ -3293,7 +3293,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ihe ị ga-eso</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Kedu ka Voidstrap si ahọrọ n'etiti sava ọ chọtara</value>
+    <value>Kedu ka MoonBlox si ahọrọ n'etiti sava ọ chọtara</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Jụọ tupu ịkwaga sava</value>
@@ -3311,7 +3311,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ebe nchekwa data masịrị</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap ga na-anwale nke a mgbe niile wee daa azụ mgbe ọ nweghị ụlọ</value>
+    <value>MoonBlox ga na-anwale nke a mgbe niile wee daa azụ mgbe ọ nweghị ụlọ</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Ebe nchekwa data</value>
@@ -3332,7 +3332,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Mgbe ị sonyere enyi, debe sava ya kama ibuga gị na nke dị nso</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Gbanyụọ otu ka etinyeghị ya ebe ahụ. Ọ bụrụ na Roblox tinye gị na ebe nchekwa data egbochiri, Voidstrap ga-ebupụ gị.</value>
+    <value>Gbanyụọ otu ka etinyeghị ya ebe ahụ. Ọ bụrụ na Roblox tinye gị na ebe nchekwa data egbochiri, MoonBlox ga-ebupụ gị.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Chọọ site n'obodo, mpaghara, ma ọ bụ obodo</value>
@@ -3350,7 +3350,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Egwuregwu amafere</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Tinye ndị ebe a na Voidstrap na-esonye na-emekarị na ọ dịghị mgbe ọ ga-akpali gị.</value>
+    <value>Tinye ndị ebe a na MoonBlox na-esonye na-emekarị na ọ dịghị mgbe ọ ga-akpali gị.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Chọọ egwuregwu n'aha, ma ọ bụ mado id ebe</value>
@@ -3359,13 +3359,13 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Mafee</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Ekwela ka Voidstrap were sava maka egwuregwu a</value>
+    <value>Ekwela ka MoonBlox were sava maka egwuregwu a</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Ebe id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Ka Voidstrap họrọ sava maka egwuregwu a ọzọ</value>
+    <value>Ka MoonBlox họrọ sava maka egwuregwu a ọzọ</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Nke dị elu</value>
@@ -3383,13 +3383,13 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Oke njikọ ọzọ</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap na-akwụsị ịnwa mgbe nke a gachara ọtụtụ njikọ ka ọ ghara ijide ya.</value>
+    <value>MoonBlox na-akwụsị ịnwa mgbe nke a gachara ọtụtụ njikọ ka ọ ghara ijide ya.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Jikọọ API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Kedu Roblox sonyere endpoint Voidstrap na-arịọ maka ebe nkesa. Gbanwee naanị ma ọ bụrụ na njikọta kwụsịrị ịrụ ọrụ.</value>
+    <value>Kedu Roblox sonyere endpoint MoonBlox na-arịọ maka ebe nkesa. Gbanwee naanị ma ọ bụrụ na njikọta kwụsịrị ịrụ ọrụ.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Ụdị ihuenyo zuru oke</value>
@@ -3533,10 +3533,10 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Otu dị iche iche nwere rịkọm yana igodo nwere oghere.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Na Linux, Snap Tap na-eweghara ahụigodo naanị ka Sober lekwasịrị anya wee nyeghachi ya mgbe ị ga-apụ. Sober na-amalite na X11 ka Snap Tap na-eme ka Voidstrap nwee ike ịkọ mgbe ọ gbadoro anya.</value>
+    <value>Na Linux, Snap Tap na-eweghara ahụigodo naanị ka Sober lekwasịrị anya wee nyeghachi ya mgbe ị ga-apụ. Sober na-amalite na X11 ka Snap Tap na-eme ka MoonBlox nwee ike ịkọ mgbe ọ gbadoro anya.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Na macOS, nye ohere ịnweta ohere maka Voidstrap. Snap Tap na-eso nhazi ahụigodo gị, gbanwee igodo jikọtara naanị mgbe Roblox lekwasịrị anya, wee weghachi ntinye nkịtị mgbe ị kwụsịrị ma ọ bụ gbanyụọ ya.</value>
+    <value>Na macOS, nye ohere ịnweta ohere maka MoonBlox. Snap Tap na-eso nhazi ahụigodo gị, gbanwee igodo jikọtara naanị mgbe Roblox lekwasịrị anya, wee weghachi ntinye nkịtị mgbe ị kwụsịrị ma ọ bụ gbanyụọ ya.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Mmalite na tray</value>
@@ -3596,7 +3596,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Wụnye ebe</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Bugharịa ebe arụnyere Voidstrap. Ngwa na-amalitegharị na-akpaghị aka mgbe emechara ya.</value>
+    <value>Bugharịa ebe arụnyere MoonBlox. Ngwa na-amalitegharị na-akpaghị aka mgbe emechara ya.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Chọgharịa...</value>
@@ -3608,10 +3608,10 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Mmelite iji nwalee na-ewulite ozugbo ebipụtara ya. A nwalebeghị ihe ndị a karịa mwepụta nkịtị ma nwee ike imebi, yabụ hapụ nke a ọ gwụla ma ịchọrọ iwulite n'oge.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Mwepụta Roblox na-enweghị Voidstrap</value>
+    <value>Mwepụta Roblox na-enweghị MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ịbanye egwuregwu site na ihe nchọgharị gị na-emepe Roblox ozugbo, na ịmalite site na Voidstrap na-emechi ya ozugbo Roblox malitere. Mkpuchi na ihe ọ bụla ọzọ na egwuregwu Voidstrap atụmatụ kwụsịrị ịrụ ọrụ.</value>
+    <value>Ịbanye egwuregwu site na ihe nchọgharị gị na-emepe Roblox ozugbo, na ịmalite site na MoonBlox na-emechi ya ozugbo Roblox malitere. Mkpuchi na ihe ọ bụla ọzọ na egwuregwu MoonBlox atụmatụ kwụsịrị ịrụ ọrụ.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Chọpụta</value>
@@ -3638,13 +3638,13 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ngwa ngwa ngwaike</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Na-eji GPU mee Voidstrap. Gbanyụọ nke a maka ndakọrịta ma ọ bụ belata ojiji ebe nchekwa vidiyo.</value>
+    <value>Na-eji GPU mee MoonBlox. Gbanyụọ nke a maka ndakọrịta ma ọ bụ belata ojiji ebe nchekwa vidiyo.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Na-egosiputa Voidstraps esemokwu RPC.</value>
+    <value>Na-egosiputa MoonBloxs esemokwu RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Ntọgharị ụlọ ọrụ</value>
@@ -3728,7 +3728,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ihe nkwụghachi azụ</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Họrọ eserese backend Voidstrap na-adọta onwe ya. Akpaaka na-ahọrọ nke kachasị ngwa ngwa sistemụ gị na-akwado. Ịgbanwe nke a na-arụ ọrụ oge ọzọ Voidstrap ga-amalite.</value>
+    <value>Họrọ eserese backend MoonBlox na-adọta onwe ya. Akpaaka na-ahọrọ nke kachasị ngwa ngwa sistemụ gị na-akwado. Ịgbanwe nke a na-arụ ọrụ oge ọzọ MoonBlox ga-amalite.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Machie</value>
@@ -3752,7 +3752,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Nwale ngosi</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Nke a bụ ka ọkwa Voidstrap si dị.</value>
+    <value>Nke a bụ ka ọkwa MoonBlox si dị.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Zipụ ọkwa nlele</value>
@@ -3821,7 +3821,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Wepụ ọsọ</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Isi okwu Voidstrap</value>
+    <value>Isi okwu MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Baji na ihe ncheta ụzọ mkpirisi na-eso nkesa</value>
@@ -4256,7 +4256,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Chọọ taabụ</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Oge Voidstrap</value>
+    <value>Oge MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Ndị enyi nọ na sava a</value>
@@ -4469,7 +4469,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Mepee na nchịkọta akụkọ ọzọ</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Ịchekwa ebe ahụ na-emelite Voidstrap ozugbo.</value>
+    <value>Ịchekwa ebe ahụ na-emelite MoonBlox ozugbo.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Chọọ nhọrọ</value>
@@ -4553,7 +4553,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Oge studio</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Tinye Voidstrap FastFlags</value>
+    <value>Tinye MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Na-ede FastFlags site na onye nchịkọta akụkọ n'ime nhazi Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Tinye egwuregwu a n'ọbá akwụkwọ gị</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Ọbá akwụkwọ gị tọgbọrọ chakoo. Gwuo egwuregwu site na Voidstrap ma ọ bụ tinye otu site na PlaceId site na sidebar.</value>
+    <value>Ọbá akwụkwọ gị tọgbọrọ chakoo. Gwuo egwuregwu site na MoonBlox ma ọ bụ tinye otu site na PlaceId site na sidebar.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Ihe omume</value>
@@ -4847,13 +4847,13 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Na-achịkwa NVIDIA SILK frame smoothing ike.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Chọgharịa ma jikwaa ndọtị maka Voidstrap na obodo ya.</value>
+    <value>Chọgharịa ma jikwaa ndọtị maka MoonBlox na obodo ya.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Chọọ ndọtị</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Akụrụngwa Voidstrap</value>
+    <value>Akụrụngwa MoonBlox</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Mepee ibe isi mmalite</value>
@@ -5009,7 +5009,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Rojo, mepee na Extensions</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Ngwa mgbakwunye Voidstrap Studio, mepere na Extensions</value>
+    <value>Ngwa mgbakwunye MoonBlox Studio, mepere na Extensions</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Gbanwee ebe wụnye</value>
@@ -5024,7 +5024,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ndị ntinye aka</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ndị mere Voidstrap ga-ekwe omume.</value>
+    <value>Ndị mere MoonBlox ga-ekwe omume.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Hụrụ Onye Ọ bụla n'Anya n'Ebumnobi.</value>
@@ -5048,7 +5048,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ọkwa ndị nke atọ</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Nhọrọ topbar oge ochie na-arụgharị mods abụọ nke obodo. Ihe osise na omume nke topbar na menu egwuregwu nke 2014 ruo 2015 sitere na "2014 2015 Topbar and Menu (Improvised GUI)" nke HockuTM. Iji zoo topbar ọhụrụ na-eji "NoGuiRBX, Hide TopBar!" nke Einshine. A na-eji ha abụọ ekele n'okpuru usoro Creative Commons BY NC ND 4.0 ha, a na-ebugo faịlụ ha ozugbo site na GameBanana kama ijikọ ha, ọ dịghịkọkwa onye n'ime ha nwere njikọ na Voidstrap.</value>
+    <value>Nhọrọ topbar oge ochie na-arụgharị mods abụọ nke obodo. Ihe osise na omume nke topbar na menu egwuregwu nke 2014 ruo 2015 sitere na "2014 2015 Topbar and Menu (Improvised GUI)" nke HockuTM. Iji zoo topbar ọhụrụ na-eji "NoGuiRBX, Hide TopBar!" nke Einshine. A na-eji ha abụọ ekele n'okpuru usoro Creative Commons BY NC ND 4.0 ha, a na-ebugo faịlụ ha ozugbo site na GameBanana kama ijikọ ha, ọ dịghịkọkwa onye n'ime ha nwere njikọ na MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar na Menu site HockuTM</value>
@@ -5057,7 +5057,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Ogbe Mods</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mods obodo depụtara nrubeisi Roblox sitere na GameBanana na Kliko's Mods, nke TheKliko na-elekọta maka Kliko's modloader. Voidstrap esoghị ma ọ bụ kwado ya. Mods niile, onyonyo na nkọwa bụ nke ndị odee ha, bụ ndị akwadoro na ndepụta ọ bụla. Voidstrap na-agụ naanị data ọha ha ma ọ dịghị ebugote ihe ọ bụla n'aha gị.</value>
+    <value>Mods obodo depụtara nrubeisi Roblox sitere na GameBanana na Kliko's Mods, nke TheKliko na-elekọta maka Kliko's modloader. MoonBlox esoghị ma ọ bụ kwado ya. Mods niile, onyonyo na nkọwa bụ nke ndị odee ha, bụ ndị akwadoro na ndepụta ọ bụla. MoonBlox na-agụ naanị data ọha ha ma ọ dịghị ebugote ihe ọ bụla n'aha gị.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Enweghị akụkọ ma</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Mmelite Voidstrap ọhụrụ na ọkwa ga-apụta ebe a</value>
+    <value>Mmelite MoonBlox ọhụrụ na ọkwa ga-apụta ebe a</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Na mbụ</value>
@@ -5468,7 +5468,7 @@ Pịnye kpọmkwem akpaokwu egosiri n'okpuru iji nabata mmachi ndị a wee gaa n
     <value>Njikọ desktọọpụLinux</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>A ga-agbakwunye Voidstrap na ngwa ngwa ma debanye aha maka njikọ Roblox. Ị nwekwara ike ịmepụta ihe mmalite na desktọpụ.</value>
+    <value>A ga-agbakwunye MoonBlox na ngwa ngwa ma debanye aha maka njikọ Roblox. Ị nwekwara ike ịmepụta ihe mmalite na desktọpụ.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Mepụta ihe nrụpụta desktọpụ</value>
@@ -5659,7 +5659,7 @@ Gbalịa iwepụ ọzọ?</value>
     <value>Na-eche mod nke emelarị ka ọ rụchaa</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Okirikiri ibe ibe chọrọ ohere ịdekọ ihuenyo na macOS ka ịhụ ihuenyo ụlọ Roblox. Kwe ka Voidstrap na Ntọala Sistemu, Nzuzo na Nchekwa, Ndekọ ihuenyo, wee malitegharịa Voidstrap. Ọ na-agụ naanị windo Roblox ma ọ dịghị edekọ ma ọ bụ chekwaa ihe ọ bụla.</value>
+    <value>Okirikiri ibe ibe chọrọ ohere ịdekọ ihuenyo na macOS ka ịhụ ihuenyo ụlọ Roblox. Kwe ka MoonBlox na Ntọala Sistemu, Nzuzo na Nchekwa, Ndekọ ihuenyo, wee malitegharịa MoonBlox. Ọ na-agụ naanị windo Roblox ma ọ dịghị edekọ ma ọ bụ chekwaa ihe ọ bụla.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod ibe</value>
@@ -5712,7 +5712,7 @@ Gbalịa iwepụ ọzọ?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Ịmepụta ụzọ mkpirisi agaghị.
 
-Voidstrap enweghị ike ide na nchekwa desktọpụ.</value>
+MoonBlox enweghị ike ide na nchekwa desktọpụ.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Ụzọ mkpirisi emepụtara:
@@ -6286,7 +6286,7 @@ Voidstrap enweghị ike ide na nchekwa desktọpụ.</value>
     <value>Ntinye ntinye zuru ụwa ọnụ na Linux chọrọ ohere ịgụ na /dev/input/event*. Ọ bụrụ igodo edebanyeghị aha, tinye onye ọrụ gị na otu 'input': sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Gbanye Voidstrap na Ntọala Sistemụ, Nzuzo na Nchekwa, Nleba Ntinye, wee megheghachi Voidstrap. Ruo mgbe ahụ, mkpuchi ahụ na-anabata naanị ọpịpị òké.</value>
+    <value>Gbanye MoonBlox na Ntọala Sistemụ, Nzuzo na Nchekwa, Nleba Ntinye, wee megheghachi MoonBlox. Ruo mgbe ahụ, mkpuchi ahụ na-anabata naanị ọpịpị òké.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Ụdị machie</value>
@@ -6415,7 +6415,7 @@ Voidstrap enweghị ike ide na nchekwa desktọpụ.</value>
     <value>AwụnyereRosemary {0}</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>E tinyebeghị ya, Voidstrap na-etinye Rosemary mgbe ịmalitere</value>
+    <value>E tinyebeghị ya, MoonBlox na-etinye Rosemary mgbe ịmalitere</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} dị njikere</value>
@@ -6505,7 +6505,7 @@ Voidstrap enweghị ike ide na nchekwa desktọpụ.</value>
     <value>Gosi ọkacha mmasị Roblox na ọba akwụkwọ</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Na-agbakwunye egwuregwu ndị ọkacha mmasị na Roblox na ọba akwụkwọ Voidstrap gị.</value>
+    <value>Na-agbakwunye egwuregwu ndị ọkacha mmasị na Roblox na ọba akwụkwọ MoonBlox gị.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Ngosipụta mmelite egwuregwu ọkacha mmasị</value>
@@ -6543,7 +6543,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Na-ebunye sava nkeonwe gị</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Banye na Roblox na Voidstrap ka ịhụ sava nkeonwe gị.</value>
+    <value>Banye na Roblox na MoonBlox ka ịhụ sava nkeonwe gị.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ezipụghị sava nkeonwe gị. Gbalịa ọzọ n'otu ntabi anya.</value>
@@ -6789,7 +6789,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Banye na Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Banye ma ọ bụ mepụta akaụntụ. Voidstrap na-echekwa ya ozugbo ị banyere.</value>
+    <value>Banye ma ọ bụ mepụta akaụntụ. MoonBlox na-echekwa ya ozugbo ị banyere.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Banye</value>
@@ -6939,7 +6939,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Enweghị ike imechi Roblox. Mechie ya n'onwe gị wee nwaa ọzọ.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Wepu {0} na Voidstrap? Akaụntụ Roblox gị emetụtaghị.</value>
+    <value>Wepu {0} na MoonBlox? Akaụntụ Roblox gị emetụtaghị.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Ebipụtara na Roblox</value>
@@ -6957,7 +6957,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Ọ dịghị</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Banye ma ọ bụ debanye aha na windo Roblox. Voidstrap na-echekwa akaụntụ ahụ ozugbo ị banyere.</value>
+    <value>Banye ma ọ bụ debanye aha na windo Roblox. MoonBlox na-echekwa akaụntụ ahụ ozugbo ị banyere.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pịa igodo, Esc kagburu</value>
@@ -7002,7 +7002,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Enweghị ike ibunye nyocha ugbu a.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Banye na Roblox na Voidstrap ka mmasị, nyochaa na bipụta plugins.</value>
+    <value>Banye na Roblox na MoonBlox ka mmasị, nyochaa na bipụta plugins.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Enyere nyocha gị.</value>
@@ -7131,7 +7131,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Ka ngwa AI ọ bụla na-akwado MCP gụọ ma dezie nke a ozugbo</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Họrọ ngwa AI iji jikọọ na Voidstrap</value>
+    <value>Họrọ ngwa AI iji jikọọ na MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Ejikọtara</value>
@@ -7152,10 +7152,10 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Na-ejikọ...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Jikọọ na {0}. Malitegharịa ekwentị {0} ka ọ buru ibu Voidstrap.</value>
+    <value>Jikọọ na {0}. Malitegharịa ekwentị {0} ka ọ buru ibu MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Enweghị ike ijikọ na {0}. Enwere ike mebie faịlụ nhazi ya, lee Voidstrap log.</value>
+    <value>Enweghị ike ijikọ na {0}. Enwere ike mebie faịlụ nhazi ya, lee MoonBlox log.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Eṅomiri ntọala ahụ. Tapawa ya na ntọala MCP nke ngwa AI gị.</value>
@@ -7164,7 +7164,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Enweghị ike idetuo na klipbọọdụ, nwaa ọzọ.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} na-eji Voidstrap</value>
+    <value>{0} na-eji MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Ọgụgụ {0}</value>
@@ -7194,7 +7194,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Na-emezi mgbanwe ikpeazụ ya</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>ỌnọdụVoidstrap dị ugbu a</value>
+    <value>ỌnọdụMoonBlox dị ugbu a</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>ntọala</value>
@@ -7215,10 +7215,10 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>akaụntụ echekwara</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>nsogbu Voidstrap</value>
+    <value>nsogbu MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>anya Voidstrap</value>
+    <value>anya MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>akwụkwọ ndekọ</value>
@@ -7302,17 +7302,17 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Enweghị ike ibubata akara ngosi: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Gbanwuo Voidstrap mod "{0}"?
+    <value>Gbanwuo MoonBlox mod "{0}"?
 
 {1}
 
- Voidstrap mods nwere ike ịgbanwe ka Voidstrap si arụ ọrụ ma gbanwee ntọala ya. Naanị gbanye mods ị tụkwasịrị obi.</value>
+ MoonBlox mods nwere ike ịgbanwe ka MoonBlox si arụ ọrụ ma gbanwee ntọala ya. Naanị gbanye mods ị tụkwasịrị obi.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap mods</value>
+    <value>MoonBlox mods</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Ọ nweghị Voidstrap mod emepebeghị pane. Tinye mods na folda mods ma ha na-ebu na-akpaghị aka.</value>
+    <value>Ọ nweghị MoonBlox mod emepebeghị pane. Tinye mods na folda mods ma ha na-ebu na-akpaghị aka.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Mepee folda mods</value>
@@ -7330,10 +7330,10 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Mod ọhụrụ</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Mepụta Voidstrap mod</value>
+    <value>Mepụta MoonBlox mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Họrọ ndebiri, tinye aha wee malite ịhazi Voidstrap ozugbo.</value>
+    <value>Họrọ ndebiri, tinye aha wee malite ịhazi MoonBlox ozugbo.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>template mmalite</value>
@@ -7375,7 +7375,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Gbaa ule</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Hichapụ Voidstrap mod "{0}" na faịlụ ya niile?</value>
+    <value>Hichapụ MoonBlox mod "{0}" na faịlụ ya niile?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Mod nchịkọta akụkọ: {0}</value>
@@ -7432,7 +7432,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Akara faịlụ (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Faịlụ ahụ abụghị akara ngosi.ico bara uru.</value>
@@ -7455,7 +7455,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Iberibe nwere counter na bọtịnụ igodo nsoroụzọ ngwa ngwa.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Na-agbakwụnye ibe nke ya na akụkụ akụkụ Voidstrap.</value>
+    <value>Na-agbakwụnye ibe nke ya na akụkụ akụkụ MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Na-emegharị ngwa ahụ dum wee gbanwee mbugharị na ọkọlọtọ dị ndụ.</value>
@@ -7464,7 +7464,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
     <value>Nyegharịa aha, zoo ma gbanwee akara ngosi nke ihe dị n'akụkụ.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Na-edezi ntọala FastFlags na Voidstrap site na pane.</value>
+    <value>Na-edezi ntọala FastFlags na MoonBlox site na pane.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Na-emeghachi omume na egwuregwu Roblox sonyere wee malite ebe.</value>
@@ -7513,7 +7513,7 @@ Ziga faịlụ ahụ na onye ọ bụla na-enyere gị aka. E wepụrụ nkọwa
 
 {3}
 
-Voidstrap na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye ya, wee jụọ tupu ịgbanwuo mod ahụ.</value>
+MoonBlox na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye ya, wee jụọ tupu ịgbanwuo mod ahụ.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Enweghị ike itinye "{0}":
@@ -7526,7 +7526,7 @@ Voidstrap na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye y
     <value>pụọ</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Ị na-achọ ịpụ na Voidstrap (@{0}). Ị ji n'aka na ị chọrọ ịga n'ihu?</value>
+    <value>Ị na-achọ ịpụ na MoonBlox (@{0}). Ị ji n'aka na ị chọrọ ịga n'ihu?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Jiri GitHub banye ka ibipụta mods nke gị. Ịwụnye mods achọghị akaụntụ.</value>
@@ -7538,7 +7538,7 @@ Voidstrap na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye y
     <value>Jiri GitHubbanye</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Mepee GitHub, tinye koodu a wee kwado Voidstrap. Voidstrap na-arịọ naanị maka ịnweta ebe nchekwa ọha gị, ka ọ nwee ike imepere gị arịrịọ ndọta.</value>
+    <value>Mepee GitHub, tinye koodu a wee kwado MoonBlox. MoonBlox na-arịọ naanị maka ịnweta ebe nchekwa ọha gị, ka ọ nwee ike imepere gị arịrịọ ndọta.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Detuo koodu</value>
@@ -7553,13 +7553,13 @@ Voidstrap na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye y
     <value>Nbanye anaghị arụ ọrụ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bipụta mod a n'ọbá akwụkwọ Voidstrap mods</value>
+    <value>Bipụta mod a n'ọbá akwụkwọ MoonBlox mods</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Bipụta {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap bulite mod a site na akaụntụ GitHub gị @{0} wee mepee arịrịọ ịdọrọ. Onye nlekọta na-enyocha ya tupu onye ọ bụla enwee ike ịwụnye ya, naanị akaụntụ gị nwere ike imelite ya ma emechaa.</value>
+    <value>MoonBlox bulite mod a site na akaụntụ GitHub gị @{0} wee mepee arịrịọ ịdọrọ. Onye nlekọta na-enyocha ya tupu onye ọ bụla enwee ike ịwụnye ya, naanị akaụntụ gị nwere ike imelite ya ma emechaa.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Na-enyocha mod</value>
@@ -7619,7 +7619,7 @@ Voidstrap na-enyocha faịlụ ọ bụla megide ọba akwụkwọ tupu etinye y
     <value>Aha</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>E wepụrụ mods Voidstrap ndị a n'ọbá akwụkwọ wee gbanyụọ:
+    <value>E wepụrụ mods MoonBlox ndị a n'ọbá akwụkwọ wee gbanyụọ:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7665,7 +7665,7 @@ Wụnye na agbanyeghị?</value>
     <value>Wepu ya</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mod a na-arịọ ka iji akaụntụ Roblox gị. Voidstrap na-eziga arịrịọ ya na Roblox maka ya, yabụ mod ahụ anaghị ahụ kuki nbanye gị enweghị ike izipu ya ebe ọ bụla. Ọ nwere ike ịgụ naanị ozi, ọ bụghị ịzụrụ, zụọ ahịa ma ọ bụ gbanwee ntọala. Naanị hapụ nke a ma ọ bụrụ na ị tụkwasịrị mod ahụ obi.</value>
+    <value>Mod a na-arịọ ka iji akaụntụ Roblox gị. MoonBlox na-eziga arịrịọ ya na Roblox maka ya, yabụ mod ahụ anaghị ahụ kuki nbanye gị enweghị ike izipu ya ebe ọ bụla. Ọ nwere ike ịgụ naanị ozi, ọ bụghị ịzụrụ, zụọ ahịa ma ọ bụ gbanwee ntọala. Naanị hapụ nke a ma ọ bụrụ na ị tụkwasịrị mod ahụ obi.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Na-eji akaụntụ Roblox gị (naanị ọgụgụ, ahụghị nbanye gị)</value>
@@ -7678,7 +7678,7 @@ Wụnye na agbanyeghị?</value>
 
 {0}
 
-overlapping mods nwere ike ime ka Roblox anya ma ọ bụ na-akpa àgwà ọjọọ, ma nke a enweghị ike ịdaba Voidstrap. Gbanyụọ otu n'ime ha ma ọ bụrụ na ọ dị njọ.</value>
+overlapping mods nwere ike ime ka Roblox anya ma ọ bụ na-akpa àgwà ọjọọ, ma nke a enweghị ike ịdaba MoonBlox. Gbanyụọ otu n'ime ha ma ọ bụrụ na ọ dị njọ.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Ntọala mod</value>
@@ -7690,13 +7690,13 @@ overlapping mods nwere ike ime ka Roblox anya ma ọ bụ na-akpa àgwà ọjọ
     <value>Kpochapụ nsogbu</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Koodu Voidstrap</value>
+    <value>Koodu MoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Koodu Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Chọgharịa ma dezie koodu nke mods Voidstrap gị</value>
+    <value>Chọgharịa ma dezie koodu nke mods MoonBlox gị</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Faịlụ</value>
@@ -7786,9 +7786,9 @@ overlapping mods nwere ike ime ka Roblox anya ma ọ bụ na-akpa àgwà ọjọ
     <value>Foto|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Nke a mod na-arịọ maka mgbakwunye ike. Ọ nwere ike na-agba ọsọ koodu nke ya n'ime Voidstrap, dobe faịlụ na nchekwa nke ya ma ọ bụ mepee windo weebụ.
+    <value>Nke a mod na-arịọ maka mgbakwunye ike. Ọ nwere ike na-agba ọsọ koodu nke ya n'ime MoonBlox, dobe faịlụ na nchekwa nke ya ma ọ bụ mepee windo weebụ.
 
- Voidstrap na-egbochi mmemme, nchekwa ndị ọzọ yana nbanye Roblox gị, mana enweghị nchebe zuru oke. Naanị gaa n'ihu ma ọ bụrụ na ị tụkwasịrị onye mere mod a obi kpamkpam. A ga-ajụ gị ọzọ mgbe ọ bụla mod gbanwere.
+ MoonBlox na-egbochi mmemme, nchekwa ndị ọzọ yana nbanye Roblox gị, mana enweghị nchebe zuru oke. Naanị gaa n'ihu ma ọ bụrụ na ị tụkwasịrị onye mere mod a obi kpamkpam. A ga-ajụ gị ọzọ mgbe ọ bụla mod gbanwere.
 
 kwe ya?</value>
   </data>
@@ -7992,7 +7992,7 @@ kwe ya?</value>
     <value>Kedụ mgbe injin Spotify ga-amalite?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Họrọ mgbe Voidstrap ga-amalite igwe egwu egwu dị n’ime ya. Bọtịnụ «Malite Spotify» na-amalite ya mgbe niile.</value>
+    <value>Họrọ mgbe MoonBlox ga-amalite igwe egwu egwu dị n’ime ya. Bọtịnụ «Malite Spotify» na-amalite ya mgbe niile.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Naanị mgbe m pịara Malite</value>
@@ -8004,7 +8004,7 @@ kwe ya?</value>
     <value>Mgbe m mepere igwe egwu egwu</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Mgbe Voidstrap malitere</value>
+    <value>Mgbe MoonBlox malitere</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>«Kwụsị Spotify» na-emechi igwe egwu egwu dị n’ime ya ma na-akwụsị egwu Spotify ọ bụla ọ na-akpọ.</value>
@@ -8049,7 +8049,7 @@ kwe ya?</value>
     <value>Malite Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit bụ ndọtị alfa maka Voidstrap, a ka na-arụkwa ọrụ na ya.</value>
+    <value>Void Edit bụ ndọtị alfa maka MoonBlox, a ka na-arụkwa ọrụ na ya.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Mepee ndekọ na Void Edit</value>
@@ -8283,7 +8283,7 @@ kwe ya?</value>
     <value>Kpọọ egwuregwu a tupu i nye ya akara</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Banye na akaụntụ Roblox gị na Voidstrap iji votu</value>
+    <value>Banye na akaụntụ Roblox gị na MoonBlox iji votu</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Bugharịa n'ala kacha</value>
@@ -8421,10 +8421,10 @@ kwe ya?</value>
     <value>Họrọ ntọala {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Ebubatala ntọala {0} na FastFlags {1} site na {2}. Ntọala {3} enweghị ntọala Voidstrap kwekọrọ.</value>
+    <value>Ebubatala ntọala {0} na FastFlags {1} site na {2}. Ntọala {3} enweghị ntọala MoonBlox kwekọrọ.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>A ga-etinye ntọala ndị a mgbe ị wụnye Voidstrap.</value>
+    <value>A ga-etinye ntọala ndị a mgbe ị wụnye MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Enweghị ike ibubata ntọala: {0}</value>
@@ -8453,7 +8453,7 @@ Ndị egwuregwu: {2}</value>
     <value>Mụtakwuo</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Soro Voidstrap, nweta enyemaka ma kwado ọrụ a.</value>
+    <value>Soro MoonBlox, nweta enyemaka ma kwado ọrụ a.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Enyi</value>
@@ -8531,7 +8531,7 @@ Ndị egwuregwu: {2}</value>
     <value>Enweghị enyi ga-egosi</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Banye na Roblox na Voidstrap ka ịhụ ndị enyi gị</value>
+    <value>Banye na Roblox na MoonBlox ka ịhụ ndị enyi gị</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox azaghị, nwaa ọzọ n'otu ntabi anya</value>
@@ -8720,7 +8720,7 @@ Ndị egwuregwu: {2}</value>
     <value>Jiri akara egwuregwu ahụ mgbe ị na-esonye</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Gosi akara egwuregwu ị na-esonye na windo mmalite kama akara Voidstrap.</value>
+    <value>Gosi akara egwuregwu ị na-esonye na windo mmalite kama akara MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Zoo ogwe aha nke ihuenyo zuru oke</value>
@@ -8744,14 +8744,14 @@ Ndị egwuregwu: {2}</value>
     <value>FastFlags gị na-eme Roblox masịrị Vulkan, mana Roblox VR na-arụ ọrụ naanị na DirectX 11. Malite na VR agbanyeghị?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap na-etinye SteamVR site na Steam wee malite Roblox na ekweisi gị, mana ụfọdụ atụmatụ Voidstrap enweghị ike iru SteamVR:
+    <value>MoonBlox na-etinye SteamVR site na Steam wee malite Roblox na ekweisi gị, mana ụfọdụ atụmatụ MoonBlox enweghị ike iru SteamVR:
 
 • Mkpuchi dị ka counter FPS, crosshair, igodo igodo na ozi nkesa anaghị egosi n'ime ekweisi.
 • RiShade na shaders ndị ọzọ anaghị etinye na VR
 • Mmegharị ugboro abụọ, Snap Tap na njikwa mebere anaghị arụ ọrụ na njikwa VR
 • Onye nche mmanya aha, tweaks windo na nhọrọ ihuenyo zuru ezu na-emetụta naanị enyo desktọpụ
 • Mkpọghe FPS anaghị emetụta, ekweisi gị na-edozi ọnụego etiti
-• Steam na-ejikwa ntọala SteamVR, mmelite na ihe mkpuchi nke ya, ọ bụghị Voidstrap
+• Steam na-ejikwa ntọala SteamVR, mmelite na ihe mkpuchi nke ya, ọ bụghị MoonBlox
 
 Wụnye SteamVR ugbu a?</value>
   </data>
@@ -9002,13 +9002,13 @@ Wụnye SteamVR ugbu a?</value>
     <value>Ịmanye ọkwa ịdị mma FRM nwere ike ịkpata nsogbu anya n'egwuregwu ụfọdụ. Jiri ya nke ọma.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Omume windo Voidstrap</value>
+    <value>Omume windo MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Hapụ Voidstrap ka ọ ghe oghe mgbe e mepere Roblox</value>
+    <value>Hapụ MoonBlox ka ọ ghe oghe mgbe e mepere Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Megheghachi Voidstrap mgbe Roblox mechiri</value>
+    <value>Megheghachi MoonBlox mgbe Roblox mechiri</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Akwụkwọ ikike GNU GPL 3.0</value>
@@ -9146,7 +9146,7 @@ Wụnye SteamVR ugbu a?</value>
     <value>Kwado nzaghachi haptic Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox na Voidstrap nwere ike idegharị nzaghachi onye njikwa ọ bụla mgbe enyere ha abụọ aka.</value>
+    <value>Roblox na MoonBlox nwere ike idegharị nzaghachi onye njikwa ọ bụla mgbe enyere ha abụọ aka.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Hazie ịma jijiji njikwa na ihe mkpalite.</value>
@@ -9164,7 +9164,7 @@ Wụnye SteamVR ugbu a?</value>
     <value>Ibu ya nwere ike iwe ogologo oge</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Mepee Voidstrap mgbe Roblox malitere, mepee ya na ibe ụlọ mgbe Roblox mechiri, ma ọ bụ mee ha abụọ.</value>
+    <value>Mepee MoonBlox mgbe Roblox malitere, mepee ya na ibe ụlọ mgbe Roblox mechiri, ma ọ bụ mee ha abụọ.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Izugbe</value>
@@ -9383,7 +9383,7 @@ Wụnye SteamVR ugbu a?</value>
     <value>Enweghị oke</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Igwe arụrụ arụ ọrụ dị elu Voidstrap (Mfu ogo efu)</value>
+    <value>Igwe arụrụ arụ ọrụ dị elu MoonBlox (Mfu ogo efu)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Kwado Injin na-arụ ọrụ dị elu</value>
@@ -9410,7 +9410,7 @@ Wụnye SteamVR ugbu a?</value>
     <value>Na-eji igbe ozi akwụkwọ ozi ugboro atọ na-enweghị ụlọ ahịa VSync ma kpachie oghere NVIDIA ewepụtagoro ụzọ kwụ n'ahịrị na etiti 1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Oge na ngosi Voidstrap Linux</value>
+    <value>Oge na ngosi MoonBlox Linux</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Nhọrọ iwu prefix dị ka mangohud ma ọ bụ gamemoderun etinyere n'ihu Mocktail mgbe mmalite.</value>
@@ -9440,7 +9440,7 @@ Wụnye SteamVR ugbu a?</value>
     <value>Ngwa ngwa</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap enweghị ike imecha wụnye na ebe a.{0}
+    <value>MoonBlox enweghị ike imecha wụnye na ebe a.{0}
 
 Họrọ folda dị iche wee nwaa ọzọ.</value>
   </data>
@@ -9529,16 +9529,16 @@ Họrọ folda dị iche wee nwaa ọzọ.</value>
     <value>Enweghị ike iwepụ Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Gbanwee na ọnọdụ Desktọpụ ka ịgbakwunye Roblox na Voidstrap n'ọbá akwụkwọ Steam gị, Steam ga-emechi nwa oge ka a na-emelite ọba akwụkwọ ya.</value>
+    <value>Gbanwee na ọnọdụ Desktọpụ ka ịgbakwunye Roblox na MoonBlox n'ọbá akwụkwọ Steam gị, Steam ga-emechi nwa oge ka a na-emelite ọba akwụkwọ ya.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Na-agbakwụnye Roblox na Voidstrap n'ọbá akwụkwọ Steam gị nwere ihe osise, ya mere ha na-emepe site na Egwuregwu Egwuregwu na SteamOS na Steam Deck.</value>
+    <value>Na-agbakwụnye Roblox na MoonBlox n'ọbá akwụkwọ Steam gị nwere ihe osise, ya mere ha na-emepe site na Egwuregwu Egwuregwu na SteamOS na Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Ịnweta nnweta adịla njikere. Snap Kpatụ na-agbanwe naanị igodo jikọtara ọnụ ka Roblox lekwasịrị anya.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Kwado Voidstrap na Ntọala Sistemu, Nzuzo &amp; Nchekwa, Ịnweta. Laghachi ebe a wee mee ka Snap Tap nwee ike inye ohere.</value>
+    <value>Kwado MoonBlox na Ntọala Sistemu, Nzuzo &amp; Nchekwa, Ịnweta. Laghachi ebe a wee mee ka Snap Tap nwee ike inye ohere.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Nye ohere ịnweta otu ugboro ka Snap Tap wee weghara ahụigodo ka Roblox lekwasịrị anya.</value>
@@ -9556,7 +9556,7 @@ Họrọ folda dị iche wee nwaa ọzọ.</value>
     <value>Ahụghị ahụigodo ọ bụla</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap enweghị ike iji ahụigodo gị ugbu a</value>
+    <value>MoonBlox enweghị ike iji ahụigodo gị ugbu a</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Nye ohere ịnweta ahụigodo ugbu a? A ga-ajụ okwuntughe gị otu ugboro.</value>
@@ -9998,7 +9998,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Họrọ onyonyo ndabere</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Họrọ ebe ntinye Voidstrap ọhụrụ</value>
+    <value>Họrọ ebe ntinye MoonBlox ọhụrụ</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Na-ebudata mods site na {0}</value>
@@ -10052,7 +10052,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Na-ebugharị</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Chọta folda VoidstrapClient gị</value>
+    <value>Chọta folda MoonBloxClient gị</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Họrọ folda ọrụ Rojo</value>
@@ -10061,7 +10061,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Roblox na-edebe textures nke ya ugbu a, n'ihi na agbanyụrụ Fast Flags ma ọ bụ na ha metụtara naanị Roblox Studio.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Na-amalite Voidstrap</value>
+    <value>Na-amalite MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Họrọ ụda ọnwụ ahaziri iche</value>
@@ -10232,7 +10232,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>ReShade na-ejikọ na usoro nsere Vulkan nke Roblox ma were ebe nchekwa omimi ya na onyonyo swapchain, ka mmetụta omimi rụọ ọrụ na-emetụghị ihe nkwụnye Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap na-ebudata ngwugwu ihe nkwụnye ReShade gọọmentị oge mbụ ị gbanyere ya. Họrọ mmetụta n'okpuru, ha ga-arụ ọrụ mgbe Roblox malitere ọzọ. N'egwuregwu, pịa Home iji mepee menu ReShade na Scroll Lock iji gbanye ma ọ bụ gbanyụọ mmetụta ndị ahụ.</value>
+    <value>MoonBlox na-ebudata ngwugwu ihe nkwụnye ReShade gọọmentị oge mbụ ị gbanyere ya. Họrọ mmetụta n'okpuru, ha ga-arụ ọrụ mgbe Roblox malitere ọzọ. N'egwuregwu, pịa Home iji mepee menu ReShade na Scroll Lock iji gbanye ma ọ bụ gbanyụọ mmetụta ndị ahụ.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Njide omimi</value>
@@ -10271,7 +10271,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Mkpali na kredit</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap agaghị adị na-enweghị ọrụ na ndị nọ n'okpuru. Daalụ niile.</value>
+    <value>MoonBlox agaghị adị na-enweghị ọrụ na ndị nọ n'okpuru. Daalụ niile.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Nkwalite</value>
@@ -10310,7 +10310,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Site returnrqt, onye echekwara ikike ya.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Site na lepoco, ọba akwụkwọ UI dị n'azụ windo Voidstrap ọ bụla, ejiri ndụdụ nke anyị.</value>
+    <value>Site na lepoco, ọba akwụkwọ UI dị n'azụ windo MoonBlox ọ bụla, ejiri ndụdụ nke anyị.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Site crosire, shader runtime RiShade na-agba ọsọ.</value>
@@ -10352,10 +10352,10 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Omume akaụntụ</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Wepu na Voidstrap</value>
+    <value>Wepu na MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Nke a na-ehichapụ nbanye echekwara na Voidstrap. Agbanweghị akaụntụ Roblox gị.</value>
+    <value>Nke a na-ehichapụ nbanye echekwara na MoonBlox. Agbanweghị akaụntụ Roblox gị.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Azụmahịa</value>
@@ -10478,7 +10478,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Laghachi na menu onye mmalite mgbe emechiri</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Imechi ntọala site na Mechie ma ọ bụ bọtịnụ X na-eweghachi gị na menu onye mmalite Voidstrap kama ịpụ.</value>
+    <value>Imechi ntọala site na Mechie ma ọ bụ bọtịnụ X na-eweghachi gị na menu onye mmalite MoonBlox kama ịpụ.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Enweghị njikwa DualSense ma ọ bụ Xbox dị. Jikọọ otu ma mechie ngwa njikwa ndị ọzọ ma ọ bụrụ na ọ nọ n&#x27;ọrụ.</value>
@@ -10541,13 +10541,13 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Ihe niile adịla njikere</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Etinyela Voidstrap. A ga-ebudata Roblox oge mbụ ị malitere ya.</value>
+    <value>Etinyela MoonBlox. A ga-ebudata Roblox oge mbụ ị malitere ya.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>A na-etinyekwa Roblox ebe a.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap na-echekwa ntọala na mods ya ebe a.</value>
+    <value>MoonBlox na-echekwa ntọala na mods ya ebe a.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>ịhọrọ</value>
@@ -10796,7 +10796,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Ihe adịghị mma mere na RoReview, nwaa ọzọ n'oge na-adịghị anya</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Banye na akaụntụ Roblox gị na Voidstrap iji jiri RoReview</value>
+    <value>Banye na akaụntụ Roblox gị na MoonBlox iji jiri RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Hichapụ nyocha gị? Enweghị ike imeghachi nke a.</value>
@@ -11045,7 +11045,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Enweghị onye a ga-egosi ebe a.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Banye na Roblox na Voidstrap ka ịhụ ndị enyi, baajị na ọnọdụ ịntanetị.</value>
+    <value>Banye na Roblox na MoonBlox ka ịhụ ndị enyi, baajị na ọnọdụ ịntanetị.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Enweghị ike ibubata akụkụ ụfọdụ nke profaịlụ a.</value>
@@ -11075,7 +11075,7 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>Ọkwa mbanye agbanyela</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Nweta ọkwa Voidstrap mgbe ọ bụla onye ọrụ a banyere n'egwuregwu ọ bụla. Nke a na-arụ ọrụ mgbe Voidstrap ma ọ bụ Roblox mepere emepe, naanị ma ọ bụrụ na onye ọrụ ahụ na-ekekọrịta gị ihe ọ na-egwu.</value>
+    <value>Nweta ọkwa MoonBlox mgbe ọ bụla onye ọrụ a banyere n'egwuregwu ọ bụla. Nke a na-arụ ọrụ mgbe MoonBlox ma ọ bụ Roblox mepere emepe, naanị ma ọ bụrụ na onye ọrụ ahụ na-ekekọrịta gị ihe ọ na-egwu.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Banyere na {0}</value>
@@ -11090,6 +11090,6 @@ Mee ka RiShade rụọ ọrụ?</value>
     <value>{0} anọghị n'egwuregwu ị nwere ike ịbanye ugbu a.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Agbanyụọla ọkwa Voidstrap. Gbanye ha na Ntọala ka ị nweta ọkwa mbanye.</value>
+    <value>Agbanyụọla ọkwa MoonBlox. Gbanye ha na Ntọala ka ị nweta ọkwa mbanye.</value>
   </data>
 </root>

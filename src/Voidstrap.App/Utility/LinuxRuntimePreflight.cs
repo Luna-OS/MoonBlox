@@ -72,12 +72,12 @@ public static class LinuxRuntimePreflight
             return true;
 
         StringBuilder message = new();
-        message.AppendLine("Voidstrap cannot start because these system libraries are missing:");
+        message.AppendLine("MoonBlox cannot start because these system libraries are missing:");
         foreach ((string library, string purpose) in missing)
             message.AppendLine("  " + library + ", needed for " + purpose);
 
         message.AppendLine();
-        message.AppendLine("Voidstrap ships everything else it needs, but the graphics and font libraries have to come from your distribution.");
+        message.AppendLine("MoonBlox ships everything else it needs, but the graphics and font libraries have to come from your distribution.");
         string? hint = ResolveInstallHint(missing);
         if (hint is not null)
         {
@@ -333,6 +333,6 @@ public static class LinuxRuntimePreflight
             state = Path.Combine(home, ".local", "state");
         }
 
-        return Path.Combine(state, "voidstrap");
+        return Path.Combine(state, "moonblox");
     }
 }

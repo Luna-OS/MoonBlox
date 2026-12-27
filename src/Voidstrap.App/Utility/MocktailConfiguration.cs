@@ -428,7 +428,7 @@ internal static class MocktailConfiguration
 		await WritePrivateFileAsync(location.FlagsPath, Encoding.UTF8.GetBytes(merged.ToJsonString(JsonOptions)), cancellationToken).ConfigureAwait(false);
 		byte[] state = JsonSerializer.SerializeToUtf8Bytes(activeFlags.Keys.Order(StringComparer.Ordinal), JsonOptions);
 		await WritePrivateFileAsync(managedPath, state, cancellationToken).ConfigureAwait(false);
-		App.Logger?.WriteLine("MocktailConfiguration", $"Synchronized {activeFlags.Count} Voidstrap FastFlags to Mocktail");
+		App.Logger?.WriteLine("MocktailConfiguration", $"Synchronized {activeFlags.Count} MoonBlox FastFlags to Mocktail");
 	}
 
 	private static async Task<(JsonObject Flags, bool Repaired)> ReadFlagsFileAsync(string path, CancellationToken cancellationToken)

@@ -21,10 +21,10 @@ public static partial class MacOSUrlEvents
 		_appKit = NativeLibrary.Load("/System/Library/Frameworks/AppKit.framework/AppKit");
 		try
 		{
-			nint receiverClass = objc_getClass("VoidstrapUrlReceiver");
+			nint receiverClass = objc_getClass("MoonBloxUrlReceiver");
 			if (receiverClass == 0)
 			{
-				receiverClass = objc_allocateClassPair(objc_getClass("NSObject"), "VoidstrapUrlReceiver", 0);
+				receiverClass = objc_allocateClassPair(objc_getClass("NSObject"), "MoonBloxUrlReceiver", 0);
 				if (receiverClass == 0)
 					throw new InvalidOperationException("The macOS URL receiver could not be created");
 				if (!class_addMethod(receiverClass, sel_registerName("receiveUrl:reply:"), (nint)(delegate* unmanaged[Cdecl]<nint, nint, nint, nint, void>)&ReceiveUrl, "v@:@@") ||

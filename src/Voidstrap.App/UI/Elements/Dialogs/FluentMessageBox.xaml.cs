@@ -37,7 +37,7 @@ public partial class FluentMessageBox : WpfUiWindow
     {
         _confirmationDelaySeconds = Math.Max(0, confirmationDelaySeconds);
         InitializeComponent();
-        base.Title = "Voidstrap";
+        base.Title = "MoonBlox";
         RootTitleBar.Title = base.Title;
         string? text = null;
         SystemSound? systemSound = null;
@@ -68,7 +68,7 @@ public partial class FluentMessageBox : WpfUiWindow
         {
             IconImage.Source = Voidstrap.Utility.SafeImaging.FromUri(new Uri("pack://application:,,,/Resources/MessageBox/" + text + ".png"));
         }
-        base.Title = "Voidstrap";
+        base.Title = "MoonBlox";
         MessageTextBlock.Text = message;
         MessageTextBlock.MarkdownText = message;
         ButtonOne.Visibility = Visibility.Collapsed;

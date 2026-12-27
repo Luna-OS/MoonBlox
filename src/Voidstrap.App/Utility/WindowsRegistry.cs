@@ -169,7 +169,7 @@ internal static class WindowsRegistry
         }
         try
         {
-            using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey("Software\\Voidstrap");
+            using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey("Software\\MoonBlox");
             registryKey?.SetValueSafe("ApplicationPath", Paths.Application);
             registryKey?.SetValueSafe("InstallationPath", Paths.Base);
         }

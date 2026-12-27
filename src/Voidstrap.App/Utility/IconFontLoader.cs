@@ -35,9 +35,9 @@ internal static class IconFontLoader
                 ? xdgCache
                 : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".cache");
             if (!string.IsNullOrWhiteSpace(root))
-                return Path.Combine(root, "voidstrap", "Fonts");
+                return Path.Combine(root, "moonblox", "Fonts");
         }
-        return Path.Combine(Path.GetTempPath(), "Voidstrap", "Fonts");
+        return Path.Combine(Path.GetTempPath(), "MoonBlox", "Fonts");
     }
 
     public static void Install()

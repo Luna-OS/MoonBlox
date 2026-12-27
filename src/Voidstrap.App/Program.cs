@@ -97,7 +97,7 @@ public static class Program
             catch
             {
                 System.IO.File.AppendAllText(
-                    System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap.startup.crash.log"),
+                    System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox.startup.crash.log"),
                     DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
                         + " App construction: "
                         + ex.GetType().Name

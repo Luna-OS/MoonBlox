@@ -22,7 +22,7 @@ internal static class LinuxEffectLayerFallback
 		{
 			string home = Environment.GetEnvironmentVariable("HOME") ?? Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 			string cache = Environment.GetEnvironmentVariable("XDG_CACHE_HOME") is { Length: > 0 } custom ? custom : Path.Combine(home, ".cache");
-			return Path.Combine(cache, "voidstrap", "effect-layers");
+			return Path.Combine(cache, "moonblox", "effect-layers");
 		}
 	}
 
@@ -84,7 +84,7 @@ internal static class LinuxEffectLayerFallback
 			string repository = Path.Combine(work, "repo");
 			string bundle = Path.Combine(work, "layer.flatpak");
 			OperationResult<ProcessExecution> exported = await ExecuteAsync(processes,
-				["build-export", "--runtime", "--arch=" + ArchitectureName, "--disable-sandbox", "--subject=Voidstrap rebuild of " + layerId + " " + source.Value.Branch + " for " + target, repository, build, target], cancellationToken).ConfigureAwait(false);
+				["build-export", "--runtime", "--arch=" + ArchitectureName, "--disable-sandbox", "--subject=MoonBlox rebuild of " + layerId + " " + source.Value.Branch + " for " + target, repository, build, target], cancellationToken).ConfigureAwait(false);
 			if (!exported.Succeeded || exported.Value is not { ExitCode: 0 })
 				return OperationResult.Fail("EffectLayerUnavailable", "The effect layer could not be packaged for " + target + ": " + Details(exported));
 
@@ -226,7 +226,7 @@ internal static class LinuxEffectLayerFallback
 				esac
 			done
 			""";
-		List<string> arguments = ["run", scope, "--command=sh", reference, "-c", probe, "voidstrap"];
+		List<string> arguments = ["run", scope, "--command=sh", reference, "-c", probe, "moonblox"];
 		arguments.AddRange(libraries);
 		using CancellationTokenSource timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
 		timeout.CancelAfter(TimeSpan.FromSeconds(20));

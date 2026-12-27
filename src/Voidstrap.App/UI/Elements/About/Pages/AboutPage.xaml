@@ -108,6 +108,21 @@
             <ColumnDefinition Width="*" />
           </Grid.ColumnDefinitions>
           <Border Style="{StaticResource ContributorAvatar}">
+            <Image Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality" util:DynamicRenderSystem.LazyImageSource="https://avatars.githubusercontent.com/u/178518547?v=4" />
+          </Border>
+          <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+            <TextBlock FontSize="15" FontWeight="SemiBold" Text="Luna" />
+            <TextBlock Margin="0,1,0,0" Foreground="{DynamicResource TextFillColorTertiaryBrush}" Text="{resources:Loc Ui_About_LunaDescription}" TextWrapping="Wrap" />
+          </StackPanel>
+        </Grid>
+      </ui:Card>
+      <ui:Card Margin="4" Padding="12">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+          </Grid.ColumnDefinitions>
+          <Border Style="{StaticResource ContributorAvatar}">
             <Image Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality" util:DynamicRenderSystem.LazyImageSource="https://avatars.githubusercontent.com/u/195697851?v=4" />
           </Border>
           <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
@@ -229,6 +244,7 @@
       </Grid.ColumnDefinitions>
       <controls:Expander Grid.Column="0" Margin="0,0,4,0" HeaderIcon="Code24" HeaderText="{resources:Loc Menu_About_Contributors_Code}" IsExpanded="False">
         <StackPanel>
+          <controls:MarkdownTextBlock MarkdownText="[Luna](https://github.com/Luna-OS)" />
           <controls:MarkdownTextBlock MarkdownText="[Bratic](https://github.com/KloBraticc)" />
           <controls:MarkdownTextBlock MarkdownText="[Luci](https://github.com/Luc6i)" />
           <controls:MarkdownTextBlock MarkdownText="[Midaskira](https://www.roblox.com/users/2438075486/profile)" />
@@ -322,6 +338,7 @@
         <Button Style="{StaticResource LinkRow}" Click="Link_Click" Tag="https://github.com/UltimatePlayer97"><StackPanel><TextBlock Style="{StaticResource LinkName}" Text="squiredot" /><TextBlock Style="{StaticResource Muted}" Text="{resources:Loc Ui_About_Credits_Squiredot}" /></StackPanel></Button>
         <Border Style="{StaticResource Divider}" />
         <TextBlock Style="{StaticResource GroupTitle}" Margin="0,0,0,2" Text="{resources:Loc Ui_About_Credits_BuiltOn}" />
+        <Button Style="{StaticResource LinkRow}" Click="Link_Click" Tag="{x:Static voidstrap:Upstream.Repository}"><StackPanel><TextBlock Style="{StaticResource LinkName}" Text="{x:Static voidstrap:Upstream.Name}" /><TextBlock Style="{StaticResource Muted}" Text="{resources:Loc Ui_About_Credits_Voidstrap}" /></StackPanel></Button>
         <Button Style="{StaticResource LinkRow}" Click="Link_Click" Tag="https://github.com/selvoxel/corestrap"><StackPanel><TextBlock Style="{StaticResource LinkName}" Text="Corestrap" /><TextBlock Style="{StaticResource Muted}" Text="{resources:Loc Ui_About_Credits_Corestrap}" /></StackPanel></Button>
         <Button Style="{StaticResource LinkRow}" Click="Link_Click" Tag="https://github.com/fishstrap/fishstrap"><StackPanel><TextBlock Style="{StaticResource LinkName}" Text="Fishstrap" /><TextBlock Style="{StaticResource Muted}" Text="{resources:Loc Ui_About_Credits_FishstrapBase}" /></StackPanel></Button>
         <Button Style="{StaticResource LinkRow}" Click="Link_Click" Tag="https://github.com/lepoco/wpfui"><StackPanel><TextBlock Style="{StaticResource LinkName}" Text="WPF UI" /><TextBlock Style="{StaticResource Muted}" Text="{resources:Loc Ui_About_Credits_WpfUi}" /></StackPanel></Button>

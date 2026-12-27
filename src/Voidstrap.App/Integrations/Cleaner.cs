@@ -185,7 +185,7 @@ public class Cleaner
     private static bool IsLiveVoidstrapLog(string file, Lazy<HashSet<int>> livePids)
     {
         string name = Path.GetFileNameWithoutExtension(file);
-        if (!name.StartsWith("Voidstrap_", StringComparison.OrdinalIgnoreCase))
+        if (!name.StartsWith("MoonBlox_", StringComparison.OrdinalIgnoreCase))
         {
             return false;
         }
@@ -241,7 +241,7 @@ public class Cleaner
         {
             return false;
         }
-        if (!file.Contains("Roblox") && !file.Contains("Voidstrap") && !file.Contains(Paths.Base)
+        if (!file.Contains("Roblox") && !file.Contains("MoonBlox") && !file.Contains(Paths.Base)
             && !(Voidstrap.Utility.Platform.UsesLinuxHost && IsAllowedLinuxRuntimePath(file)))
         {
             throw new Exception(file + " was in disallowed directory");

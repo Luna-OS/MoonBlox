@@ -113,7 +113,7 @@ internal static class PluginFiles
             throw new InvalidOperationException("this mod's folder is full, the limit is 256 MB and 4096 files");
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
         File.WriteAllBytes(path, bytes);
-        App.Logger.WriteLine("VoidstrapMods", mod + ": wrote a file in its own folder, " + bytes.Length + " bytes");
+        App.Logger.WriteLine("MoonBloxMods", mod + ": wrote a file in its own folder, " + bytes.Length + " bytes");
     }
 
     public static void MakeFolder(string mod, string relative) => Directory.CreateDirectory(Resolve(mod, relative, false));

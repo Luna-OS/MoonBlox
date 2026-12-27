@@ -72,7 +72,7 @@ internal sealed class LinuxColorPickPortal : IRinScreenColorPicker
 		using Connection connection = Voidstrap.Utility.LinuxSessionBus.Open(Voidstrap.Utility.LinuxSessionBus.RequireAddress());
 		ConnectionInfo info = await connection.ConnectAsync().ConfigureAwait(false);
 
-		string token = "voidstrap" + Guid.NewGuid().ToString("N");
+		string token = "moonblox" + Guid.NewGuid().ToString("N");
 		string sender = info.LocalName.TrimStart(':').Replace('.', '_');
 		ObjectPath expected = new("/org/freedesktop/portal/desktop/request/" + sender + "/" + token);
 		TaskCompletionSource<(uint Response, IDictionary<string, object> Results)> completion = new(TaskCreationOptions.RunContinuationsAsynchronously);

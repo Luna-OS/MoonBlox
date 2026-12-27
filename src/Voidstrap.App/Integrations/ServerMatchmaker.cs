@@ -606,8 +606,8 @@ public sealed class ServerMatchmaker : IDisposable
                 string targetCity = best.Datacenter?.City ?? "a better location";
                 string question =
                     wantsOtherDc && bestIsPreferred
-                        ? $"Voidstrap found a server in your preferred location {targetCity}, about {best.EstimatedPingMs}ms.\n\nYou are in {currentDc.City} right now, about {currentPing}ms. Move to {targetCity}? You will leave your current server."
-                        : $"Voidstrap found a better server in {targetCity}, about {best.EstimatedPingMs}ms.\n\nYou are in {currentDc.City} right now, about {currentPing}ms. Move to {targetCity}? You will leave your current server.";
+                        ? $"MoonBlox found a server in your preferred location {targetCity}, about {best.EstimatedPingMs}ms.\n\nYou are in {currentDc.City} right now, about {currentPing}ms. Move to {targetCity}? You will leave your current server."
+                        : $"MoonBlox found a better server in {targetCity}, about {best.EstimatedPingMs}ms.\n\nYou are in {currentDc.City} right now, about {currentPing}ms. Move to {targetCity}? You will leave your current server.";
                 App.Logger.WriteLine(LOG_IDENT, $"Asking before moving from {currentDc.City} to {targetCity}");
                 if (!await AskToMoveAsync(question, token).ConfigureAwait(false))
                 {
@@ -902,12 +902,12 @@ public sealed class ServerMatchmaker : IDisposable
             using Process? successor = Process.Start(startInfo);
             if (successor == null)
                 return false;
-            App.Logger.WriteLine(LOG_IDENT, "Spawned successor Voidstrap");
+            App.Logger.WriteLine(LOG_IDENT, "Spawned successor MoonBlox");
             return true;
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LOG_IDENT, "Could not spawn successor Voidstrap: " + ex.Message);
+            App.Logger.WriteLine(LOG_IDENT, "Could not spawn successor MoonBlox: " + ex.Message);
             return false;
         }
     }
@@ -935,7 +935,7 @@ public sealed class ServerMatchmaker : IDisposable
                 App.Logger.WriteLine(LOG_IDENT, "Roblox is still closing, handing off anyway");
             if (!SpawnSuccessor(launchUri, attemptNumber, targetName, manualJobId))
             {
-                ShowAlert("Voidstrap could not reopen Roblox on the new server", 10);
+                ShowAlert("MoonBlox could not reopen Roblox on the new server", 10);
                 return;
             }
             await Task.Delay(1500).ConfigureAwait(false);
@@ -1183,7 +1183,7 @@ public sealed class ServerMatchmaker : IDisposable
             if (host == null)
                 return;
             Voidstrap.Platform.OperationResult result = await host
-                .Notifications.ShowAsync(new Voidstrap.Platform.NotificationRequest("Voidstrap Matchmaker", text))
+                .Notifications.ShowAsync(new Voidstrap.Platform.NotificationRequest("MoonBlox Matchmaker", text))
                 .ConfigureAwait(false);
             if (!result.Succeeded)
                 App.Logger.WriteLine(LOG_IDENT, "Notification failed: " + result.Failure?.Message);
@@ -1207,7 +1207,7 @@ public sealed class ServerMatchmaker : IDisposable
         {
             NotifyIconWrapper? icon = NotifyIconResolver?.Invoke();
             if (icon != null && icon.EnableAppNotifications)
-                icon.ShowAlert("Voidstrap Matchmaker", text, durationSeconds, null);
+                icon.ShowAlert("MoonBlox Matchmaker", text, durationSeconds, null);
         }
         catch (Exception ex)
         {

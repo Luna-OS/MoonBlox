@@ -65,7 +65,7 @@ internal static class LinuxOverlayToolTips
 
         internal TipWindow()
         {
-            Title = "Voidstrap tooltip";
+            Title = "MoonBlox tooltip";
             WindowStyle = WindowStyle.None;
             ResizeMode = ResizeMode.NoResize;
             Focusable = false;

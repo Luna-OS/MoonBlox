@@ -10,7 +10,7 @@ public static class McpGuides
 		CUSTOM BOOTSTRAPPER (LAUNCHER) THEMES
 
 		WHAT IT IS
-		The window Voidstrap shows while it updates and starts Roblox. A theme is a folder in Themes/Custom/<Name>/ with a Theme.xml
+		The window MoonBlox shows while it updates and starts Roblox. A theme is a folder in Themes/Custom/<Name>/ with a Theme.xml
 		and optional extra files (index.html, style.css, app.js, images, fonts). It is used only when the launcher style is Custom
 		AND the theme is the selected one.
 
@@ -29,7 +29,7 @@ public static class McpGuides
 		Root element: <VoidstrapCustomBootstrapper Version="2" ...>. Version is required (1 or 2).
 		Maximum 100 elements. Names must be unique. No namespaces are needed. Attribute values are WPF style strings.
 		Paths to files in the theme folder use theme://relative/path (for example theme://images/logo.png). Nothing outside the
-		theme folder can be loaded. {Icon} as an Image Source shows the user's chosen Voidstrap icon.
+		theme folder can be loaded. {Icon} as an Image Source shows the user's chosen MoonBlox icon.
 
 		ROOT ATTRIBUTES
 		Width, Height (window size in pixels, required for a good layout, for example 560 and 360), Title, Theme (Default follows
@@ -148,10 +148,10 @@ public static class McpGuides
 		""";
 
     public const string AppTheme = """
-		VOIDSTRAP APP THEME (THE LOOK OF VOIDSTRAP ITSELF)
+		MOONBLOX APP THEME (THE LOOK OF MOONBLOX ITSELF)
 
 		manage_app_theme action schema lists every color key with its label and group. Workflow:
-		1. action get to read the current colors (baseTheme to start from Dark, Light, Voidstrap, Berry and so on).
+		1. action get to read the current colors (baseTheme to start from Dark, Light, Moon, Berry and so on).
 		2. action set_colors with only the keys you want to change, and optionally a window gradient:
 		   { "colors": { "ApplicationBackgroundColor": "#FF14161C" }, "gradient": { "angle": 135, "stops": [
 		     { "color": "#FF241A3A", "offset": 0 }, { "color": "#FF0E1A2B", "offset": 1 } ] } }
@@ -161,7 +161,7 @@ public static class McpGuides
 		""";
 
     public const string Fixing = """
-		FIXING VOIDSTRAP PROBLEMS
+		FIXING MOONBLOX PROBLEMS
 
 		1. diagnose_app first. It lists recent in app errors and crashes and broken state, each problem with a fix id.
 		2. For an error you do not understand, get_logs_and_activity with source "voidstrap" and filter set to the error's source
@@ -172,7 +172,7 @@ public static class McpGuides
 		""";
 
     public const string Architecture = """
-		VOIDSTRAP ARCHITECTURE (THE CODE THAT BUILT VOIDSTRAP)
+		MOONBLOX ARCHITECTURE (THE CODE THAT BUILT MOONBLOX)
 
 		WHERE THE CODE LIVES
 		manage_app_code lists every file of the exact source that built the running app. The projects:
@@ -199,7 +199,7 @@ public static class McpGuides
 		    ManagedModPackages with a JSON index (ManagedModStore), variant slots (ModVariantStore), a crash guard (ModCrashGuard)
 		    that turns off recently changed mods after a Roblox crash, and community installs from GameBanana and the marketplace
 		    (Integrations/CommunityMods). All folder writes share ModsFolder.Gate, so launch and live edits never collide.
-		  2 Voidstrap mods. Sandboxed TypeScript or JavaScript mods in Plugins/<name>/ with plugin.json, loaded by Jint through
+		  2 MoonBlox mods. Sandboxed TypeScript or JavaScript mods in Plugins/<name>/ with plugin.json, loaded by Jint through
 		    PluginHost. They render panes, banners, widgets, dialogs, sidebar pages and keyboard anchors, react to events
 		    (session.start, roblox.launch, cursor.move and more) and get the $ API. PluginHost.MutationGate serializes reloads with
 		    folder edits, so a save during a reload heals instead of breaking.
@@ -220,7 +220,7 @@ public static class McpGuides
 		""";
 
     public const string ModApi = """
-		VOIDSTRAP MOD $ API REFERENCE (TypeScript or JavaScript)
+		MOONBLOX MOD $ API REFERENCE (TypeScript or JavaScript)
 
 		register(on) runs once when the mod loads. on('event', matcher?, handler) subscribes. A handler receives $, the event
 		payload and next. Call next(e) to pass the event on, return a value to replace it, return a Promise to go async (settled
@@ -240,7 +240,7 @@ public static class McpGuides
 		  Every event except roblox.launch and ui.render runs separately for each mod, so a mod that does not call next never blocks another one.
 
 		$ API
-		  $.log(text)                                   write to the Voidstrap log.
+		  $.log(text)                                   write to the MoonBlox log.
 		  $.ui.toast(title, text)                       system notification.
 		  $.app.version, $.app.platform                 app version and windows, linux or macos.
 		  $.app.texts()                                 every active text override as { 'text:Hello': 'Hi' }.
@@ -273,7 +273,7 @@ public static class McpGuides
 		                                                insideWindow, isDown, button, windowTitle }. ready is false until the first
 		                                                mouse event, request it from a cursor.move hook for real values.
 		  $.sidebar.addPage / removePage / set / get    sidebar pages.
-		  $.modpages.add / remove / list                entries in the Voidstrap Mods menu at the top. action: true sends ui.event instead of opening a page.
+		  $.modpages.add / remove / list                entries in the MoonBlox Mods menu at the top. action: true sends ui.event instead of opening a page.
 		  $.nav.open / pages / current                  navigation.
 		  $.theme.set({ backgroundFilePath, gradientOpacity, blackOverlayOpacity, displayEverywhere, accentColor, uiZoomPercent, ... })
 		  $.window.get / set                            main window geometry and state.
@@ -282,14 +282,14 @@ public static class McpGuides
 		  Hooks run on a single engine per mod with a 2 second CPU budget and 64 MB memory cap. At most 32 timers, 32 attached
 		  widgets and a 10 second promise wait. The UI needs approval before a mod loads, revoke it any time from the Mods tab.
 		  The sandbox has no filesystem, no process and no shell access. A mod that throws is reported in the Mods tab problems
-		  list and skipped, it never takes Voidstrap down.
+		  list and skipped, it never takes MoonBlox down.
 
 		""";
 
     public const string ModUi = """
-		REDESIGNING THE VOIDSTRAP INTERFACE FROM A MOD
+		REDESIGNING THE MOONBLOX INTERFACE FROM A MOD
 
-		A mod can restyle, hide, resize, rearrange, move and click any element of any open Voidstrap window, and override any theme
+		A mod can restyle, hide, resize, rearrange, move and click any element of any open MoonBlox window, and override any theme
 		resource. Every change is declarative, re-applied when pages load, and undone automatically when the mod is reloaded,
 		turned off or deleted.
 
@@ -299,11 +299,11 @@ public static class McpGuides
 		  Presets: glass, midnight, light. Add only what should differ:
 		    $.ui.style({ preset: 'glass', accent: '#FF2D55', radius: '20' });
 		  Roles: background, surface, border, text, muted, accent, radius, backdrop. Colors are #RRGGBB or #AARRGGBB, lower alpha is more see through.
-		  It repaints every Voidstrap window. backdrop is a saved setting, Mica, Aero or Acrylic; blur depends on the system and on Linux may stay flat,
+		  It repaints every MoonBlox window. backdrop is a saved setting, Mica, Aero or Acrylic; blur depends on the system and on Linux may stay flat,
 		  so check the result. Add rules afterwards only for details style cannot reach.
 
 		EVERY WINDOW
-		  Rules, moves, press and listen reach every open Voidstrap window, also ones that open later. Add window to a target to limit it to one
+		  Rules, moves, press and listen reach every open MoonBlox window, also ones that open later. Add window to a target to limit it to one
 		  window by class name or title: { window: 'KeystrokeThemeEditorWindow', type: 'Button' }. $.ui.windows() lists open windows.
 		  Open the window first to read it: $.ui.tree({ window: 'MusicPlayer' }). $.ui.attach also finds anchors in other windows.
 
@@ -316,7 +316,7 @@ public static class McpGuides
 		  Mods stay sandboxed: no files, processes, or direct .NET. Only clicks are reported, never typed text.
 
 		POWERFUL MODS: REAL APP CODE, FILES AND WEB WINDOWS
-		  List what is needed under permissions in plugin.json: native, files, web. Voidstrap shows a Powerful mod badge and a warning whose Yes button unlocks after 3 seconds. The user must
+		  List what is needed under permissions in plugin.json: native, files, web. MoonBlox shows a Powerful mod badge and a warning whose Yes button unlocks after 3 seconds. The user must
 		  approve this exact version. ANY change to any file of the mod voids the approval and asks again, including updates.
 		  Until approved nothing works and the mod stays off. Every native type used and file written is logged.
 
@@ -330,7 +330,7 @@ public static class McpGuides
 		  absolute paths. Only data, text, media and font types. Executables, scripts such as .bat or .ps1, and archives can never be stored, and
 		  program headers are checked inside any file. 16 MB per file, 256 MB and 4096 files per mod. There is no way to run anything.
 
-		  web: $.web.open({ url, title, width, height, fullscreen, css }) opens a web window: WebView2 on Windows, WebKitGTK 4.1 on Linux (Voidstrap prepares it when missing), WKWebView on macOS using the system WebKit. Ads are blocked, on Linux and macOS by a page script, which is weaker. css is added to the page. On Windows F11 toggles fullscreen. dock: 'right' shows the page inside the main Voidstrap window instead: the page area shrinks to make room, width is 240 to 700 and at most 45 percent of the window, height and fullscreen are ignored, and one mod at a time can use it. It appears once the main window is open, so it is safe to call in session.start. The user closes it with the X above it. $.web.close() closes everything this mod opened and returns true when something was open, which makes a toggle one line. Requests are not routed through the app except ad hosts, so games stay fast. A crashed page reloads up to 3 times. https only, hosts must be under
+		  web: $.web.open({ url, title, width, height, fullscreen, css }) opens a web window: WebView2 on Windows, WebKitGTK 4.1 on Linux (MoonBlox prepares it when missing), WKWebView on macOS using the system WebKit. Ads are blocked, on Linux and macOS by a page script, which is weaker. css is added to the page. On Windows F11 toggles fullscreen. dock: 'right' shows the page inside the main MoonBlox window instead: the page area shrinks to make room, width is 240 to 700 and at most 45 percent of the window, height and fullscreen are ignored, and one mod at a time can use it. It appears once the main window is open, so it is safe to call in session.start. The user closes it with the X above it. $.web.close() closes everything this mod opened and returns true when something was open, which makes a toggle one line. Requests are not routed through the app except ad hosts, so games stay fast. A crashed page reloads up to 3 times. https only, hosts must be under
 		  network in plugin.json, never roblox.com. Own browser profile per mod, so no Roblox login. Downloads, popups, permissions, dev tools,
 		  host objects and web messages are all off.
 
@@ -349,7 +349,7 @@ public static class McpGuides
 		  Settings holding paths, addresses, launch commands or channels cannot be read or changed by mods, and network paths are refused.
 		  Rules cannot change frames, images, or anything that loads a file or address.
 
-		  Icon names: $.app.icons() returns every Fluent symbol name Voidstrap ships, sorted, with no permission needed. Use it instead of hardcoding an icon list.
+		  Icon names: $.app.icons() returns every Fluent symbol name MoonBlox ships, sorted, with no permission needed. Use it instead of hardcoding an icon list.
 		  Menu icons: the icon of $.modpages.add is a Fluent symbol name ('Games24'), a file inside the mod ('assets/icon.png', 2 MB at most), or a vector drawn in code ('path:M4 4h16v16H4z').
 		  Menu buttons: $.modpages.add({ id, title, icon, action: true }) runs code instead of opening a page. Handle it with on('ui.event', { id, plugin: 'your-mod-name' }, ...), event is 'menu'.
 
@@ -460,7 +460,7 @@ public static class McpGuides
 		LIVE APP CONTROL (TEXTS AND BACKGROUND)
 
 		WHAT IT IS
-		AppControl changes the running Voidstrap interface without touching program files. Text overrides replace any visible
+		AppControl changes the running MoonBlox interface without touching program files. Text overrides replace any visible
 		TextBlock, button or header text. The background control swaps the whole application background for an image or video and
 		persists it. Both are exposed to MCP through manage_app_control and to mods through $.app.
 
@@ -473,22 +473,22 @@ public static class McpGuides
 		  text_clear or text_clear_all restores originals. If auto translate is on, overrides sit on top and reapply after it.
 
 		BACKGROUND
-		  background_set copies an image (PNG, JPG, WEBP, GIF, BMP, TIFF) or video (MP4, WEBM, MKV, MOV) into the Voidstrap data
+		  background_set copies an image (PNG, JPG, WEBP, GIF, BMP, TIFF) or video (MP4, WEBM, MKV, MOV) into the MoonBlox data
 		  folder and switches every window to it, optionally with gradientOpacity, blackOverlayOpacity and displayEverywhere.
 		  The state lives in BackgroundSettings.json, the same file the Appearance page uses, so both stay in sync.
 		  background_clear removes it. Mods can read and change the same state through $.app.background and $.app.setBackground.
 
 		SAFETY
 		  Overrides never modify files inside the install, they live in the data folder and are removed by text_clear_all or a
-		  factory reset. A bad override can look wrong but cannot crash Voidstrap.
+		  factory reset. A bad override can look wrong but cannot crash MoonBlox.
 
 		""";
 
     public const string AppCode = """
-		THE APP CODE AREA (READING AND EDITING VOIDSTRAP ITSELF)
+		THE APP CODE AREA (READING AND EDITING MOONBLOX ITSELF)
 
 		WHAT IT IS
-		Every Voidstrap build carries a compressed copy of its own source tree: every folder, every file, every .cs and .xaml of
+		Every MoonBlox build carries a compressed copy of its own source tree: every folder, every file, every .cs and .xaml of
 		the code that built it. Users browse and edit it inside the app from the Mods tab, App Code button. MCP uses manage_app_code.
 
 		ACTIONS
@@ -501,8 +501,8 @@ public static class McpGuides
 		  export   write the whole tree, edits included, into a folder you choose.
 
 		HOW EDITS ACTUALLY RUN
-		  An edit is a copy under Data/AppCode/Overrides. It changes nothing while Voidstrap runs. To make it real: export, open
-		  the exported folder, build Voidstrap.sln there, and run the build. That build is your edited Voidstrap. Tell the user
+		  An edit is a copy under Data/AppCode/Overrides. It changes nothing while MoonBlox runs. To make it real: export, open
+		  the exported folder, build MoonBlox.sln there, and run the build. That build is your edited MoonBlox. Tell the user
 		  this every time an edit is saved, a saved copy is not a running change.
 
 		WORKFLOW THAT WORKS
@@ -515,11 +515,11 @@ public static class McpGuides
 		""";
 
     public const string LibraryPr = """
-		PUBLISHING TO THE VOIDSTRAP MODS LIBRARY WITHOUT A RED X
+		PUBLISHING TO THE MOONBLOX MODS LIBRARY WITHOUT A RED X
 
 		WHAT A RED X IS
 		Pull requests to the voidstrap mods library run an automated gate and an AI review. Any failing check shows a red X and the
-		pull request cannot merge. Every check the gate runs is mirrored inside Voidstrap, so you can know the result before the
+		pull request cannot merge. Every check the gate runs is mirrored inside MoonBlox, so you can know the result before the
 		pull request exists.
 
 		THE RULE THAT NEVER CHANGES
@@ -556,7 +556,7 @@ public static class McpGuides
 		  ? question marks: they pass the gate, but the reviewer sees them too. Remove what is not essential, or be ready to
 		  explain in the pull request description.
 		  The AI reviewer reads every file and the pull request conversation as untrusted data. It knows the $ API, it knows
-		  Voidstrap style has no comments, and it suggests real fixes. Answer its comments in the conversation, never inside files.
+		  MoonBlox style has no comments, and it suggests real fixes. Answer its comments in the conversation, never inside files.
 		  owner.json is written by the publish window from the signed in account, never add or edit it yourself.
 
 		ORDER THAT ALWAYS WORKS
@@ -577,11 +577,11 @@ public static class McpGuides
 		action read on the same path.
 
 		MODE logs
-		Regex search across the Voidstrap log, the latest Roblox log and the server history in one call. errorsOnly true keeps only
+		Regex search across the MoonBlox log, the latest Roblox log and the server history in one call. errorsOnly true keeps only
 		error, warning, exception, fail and crash lines. Use it before reading whole logs with get_logs_and_activity.
 
 		MODE errors
-		The hidden error hunt, no query needed. One call aggregates the recorded in app notifications, every Voidstrap mod problem,
+		The hidden error hunt, no query needed. One call aggregates the recorded in app notifications, every MoonBlox mod problem,
 		every managed mod scan failure and the error lines of the log. A query filters the findings. Run this when the user says
 		something is broken and you do not know where.
 
@@ -590,7 +590,7 @@ public static class McpGuides
 		spelling before set_settings or set_fastflags.
 
 		MODE ui
-		Searches every visible element in every open Voidstrap window by name, type or text and returns the exact pixel rect of
+		Searches every visible element in every open MoonBlox window by name, type or text and returns the exact pixel rect of
 		each hit, pixels from that window's top left. This is how you find where something sits on screen.
 
 		MODE at
@@ -598,7 +598,7 @@ public static class McpGuides
 		pixel, deepest first, each with name, type, text and rect. Combine with mode ui to aim widget attachments to the exact spot.
 
 		MODE files
-		Searches file names and file content with a regex across the Voidstrap data, config, mods and plugin folders. Finds state
+		Searches file names and file content with a regex across the MoonBlox data, config, mods and plugin folders. Finds state
 		files, saved themes, caches and mod files.
 
 		MODE mods
@@ -611,30 +611,30 @@ public static class McpGuides
 		""";
 
     public const string Workflow = """
-		HOW TO WORK WITH VOIDSTRAP OVER MCP
+		HOW TO WORK WITH MOONBLOX OVER MCP
 
-		Voidstrap manages Roblox launching, settings, content mods and its own interface. The MCP bridge controls the running app on Windows, Linux and macOS. Open Voidstrap first, then call get_voidstrap_overview to discover paths, active settings, themes and open windows. Do not assume an installed file is active or a running process has a visible window.
+		MoonBlox manages Roblox launching, settings, content mods and its own interface. The MCP bridge controls the running app on Windows, Linux and macOS. Open MoonBlox first, then call get_voidstrap_overview to discover paths, active settings, themes and open windows. Do not assume an installed file is active or a running process has a visible window.
 
 		CHOOSE THE TOOL THAT OWNS THE REQUEST
-		Existing app option: get_settings with a filter, then set_settings using the exact returned property names and types. Do not guess names. globalSettings changes Roblox GlobalBasicSettings properties; settings changes Voidstrap options.
+		Existing app option: get_settings with a filter, then set_settings using the exact returned property names and types. Do not guess names. globalSettings changes Roblox GlobalBasicSettings properties; settings changes MoonBlox options.
 		Roblox FastFlags: list_fastflags, search_fastflag_tracker, then set_fastflags. A flag existing in a tracker does not prove the standard Roblox client accepts it locally. Check the current allowlist and tool validation. A successful write does not prove Roblox applied a flag.
-		Voidstrap colors or background: manage_app_theme, after get_guide topic app_theme.
+		MoonBlox colors or background: manage_app_theme, after get_guide topic app_theme.
 		Launcher window shown while Roblox starts: open_editor type bootstrapper, after get_guide topic bootstrapper_theme. Set activate true, save_editor, then test_bootstrapper_theme. The theme must build AND be the selected Custom launcher. HTML in a launcher uses window.voidstrap, not the mod $ API.
 		Keystroke overlay appearance: open_editor type keystroke, after get_guide topic keystroke_theme. Read the open document and preserve its shape.
-		New Voidstrap widget, cursor sprite, page, panel, sidebar change or automation: manage_voidstrap_mods. Read action guide (also get_guide topic mods), then action list and types. Use a sandboxed mod for these requests, without changing Voidstrap program files. Mods support Windows, Linux and macOS.
-		Roblox content replacement: manage_mods and manage_themes_and_mods. These content files apply on the next Roblox launch. They are different from TypeScript Voidstrap mods.
+		New MoonBlox widget, cursor sprite, page, panel, sidebar change or automation: manage_voidstrap_mods. Read action guide (also get_guide topic mods), then action list and types. Use a sandboxed mod for these requests, without changing MoonBlox program files. Mods support Windows, Linux and macOS.
+		Roblox content replacement: manage_mods and manage_themes_and_mods. These content files apply on the next Roblox launch. They are different from TypeScript MoonBlox mods.
 		Existing page or setting on screen: navigate_ui. Read the returned page names and setting locations.
 		Roblox launch or join: launch_roblox with mode and optional placeId/jobId. This tool blocks a second running instance. Use its native launch path.
 		Saved accounts: list_accounts is read only. Mod account lookups use $.roblox.request with the roblox-account permission. Never read or copy login cookies or tokens.
 		Errors: diagnose_app, get_logs_and_activity or read_voidstrap_file, then fix_app_issue using the returned fix id. Read get_guide topic fixing.
-		Change any visible Voidstrap text or the whole application background: manage_app_control, after get_guide topic app_control.
-		Read or edit the Voidstrap source code itself: manage_app_code, after get_guide topic app_code. Edits are copies, the running app never changes, tell the user to export and rebuild to run them.
-		Anything about how a subsystem works inside Voidstrap: get_docs topic architecture, then manage_app_code to read the real code.
+		Change any visible MoonBlox text or the whole application background: manage_app_control, after get_guide topic app_control.
+		Read or edit the MoonBlox source code itself: manage_app_code, after get_guide topic app_code. Edits are copies, the running app never changes, tell the user to export and rebuild to run them.
+		Anything about how a subsystem works inside MoonBlox: get_docs topic architecture, then manage_app_code to read the real code.
 
 		READ, CHANGE, VERIFY
 		Read existing values or files before editing. Reuse list_editors and its editorId instead of creating duplicate themes. Use dryRun for a broad settings or FastFlag change. Save only the requested changes and read every reply, including isError and any warnings. A timeout can happen after a change started; read the state before retrying.
 		For editor work, get_editor_code and list_editor_files show the real document. edit_editor changes selected regions; set_editor_code replaces the whole file. save_editor persists it. undo_editor reverts an editor change. undo_last_change covers supported settings, FastFlag, mod file and RiShade changes; inspect its history before relying on it.
-		For Voidstrap mods, validate checks loading, test exercises sandbox behavior, reload requests activation, list confirms loaded true, and problems reports runtime errors. These checks serve different purposes. A new mod waits for the user's approval in Voidstrap. Do not report it as running while approval is pending. A successful attach request is asynchronous and does not prove visible layout.
+		For MoonBlox mods, validate checks loading, test exercises sandbox behavior, reload requests activation, list confirms loaded true, and problems reports runtime errors. These checks serve different purposes. A new mod waits for the user's approval in MoonBlox. Do not report it as running while approval is pending. A successful attach request is asynchronous and does not prove visible layout.
 		Cursor sprites follow cursor.move events. For animation between moves, such as chasing a still cursor, use $.clock.every with $.cursor.get. $.clock.every runs as fast as you ask, down to about 16 ms in practice, and skips a tick while the mod is still busy. The mods guide has a complete WindowRoot Canvas overlay example and a test.
 		After an edit, read back the changed settings or code, run the relevant test or diagnostic, and inspect visible results when possible. Say what changed, what you actually verified and what still needs the user's action. A saved file, a passing test and a visible working feature are separate claims.
 		Guides: workflow, mods, bootstrapper_theme, keystroke_theme, app_theme, fixing, architecture, mod_api, app_control, app_code, search, library_pr. The same guides are available as voidstrap://guide/<topic> resources. The FastFlag reference is voidstrap://fastflags/allowlist-and-tracker.

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>A Voidstrap nem tudta eltávolítani a megmaradt AssetWarp-átirányítást a Windows hosts fájljából. A Roblox nem tud textúrákat és más elemeket betölteni, amíg ez el nem tűnik. Futtasd a Voidstrapot rendszergazdaként a törléséhez.</value>
+    <value>A MoonBlox nem tudta eltávolítani a megmaradt AssetWarp-átirányítást a Windows hosts fájljából. A Roblox nem tud textúrákat és más elemeket betölteni, amíg ez el nem tűnik. Futtasd a MoonBloxot rendszergazdaként a törléséhez.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>A Roblox javította a Fleasiont és az AssetWarpot, ezért ezek már nem működnek. A Voidstrap most eltávolít mindent, amit az AssetWarp a rendszereden hagyott, beleértve a beállításait, a gyorsítótárát és a biztonsági tanúsítványát.
+    <value>A Roblox javította a Fleasiont és az AssetWarpot, ezért ezek már nem működnek. A MoonBlox most eltávolít mindent, amit az AssetWarp a rendszereden hagyott, beleértve a beállításait, a gyorsítótárát és a biztonsági tanúsítványát.
 
 Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kattints a Yes gombra a tisztítás befejezéséhez, hogy a Roblox továbbra is normálisan működjön.</value>
   </data>
@@ -129,19 +129,19 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>A Roblox szerint egynél több Roblox egyidejű futtatása megsérti a Felhasználási feltételeit. A fiókodat ezért moderálhatják.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Elindult egy második Roblox, ezért a Voidstrap bezárta.</value>
+    <value>Elindult egy második Roblox, ezért a MoonBlox bezárta.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Egynél több Roblox fut. Zárd be a feleslegeset.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>A Voidstrap nem indította el ezt: {0}, mert megnyithat egy második Robloxot.</value>
+    <value>A MoonBlox nem indította el ezt: {0}, mert megnyithat egy második Robloxot.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Először telepítenie kell Voidstrap-et az eltávolítás előtt.</value>
+    <value>Először telepítenie kell MoonBlox-et az eltávolítás előtt.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>A Voidstrap-nek nincsen elég tárhelye a Roblox telepítéséhez. Kérjük, szabadítson fel lemezterületet, és próbálja újra.</value>
+    <value>A MoonBlox-nek nincsen elég tárhelye a Roblox telepítéséhez. Kérjük, szabadítson fel lemezterületet, és próbálja újra.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Roblox módosítások alkalmazása...</value>
@@ -328,10 +328,10 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>A Voidstrap sikeresen eltávolításra került</value>
+    <value>A MoonBlox sikeresen eltávolításra került</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>A Roblox jelenleg fut, de a Voidstrap eltávolítása előtt be kell zárni. Szeretné bezárni a Robloxot most?</value>
+    <value>A Roblox jelenleg fut, de a MoonBlox eltávolítása előtt be kell zárni. Szeretné bezárni a Robloxot most?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>A Roblox megköveteli a Windows Media Foundation komponensek használatát. Úgy tűnik, ezek hiányoznak, valószínűleg azért, mert a Windows N kiadását használja. Kérjük, először telepítse őket, majd indítsa el a Robloxot.</value>
@@ -473,7 +473,7 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>Nem sikerült csatlakozni a szerverhez</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Jelentkezz be a Beállítások &gt; Server Matchmaker menüben, hogy a Voidstrap megtalálja az egyes szerverek helyét</value>
+    <value>Jelentkezz be a Beállítások &gt; Server Matchmaker menüben, hogy a MoonBlox megtalálja az egyes szerverek helyét</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Nem sikerült megállapítani a helyzetedet, így a szerverek nem rendezhetők ping szerint</value>
@@ -542,22 +542,22 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>Csatlakozási hiba</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>A Voidstrap nem tudott kapcsolódni a {0}-hoz/hez/höz</value>
+    <value>A MoonBlox nem tudott kapcsolódni a {0}-hoz/hez/höz</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Napló tartalmának másolása</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Kivétel lépett fel a Voidstrap futtatása közben</value>
+    <value>Kivétel lépett fel a MoonBlox futtatása közben</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Először nézze át a [Voidstrap Wikit]({0}), mert lehet, hogy a problémáját már megválaszoltuk.
+    <value>Először nézze át a [MoonBlox Wikit]({0}), mert lehet, hogy a problémáját már megválaszoltuk.
 
-Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap által készített naplófájllal együtt.</value>
+Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a MoonBlox által készített naplófájllal együtt.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap kivétel</value>
+    <value>MoonBlox kivétel</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Saját</value>
@@ -572,10 +572,10 @@ Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap
     <value>Kamu Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasszikus)</value>
+    <value>MoonBlox (Klasszikus)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Üveg)</value>
+    <value>MoonBlox (Üveg)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Régi (2008 - 2011)</value>
@@ -659,10 +659,10 @@ Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap
     <value>Világos</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>A Voidstrap frissült egy új verzióra</value>
+    <value>A MoonBlox frissült egy új verzióra</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>A Voidstrap elindított verziója eltér a jelenleg telepített verziótól.
+    <value>A MoonBlox elindított verziója eltér a jelenleg telepített verziótól.
 Szeretné frissíteni a jelenleg telepített verzióját?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -672,7 +672,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Programozók</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Ezek azok az emberek, akik jelentős mértékben hozzájárultak a Voidstraphez, és segítettek abban, hogy azzá váljon, ami.</value>
+    <value>Ezek azok az emberek, akik jelentős mértékben hozzájárultak a MoonBloxhez, és segítettek abban, hogy azzá váljon, ami.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Funkció Ajánlók</value>
@@ -702,7 +702,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Hiba bejelentése</value>
   </data>
   <data name="Menu.About.Title" xml:space="preserve">
-    <value>Voidstrap-ről</value>
+    <value>MoonBlox-ről</value>
   </data>
   <data name="Menu.About.Version" xml:space="preserve">
     <value>Verzió {0}</value>
@@ -715,7 +715,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Vegye figyelembe, hogy nem minden módosítása fog érvényesülni, amíg nem zárja be Roblox összes feladatát.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>A Voidstrap már fut</value>
+    <value>A MoonBlox már fut</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Indító</value>
@@ -736,7 +736,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Név</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Állítsa be a Voidstrap kinézetét.</value>
+    <value>Állítsa be a MoonBlox kinézetét.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globális Téma</value>
@@ -754,13 +754,13 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Kinézet</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>A Voidstrap automatikusan ellenőrzi és frissíti magát a Roblox indításakor.</value>
+    <value>A MoonBlox automatikusan ellenőrzi és frissíti magát a Roblox indításakor.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrap automatikus frissítése</value>
+    <value>MoonBlox automatikus frissítése</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Annak beállítása, hogy a Voidstrap mit tegyen a Roblox indításakor.</value>
+    <value>Annak beállítása, hogy a MoonBlox mit tegyen a Roblox indításakor.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>A Roblox a következő induláskor frissen lesz telepítve.</value>
@@ -839,10 +839,10 @@ NE importálj vele mások által készített nagy „flag listákat”, amelyek 
     <value>Ikon fájlok</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>A Voidstrap nem telepíthető ide. Kérjük, válasszon másik helyet, vagy térjen vissza az alapértelmezett helyre a visszaállítás gombra kattintva.</value>
+    <value>A MoonBlox nem telepíthető ide. Kérjük, válasszon másik helyet, vagy térjen vissza az alapértelmezett helyre a visszaállítás gombra kattintva.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>A mappa, amelybe a Voidstrap telepítését választotta, már létezik, és NEM üres. Erősen ajánlott a Voidstrap-et saját, független mappába telepíteni.
+    <value>A mappa, amelybe a MoonBlox telepítését választotta, már létezik, és NEM üres. Erősen ajánlott a MoonBlox-et saját, független mappába telepíteni.
 
 A következő helyre történő váltás javasolt:
 {0}
@@ -855,7 +855,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Először be kell állítania egy telepítési helyet</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>A Voidstrap nem rendelkezik írási hozzáféréssel a kiválasztott telepítési helyhez. Kérjük, válasszon másik helyet.</value>
+    <value>A MoonBlox nem rendelkezik írási hozzáféréssel a kiválasztott telepítési helyhez. Kérjük, válasszon másik helyet.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Tevékenység nyomon követése</value>
@@ -906,7 +906,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Ne lépjen ki az asztali alkalmazásba</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Lehetővé teszi a Voidstrap számára, hogy felismerje, milyen Roblox játékkal játszol. Bizonyos funkciók megkövetelhetik ezt.</value>
+    <value>Lehetővé teszi a MoonBlox számára, hogy felismerje, milyen Roblox játékkal játszol. Bizonyos funkciók megkövetelhetik ezt.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Aktivitáskövetés engedélyezése</value>
@@ -982,7 +982,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Beállítások mentve!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap beállítások</value>
+    <value>MoonBlox beállítások</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Kívánt nyelv kiválasztása</value>
@@ -1007,7 +1007,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Automatikus fordítás nyelve</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Fordítsd le a teljes Voidstrap-felületet bármilyen nyelvre. Először a beépített fordítások kerülnek felhasználásra, a maradék szöveg élőben fordítódik.</value>
+    <value>Fordítsd le a teljes MoonBlox-felületet bármilyen nyelvre. Először a beépített fordítások kerülnek felhasználásra, a maradék szöveg élőben fordítódik.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (4. verzió + új felület)</value>
@@ -1016,7 +1016,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Renderelés és Grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Fast Flag kezelés engedélyezése a Voidstrap-nek</value>
+    <value>Fast Flag kezelés engedélyezése a MoonBlox-nek</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ha ezt kikapcsolja, bármi, amit itt beállít, nem fog a Roblox-ra hatni.</value>
@@ -1047,7 +1047,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Ehhez az indításhoz nem fog naplófájl íródni, mert a Voidstrap nem tud írni a '{0}' mappába</value>
+    <value>Ehhez az indításhoz nem fog naplófájl íródni, mert a MoonBlox nem tud írni a '{0}' mappába</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Alapértelmezett</value>
@@ -1059,7 +1059,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Rendszer alapértelmezett</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap telepítő</value>
+    <value>MoonBlox telepítő</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Üdvözöljük</value>
@@ -1090,7 +1090,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Start menü ikon</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>A Voidstrap beállításainak konfigurálása</value>
+    <value>A MoonBlox beállításainak konfigurálása</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Trükközzön az összes funkcióval, amit kínál</value>
@@ -1102,10 +1102,10 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Az asztali alkalmazásba kerülsz, amint minden készen van</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrap eltávolítása</value>
+    <value>MoonBlox eltávolítása</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>A Voidstrap eltávolítása törli azt a rendszeredről, és visszaállítja az alapértelmezett Roblox indítót, ha az még telepítve van.
+    <value>A MoonBlox eltávolítása törli azt a rendszeredről, és visszaállítja az alapértelmezett Roblox indítót, ha az még telepítve van.
 
 Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint felszabadul.</value>
   </data>
@@ -1113,7 +1113,7 @@ Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint fe
     <value>Tartsa meg a beállításaimat és modjaimat</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ezek ott maradnak, ahová a Voidstrap telepítve volt, és automatikusan visszaállnak egy újratelepítéskor.</value>
+    <value>Ezek ott maradnak, ahová a MoonBlox telepítve volt, és automatikusan visszaállnak egy újratelepítéskor.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Eltávolítás</value>
@@ -1122,16 +1122,16 @@ Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint fe
     <value>Roblox elindítása</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>A Voidstrap nem tudott parancsikonokat létrehozni az Asztal és a Start menü számára. Próbálja meg később létrehozni őket a beállításokon keresztül.</value>
+    <value>A MoonBlox nem tudott parancsikonokat létrehozni az Asztal és a Start menü számára. Próbálja meg később létrehozni őket a beállításokon keresztül.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Nézd meg először a [Voidstrap Wiki]({0}) oldalát, hátha már találtak megoldást erre a problémára.
+    <value>Nézd meg először a [MoonBlox Wiki]({0}) oldalát, hátha már találtak megoldást erre a problémára.
 
-Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jelentse ezt a Voidstrap GitHub issue-jeiben, mivel ez egy nem hivatalos build.</value>
+Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jelentse ezt a MoonBlox GitHub issue-jeiben, mivel ez egy nem hivatalos build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Annak beállítása, hogy a Voidstrap könnyen elindítható legyen.</value>
+    <value>Annak beállítása, hogy a MoonBlox könnyen elindítható legyen.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Általános</value>
@@ -1161,7 +1161,7 @@ Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jel
     <value>Kérjük, várjon, amíg az eltávolítás befejeződik.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>A Voidstrapről</value>
+    <value>A MoonBloxről</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Licencek</value>
@@ -1171,7 +1171,7 @@ Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jel
     <value>Fordítók</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>A Voidstrap elindított verziója régebbi, mint a jelenleg telepített verzió.
+    <value>A MoonBlox elindított verziója régebbi, mint a jelenleg telepített verzió.
 Problémák léphetnek fel, és a beállításai megváltozhatnak. Ajánlott az újratelepítés.
 Biztos, hogy folytatni szeretné?</value>
   </data>
@@ -1203,9 +1203,9 @@ Biztos, hogy folytatni szeretné?</value>
     <value>Kérjük, próbálja meg később újra.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>A Voidstrap már korábban is települt erre a helyre, és még mindig jelen van, azonban a telepítő nem tudja felülírni a régi futtatható fájlt. 
+    <value>A MoonBlox már korábban is települt erre a helyre, és még mindig jelen van, azonban a telepítő nem tudja felülírni a régi futtatható fájlt. 
 
-Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, vagy próbálja meg újraindítani a rendszert, majd ezt követően próbálja meg újra a telepítést.</value>
+Kérjük, manuálisan törölje a MoonBlox.exe fájlt a telepítési helyről, vagy próbálja meg újraindítani a rendszert, majd ezt követően próbálja meg újra a telepítést.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nem elérhető</value>
@@ -1220,7 +1220,7 @@ Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, 
     <value>Az alkalmazás paramétereinek konfigurálása, például a DPI-skálázási viselkedés és a [teljes képernyős optimalizálás]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>A Roblox még nem lett telepítve. Kérjük, legalább egyszer indítsa el a Robloxot a Voidstrap segítségével, mielőtt megpróbálná használni ezt az opciót.</value>
+    <value>A Roblox még nem lett telepítve. Kérjük, legalább egyszer indítsa el a Robloxot a MoonBlox segítségével, mielőtt megpróbálná használni ezt az opciót.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Biztos, hogy le akarja állítani a telepítést?</value>
@@ -1238,10 +1238,10 @@ Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, 
     <value>Roblox ikonok átmásolása mappába</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Lehetővé teszi, hogy a Voidstrap Roblox ikonok választékát használd a parancsikonokhoz. [Lásd hogyan.]({0})</value>
+    <value>Lehetővé teszi, hogy a MoonBlox Roblox ikonok választékát használd a parancsikonokhoz. [Lásd hogyan.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>A Voidstrap nem tud írni a Windows Registry-be. Valószínűleg egy vírusirtó zavarja és problémákat okoz. Kérjük, ellenőrizze, hogy nincs-e valami, ami korlátozná a Voidstrap működését.</value>
+    <value>A MoonBlox nem tud írni a Windows Registry-be. Valószínűleg egy vírusirtó zavarja és problémákat okoz. Kérjük, ellenőrizze, hogy nincs-e valami, ami korlátozná a MoonBlox működését.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Minden visszaállítása alapértelmezettbe</value>
@@ -1295,7 +1295,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>A Roblox és a Voidstrap telepítési és kiadási beállításainak módosítása.</value>
+    <value>A Roblox és a MoonBlox telepítési és kiadási beállításainak módosítása.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Verzió</value>
@@ -1337,7 +1337,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Üzenet</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Köszönjük, hogy Bloxshade-et használsz a Voidstrap-pel</value>
+    <value>Köszönjük, hogy Bloxshade-et használsz a MoonBlox-pel</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>A Bloxshade támogatás engedélyezve lett</value>
@@ -1355,16 +1355,16 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Szöveg másolása</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>A hardveres gyorsítás a Voidstrap következő indításakor le lesz tiltva.</value>
+    <value>A hardveres gyorsítás a MoonBlox következő indításakor le lesz tiltva.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>A hardveres gyorsítás a Voidstrap következő indításakor újra engedélyezve lesz.</value>
+    <value>A hardveres gyorsítás a MoonBlox következő indításakor újra engedélyezve lesz.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Legújabb frissítések és bejelentések</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Állítsd be azokat a Linux-környezeteket, amelyekkel a Voidstrap a Robloxot indítja. A Sober futtatja a lejátszót, a Vinegar a Studiót. A Voidstrap csak azokat a beállításokat módosítja, amelyeket kifejezetten felülírsz.</value>
+    <value>Állítsd be azokat a Linux-környezeteket, amelyekkel a MoonBlox a Robloxot indítja. A Sober futtatja a lejátszót, a Vinegar a Studiót. A MoonBlox csak azokat a beállításokat módosítja, amelyeket kifejezetten felülírsz.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>A Sober alapértelmezésének használata</value>
@@ -1472,7 +1472,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Tiszta betűtípus</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>A Voidstrap újraindítása után élesebb szövegmegjelenítést használ.</value>
+    <value>A MoonBlox újraindítása után élesebb szövegmegjelenítést használ.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Színátmenet átlátszatlansága</value>
@@ -1497,7 +1497,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
 
 Az első bejelentkezés a Roblox VNG-be átköltözteti a fiókodat a VNG-be. A Roblox szerint ezután már nem használhatod azt a fiókot a globális Roblox alkalmazásban.
 
-Tekintsd ezt a fiókköltöztetést véglegesnek. A Voidstrap nem tudja visszavonni. A VNG eltávolítása vagy ennek a beállításnak a kikapcsolása nem állítja vissza a globális fiókhozzáférést. A VNG fiók- és regionális korlátozásai érvényesek lesznek.
+Tekintsd ezt a fiókköltöztetést véglegesnek. A MoonBlox nem tudja visszavonni. A VNG eltávolítása vagy ennek a beállításnak a kikapcsolása nem állítja vissza a globális fiókhozzáférést. A VNG fiók- és regionális korlátozásai érvényesek lesznek.
 
 A fájlok puszta letöltése nem költözteti át a fiókodat. A bejelentkezés vagy egy meglévő fiókkal történő indítás kiteheti azt a fiókot az átköltöztetésnek.
 
@@ -1507,7 +1507,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Biztos vagy benne?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Utolsó figyelmeztetés: a Roblox VNG-be való bejelentkezés véglegesen átköltöztetheti a fiókodat, és megszüntetheti a hozzáférést a globális Roblox alkalmazáshoz. A Voidstrap ezt nem tudja visszavonni.
+    <value>Utolsó figyelmeztetés: a Roblox VNG-be való bejelentkezés véglegesen átköltöztetheti a fiókodat, és megszüntetheti a hozzáférést a globális Roblox alkalmazáshoz. A MoonBlox ezt nem tudja visszavonni.
 
 Írd be pontosan az alább látható mondatot a korlátozások elfogadásához és a folytatáshoz.</value>
   </data>
@@ -1689,7 +1689,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A célkereszt be van állítva, de ebben a folyamatban sem célkereszt-ablak, sem aktív kompozitor-célkereszt nem található.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>A statisztikák be vannak állítva, de ebben a folyamatban nem található statisztikaablak. Ez nem bizonyítja a létrehozás sikertelenségét, és nem zár ki egy másik Voidstrap-folyamatot.</value>
+    <value>A statisztikák be vannak állítva, de ebben a folyamatban nem található statisztikaablak. Ez nem bizonyítja a létrehozás sikertelenségét, és nem zár ki egy másik MoonBlox-folyamatot.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>A keret nélküli kliens kitölti a monitorát</value>
@@ -1734,7 +1734,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Mintavétel: {0:HH:mm:ss.fff zzz}, másodpercenként és ablakváltozáskor frissül</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ezek az értékek erre a Voidstrap-folyamatra vonatkoznak. Egy másik folyamathoz tartozó ablakok nem feltétlenül jelennek meg.</value>
+    <value>Ezek az értékek erre a MoonBlox-folyamatra vonatkoznak. Egy másik folyamathoz tartozó ablakok nem feltétlenül jelennek meg.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Statisztika-overlay</value>
@@ -2150,7 +2150,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Ez a privát szerver nincs benne a fiókod által látható szerverlistában, ezért a játékosszám nem olvasható ki.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>A Roblox csak bejelentkezett fiókkal osztja meg a privát szerverek játékosszámát. Jelentkezz be a Robloxba a Voidstrapban a megtekintéséhez.</value>
+    <value>A Roblox csak bejelentkezett fiókkal osztja meg a privát szerverek játékosszámát. Jelentkezz be a Robloxba a MoonBloxban a megtekintéséhez.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>A Roblox nem listázza a teleportokhoz és partikhoz használt fenntartott szervereket, ezért azok játékosszáma nem olvasható ki.</value>
@@ -2222,7 +2222,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Profil neve</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Példa: VoidstrapProfile</value>
+    <value>Példa: MoonBloxProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Profil mentése</value>
@@ -2258,10 +2258,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>"{0}" mentve</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Alkalmazod ezt: "{0}"? Ez lecseréli a jelenlegi Voidstrap-beállításaidat és FastFlagjeidet, majd újra megnyitja a Voidstrap beállításait.</value>
+    <value>Alkalmazod ezt: "{0}"? Ez lecseréli a jelenlegi MoonBlox-beállításaidat és FastFlagjeidet, majd újra megnyitja a MoonBlox beállításait.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>A profil alkalmazva. Indítsd újra a Voidstrapot az összes beállítási oldal frissítéséhez.</value>
+    <value>A profil alkalmazva. Indítsd újra a MoonBloxot az összes beállítási oldal frissítéséhez.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Újraindítás most</value>
@@ -2354,7 +2354,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A SwiftTunnel legújabb kiadása nem tartalmaz ellenőrzött Windows-telepítőt ehhez a számítógéphez</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Válaszd ki, hová kerüljenek a Voidstrap adatai</value>
+    <value>Válaszd ki, hová kerüljenek a MoonBlox adatai</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Ez csak a Roblox sötét módjában működik.</value>
@@ -2405,10 +2405,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Elvetés</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Indítsd újra a Voidstrapot a módosítás alkalmazásához.</value>
+    <value>Indítsd újra a MoonBloxot a módosítás alkalmazásához.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>A Voidstrap mentett és elindította a Robloxot!</value>
+    <value>A MoonBlox mentett és elindította a Robloxot!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>A módosítások mentve.</value>
@@ -2429,7 +2429,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Nincs új értesítés</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Itt jelennek meg a Voidstrap összeomlásai, hibái és fontos frissítései.</value>
+    <value>Itt jelennek meg a MoonBlox összeomlásai, hibái és fontos frissítései.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Előre</value>
@@ -2444,7 +2444,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Naplómappa megnyitása</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap-naplók</value>
+    <value>MoonBlox-naplók</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox-naplók</value>
@@ -2459,7 +2459,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A Voidstrap támogatása</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrap újraindítása</value>
+    <value>MoonBlox újraindítása</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Alapvető oktatóanyag</value>
@@ -2471,7 +2471,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Otthoni műsorok kiemelt és ajánlott Roblox-játékokat mutatnak be. A játék elindításához válassza a Play on a game lehetőséget.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Az oldalsáv segítségével válthat a fő beállítási oldalak között. A telepítés szabályozza a Roblox elindítását, a megjelenés pedig megváltoztatja a Voidstrap megjelenését.</value>
+    <value>Az oldalsáv segítségével válthat a fő beállítási oldalak között. A telepítés szabályozza a Roblox elindítását, a megjelenés pedig megváltoztatja a MoonBlox megjelenését.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Ezzel a gombbal összecsukhatja az oldalsávot ikonokká, vagy kibonthatja az oldalnevek megjelenítéséhez.</value>
@@ -2480,7 +2480,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A könyvtár csoportosítja a mentett és nemrég játszott Roblox-játékait. Nyissa meg a felső sáv Oldalak menüjéből.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>A Voidstrap Mods segítségével böngészhet a közösségi modok között. Használja a felső sáv Oldalak menüjét, hogy visszatérjen ide.</value>
+    <value>A MoonBlox Mods segítségével böngészhet a közösségi modok között. Használja a felső sáv Oldalak menüjét, hogy visszatérjen ide.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>A(z) „Modok” részen válaszd a(z) „Testreszabás” lapot, majd nyisd meg a(z) „Átfedések” menüt az alábbi elemek testreszabásához. Munkamenetsáv, kezdőlap háttér, képernyőszínek és játékon belüli eszközök.</value>
@@ -2585,7 +2585,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Háttérkép</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importálj egy képet, videót vagy GIF-et a Voidstrap hátteréül.</value>
+    <value>Importálj egy képet, videót vagy GIF-et a MoonBlox hátteréül.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Importáláskor a kép megvilágítása alapján állítódik be. Később módosíthatod.</value>
@@ -2597,7 +2597,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Háttér megjelenítése mindenhol</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>A hátteret minden Voidstrap-ablak mögött használja, nem csak a főablakban.</value>
+    <value>A hátteret minden MoonBlox-ablak mögött használja, nem csak a főablakban.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Hó</value>
@@ -2615,7 +2615,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Ablakok sarkai</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Mennyire kerekek a Voidstrap-ablakainak sarkai.</value>
+    <value>Mennyire kerekek a MoonBlox-ablakainak sarkai.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Sarkok lekerekítése</value>
@@ -2639,13 +2639,13 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Ablakok háttere</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Válaszd ki a Voidstrap-ablakai mögötti anyagot.</value>
+    <value>Válaszd ki a MoonBlox-ablakai mögötti anyagot.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Alkalmazás betűtípusa</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Módosítsd a Voidstrap egészében használt betűtípust.</value>
+    <value>Módosítsd a MoonBlox egészében használt betűtípust.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Betűtípus kiválasztása...</value>
@@ -2900,7 +2900,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Skybox-kezelő</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Válassz egyszer skyboxot. A Voidstrap letölti, és a Roblox indulásakor biztonságosan alkalmazza.</value>
+    <value>Válassz egyszer skyboxot. A MoonBlox letölti, és a Roblox indulásakor biztonságosan alkalmazza.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Egyéni skybox</value>
@@ -3419,7 +3419,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Az NVIDIA FFlagek csak haladó felhasználóknak valók</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ezek a beállítások azt az NVIDIA illesztőprogram-profilt módosítják, amellyel a Roblox fut. Egy rossz érték csökkentheti az FPS-t, bemeneti késést, akadozást, grafikai hibákat vagy összeomlást okozhat, sőt megakadályozhatja a Roblox indulását. A módosítások az NVIDIA illesztőprogramban tárolódnak, így a Voidstrap bezárása vagy eltávolítása után is megmaradnak.</value>
+    <value>Ezek a beállítások azt az NVIDIA illesztőprogram-profilt módosítják, amellyel a Roblox fut. Egy rossz érték csökkentheti az FPS-t, bemeneti késést, akadozást, grafikai hibákat vagy összeomlást okozhat, sőt megakadályozhatja a Roblox indulását. A módosítások az NVIDIA illesztőprogramban tárolódnak, így a MoonBlox bezárása vagy eltávolítása után is megmaradnak.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Visszavonásukhoz nyisd meg a speciális szerkesztőt, és használd a Reset NIP lehetőséget, amely minden Roblox NVIDIA beállítást visszaállít az illesztőprogram alapértékére. Csak ha itt nem tudod visszaállítani őket, frissítsd vagy telepítsd újra az NVIDIA illesztőprogramokat az alapértékek helyreállításához.</value>
@@ -3452,7 +3452,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Tisztítás</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>A Voidstrap eltávolítja a régi adatokat, hogy helyet takarítson meg</value>
+    <value>A MoonBlox eltávolítja a régi adatokat, hogy helyet takarítson meg</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Mikor törlődjenek a fájlok</value>
@@ -3473,10 +3473,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A régi naplófájlok törlődnek.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap naplók</value>
+    <value>MoonBlox naplók</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>A Voidstrap naplók törlődnek.</value>
+    <value>A MoonBlox naplók törlődnek.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox gyorsítótár törlése</value>
@@ -3503,7 +3503,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Erőforrások csökkentése, ha a Roblox nincs fókuszban</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Bekapcsolás</value>
@@ -3515,7 +3515,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Mihez csatlakozzon</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Hogyan választ a Voidstrap a talált szerverek között</value>
+    <value>Hogyan választ a MoonBlox a talált szerverek között</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Kérdezzen szerverváltás előtt</value>
@@ -3533,7 +3533,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Előnyben részesített adatközpont</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>A Voidstrap mindig ezt próbálja először, és csak akkor vált, ha nincs hely</value>
+    <value>A MoonBlox mindig ezt próbálja először, és csak akkor vált, ha nincs hely</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Adatközpontok</value>
@@ -3554,7 +3554,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Ha egy barátodhoz csatlakozol, az ő szerverén maradsz, ahelyett hogy egy közelebbire kerülnél</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Kapcsolj ki egyet, hogy soha ne kerülj oda. Ha a Roblox letiltott adatközpontba tesz, a Voidstrap áthelyez.</value>
+    <value>Kapcsolj ki egyet, hogy soha ne kerülj oda. Ha a Roblox letiltott adatközpontba tesz, a MoonBlox áthelyez.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Keresés város, régió vagy ország szerint</value>
@@ -3572,7 +3572,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Kihagyott játékok</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Add hozzá őket itt, és a Voidstrap normálisan csatlakozik, soha nem helyez át.</value>
+    <value>Add hozzá őket itt, és a MoonBlox normálisan csatlakozik, soha nem helyez át.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Keress játékot név szerint, vagy illessz be egy place id-t</value>
@@ -3581,13 +3581,13 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Kihagyás</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Soha ne válasszon szervert a Voidstrap ehhez a játékhoz</value>
+    <value>Soha ne válasszon szervert a MoonBlox ehhez a játékhoz</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Hely id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>A Voidstrap újra választhat szervert ehhez a játékhoz</value>
+    <value>A MoonBlox újra választhat szervert ehhez a játékhoz</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Speciális</value>
@@ -3605,13 +3605,13 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Újracsatlakozási korlát</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>A Voidstrap ennyi újracsatlakozás után abbahagyja, így soha nem kerül végtelen ciklusba.</value>
+    <value>A MoonBlox ennyi újracsatlakozás után abbahagyja, így soha nem kerül végtelen ciklusba.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Csatlakozz az API-hoz</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Melyik Roblox csatlakozási végpontot kérdezi a Voidstrap a szerverek helyéről. Csak akkor módosítsd, ha a csatlakozás nem működik.</value>
+    <value>Melyik Roblox csatlakozási végpontot kérdezi a MoonBlox a szerverek helyéről. Csak akkor módosítsd, ha a csatlakozás nem működik.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Teljes képernyős mód</value>
@@ -3755,10 +3755,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A csoportokat vesszővel, a billentyűket szóközzel válaszd el.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxon a Snap Tap csak akkor veszi át a billentyűzetet, ha a Sober fókuszban van, és visszaadja, amikor máshová váltasz. A Sober X11-en indul, amíg a Snap Tap be van kapcsolva, hogy a Voidstrap tudja, mikor van fókuszban.</value>
+    <value>Linuxon a Snap Tap csak akkor veszi át a billentyűzetet, ha a Sober fókuszban van, és visszaadja, amikor máshová váltasz. A Sober X11-en indul, amíg a Snap Tap be van kapcsolva, hogy a MoonBlox tudja, mikor van fókuszban.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOS-en engedélyezd a Kisegítő hozzáférést a Voidstrap számára. A Snap Tap követi a billentyűzetkiosztásodat, csak akkor módosítja a párosított billentyűket, ha a Roblox fókuszban van, és visszaállítja a normál bevitelt, amikor máshová váltasz vagy kikapcsolod.</value>
+    <value>macOS-en engedélyezd a Kisegítő hozzáférést a MoonBlox számára. A Snap Tap követi a billentyűzetkiosztásodat, csak akkor módosítja a párosított billentyűket, ha a Roblox fókuszban van, és visszaállítja a normál bevitelt, amikor máshová váltasz vagy kikapcsolod.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Indítás és tálca</value>
@@ -3818,7 +3818,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Telepítési hely</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Áthelyezi a Voidstrap telepítési helyét. Az alkalmazás a végén automatikusan újraindul.</value>
+    <value>Áthelyezi a MoonBlox telepítési helyét. Az alkalmazás a végén automatikusan újraindul.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Tallózás...</value>
@@ -3830,10 +3830,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Teszt buildekre frissít, amint megjelennek. Ezek kevésbé teszteltek a normál kiadásoknál és hibásak lehetnek, ezért hagyd kikapcsolva, hacsak nem akarsz korai buildeket.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Roblox indítása Voidstrap nélkül</value>
+    <value>Roblox indítása MoonBlox nélkül</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>A böngészőből való csatlakozás közvetlenül a Robloxot nyitja meg, a Voidstrapból indítva pedig bezárul, amint a Roblox elindul. Az átfedések és minden más játékbeli Voidstrap funkció nem működik.</value>
+    <value>A böngészőből való csatlakozás közvetlenül a Robloxot nyitja meg, a MoonBloxból indítva pedig bezárul, amint a Roblox elindul. Az átfedések és minden más játékbeli MoonBlox funkció nem működik.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Azonosítás</value>
@@ -3860,13 +3860,13 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Hardveres gyorsítás</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>A GPU-t használja a Voidstrap megjelenítéséhez. Kapcsold ki a kompatibilitás vagy kevesebb videomemória érdekében.</value>
+    <value>A GPU-t használja a MoonBlox megjelenítéséhez. Kapcsold ki a kompatibilitás vagy kevesebb videomemória érdekében.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Megjeleníti a Voidstrap Discord RPC-jét.</value>
+    <value>Megjeleníti a MoonBlox Discord RPC-jét.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Gyári visszaállítás</value>
@@ -3950,7 +3950,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Megjelenítő háttérrendszer</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Kiválasztja a grafikus háttérrendszert, amellyel a Voidstrap rajzol. Az Automatikus a rendszered által támogatott leggyorsabbat választja. A változás a Voidstrap következő indításakor érvényes.</value>
+    <value>Kiválasztja a grafikus háttérrendszert, amellyel a MoonBlox rajzol. Az Automatikus a rendszered által támogatott leggyorsabbat választja. A változás a MoonBlox következő indításakor érvényes.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Átfedés</value>
@@ -3974,7 +3974,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Tesztértesítés</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Így néznek ki a Voidstrap értesítések.</value>
+    <value>Így néznek ki a MoonBlox értesítések.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Tesztértesítés küldése</value>
@@ -4043,7 +4043,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Kilépési sebesség</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap fejléc</value>
+    <value>MoonBlox fejléc</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>A jelvények és a billentyűparancs emlékeztető a Szerver beállítást követik</value>
@@ -4478,7 +4478,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Lapok keresése</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap munkamenet</value>
+    <value>MoonBlox munkamenet</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Barátok ezen a szerveren</value>
@@ -4640,7 +4640,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Megnyitás másik szerkesztőben</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Az ottani mentés azonnal frissíti a Voidstrapot.</value>
+    <value>Az ottani mentés azonnal frissíti a MoonBloxot.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Keresési beállítások</value>
@@ -4724,7 +4724,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Studio munkamenet</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlagek alkalmazása</value>
+    <value>MoonBlox FastFlagek alkalmazása</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>A szerkesztő FastFlagjeit a Vinegar Studio konfigurációjába írja.</value>
@@ -4808,7 +4808,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A játék hozzáadása a könyvtáradhoz</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>A könyvtárad üres. Játssz egy játékot a Voidstrapon keresztül, vagy adj hozzá egyet PlaceId alapján az oldalsávból.</value>
+    <value>A könyvtárad üres. Játssz egy játékot a MoonBloxon keresztül, vagy adj hozzá egyet PlaceId alapján az oldalsávból.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Események</value>
@@ -5018,13 +5018,13 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Az NVIDIA SILK képkockasimítás erősségét szabályozza.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Böngészd és kezeld a Voidstrap és közössége bővítményeit.</value>
+    <value>Böngészd és kezeld a MoonBlox és közössége bővítményeit.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Bővítmények keresése</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap erőforrások</value>
+    <value>MoonBlox erőforrások</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Forrásoldal megnyitása</value>
@@ -5180,7 +5180,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Rojo, megnyitás a Bővítményekben</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio bővítmény, megnyitás a Bővítményekben</value>
+    <value>MoonBlox Studio bővítmény, megnyitás a Bővítményekben</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Telepítési hely módosítása</value>
@@ -5195,7 +5195,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Fő közreműködők</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Az emberek, akik lehetővé tették a Voidstrapot.</value>
+    <value>Az emberek, akik lehetővé tették a MoonBloxot.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Szeress mindenkit céllal.</value>
@@ -5219,7 +5219,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Harmadik féltől származó közlemények</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>A klasszikus felső sáv beállítás két közösségi modot épít újra. A 2014 és 2015 közötti felső sáv és játékmenü kinézete és működése a HockuTM által készített "2014 2015 Topbar and Menu (Improvised GUI)" modból származik. A modern felső sáv elrejtése az Einshine által készített "NoGuiRBX, Hide TopBar!" modot használja. Mindkettőt köszönettel használjuk a Creative Commons BY NC ND 4.0 feltételeik szerint, a fájlok közvetlenül a GameBananáról töltődnek le, nincsenek mellékelve, és egyik szerző sem áll kapcsolatban a Voidstrappal.</value>
+    <value>A klasszikus felső sáv beállítás két közösségi modot épít újra. A 2014 és 2015 közötti felső sáv és játékmenü kinézete és működése a HockuTM által készített "2014 2015 Topbar and Menu (Improvised GUI)" modból származik. A modern felső sáv elrejtése az Einshine által készített "NoGuiRBX, Hide TopBar!" modot használja. Mindkettőt köszönettel használjuk a Creative Commons BY NC ND 4.0 feltételeik szerint, a fájlok közvetlenül a GameBananáról töltődnek le, nincsenek mellékelve, és egyik szerző sem áll kapcsolatban a MoonBloxpal.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 felső sáv és menü, készítette HockuTM</value>
@@ -5228,7 +5228,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Közösségi modok</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>A Közösségi modok a GameBanana és a Kliko's Mods Roblox beküldéseit listázza, amelyet TheKliko tart fenn Kliko modbetöltőjéhez. A Voidstrap egyikkel sem áll kapcsolatban, és egyik sem támogatja. Minden mod, kép és leírás a szerzőiké, akik minden bejegyzésnél fel vannak tüntetve. A Voidstrap csak a nyilvános adataikat olvassa, és soha nem tölt fel semmit a nevedben.</value>
+    <value>A Közösségi modok a GameBanana és a Kliko's Mods Roblox beküldéseit listázza, amelyet TheKliko tart fenn Kliko modbetöltőjéhez. A MoonBlox egyikkel sem áll kapcsolatban, és egyik sem támogatja. Minden mod, kép és leírás a szerzőiké, akik minden bejegyzésnél fel vannak tüntetve. A MoonBlox csak a nyilvános adataikat olvassa, és soha nem tölt fel semmit a nevedben.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5417,7 +5417,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Még nincs hír</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Itt jelennek meg az új Voidstrap frissítések és bejelentések</value>
+    <value>Itt jelennek meg az új MoonBlox frissítések és bejelentések</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Korábban</value>
@@ -5639,7 +5639,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Linux asztali integráció</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>A Voidstrap bekerül az alkalmazásmenübe, és regisztrálva lesz a Roblox hivatkozásokhoz. Indítót is létrehozhatsz az asztalon.</value>
+    <value>A MoonBlox bekerül az alkalmazásmenübe, és regisztrálva lesz a Roblox hivatkozásokhoz. Indítót is létrehozhatsz az asztalon.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Asztali indító létrehozása</value>
@@ -5830,7 +5830,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Várakozás a már készülő mod befejezésére</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>A kezdőlap háttérnek macOS rendszeren képernyőfelvételi hozzáférés kell, hogy lássa a Roblox kezdőképernyőt. Engedélyezd a Voidstrapet a Rendszerbeállítások, Adatvédelem és biztonság, Képernyőfelvétel részben, majd indítsd újra a Voidstrapet. Csak a Roblox ablakot olvassa, és soha nem rögzít vagy ment semmit.</value>
+    <value>A kezdőlap háttérnek macOS rendszeren képernyőfelvételi hozzáférés kell, hogy lássa a Roblox kezdőképernyőt. Engedélyezd a MoonBloxet a Rendszerbeállítások, Adatvédelem és biztonság, Képernyőfelvétel részben, majd indítsd újra a MoonBloxet. Csak a Roblox ablakot olvassa, és soha nem rögzít vagy ment semmit.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Modoldalak</value>
@@ -5887,7 +5887,7 @@ Hiba: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>A parancsikont nem sikerült létrehozni.
 
-A Voidstrap nem tudott írni az asztal mappájába.</value>
+A MoonBlox nem tudott írni az asztal mappájába.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Parancsikon létrehozva:
@@ -6472,7 +6472,7 @@ Hiba: {0}</value>
     <value>UltraGray</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>
@@ -6598,7 +6598,7 @@ Hiba: {0}</value>
     <value>A globális beviteli rögzítés Linuxon olvasási hozzáférést igényel a /dev/input/event* fájlhoz. Ha a billentyűk nem működnek, add hozzá a felhasználódat az 'input' csoporthoz: sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Engedélyezd a Voidstrapet a Rendszerbeállítások, Adatvédelem és biztonság, Bevitel megfigyelése részben, majd nyisd meg újra a Voidstrapet. Addig az átfedés csak az egérkattintásokra reagál.</value>
+    <value>Engedélyezd a MoonBloxet a Rendszerbeállítások, Adatvédelem és biztonság, Bevitel megfigyelése részben, majd nyisd meg újra a MoonBloxet. Addig az átfedés csak az egérkattintásokra reagál.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Overlay stílus</value>
@@ -6727,7 +6727,7 @@ Hiba: {0}</value>
     <value>A Rosemary {0} telepítve van</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Még nincs telepítve, a Voidstrap indításkor telepíti a Rosemaryt</value>
+    <value>Még nincs telepítve, a MoonBlox indításkor telepíti a Rosemaryt</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>A macOS Roblox {0} készen áll</value>
@@ -6817,7 +6817,7 @@ Hiba: {0}</value>
     <value>Roblox kedvencek megjelenítése a könyvtárban</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Hozzáadja a Voidstrap könyvtáradhoz azokat a játékokat, amelyeket a Robloxon kedvencnek jelöltél.</value>
+    <value>Hozzáadja a MoonBlox könyvtáradhoz azokat a játékokat, amelyeket a Robloxon kedvencnek jelöltél.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Értesítések kedvenc játékok frissítéseiről</value>
@@ -6855,7 +6855,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>A privát szervereid betöltése</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Jelentkezz be a Robloxba a Voidstrapben a privát szervereid megtekintéséhez.</value>
+    <value>Jelentkezz be a Robloxba a MoonBloxben a privát szervereid megtekintéséhez.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>A Roblox nem küldte el a privát szervereidet. Próbáld újra egy pillanat múlva.</value>
@@ -7101,7 +7101,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Bejelentkezés a Robloxba</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Jelentkezz be vagy hozz létre fiókot. A Voidstrap elmenti, amint bejelentkeztél.</value>
+    <value>Jelentkezz be vagy hozz létre fiókot. A MoonBlox elmenti, amint bejelentkeztél.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Bejelentkezés</value>
@@ -7251,7 +7251,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>A Robloxot nem sikerült bezárni. Zárd be magad, és próbáld újra.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Eltávolítod a(z) {0} fiókot a Voidstrapból? A Roblox fiókodat ez nem érinti.</value>
+    <value>Eltávolítod a(z) {0} fiókot a MoonBloxból? A Roblox fiókodat ez nem érinti.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Kijelentkeztél a Robloxból</value>
@@ -7269,7 +7269,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nincs</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Jelentkezz be vagy regisztrálj a Roblox ablakában. A Voidstrap elmenti a fiókot, amint bejelentkeztél.</value>
+    <value>Jelentkezz be vagy regisztrálj a Roblox ablakában. A MoonBlox elmenti a fiókot, amint bejelentkeztél.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Nyomj meg egy billentyűt, az Esc megszakítja</value>
@@ -7314,7 +7314,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Az értékeléseket most nem sikerült betölteni.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Jelentkezz be a Robloxba a Voidstrapban a bővítmények kedveléséhez, értékeléséhez és közzétételéhez.</value>
+    <value>Jelentkezz be a Robloxba a MoonBloxban a bővítmények kedveléséhez, értékeléséhez és közzétételéhez.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Az értékelésed megjelent.</value>
@@ -7443,7 +7443,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Engedélyezd bármely MCP-támogatású MI-alkalmazásnak, hogy valós időben olvassa és szerkessze ezt</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Válaszd ki, melyik MI-alkalmazást csatlakoztatod a Voidstraphez</value>
+    <value>Válaszd ki, melyik MI-alkalmazást csatlakoztatod a MoonBloxhez</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Csatlakoztatva</value>
@@ -7464,10 +7464,10 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Csatlakozás...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Csatlakoztatva: {0}. Indítsd újra a(z) {0} alkalmazást, hogy betöltse a Voidstrapet.</value>
+    <value>Csatlakoztatva: {0}. Indítsd újra a(z) {0} alkalmazást, hogy betöltse a MoonBloxet.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Nem sikerült csatlakozni ehhez: {0}. A konfigurációs fájlja sérült lehet, nézd meg a Voidstrap naplóját.</value>
+    <value>Nem sikerült csatlakozni ehhez: {0}. A konfigurációs fájlja sérült lehet, nézd meg a MoonBlox naplóját.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>A beállítás kimásolva. Illeszd be az MI-alkalmazásod MCP-beállításaiba.</value>
@@ -7476,7 +7476,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nem sikerült a vágólapra másolni, próbáld újra.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} a Voidstrapet használja</value>
+    <value>{0} a MoonBloxet használja</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Olvassa: {0}</value>
@@ -7506,7 +7506,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Visszavonja az utolsó módosítását</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>a Voidstrap jelenlegi állapotát</value>
+    <value>a MoonBlox jelenlegi állapotát</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>a beállításokat</value>
@@ -7527,10 +7527,10 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>a mentett fiókokat</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>a Voidstrap hibáit</value>
+    <value>a MoonBlox hibáit</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>a Voidstrap megjelenését</value>
+    <value>a MoonBlox megjelenését</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>a naplókat</value>
@@ -7614,17 +7614,17 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nem sikerült importálni az ikont: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Bekapcsolod a(z) „{0}” Voidstrap modot?
+    <value>Bekapcsolod a(z) „{0}” MoonBlox modot?
 
 {1}
 
-A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállításait. Csak olyan modot kapcsolj be, amelyben megbízol.</value>
+A MoonBlox modok megváltoztathatják a MoonBlox működését és a beállításait. Csak olyan modot kapcsolj be, amelyben megbízol.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modok</value>
+    <value>MoonBlox modok</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Még egy Voidstrap mod sem nyitott panelt. Tedd a modokat a modok mappájába, és automatikusan betöltődnek.</value>
+    <value>Még egy MoonBlox mod sem nyitott panelt. Tedd a modokat a modok mappájába, és automatikusan betöltődnek.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Modok mappájának megnyitása</value>
@@ -7642,10 +7642,10 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
     <value>Új mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Voidstrap mod létrehozása</value>
+    <value>MoonBlox mod létrehozása</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Válassz sablont, adj meg egy nevet, és kezdd el azonnal testreszabni a Voidstrapet.</value>
+    <value>Válassz sablont, adj meg egy nevet, és kezdd el azonnal testreszabni a MoonBloxet.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Kezdő sablon</value>
@@ -7687,7 +7687,7 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
     <value>Tesztek futtatása</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Törlöd a(z) &quot;{0}&quot; Voidstrap modot és az összes fájlját?</value>
+    <value>Törlöd a(z) &quot;{0}&quot; MoonBlox modot és az összes fájlját?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Modszerkesztő: {0}</value>
@@ -7744,7 +7744,7 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
     <value>Ikonfájlok (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modok (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox modok (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Ez a fájl nem érvényes .ico ikon.</value>
@@ -7767,7 +7767,7 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
     <value>Egy panel számlálóval és gyors navigációs gombokkal.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Saját oldalt ad a Voidstrap oldalsávjához.</value>
+    <value>Saját oldalt ad a MoonBlox oldalsávjához.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Élőben átszínezi az egész alkalmazást, és módosítja a nagyítást és a bannereket.</value>
@@ -7776,7 +7776,7 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
     <value>Átnevezi, elrejti és lecseréli az oldalsáv elemeinek ikonjait.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Egy panelről szerkeszti a FastFlags és a Voidstrap beállításait.</value>
+    <value>Egy panelről szerkeszti a FastFlags és a MoonBlox beállításait.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagál a Roblox játékokba való belépésre, és helyeket indít.</value>
@@ -7825,7 +7825,7 @@ A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállít
 
 {3}
 
-A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és bekapcsolás előtt rákérdez.</value>
+A MoonBlox telepítés előtt minden fájlt összevet a könyvtárral, és bekapcsolás előtt rákérdez.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>A(z) &quot;{0}&quot; telepítése nem sikerült:
@@ -7838,7 +7838,7 @@ A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és beka
     <value>Kijelentkezés</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Kijelentkezni készülsz a Voidstrapből (@{0}). Biztosan folytatni szeretnéd?</value>
+    <value>Kijelentkezni készülsz a MoonBloxből (@{0}). Biztosan folytatni szeretnéd?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Jelentkezz be GitHubbal a saját modjaid közzétételéhez. A telepítéshez nem kell fiók.</value>
@@ -7850,7 +7850,7 @@ A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és beka
     <value>Bejelentkezés GitHubbal</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Nyisd meg a GitHubot, írd be ezt a kódot, és hagyd jóvá a Voidstrapot. A Voidstrap csak a nyilvános tárolóidhoz kér hozzáférést, hogy pull requesteket nyithasson helyetted.</value>
+    <value>Nyisd meg a GitHubot, írd be ezt a kódot, és hagyd jóvá a MoonBloxot. A MoonBlox csak a nyilvános tárolóidhoz kér hozzáférést, hogy pull requesteket nyithasson helyetted.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Kód másolása</value>
@@ -7865,13 +7865,13 @@ A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és beka
     <value>A bejelentkezés nem sikerült: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>A mod közzététele a Voidstrap modkönyvtárban</value>
+    <value>A mod közzététele a MoonBlox modkönyvtárban</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} közzététele</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>A Voidstrap feltölti ezt a modot a(z) @{0} GitHub fiókodból, és pull requestet nyit. A karbantartó ellenőrzi, mielőtt bárki telepíthetné, és később csak a fiókod frissítheti.</value>
+    <value>A MoonBlox feltölti ezt a modot a(z) @{0} GitHub fiókodból, és pull requestet nyit. A karbantartó ellenőrzi, mielőtt bárki telepíthetné, és később csak a fiókod frissítheti.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>A mod ellenőrzése</value>
@@ -7931,7 +7931,7 @@ A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és beka
     <value>Név</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ezeket a Voidstrap modokat eltávolították a könyvtárból, ezért ki lettek kapcsolva:
+    <value>Ezeket a MoonBlox modokat eltávolították a könyvtárból, ezért ki lettek kapcsolva:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7977,7 +7977,7 @@ Mégis telepíted?</value>
     <value>Eltávolítás</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ez a mod a Roblox fiókodat szeretné használni. A Voidstrap küldi el helyette a kéréseit a Robloxnak, így a mod sosem látja a bejelentkezési sütidet, és nem tudja sehova elküldeni. Csak adatokat olvashat, vásárolni, cserélni vagy beállításokat módosítani nem. Csak akkor engedélyezd, ha megbízol a modban.</value>
+    <value>Ez a mod a Roblox fiókodat szeretné használni. A MoonBlox küldi el helyette a kéréseit a Robloxnak, így a mod sosem látja a bejelentkezési sütidet, és nem tudja sehova elküldeni. Csak adatokat olvashat, vásárolni, cserélni vagy beállításokat módosítani nem. Csak akkor engedélyezd, ha megbízol a modban.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>A Roblox fiókodat használja (csak olvasás, sosem látja a bejelentkezésed)</value>
@@ -7990,7 +7990,7 @@ Mégis telepíted?</value>
 
 {0}
 
-Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a Voidstrap emiatt sosem omlik ossze. Kapcsold ki az egyiket, ha barmi rendellenesnek tunik.</value>
+Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a MoonBlox emiatt sosem omlik ossze. Kapcsold ki az egyiket, ha barmi rendellenesnek tunik.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Mod beállításai</value>
@@ -8002,13 +8002,13 @@ Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a 
     <value>Problémák törlése</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap modok kódja</value>
+    <value>MoonBlox modok kódja</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Mod kód</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Böngészd és szerkeszd a Voidstrap modjaid kódját</value>
+    <value>Böngészd és szerkeszd a MoonBlox modjaid kódját</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Fájl</value>
@@ -8098,9 +8098,9 @@ Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a 
     <value>Képek|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ez a mod további jogosultságokat kér. Saját kódot futtathat a Voidstrapen belül, fájlokat tárolhat a saját mappájában, vagy webablakokat nyithat.
+    <value>Ez a mod további jogosultságokat kér. Saját kódot futtathat a MoonBloxen belül, fájlokat tárolhat a saját mappájában, vagy webablakokat nyithat.
 
-A Voidstrap letiltja a programokat, a többi mappát és a Roblox bejelentkezésedet, de egyetlen védelem sem tökéletes. Csak akkor folytasd, ha teljesen megbízol a mod készítőjében. A mod minden változásakor újra rákérdezünk.
+A MoonBlox letiltja a programokat, a többi mappát és a Roblox bejelentkezésedet, de egyetlen védelem sem tökéletes. Csak akkor folytasd, ha teljesen megbízol a mod készítőjében. A mod minden változásakor újra rákérdezünk.
 
 Engedélyezed?</value>
   </data>
@@ -8304,7 +8304,7 @@ Engedélyezed?</value>
     <value>Mikor induljon el a Spotify-motor?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Válaszd ki, mikor indítsa el a Voidstrap a beépített lejátszót. A Spotify indítása gomb mindig elindítja.</value>
+    <value>Válaszd ki, mikor indítsa el a MoonBlox a beépített lejátszót. A Spotify indítása gomb mindig elindítja.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Csak akkor, ha megnyomom a Spotify indítása gombot</value>
@@ -8316,7 +8316,7 @@ Engedélyezed?</value>
     <value>Amikor megnyitom a zenelejátszót</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Amikor a Voidstrap elindul</value>
+    <value>Amikor a MoonBlox elindul</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>A Spotify leállítása bezárja a beépített lejátszót, és leállítja a Spotify éppen játszott zenéjét.</value>
@@ -8361,7 +8361,7 @@ Engedélyezed?</value>
     <value>Spotify indítása</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>A Void Edit a Voidstrap alfa állapotú bővítménye, és még folyamatosan dolgozunk rajta.</value>
+    <value>A Void Edit a MoonBlox alfa állapotú bővítménye, és még folyamatosan dolgozunk rajta.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Felvételek megnyitása a Void Editben</value>
@@ -8625,7 +8625,7 @@ Engedélyezed?</value>
     <value>Nem tetszik</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>A szavazáshoz jelentkezz be a Roblox fiókodba a Voidstrapban</value>
+    <value>A szavazáshoz jelentkezz be a Roblox fiókodba a MoonBloxban</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Játssz ezzel a játékkal, mielőtt értékeled</value>
@@ -8733,10 +8733,10 @@ Engedélyezed?</value>
     <value>Válaszd ki a(z) {0} beállításait</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{0} beállítás és {1} FastFlags importálva innen: {2}. {3} beállításnak nem volt megfelelője a Voidstrapben.</value>
+    <value>{0} beállítás és {1} FastFlags importálva innen: {2}. {3} beállításnak nem volt megfelelője a MoonBloxben.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ezek a beállítások a Voidstrap telepítésekor lépnek életbe.</value>
+    <value>Ezek a beállítások a MoonBlox telepítésekor lépnek életbe.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>A beállításokat nem sikerült importálni: {0}</value>
@@ -8765,7 +8765,7 @@ Játékosok: {2}</value>
     <value>Tudj meg többet</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Kövesd a Voidstrapet, kérj segítséget és támogasd a projektet.</value>
+    <value>Kövesd a MoonBloxet, kérj segítséget és támogasd a projektet.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Barátok</value>
@@ -8843,7 +8843,7 @@ Játékosok: {2}</value>
     <value>Nincsenek megmutatható barátok</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Jelentkezzen be a Roblox Voidstrap-ban, hogy láthassa ismerőseit</value>
+    <value>Jelentkezzen be a Roblox MoonBlox-ban, hogy láthassa ismerőseit</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox nem válaszolt, próbálja újra egy pillanat múlva</value>
@@ -9032,7 +9032,7 @@ Játékosok: {2}</value>
     <value>A játék ikonjának használata csatlakozáskor</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Az indítóablakban a Voidstrap ikonja helyett annak a játéknak az ikonját mutatja, amelyhez csatlakozol.</value>
+    <value>Az indítóablakban a MoonBlox ikonja helyett annak a játéknak az ikonját mutatja, amelyhez csatlakozol.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Teljes képernyős címsor elrejtése</value>
@@ -9056,14 +9056,14 @@ Játékosok: {2}</value>
     <value>Az FastFlags-nál az Roblox inkább az Vulkan-t részesíti előnyben, de az Roblox VR csak az DirectX 11-val működik. Amúgy VR-ben indul?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Az Voidstrap telepíti az SteamVR-t az Steam-ig, és elindítja az Roblox-t a headsetben, de egyes Voidstrap funkciók nem érik el az SteamVR-t:
+    <value>Az MoonBlox telepíti az SteamVR-t az Steam-ig, és elindítja az Roblox-t a headsetben, de egyes MoonBlox funkciók nem érik el az SteamVR-t:
 
 • Az olyan fedvények, mint az FPS számláló, a szálkereszt, a billentyűleütések és a szerverinformációk nem jelennek meg a headset belsejében
 • Az RiShade és a többi shader nem használható VR-ben
 • A kettős mozgás, az Snap Tap és a virtuális vezérlő nem működik VR-vezérlőkkel
 • A címsor védelme, az ablakok módosításai és a teljes képernyős beállítások csak az asztali tükröt érintik
 • Az FPS feloldás nem működik, a headset beállítja a képkockasebességet
-• Az SteamVR beállításait, frissítéseit és saját átfedéseit az Steam kezeli, nem az Voidstrap
+• Az SteamVR beállításait, frissítéseit és saját átfedéseit az Steam kezeli, nem az MoonBlox
 
 Telepítse most az SteamVR-t?</value>
   </data>
@@ -9314,13 +9314,13 @@ Telepítse most az SteamVR-t?</value>
     <value>Az FRM minőségi szint kikényszerítése egyes játékokban vizuális hibákat okozhat. Óvatosan használd.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>A Voidstrap ablak viselkedése</value>
+    <value>A MoonBlox ablak viselkedése</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>A Roblox indítása után maradjon nyitva a Voidstrap</value>
+    <value>A Roblox indítása után maradjon nyitva a MoonBlox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Voidstrap újranyitása a Roblox bezárása után</value>
+    <value>MoonBlox újranyitása a Roblox bezárása után</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL licenc 3.0</value>
@@ -9458,7 +9458,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Roblox haptikus visszajelzés engedélyezése</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>A Roblox és a Voidstrap felülírhatja egymás vezérlő visszajelzéseit, ha mindkettő engedélyezve van.</value>
+    <value>A Roblox és a MoonBlox felülírhatja egymás vezérlő visszajelzéseit, ha mindkettő engedélyezve van.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Konfigurálja a vezérlő rezgését és az adaptív triggereket.</value>
@@ -9476,7 +9476,7 @@ Telepítse most az SteamVR-t?</value>
     <value>A betöltés hosszabb ideig is eltarthat</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Tartsd nyitva a Voidstrapet, amikor a Roblox elindul, nyisd meg újra a kezdőlapon, amikor a Roblox bezárul, vagy válaszd mindkettőt.</value>
+    <value>Tartsd nyitva a MoonBloxet, amikor a Roblox elindul, nyisd meg újra a kezdőlapon, amikor a Roblox bezárul, vagy válaszd mindkettőt.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Általános</value>
@@ -9695,7 +9695,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Korlátlan</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap nagy teljesítményű motor (nulla minőségromlás)</value>
+    <value>MoonBlox nagy teljesítményű motor (nulla minőségromlás)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Nagy teljesítményű motor engedélyezése</value>
@@ -9722,7 +9722,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Háromszoros postafiók pufferelést használ VSync leállás nélkül, és 1 képkockára korlátozza az NVIDIA előre renderelt keretek sorban állását.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux munkamenet és kijelző</value>
+    <value>MoonBlox Linux munkamenet és kijelző</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Opcionális parancselőtag, például mangohud vagy gamemoderun, az Mocktail elé kerül indításkor.</value>
@@ -9752,7 +9752,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Azonnali</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Az Voidstrap nem tudta befejezni a telepítést erre a helyre.{0}
+    <value>Az MoonBlox nem tudta befejezni a telepítést erre a helyre.{0}
 
 Válasszon egy másik mappát, és próbálja újra.</value>
   </data>
@@ -9841,16 +9841,16 @@ Válasszon egy másik mappát, és próbálja újra.</value>
     <value>Az Sober nem távolítható el</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Váltson asztali módba, hogy Roblox-et és Voidstrap-et hozzáadhasson Steam-könyvtárához. Az Steam-nek egy pillanatra be kell zárnia, amíg a könyvtár frissül.</value>
+    <value>Váltson asztali módba, hogy Roblox-et és MoonBlox-et hozzáadhasson Steam-könyvtárához. Az Steam-nek egy pillanatra be kell zárnia, amíg a könyvtár frissül.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Hozzáadja az Roblox-et és az Voidstrap-et az Steam-könyvtárhoz grafikával, így azok Game Mode-ból nyílnak meg SteamOS-en és Steam Deck-en.</value>
+    <value>Hozzáadja az Roblox-et és az MoonBlox-et az Steam-könyvtárhoz grafikával, így azok Game Mode-ból nyílnak meg SteamOS-en és Steam Deck-en.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Az akadálymentesítési hozzáférés készen áll. A Snap Tap csak akkor módosítja a párosított billentyűket, amikor az Roblox fókuszban van.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Engedélyezze az Voidstrap-et a Rendszerbeállítások, Adatvédelem és biztonság, Kisegítő lehetőségek menüpontban. Térjen vissza ide, és engedélyezze a Snap Tap funkciót a hozzáférés megadása után.</value>
+    <value>Engedélyezze az MoonBlox-et a Rendszerbeállítások, Adatvédelem és biztonság, Kisegítő lehetőségek menüpontban. Térjen vissza ide, és engedélyezze a Snap Tap funkciót a hozzáférés megadása után.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Adjon hozzáférést egyszer, hogy a Snap Tap átvehesse a billentyűzetet, miközben az Roblox fókuszban van.</value>
@@ -9868,7 +9868,7 @@ Válasszon egy másik mappát, és próbálja újra.</value>
     <value>Nem található billentyűzet</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>A Voidstrap még nem tudja használni a billentyűzetedet</value>
+    <value>A MoonBlox még nem tudja használni a billentyűzetedet</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Megadod most a hozzáférést a billentyűzethez? A jelszavadat egyszer kéri a rendszer.</value>
@@ -10310,7 +10310,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Háttérkép kiválasztása</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Új Voidstrap telepítési hely kiválasztása</value>
+    <value>Új MoonBlox telepítési hely kiválasztása</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Modok betöltése innen: {0}</value>
@@ -10364,7 +10364,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Áthelyezés</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Keresd meg a VoidstrapClient mappádat</value>
+    <value>Keresd meg a MoonBloxClient mappádat</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo projektmappa kiválasztása</value>
@@ -10373,7 +10373,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>A Roblox egyelőre megtartja a saját textúráit, mert a Fast Flags ki van kapcsolva, vagy csak a Roblox Studióra vonatkozik.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap indítása</value>
+    <value>MoonBlox indítása</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Egyéni halálhang kiválasztása</value>
@@ -10544,7 +10544,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>A ReShade rákapcsolódik a Roblox Vulkan renderelési lépéseire, és a swapchain képek mellett a mélységpuffert is átveszi, így a mélységeffektusok a Roblox shadereinek módosítása nélkül működnek.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>A Voidstrap az első bekapcsoláskor letölti a hivatalos ReShade shadercsomagot. Válaszd ki lent az effektusokat, a Roblox következő indításakor lépnek életbe. Játékban a Home gombbal nyithatod meg a ReShade menüt, a Scroll Lockkal pedig ki-be kapcsolhatod az effekteket.</value>
+    <value>A MoonBlox az első bekapcsoláskor letölti a hivatalos ReShade shadercsomagot. Válaszd ki lent az effektusokat, a Roblox következő indításakor lépnek életbe. Játékban a Home gombbal nyithatod meg a ReShade menüt, a Scroll Lockkal pedig ki-be kapcsolhatod az effekteket.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Mélységrögzítés</value>
@@ -10583,7 +10583,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Inspiráció és kreditek</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap nem létezne az alábbi projektek és személyek nélkül. Köszönöm mindenkinek.</value>
+    <value>MoonBlox nem létezne az alábbi projektek és személyek nélkül. Köszönöm mindenkinek.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Ihlet</value>
@@ -10622,7 +10622,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Szerző: returnrqt, akinek az engedélye megmarad.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>A lepoco által minden Voidstrap ablak mögötti felhasználói felület könyvtára, amelyet a saját elágazásunkon keresztül használunk.</value>
+    <value>A lepoco által minden MoonBlox ablak mögötti felhasználói felület könyvtára, amelyet a saját elágazásunkon keresztül használunk.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>A crosire-ig a shader futási ideje RiShade lefut.</value>
@@ -10664,10 +10664,10 @@ Bekapcsolod a RiShade-et?</value>
     <value>Fiókműveletek</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Távolítsa el a Voidstrapből</value>
+    <value>Távolítsa el a MoonBloxből</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ezzel törli a mentett bejelentkezést a Voidstrap-ból. Roblox-fiókja nem változott.</value>
+    <value>Ezzel törli a mentett bejelentkezést a MoonBlox-ból. Roblox-fiókja nem változott.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Tranzakciók</value>
@@ -10790,7 +10790,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Bezáráskor visszatérés az indítómenübe</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Ha a Bezárás vagy az X gombbal zárod be a beállításokat, kilépés helyett visszatérsz a Voidstrap indítómenüjébe.</value>
+    <value>Ha a Bezárás vagy az X gombbal zárod be a beállításokat, kilépés helyett visszatérsz a MoonBlox indítómenüjébe.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Nincs elérhető DualSense vagy Xbox kontroller. Csatlakoztass egyet, és zárd be a többi kontrollereszközt, ha foglalt.</value>
@@ -10853,13 +10853,13 @@ Bekapcsolod a RiShade-et?</value>
     <value>Minden készen áll</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>A Voidstrap telepítve. A Roblox az első indításkor töltődik le.</value>
+    <value>A MoonBlox telepítve. A Roblox az első indításkor töltődik le.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>A Roblox is ide települ.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>A Voidstrap itt tárolja a beállításait és a modjait.</value>
+    <value>A MoonBlox itt tárolja a beállításait és a modjait.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>a kiválasztáshoz</value>
@@ -11108,7 +11108,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Hiba történt a RoReview használata közben, próbáld újra egy kicsit később</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>A RoReview használatához jelentkezz be a Roblox fiókodba a Voidstrapban</value>
+    <value>A RoReview használatához jelentkezz be a Roblox fiókodba a MoonBloxban</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Törlöd az értékelésedet? Ez nem vonható vissza.</value>
@@ -11357,7 +11357,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Itt nincs kit megjeleníteni.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Jelentkezz be a Robloxba a Voidstrapben, hogy lásd a barátokat, a jelvényeket és az online állapotot.</value>
+    <value>Jelentkezz be a Robloxba a MoonBloxben, hogy lásd a barátokat, a jelvényeket és az online állapotot.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>A profil egyes részeit nem sikerült betölteni.</value>
@@ -11387,7 +11387,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Csatlakozási értesítések be</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Kapj Voidstrap-értesítést, amikor ez a felhasználó bármelyik játékhoz csatlakozik. Ez addig működik, amíg a Voidstrap vagy a Roblox meg van nyitva, és csak akkor, ha a felhasználó megosztja veled, mivel játszik.</value>
+    <value>Kapj MoonBlox-értesítést, amikor ez a felhasználó bármelyik játékhoz csatlakozik. Ez addig működik, amíg a MoonBlox vagy a Roblox meg van nyitva, és csak akkor, ha a felhasználó megosztja veled, mivel játszik.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Csatlakozott ehhez: {0}</value>
@@ -11402,6 +11402,6 @@ Bekapcsolod a RiShade-et?</value>
     <value>{0} most nincs olyan játékban, amelyhez csatlakozhatsz.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>A Voidstrap értesítései ki vannak kapcsolva. Kapcsold be őket a Beállításokban, hogy csatlakozási értesítéseket kapj.</value>
+    <value>A MoonBlox értesítései ki vannak kapcsolva. Kapcsold be őket a Beállításokban, hogy csatlakozási értesítéseket kapj.</value>
   </data>
 </root>

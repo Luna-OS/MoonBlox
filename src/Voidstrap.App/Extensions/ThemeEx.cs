@@ -6,8 +6,9 @@ namespace Voidstrap.Extensions;
 
 public static class ThemeEx
 {
-    public static IReadOnlyCollection<Theme> Selections { get; } = new Theme[15]
+    public static IReadOnlyCollection<Theme> Selections { get; } = new Theme[16]
     {
+        Theme.Moon,
         Theme.Default,
         Theme.Custom,
         Theme.Dark,

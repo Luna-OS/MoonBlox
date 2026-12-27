@@ -4,7 +4,7 @@ namespace Voidstrap.Integrations;
 
 public static class TelemetryBlockCleanup
 {
-    private const string Marker = "# VOIDSTRAP-TELEMETRYBLOCK";
+    private const string Marker = "# MOONBLOX-TELEMETRYBLOCK";
     private static readonly SemaphoreSlim MutationGate = new(1, 1);
 
     private static string HostsPath =>

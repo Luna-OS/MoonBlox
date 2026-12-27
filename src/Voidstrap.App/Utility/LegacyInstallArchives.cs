@@ -17,7 +17,7 @@ internal static class LegacyInstallArchives
         List<IAppData> archived = RobloxInstallCompression.Installs().Where(static data => File.Exists(data.Directory + ArchiveExtension)).ToList();
         if (archived.Count == 0)
             return;
-        using Mutex mutex = new(false, "Voidstrap-LegacyInstallArchives");
+        using Mutex mutex = new(false, "MoonBlox-LegacyInstallArchives");
         bool owned = false;
         try
         {

@@ -53,7 +53,7 @@ public static class MarketplaceCatalog
             Timeout = TimeSpan.FromSeconds(120),
             MaxResponseContentBufferSize = CommunityModGuard.MaxPackageBytes,
         };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 

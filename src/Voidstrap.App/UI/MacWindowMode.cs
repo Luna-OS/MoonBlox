@@ -169,7 +169,7 @@ internal static class MacWindowMode
             LogDragPath("Windows are dragged natively by macOS");
             return true;
         }
-        LogDragPath("Windows are dragged by Voidstrap because macOS had no mouse down event");
+        LogDragPath("Windows are dragged by MoonBlox because macOS had no mouse down event");
         _ = new DragSession(window, target, MacOSWindow.GetFrame(native));
         return true;
     }

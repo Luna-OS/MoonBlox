@@ -19,7 +19,7 @@ fn main() {
 
     let manifest_dir = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap());
     let out_dir = PathBuf::from(env::var("OUT_DIR").unwrap());
-    let payload = PathBuf::from(env::var("VOIDSTRAP_LAUNCHER_PAYLOAD").expect("VOIDSTRAP_LAUNCHER_PAYLOAD must point at the published Voidstrap.exe"));
+    let payload = PathBuf::from(env::var("VOIDSTRAP_LAUNCHER_PAYLOAD").expect("VOIDSTRAP_LAUNCHER_PAYLOAD must point at the published MoonBlox.exe"));
     let version = env::var("VOIDSTRAP_VERSION").unwrap_or_else(|_| "0.0.0.0".into());
     let major = env::var("VOIDSTRAP_DOTNET_MAJOR").unwrap_or_else(|_| "10".into());
 
@@ -49,12 +49,12 @@ BEGIN\n\
   BEGIN\n\
     BLOCK \"040904b0\"\n\
     BEGIN\n\
-      VALUE \"CompanyName\", \"Voidstrap\"\n\
-      VALUE \"FileDescription\", \"Voidstrap\"\n\
+      VALUE \"CompanyName\", \"MoonBlox\"\n\
+      VALUE \"FileDescription\", \"MoonBlox\"\n\
       VALUE \"FileVersion\", \"{version}\"\n\
-      VALUE \"InternalName\", \"Voidstrap\"\n\
-      VALUE \"OriginalFilename\", \"Voidstrap.exe\"\n\
-      VALUE \"ProductName\", \"Voidstrap\"\n\
+      VALUE \"InternalName\", \"MoonBlox\"\n\
+      VALUE \"OriginalFilename\", \"MoonBlox.exe\"\n\
+      VALUE \"ProductName\", \"MoonBlox\"\n\
       VALUE \"ProductVersion\", \"{version}\"\n\
     END\n\
   END\n\

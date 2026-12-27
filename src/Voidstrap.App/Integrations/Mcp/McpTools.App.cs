@@ -30,7 +30,7 @@ public static partial class McpTools
     private static McpToolResult GetVoidstrapOverview()
     {
         var sb = new StringBuilder();
-        sb.AppendLine($"Voidstrap Version: {App.Version}");
+        sb.AppendLine($"MoonBlox Version: {App.Version}");
         sb.AppendLine($"Executable: {McpConnectInfo.ExecutablePath()}");
         sb.AppendLine();
 
@@ -166,7 +166,7 @@ public static partial class McpTools
 
         if (source is "all" or "voidstrap")
         {
-            sb.AppendLine("=== Voidstrap Log History ===");
+            sb.AppendLine("=== MoonBlox Log History ===");
             IEnumerable<string> lines = App.Logger.History;
             if (!string.IsNullOrEmpty(filter))
                 lines = lines.Where(l => l.Contains(filter, StringComparison.OrdinalIgnoreCase));

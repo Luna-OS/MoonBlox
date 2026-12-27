@@ -80,7 +80,7 @@ public static partial class GameBananaCatalog
             Timeout = TimeSpan.FromSeconds(45),
             MaxResponseContentBufferSize = CommunityModGuard.MaxPackageBytes,
         };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 

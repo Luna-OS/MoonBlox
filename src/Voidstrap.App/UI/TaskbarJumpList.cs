@@ -55,7 +55,7 @@ internal static partial class TaskbarJumpList
             {
                 try
                 {
-                    _openViewMessage = RegisterWindowMessageW("Voidstrap.OpenSettingsView");
+                    _openViewMessage = RegisterWindowMessageW("MoonBlox.OpenSettingsView");
                 }
                 catch (Exception ex) when (ex is DllNotFoundException or EntryPointNotFoundException)
                 {
@@ -100,11 +100,11 @@ internal static partial class TaskbarJumpList
         }
         catch (OperationCanceledException)
         {
-            App.Logger.WriteLine(LogIdent, "The latest game icon took too long, keeping the Voidstrap icon on the Library task");
+            App.Logger.WriteLine(LogIdent, "The latest game icon took too long, keeping the MoonBlox icon on the Library task");
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LogIdent, "The latest game icon could not be prepared, keeping the Voidstrap icon on the Library task: " + ex.Message);
+            App.Logger.WriteLine(LogIdent, "The latest game icon could not be prepared, keeping the MoonBlox icon on the Library task: " + ex.Message);
         }
         finally
         {
@@ -123,7 +123,7 @@ internal static partial class TaskbarJumpList
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LogIdent, "The Voidstrap executable could not be found for the taskbar tasks: " + ex.Message);
+            App.Logger.WriteLine(LogIdent, "The MoonBlox executable could not be found for the taskbar tasks: " + ex.Message);
             return null;
         }
     }
@@ -181,7 +181,7 @@ internal static partial class TaskbarJumpList
             string? url = await ResolveIconUrlAsync(game.universeId, timeout.Token).ConfigureAwait(false);
             if (string.IsNullOrWhiteSpace(url))
             {
-                App.Logger.WriteLine(LogIdent, $"No icon for universe {game.universeId}, keeping the Voidstrap icon on the Library task");
+                App.Logger.WriteLine(LogIdent, $"No icon for universe {game.universeId}, keeping the MoonBlox icon on the Library task");
                 return null;
             }
             byte[] image = await DownloadAsync(url, timeout.Token).ConfigureAwait(false);

@@ -50,13 +50,13 @@ public class PluginsViewModel : INotifyPropertyChanged
 
     private readonly string AutoSavePath = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "Voidstrap",
+        "MoonBlox",
         "autosave_plugin.zip"
     );
 
     private readonly string PluginSessionPath = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "Voidstrap",
+        "MoonBlox",
         "plugin_session.json"
     );
 

@@ -10,12 +10,12 @@ namespace Voidstrap.Platform.Linux;
 public static partial class LinuxBundleInstaller
 {
 	private const long MaxExtractedBytes = 2147483648L;
-	private const string ArchiveRoot = "Voidstrap";
-	private const string ExecutableName = "Voidstrap";
-	private const string BackupSuffix = ".voidstrap.previous";
+	private const string ArchiveRoot = "MoonBlox";
+	private const string ExecutableName = "MoonBlox";
+	private const string BackupSuffix = ".moonblox.previous";
 	private const string MarkerSuffix = ".owner";
-	private const string MarkerHeader = "Voidstrap Linux bundle backup\n";
-	private const string AppImageUpdateSuffix = ".voidstrap.update";
+	private const string MarkerHeader = "MoonBlox Linux bundle backup\n";
+	private const string AppImageUpdateSuffix = ".moonblox.update";
 	private const int AtomicExchangeFlag = 2;
 	private const int CurrentWorkingDirectoryDescriptor = -100;
 	private const int ElfHeaderSize = 64;
@@ -87,7 +87,7 @@ public static partial class LinuxBundleInstaller
 			throw new ArgumentException("The release tag is invalid", nameof(tag));
 		}
 
-		return $"Voidstrap_{version}_{runtimeIdentifier}.tar.gz";
+		return $"MoonBlox_{version}_{runtimeIdentifier}.tar.gz";
 	}
 
 	public static string GetAppImageAssetName(string tag)
@@ -99,7 +99,7 @@ public static partial class LinuxBundleInstaller
 			Architecture.Arm64 => "aarch64",
 			_ => throw new PlatformNotSupportedException("The current Linux architecture is unsupported")
 		};
-		return $"Voidstrap_{version}_{architecture}.AppImage";
+		return $"MoonBlox_{version}_{architecture}.AppImage";
 	}
 
 	public static string GetDebianAssetName(string tag)
@@ -111,7 +111,7 @@ public static partial class LinuxBundleInstaller
 			Architecture.Arm64 => "arm64",
 			_ => throw new PlatformNotSupportedException("The current Linux architecture is unsupported")
 		};
-		return $"Voidstrap_{version}_{architecture}.deb";
+		return $"MoonBlox_{version}_{architecture}.deb";
 	}
 
 	public static string GetRpmAssetName(string tag)
@@ -123,7 +123,7 @@ public static partial class LinuxBundleInstaller
 			Architecture.Arm64 => "aarch64",
 			_ => throw new PlatformNotSupportedException("The current Linux architecture is unsupported")
 		};
-		return $"Voidstrap_{version}_{architecture}.rpm";
+		return $"MoonBlox_{version}_{architecture}.rpm";
 	}
 
 	public static string GetArchAssetName(string tag)
@@ -135,7 +135,7 @@ public static partial class LinuxBundleInstaller
 			Architecture.Arm64 => "aarch64",
 			_ => throw new PlatformNotSupportedException("The current Linux architecture is unsupported")
 		};
-		return $"Voidstrap_{version}_{architecture}.pkg.tar.zst";
+		return $"MoonBlox_{version}_{architecture}.pkg.tar.zst";
 	}
 
 	public static string GetFlatpakAssetName(string tag)
@@ -147,7 +147,7 @@ public static partial class LinuxBundleInstaller
 			Architecture.Arm64 => "aarch64",
 			_ => throw new PlatformNotSupportedException("The current Linux architecture is unsupported")
 		};
-		return $"Voidstrap_{version}_{architecture}.flatpak";
+		return $"MoonBlox_{version}_{architecture}.flatpak";
 	}
 
 	public static async Task InstallAppImageAsync(string imagePath, string currentImagePath, CancellationToken cancellationToken)
@@ -258,7 +258,7 @@ public static partial class LinuxBundleInstaller
 		}
 		return Directory.EnumerateFileSystemEntries(installDirectory)
 			.Select(Path.GetFileName)
-			.All(name => name is ExecutableName or "share" || (name ?? string.Empty).StartsWith(".voidstrap.", StringComparison.Ordinal));
+			.All(name => name is ExecutableName or "share" || (name ?? string.Empty).StartsWith(".moonblox.", StringComparison.Ordinal));
 	}
 
 	private static bool IsWritable(string directory)
@@ -278,7 +278,7 @@ public static partial class LinuxBundleInstaller
 	{
 		string installDirectory = Path.GetDirectoryName(executablePath) ?? throw new InvalidOperationException("The installation directory is unavailable");
 		EnsureWritable(installDirectory);
-		string stageDirectory = Path.Combine(Path.GetTempPath(), "voidstrap.stage." + Guid.NewGuid().ToString("N"));
+		string stageDirectory = Path.Combine(Path.GetTempPath(), "moonblox.stage." + Guid.NewGuid().ToString("N"));
 		try
 		{
 			Directory.CreateDirectory(stageDirectory);
@@ -399,7 +399,7 @@ public static partial class LinuxBundleInstaller
 		}
 		if (!File.Exists(executablePath) || new FileInfo(executablePath).Length == 0 || IsLink(executablePath))
 		{
-			throw new FileNotFoundException("The current Voidstrap executable is unavailable", executablePath);
+			throw new FileNotFoundException("The current MoonBlox executable is unavailable", executablePath);
 		}
 		if (!File.Exists(archivePath))
 		{
@@ -418,7 +418,7 @@ public static partial class LinuxBundleInstaller
 		InvokeBoundary(faultInjector, LinuxBundleInstallBoundary.AtomicExchangeValidated);
 		cancellationToken.ThrowIfCancellationRequested();
 
-		string stageDirectory = installDirectory + ".voidstrap.stage." + Guid.NewGuid().ToString("N");
+		string stageDirectory = installDirectory + ".moonblox.stage." + Guid.NewGuid().ToString("N");
 		string backupDirectory = installDirectory + BackupSuffix;
 		string markerPath = backupDirectory + MarkerSuffix;
 		string markerContents = MarkerHeader + installDirectory;
@@ -510,8 +510,8 @@ public static partial class LinuxBundleInstaller
 
 	private static void EnsureAtomicExchangeAvailable(string parentDirectory, Action<string, string> atomicExchange)
 	{
-		string firstProbe = Path.Combine(parentDirectory, ".voidstrap.exchange." + Guid.NewGuid().ToString("N"));
-		string secondProbe = Path.Combine(parentDirectory, ".voidstrap.exchange." + Guid.NewGuid().ToString("N"));
+		string firstProbe = Path.Combine(parentDirectory, ".moonblox.exchange." + Guid.NewGuid().ToString("N"));
+		string secondProbe = Path.Combine(parentDirectory, ".moonblox.exchange." + Guid.NewGuid().ToString("N"));
 		try
 		{
 			Directory.CreateDirectory(firstProbe);
@@ -642,7 +642,7 @@ public static partial class LinuxBundleInstaller
 			throw new UnauthorizedAccessException("The update target is not writable");
 		}
 
-		string probePath = Path.Combine(directory, ".voidstrap.write." + Guid.NewGuid().ToString("N"));
+		string probePath = Path.Combine(directory, ".moonblox.write." + Guid.NewGuid().ToString("N"));
 		try
 		{
 			using FileStream stream = new(probePath, FileMode.CreateNew, FileAccess.Write, FileShare.None, 1, FileOptions.DeleteOnClose);
@@ -851,11 +851,11 @@ public static partial class LinuxBundleInstaller
 		string executablePath = Path.Combine(stageDirectory, ExecutableName);
 		if (!File.Exists(executablePath) || IsLink(executablePath) || new FileInfo(executablePath).Length == 0)
 		{
-			throw new InvalidDataException("The update bundle has no valid Voidstrap executable");
+			throw new InvalidDataException("The update bundle has no valid MoonBlox executable");
 		}
 		if (executableMode is null || (executableMode.Value & UnixFileMode.UserExecute) == 0)
 		{
-			throw new InvalidDataException("The update bundle has no executable Voidstrap program");
+			throw new InvalidDataException("The update bundle has no executable MoonBlox program");
 		}
 		ValidateElfExecutable(executablePath);
 	}
@@ -870,7 +870,7 @@ public static partial class LinuxBundleInstaller
 			BinaryPrimitives.ReadUInt32LittleEndian(header[20..24]) != 1 ||
 			BinaryPrimitives.ReadUInt16LittleEndian(header[52..54]) != ElfHeaderSize)
 		{
-			throw new InvalidDataException("The update bundle contains an invalid Voidstrap program");
+			throw new InvalidDataException("The update bundle contains an invalid MoonBlox program");
 		}
 
 		ushort expectedMachine = RuntimeInformation.OSArchitecture switch
@@ -883,11 +883,11 @@ public static partial class LinuxBundleInstaller
 		ushort machine = BinaryPrimitives.ReadUInt16LittleEndian(header[18..20]);
 		if (executableType is not 2 and not 3 || machine != expectedMachine)
 		{
-			throw new InvalidDataException("The update bundle contains a Voidstrap program for another architecture");
+			throw new InvalidDataException("The update bundle contains a MoonBlox program for another architecture");
 		}
 		if ((header[7] == FreeBSDElfAbi) != HostSystem.IsFreeBSD)
 		{
-			throw new InvalidDataException("The update bundle contains a Voidstrap program for another system");
+			throw new InvalidDataException("The update bundle contains a MoonBlox program for another system");
 		}
 
 		ulong programHeaderOffset = BinaryPrimitives.ReadUInt64LittleEndian(header[32..40]);
@@ -898,7 +898,7 @@ public static partial class LinuxBundleInstaller
 		if (programHeaderOffset < ElfHeaderSize || programHeaderSize != ElfProgramHeaderSize || programHeaderCount == 0 ||
 			programHeaderOffset > fileLength || programHeadersLength > fileLength - programHeaderOffset)
 		{
-			throw new InvalidDataException("The update bundle contains an invalid Voidstrap program");
+			throw new InvalidDataException("The update bundle contains an invalid MoonBlox program");
 		}
 
 		Span<byte> programHeader = stackalloc byte[ElfProgramHeaderSize];
@@ -908,7 +908,7 @@ public static partial class LinuxBundleInstaller
 		{
 			if (!ReadExactly(stream, programHeader))
 			{
-				throw new InvalidDataException("The update bundle contains an invalid Voidstrap program");
+				throw new InvalidDataException("The update bundle contains an invalid MoonBlox program");
 			}
 			uint type = BinaryPrimitives.ReadUInt32LittleEndian(programHeader[0..4]);
 			ulong segmentOffset = BinaryPrimitives.ReadUInt64LittleEndian(programHeader[8..16]);
@@ -917,7 +917,7 @@ public static partial class LinuxBundleInstaller
 			if (segmentOffset > fileLength || segmentFileSize > fileLength - segmentOffset ||
 				(type == LoadableSegmentType && (segmentMemorySize < segmentFileSize || segmentMemorySize == 0)))
 			{
-				throw new InvalidDataException("The update bundle contains an invalid Voidstrap program");
+				throw new InvalidDataException("The update bundle contains an invalid MoonBlox program");
 			}
 			if (type == LoadableSegmentType)
 			{
@@ -926,7 +926,7 @@ public static partial class LinuxBundleInstaller
 		}
 		if (!hasLoadableSegment)
 		{
-			throw new InvalidDataException("The update bundle contains an invalid Voidstrap program");
+			throw new InvalidDataException("The update bundle contains an invalid MoonBlox program");
 		}
 	}
 

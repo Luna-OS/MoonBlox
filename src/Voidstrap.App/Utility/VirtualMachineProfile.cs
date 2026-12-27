@@ -69,7 +69,7 @@ namespace Voidstrap.Utility
 
             App.Logger?.WriteLine(
                 "VirtualMachineProfile",
-                "This virtual machine exposes no hardware GPU, so Roblox has no Vulkan device. Voidstrap is forcing the OpenGL renderer and the lowest cost graphics settings. Expect very low frame rates. Running Voidstrap on the host operating system, or on a machine with GPU passthrough, is the only way to get real performance."
+                "This virtual machine exposes no hardware GPU, so Roblox has no Vulkan device. MoonBlox is forcing the OpenGL renderer and the lowest cost graphics settings. Expect very low frame rates. Running MoonBlox on the host operating system, or on a machine with GPU passthrough, is the only way to get real performance."
             );
         }
 

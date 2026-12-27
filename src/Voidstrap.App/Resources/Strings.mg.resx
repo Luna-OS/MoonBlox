@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap dia tsy afaka nanala ny sisa tavela AssetWarp routing tao amin'ny rakitra mpampiantrano Windows. Ny Roblox dia tsy afaka mameno haingon-trano na fananana hafa mandra-pialana azy. Alefaso ny Voidstrap ho mpitantana hanadio azy.</value>
+    <value>MoonBlox dia tsy afaka nanala ny sisa tavela AssetWarp routing tao amin'ny rakitra mpampiantrano Windows. Ny Roblox dia tsy afaka mameno haingon-trano na fananana hafa mandra-pialana azy. Alefaso ny MoonBlox ho mpitantana hanadio azy.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox dia nanamboatra Fleasion sy AssetWarp, ka tsy mandeha intsony izy ireo. Voidstrap dia manala ny AssetWarp rehetra tavela amin'ny rafitrao, ao anatin'izany ny configs, cache ary ny fanamarinana fiarovana.
+    <value>Roblox dia nanamboatra Fleasion sy AssetWarp, ka tsy mandeha intsony izy ireo. MoonBlox dia manala ny AssetWarp rehetra tavela amin'ny rafitrao, ao anatin'izany ny configs, cache ary ny fanamarinana fiarovana.
 
 Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manaraka. Kitiho ny Eny hamita ny fanadiovana mba hitohizan'ny Roblox mandeha ara-dalàna.</value>
   </data>
@@ -129,22 +129,22 @@ Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manarak
     <value>Milaza i Roblox fa mandika ny Fepetra Fampiasana azy ny fampandehanana Roblox mihoatra ny iray miaraka. Mety hisy fepetra horaisina amin'ny kaontinao noho izany.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Nisy Roblox faharoa natomboka, ka nakaton'i Voidstrap ilay izy.</value>
+    <value>Nisy Roblox faharoa natomboka, ka nakaton'i MoonBlox ilay izy.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Mihoatra ny iray ny Roblox mandeha. Akatony ilay mihoatra.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Tsy nanomboka ny {0} i Voidstrap satria mety hanokatra Roblox faharoa izany.</value>
+    <value>Tsy nanomboka ny {0} i MoonBlox satria mety hanokatra Roblox faharoa izany.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Tsy maintsy mametraka Voidstrap aloha ianao alohan'ny hanesorana azy.</value>
+    <value>Tsy maintsy mametraka MoonBlox aloha ianao alohan'ny hanesorana azy.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap dia tsy manana habaka kapila ampy hisintonana sy hametrahana Roblox. Azafady, afafazo ny habaka kapila ary andramo indray.</value>
+    <value>MoonBlox dia tsy manana habaka kapila ampy hisintonana sy hametrahana Roblox. Azafady, afafazo ny habaka kapila ary andramo indray.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Mampihatra ny fanovana Voidstrap...</value>
+    <value>Mampihatra ny fanovana MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Mandrindra {product}...</value>
@@ -337,10 +337,10 @@ Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manarak
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap dia nesorina soa aman-tsara</value>
+    <value>MoonBlox dia nesorina soa aman-tsara</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox dia mandeha amin'izao fotoana izao, saingy tsy maintsy mikatona alohan'ny hanesorana ny Voidstrap. Te hanakatona ny Roblox ve ianao izao?</value>
+    <value>Roblox dia mandeha amin'izao fotoana izao, saingy tsy maintsy mikatona alohan'ny hanesorana ny MoonBlox. Te hanakatona ny Roblox ve ianao izao?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox dia mitaky ny fampiasana singa Windows Media Foundation. Toa tsy mahita azy ireo ianao, azo inoana fa satria mampiasa Windows andiany N ianao. Ampidiro aloha izy ireo azafady, ary atombohy avy eo ny Roblox.</value>
@@ -488,7 +488,7 @@ Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manarak
     <value>Tsy afaka niditra tamin'io mpizara io</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Midira amin'ny alàlan'ny Settings&gt; Server Matchmaker mba hahitan'ny Voidstrap ny toerana misy ny mpizara tsirairay</value>
+    <value>Midira amin'ny alàlan'ny Settings&gt; Server Matchmaker mba hahitan'ny MoonBlox ny toerana misy ny mpizara tsirairay</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Tsy hita ny toerana misy anao, ka tsy azo laharan'ny ping ny lohamilina</value>
@@ -557,7 +557,7 @@ Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manarak
     <value>Error amin'ny fifandraisana</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap dia tsy afaka mifandray amin'ny {0}</value>
+    <value>MoonBlox dia tsy afaka mifandray amin'ny {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows dia hangataka anao hanamafy ny famafana ny taratasy fanamarinana manarak
     <value>Nisy maningana nitranga nandritra ny fampandehanana ny Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Jereo aloha ny [Voidstrap Wiki]({0}) raha toa ka efa voavaha tamin'ny famahana ity olana ity.
+    <value>Jereo aloha ny [MoonBlox Wiki]({0}) raha toa ka efa voavaha tamin'ny famahana ity olana ity.
 
 Raha tsy izany dia mitatitra ity tranga ity amin'ny alàlan'ny [GitHub issue]({1}) miaraka amin'ny dika mitovy amin'ny rakitra noforonina.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Hadisoana Voidstrap</value>
+    <value>Hadisoana MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>fanao</value>
@@ -587,10 +587,10 @@ Raha tsy izany dia mitatitra ity tranga ity amin'ny alàlan'ny [GitHub issue]({1
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasika)</value>
+    <value>MoonBlox (Klasika)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Glasy)</value>
+    <value>MoonBlox (Glasy)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Lova (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Raha tsy izany dia mitatitra ity tranga ity amin'ny alàlan'ny [GitHub issue]({1
     <value>Manga</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap dia nohavaozina ho kinova vaovao</value>
+    <value>MoonBlox dia nohavaozina ho kinova vaovao</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Ny kinova Voidstrap natombokao dia tsy mitovy amin'ilay kinova napetrakao amin'izao fotoana izao.
+    <value>Ny kinova MoonBlox natombokao dia tsy mitovy amin'ilay kinova napetrakao amin'izao fotoana izao.
 Te hanavao ny kinova napetrakao amin'izao fotoana izao ve ianao?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Te hanavao ny kinova napetrakao amin'izao fotoana izao ve ianao?</value>
     <value>Mariho fa tsy mihatra avy hatrany ny fanovanao rehetra mandra-panidy ireo tranga Roblox misokatra rehetra.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Efa mandeha ny Voidstrap</value>
+    <value>Efa mandeha ny MoonBlox</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Te hanavao ny kinova napetrakao amin'izao fotoana izao ve ianao?</value>
     <value>Lohateny</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Ampifanaraho ny tokony ho endriky ny Voidstrap.</value>
+    <value>Ampifanaraho ny tokony ho endriky ny MoonBlox.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Lohahevitra manerantany</value>
@@ -808,13 +808,13 @@ Te hanavao ny kinova napetrakao amin'izao fotoana izao ve ianao?</value>
     <value>Bika Aman 'endrika</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap dia hanamarina ho azy sy hanavao ny tenany rehefa manomboka ny Roblox.</value>
+    <value>MoonBlox dia hanamarina ho azy sy hanavao ny tenany rehefa manomboka ny Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Havaozy ho azy ny Voidstrap</value>
+    <value>Havaozy ho azy ny MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Ampifanaraho izay tokony hataon'ny Voidstrap rehefa manomboka ny Roblox.</value>
+    <value>Ampifanaraho izay tokony hataon'ny MoonBlox rehefa manomboka ny Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox dia hapetraka vaovao amin'ny fandefasana manaraka.</value>
@@ -893,10 +893,10 @@ AZA mampiasa ity hanafatra "lisitra saina" lehibe nataon'ny olon-kafa izay mampa
     <value>rakitra kisary</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Tsy azo apetraka eto ny Voidstrap. Misafidiana toerana hafa azafady, na ampiasao ny toerana misy anao amin'ny fipihana ny bokotra famerenana.</value>
+    <value>Tsy azo apetraka eto ny MoonBlox. Misafidiana toerana hafa azafady, na ampiasao ny toerana misy anao amin'ny fipihana ny bokotra famerenana.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Ny lahatahiry nofidinao hametrahana Voidstrap dia efa misy ary TSY foana. Amporisihina mafy ny hametraka ny Voidstrap amin'ny lahatahiry tsy miankina azy manokana.
+    <value>Ny lahatahiry nofidinao hametrahana MoonBlox dia efa misy ary TSY foana. Amporisihina mafy ny hametraka ny MoonBlox amin'ny lahatahiry tsy miankina azy manokana.
 
 Soso-kevitra ny hanovana ity toerana manaraka ity:
 {0}
@@ -909,7 +909,7 @@ Ny fisafidianana 'Tsia' dia tsy hiraharaha ity fampitandremana ity ary hanohy ny
     <value>Tsy maintsy mametraka toerana fametrahana ianao</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap dia tsy manana fahafahana manoratra amin'ny toerana fametrahana nofidinao. Misafidiana toerana hafa azafady.</value>
+    <value>MoonBlox dia tsy manana fahafahana manoratra amin'ny toerana fametrahana nofidinao. Misafidiana toerana hafa azafady.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Fanaraha-maso hetsika</value>
@@ -960,7 +960,7 @@ Ny fisafidianana 'Tsia' dia tsy hiraharaha ity fampitandremana ity ary hanohy ny
     <value>Aza miala amin'ny fampiharana desktop</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Mamela ny Voidstrap hamantatra ny lalao Roblox ataonao. Mety mitaky izany ny endri-javatra sasany.</value>
+    <value>Mamela ny MoonBlox hamantatra ny lalao Roblox ataonao. Mety mitaky izany ny endri-javatra sasany.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Alefaso ny fanaraha-maso hetsika</value>
@@ -1033,10 +1033,10 @@ Ny fisafidianana 'Tsia' dia tsy hiraharaha ity fampitandremana ity ary hanohy ny
     <value>Ny fiovana dia hisy fiantraikany amin'ny manaraka ny fandefasana Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap Settings voatahiry!</value>
+    <value>MoonBlox Settings voatahiry!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap Settings</value>
+    <value>MoonBlox Settings</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Mifidiana fiteny tiana</value>
@@ -1061,7 +1061,7 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <value>Fiteny Dikanteny Auto</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Adikao amin'ny fiteny rehetra ny interface Voidstrap manontolo. Dikan-tenin'ny teratany no ampiasaina voalohany, ary ny lahatsoratra sisa dia nadika mivantana.</value>
+    <value>Adikao amin'ny fiteny rehetra ny interface MoonBlox manontolo. Dikan-tenin'ny teratany no ampiasaina voalohany, ary ny lahatsoratra sisa dia nadika mivantana.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Vaovao)</value>
@@ -1070,7 +1070,7 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <value>Fandikana sy sary</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Avelao ny Voidstrap hitantana ny Fast Flags</value>
+    <value>Avelao ny MoonBlox hitantana ny Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ny fanesorana an'io dia hisakana ny zavatra rehetra voarindra eto tsy hampiharina amin'ny Roblox.</value>
@@ -1101,7 +1101,7 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Tsy misy rakitra log hosoratana amin'ity fandefasana ity satria tsy afaka manoratra amin'ny lahatahiry ao amin'ny '{0}' ny Voidstrap.</value>
+    <value>Tsy misy rakitra log hosoratana amin'ity fandefasana ity satria tsy afaka manoratra amin'ny lahatahiry ao amin'ny '{0}' ny MoonBlox.</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>toerana misy anao</value>
@@ -1113,7 +1113,7 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <value>Default an'ny rafitra</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Mpanamboatra Voidstrap</value>
+    <value>Mpanamboatra MoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>TONGA SOA</value>
@@ -1144,7 +1144,7 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <value>Kisary Start Menu</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Ampifanaraho ny firafitry ny Voidstrap</value>
+    <value>Ampifanaraho ny firafitry ny MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak miaraka amin'ireo endri-javatra rehetra atolotra azy</value>
@@ -1156,10 +1156,10 @@ Mety tsy adika amin'ny fiteny tiana ny lahatsoratra sasany.</value>
     <value>Hampidina anao ao amin'ny app desktop rehefa vita ny zava-drehetra</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Esory ny Voidstrap</value>
+    <value>Esory ny MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Ny fanesorana ny Voidstrap dia hanaisotra azy amin'ny rafitrao ary hamerina ny mpandefa Roblox default raha mbola napetraka.
+    <value>Ny fanesorana ny MoonBlox dia hanaisotra azy amin'ny rafitrao ary hamerina ny mpandefa Roblox default raha mbola napetraka.
 
 Izay rehetra mihidy na ampiasaina dia hodiovina ho azy rehefa avoaka.</value>
   </data>
@@ -1167,7 +1167,7 @@ Izay rehetra mihidy na ampiasaina dia hodiovina ho azy rehefa avoaka.</value>
     <value>Tazony ny fandrindrako sy ny mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Hotehirizina amin'ny toerana nametrahana ny Voidstrap izy ireo, ary haverina ho azy amin'ny fametrahana indray.</value>
+    <value>Hotehirizina amin'ny toerana nametrahana ny MoonBlox izy ireo, ary haverina ho azy amin'ny fametrahana indray.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>esory</value>
@@ -1176,16 +1176,16 @@ Izay rehetra mihidy na ampiasaina dia hodiovina ho azy rehefa avoaka.</value>
     <value>Alefaso ny Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap dia tsy afaka namorona hitsin-dàlana ho an'ny menio Desktop sy Start. Andramo mamorona azy ireo any aoriana any amin'ny alàlan'ny fanovana.</value>
+    <value>MoonBlox dia tsy afaka namorona hitsin-dàlana ho an'ny menio Desktop sy Start. Andramo mamorona azy ireo any aoriana any amin'ny alàlan'ny fanovana.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Jereo aloha ny [Voidstrap Wiki]({0}) raha toa ka efa voavaha tamin'ny famahana ity olana ity.
+    <value>Jereo aloha ny [MoonBlox Wiki]({0}) raha toa ka efa voavaha tamin'ny famahana ity olana ity.
 
-Raha tsy izany, azafady mba tatero amin'ny mpitazona an'ity fork ity ity tranga ity. AZA mitatitra izany amin'ny olan'ny GitHub an'ny Voidstrap, satria fananganana tsy ofisialy ity.</value>
+Raha tsy izany, azafady mba tatero amin'ny mpitazona an'ity fork ity ity tranga ity. AZA mitatitra izany amin'ny olan'ny GitHub an'ny MoonBlox, satria fananganana tsy ofisialy ity.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Ampifanaraho ny fomba ahafahan'ny Voidstrap alefa mora foana.</value>
+    <value>Ampifanaraho ny fomba ahafahan'ny MoonBlox alefa mora foana.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>General</value>
@@ -1215,7 +1215,7 @@ Raha tsy izany, azafady mba tatero amin'ny mpitazona an'ity fork ity ity tranga 
     <value>Andraso azafady ny fanesorana ny fametrahana.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Momba ny Voidstrap</value>
+    <value>Momba ny MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>fahazoan-dalana</value>
@@ -1225,7 +1225,7 @@ Raha tsy izany, azafady mba tatero amin'ny mpitazona an'ity fork ity ity tranga 
     <value>mpandika teny</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Ny dikan-tenin'ny Voidstrap natombokao dia efa antitra noho ilay kinova napetrakao amin'izao fotoana izao. Mety hisy olana
+    <value>Ny dikan-tenin'ny MoonBlox natombokao dia efa antitra noho ilay kinova napetrakao amin'izao fotoana izao. Mety hisy olana
 ary mety hovana ny fandrindranao. Aroso ny fametrahana indray.
 Tena te hanohy ve ianao?</value>
   </data>
@@ -1257,9 +1257,9 @@ Tena te hanohy ve ianao?</value>
     <value>Andramo indray rahatrizay.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Ny Voidstrap dia efa napetraka teo amin'io toerana io taloha ary mbola misy, na izany aza, ny installer dia tsy afaka manonitra ny executable taloha.
+    <value>Ny MoonBlox dia efa napetraka teo amin'io toerana io taloha ary mbola misy, na izany aza, ny installer dia tsy afaka manonitra ny executable taloha.
 
-Azafady, esory amin'ny tananao ny Voidstrap.exe amin'ny toerana fametrahana na andramo atombohy ny rafitrao, ary andramo indray ny fametrahana avy eo.</value>
+Azafady, esory amin'ny tananao ny MoonBlox.exe amin'ny toerana fametrahana na andramo atombohy ny rafitrao, ary andramo indray ny fametrahana avy eo.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Tsy misy</value>
@@ -1274,7 +1274,7 @@ Azafady, esory amin'ny tananao ny Voidstrap.exe amin'ny toerana fametrahana na a
     <value>Ampifanaraho ny mari-pamantarana fampiharana toy ny fitondran-tena fanamafisam-peo DPI sy [fanitsiana efijery feno]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox mbola tsy napetraka. Alefaso azafady ny Roblox amin'ny fampiasana Voidstrap farafaharatsiny indray mandeha alohan'ny hanandramana hampiasa ity safidy ity.</value>
+    <value>Roblox mbola tsy napetraka. Alefaso azafady ny Roblox amin'ny fampiasana MoonBlox farafaharatsiny indray mandeha alohan'ny hanandramana hampiasa ity safidy ity.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Tena te hanafoana ny fametrahana ve ianao?</value>
@@ -1292,10 +1292,10 @@ Azafady, esory amin'ny tananao ny Voidstrap.exe amin'ny toerana fametrahana na a
     <value>Esory ny kisary Roblox mankany amin'ny lahatahiry</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Mamela anao hampiasa ny kisary Roblox Voidstrap ho an'ny hitsin-dàlanao. [Jereo ny fomba.]({0})</value>
+    <value>Mamela anao hampiasa ny kisary Roblox MoonBlox ho an'ny hitsin-dàlanao. [Jereo ny fomba.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap dia tsy afaka manoratra amin'ny rejisitra Windows. Ny antivirus dia mety hanelingelina sy miteraka olana. Azafady, jereo mba hahazoana antoka fa tsy misy zavatra mametra ny fiasan'ny Voidstrap.</value>
+    <value>MoonBlox dia tsy afaka manoratra amin'ny rejisitra Windows. Ny antivirus dia mety hanelingelina sy miteraka olana. Azafady, jereo mba hahazoana antoka fa tsy misy zavatra mametra ny fiasan'ny MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Avereno amin'ny default ny zava-drehetra</value>
@@ -1355,7 +1355,7 @@ Te-handefa fomba fitsapana ve ianao?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Ovao ny firafitry ny fametrahana sy fametrahana ny Roblox &amp; Voidstrap.</value>
+    <value>Ovao ny firafitry ny fametrahana sy fametrahana ny Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Malagasy Bible</value>
@@ -1406,7 +1406,7 @@ Te-handefa fomba fitsapana ve ianao?</value>
     <value>hAFATRA</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Misaotra anao mampiasa Bloxshade miaraka amin'ny Voidstrap</value>
+    <value>Misaotra anao mampiasa Bloxshade miaraka amin'ny MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Nalefa ny fanohanana Bloxshade</value>
@@ -1424,10 +1424,10 @@ Te-handefa fomba fitsapana ve ianao?</value>
     <value>Mandika lahatsoratra</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Ny fanafainganana ny fitaovana dia ho kilemaina rehefa manomboka ny Voidstrap manaraka.</value>
+    <value>Ny fanafainganana ny fitaovana dia ho kilemaina rehefa manomboka ny MoonBlox manaraka.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Ny fanafainganana ny fitaovana dia haverina indray amin'ny manaraka manomboka ny Voidstrap.</value>
+    <value>Ny fanafainganana ny fitaovana dia haverina indray amin'ny manaraka manomboka ny MoonBlox.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Fanavaozana sy fanambarana farany</value>
@@ -1436,7 +1436,7 @@ Te-handefa fomba fitsapana ve ianao?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Amboary ny Linux runtimes Voidstrap manomboka Roblox miaraka amin'ny. Sober no mitantana ny mpilalao, Vinegar mitantana Studio. Ny Voidstrap ihany no manova ny safidy izay fehezinao mazava.</value>
+    <value>Amboary ny Linux runtimes MoonBlox manomboka Roblox miaraka amin'ny. Sober no mitantana ny mpilalao, Vinegar mitantana Studio. Ny MoonBlox ihany no manova ny safidy izay fehezinao mazava.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Ampiasao ny Sober default</value>
@@ -1544,7 +1544,7 @@ Te-handefa fomba fitsapana ve ianao?</value>
     <value>Hazavao ny endritsoratra</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Mampiasa famandrihana lahatsoratra maranitra kokoa rehefa manomboka ny Voidstrap.</value>
+    <value>Mampiasa famandrihana lahatsoratra maranitra kokoa rehefa manomboka ny MoonBlox.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>gradient opacity</value>
@@ -1569,7 +1569,7 @@ Te-handefa fomba fitsapana ve ianao?</value>
 
 Ny fidirana voalohany amin'ny Roblox VNG dia mamindra ny kaontinao mankany VNG. Roblox dia milaza fa tsy ho afaka hampiasa an'io kaonty io intsony ianao amin'ny fampiharana Roblox manerantany.
 
-Raiso ho maharitra ity fifindra-monina ity. Voidstrap tsy afaka mamadika azy. Ny fanesorana ny VNG na ny fanesorana ity safidy ity dia tsy mamerina ny fidirana amin'ny kaonty manerantany. Ny kaonty VNG sy ny famerana isam-paritra dia mihatra.
+Raiso ho maharitra ity fifindra-monina ity. MoonBlox tsy afaka mamadika azy. Ny fanesorana ny VNG na ny fanesorana ity safidy ity dia tsy mamerina ny fidirana amin'ny kaonty manerantany. Ny kaonty VNG sy ny famerana isam-paritra dia mihatra.
 
 Ny fandefasana ireo rakitra irery dia tsy mamindra ny kaontinao. Ny fidirana na ny fandefasana amin'ny kaonty efa misy dia mety hampiditra io kaonty io amin'ny fifindra-monina.
 
@@ -1579,7 +1579,7 @@ Tohizo ihany raha manaiky ho very ny fidirana amin'ny fampiharana manerantany am
     <value>Azonao antoka ve izany?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Fampitandremana farany: ny fidirana amin'ny Roblox VNG dia afaka mifindra monina maharitra ny kaontinao ary manala ny fidirana amin'ny fampiharana Roblox manerantany. Voidstrap tsy afaka mamadika izany.
+    <value>Fampitandremana farany: ny fidirana amin'ny Roblox VNG dia afaka mifindra monina maharitra ny kaontinao ary manala ny fidirana amin'ny fampiharana Roblox manerantany. MoonBlox tsy afaka mamadika izany.
 
 Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo ary hanohy.</value>
   </data>
@@ -1767,7 +1767,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Namboarina ny Crosshair, saingy tsy nahitana varavarankely iray na crosshair compositor mavitrika tamin'ity dingana ity.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Namboarina ny antontan'isa, saingy tsy nisy varavarankely statistika hita tamin'ity dingana ity. Tsy mametraka tsy fahombiazana amin'ny famoronana izany na manilika dingana Voidstrap hafa.</value>
+    <value>Namboarina ny antontan'isa, saingy tsy nisy varavarankely statistika hita tamin'ity dingana ity. Tsy mametraka tsy fahombiazana amin'ny famoronana izany na manilika dingana MoonBlox hafa.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Ny mpanjifa tsy misy sisintany dia manarona ny mpanara-maso azy</value>
@@ -1812,7 +1812,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>{0:HH:mm:ss.fff zzz}santionany, havaozina isaky ny segondra ary amin'ny fiovan'ny varavarankely</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ireo vakiteny ireo dia mamaritra ity dingana Voidstrap ity. Ny Windows an'ny dingana hafa dia mety tsy voatanisa.</value>
+    <value>Ireo vakiteny ireo dia mamaritra ity dingana MoonBlox ity. Ny Windows an'ny dingana hafa dia mety tsy voatanisa.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Overlay antontan'isa</value>
@@ -2054,7 +2054,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Tsy ao anatin'ny lisitry ny mpizara izay hitan'ny kaontinao ity mpizara manokana ity, ka tsy azo vakiana ny isan'ny mpilalao azy.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox ihany no mizara ny isan'ny mpilalao mpizara tsy miankina amin'ny kaonty voasonia. Midira ao amin'ny Roblox ao amin'ny Voidstrap raha te hahita izany.</value>
+    <value>Roblox ihany no mizara ny isan'ny mpilalao mpizara tsy miankina amin'ny kaonty voasonia. Midira ao amin'ny Roblox ao amin'ny MoonBlox raha te hahita izany.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox dia tsy mitanisa ireo lohamilina voatokana, ampiasaina amin'ny teleports sy fety, ka tsy azo vakina ny isan'ny mpilalao azy.</value>
@@ -2087,7 +2087,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Mpizara tsy miankina</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Fikirakirana profil</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Anaran'ny mombamomba</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ohatra: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ohatra: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Tehirizo ny mombamomba</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Profiles voatahiry</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Ampiharo ny mombamomba</value></data>
@@ -2099,8 +2099,8 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Tsy azo nampiharina ny mombamomba ary tsy azo naverina tamin'ny laoniny ny fika teo aloha.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Soloy ny mombamomba anao "{0}" voatahiry?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Voatahiry "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Ampiharo ny "{0}"? Io dia manolo ny firafitry ny Voidstrap anao ankehitriny sy ny FastFlags, avy eo dia manokatra indray ny fandrindrana Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Nampiharina ny mombamomba azy. Avereno indray ny Voidstrap hamelombelona ny pejin'ny fanovana rehetra.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Ampiharo ny "{0}"? Io dia manolo ny firafitry ny MoonBlox anao ankehitriny sy ny FastFlags, avy eo dia manokatra indray ny fandrindrana MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Nampiharina ny mombamomba azy. Avereno indray ny MoonBlox hamelombelona ny pejin'ny fanovana rehetra.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Avereno indray izao</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Fafao ny mombamomba voatahiry "{0}"? Hijanona amin'ny maha-izy azy ny kiranao ankehitriny.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Voafafa "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel dia voasoratra fa tsy hita ny rakitra fampiharana azy. Esory ary apetraho indray izy io hanamboarana azy</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Ny famoahana SwiftTunnel farany dia tsy manana installer Windows voamarina ho an'ity solosaina ity</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Fidio ny toerana hitahirizana ny angona Voidstrap</value>
+    <value>Fidio ny toerana hitahirizana ny angona MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Tsy mandeha afa-tsy amin'ny fomba maizina ao amin'ny Roblox ity.</value>
@@ -2183,10 +2183,10 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Hidio</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Avereno indray ny Voidstrap hampihatra ity fanovana ity.</value>
+    <value>Avereno indray ny MoonBlox hampihatra ity fanovana ity.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap voatahiry sy navoaka Roblox!</value>
+    <value>MoonBlox voatahiry sy navoaka Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Voatahiry ny fiovana.</value>
@@ -2207,7 +2207,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Efa tratra daholo ianareo</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Miseho eto ny fianjerana, ny hadisoana ary ny fanavaozana lehibe avy amin'ny Voidstrap.</value>
+    <value>Miseho eto ny fianjerana, ny hadisoana ary ny fanavaozana lehibe avy amin'ny MoonBlox.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Mahereza</value>
@@ -2222,7 +2222,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Sokafy ny lahatahiry Logs</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Takelaka data Voidstrap</value>
+    <value>Takelaka data MoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Takelaka data Roblox</value>
@@ -2237,7 +2237,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Tohano ny Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Avereno indray ny Voidstrap</value>
+    <value>Avereno indray ny MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tutorial fototra</value>
@@ -2249,7 +2249,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Seho an-trano nasongadina sy natolotra ny lalao Roblox. Safidio ny Play amin'ny lalao iray hanombohana azy.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Ampiasao ny sisiny mba hifindra eo amin'ireo pejin'ny fandrindrana fototra. Ny fandefasana dia mifehy ny fomba fandefasana Roblox, ary ny Appearance dia manova ny endriky ny Voidstrap.</value>
+    <value>Ampiasao ny sisiny mba hifindra eo amin'ireo pejin'ny fandrindrana fototra. Ny fandefasana dia mifehy ny fomba fandefasana Roblox, ary ny Appearance dia manova ny endriky ny MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Ampiasao ity bokotra ity handrodana ny sisiny ho kisary na hanitarana azy hanehoana anaran'ny pejy.</value>
@@ -2258,7 +2258,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Vondron'ny tranomboky ny lalao Roblox voatahiry sy nilalao vao haingana. Sokafy avy amin'ny menio Pejy ao amin'ny bara ambony.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Ny Voidstrap Mods dia ahafahanao mijery ny mods fiaraha-monina. Ampiasao ny menio Pejy ao amin'ny bara ambony hiverenana eto.</value>
+    <value>Ny MoonBlox Mods dia ahafahanao mijery ny mods fiaraha-monina. Ampiasao ny menio Pejy ao amin'ny bara ambony hiverenana eto.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Ao amin’ny «Mods», safidio ny «Ataovy miavaka», dia sokafy ny «takela» hanamboarana ireto singa ireto. Session dock, ambadika pejy fandraisana, lokon&apos;ny efijery ary fitaovana lalao.</value>
@@ -2363,7 +2363,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Sary ambadika</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Manafatra sary, horonan-tsary na GIF ho fiaviana Voidstrap.</value>
+    <value>Manafatra sary, horonan-tsary na GIF ho fiaviana MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Apetraho avy amin'ny jiro sary amin'ny import. Azonao ovaina izany avy eo.</value>
@@ -2375,7 +2375,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Asehoy ny lafika eny rehetra eny</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Mampiasa ny ambadika ao ambadiky ny varavarankely Voidstrap rehetra, fa tsy ny lehibe ihany.</value>
+    <value>Mampiasa ny ambadika ao ambadiky ny varavarankely MoonBlox rehetra, fa tsy ny lehibe ihany.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>oram-panala</value>
@@ -2393,7 +2393,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Varavarankely zorony</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Ny manodidina ny zoron'ny varavarankely Voidstrap tsirairay.</value>
+    <value>Ny manodidina ny zoron'ny varavarankely MoonBlox tsirairay.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Ny boribory boribory</value>
@@ -2417,13 +2417,13 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Backdrop amin'ny varavarankely</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Fidio ny fitaovana ao ambadiky ny varavarankely Voidstrap.</value>
+    <value>Fidio ny fitaovana ao ambadiky ny varavarankely MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Endri-tsoratry ny rindranasa</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Ovay ny endri-tsoratra ampiasaina manerana ny Voidstrap rehetra.</value>
+    <value>Ovay ny endri-tsoratra ampiasaina manerana ny MoonBlox rehetra.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Mifidiana Font...</value>
@@ -2678,7 +2678,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Skybox Manager</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Mifidiana skybox indray mandeha. Ny Voidstrap dia misintona sy mampihatra izany soa aman-tsara rehefa manomboka ny Roblox.</value>
+    <value>Mifidiana skybox indray mandeha. Ny MoonBlox dia misintona sy mampihatra izany soa aman-tsara rehefa manomboka ny Roblox.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skybox manokana</value>
@@ -3197,7 +3197,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>NVIDIA FFlags dia natao ho an'ny mpampiasa efa mandroso ihany</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ireo fanovana ireo dia manova ny mombamomba ny mpamily NVIDIA mandeha amin'ny Roblox. Ny sanda diso dia mety hampidina ny FPS-nao, manampy fahatarana ny fampidirana, miteraka fiakanakana, fikorontanan'ny maso na fianjerana, ary mety hanakana ny Roblox tsy hanomboka mihitsy aza. Ny fanovana dia voatahiry ao amin'ny mpamily NVIDIA anao, noho izany dia mijanona aorian'ny fanakatonanao na fanesorana Voidstrap ianao.</value>
+    <value>Ireo fanovana ireo dia manova ny mombamomba ny mpamily NVIDIA mandeha amin'ny Roblox. Ny sanda diso dia mety hampidina ny FPS-nao, manampy fahatarana ny fampidirana, miteraka fiakanakana, fikorontanan'ny maso na fianjerana, ary mety hanakana ny Roblox tsy hanomboka mihitsy aza. Ny fanovana dia voatahiry ao amin'ny mpamily NVIDIA anao, noho izany dia mijanona aorian'ny fanakatonanao na fanesorana MoonBlox ianao.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Mba hanafoanana azy ireo dia sokafy ny Advanced Editor ary ampiasao ny Reset NIP, izay mamerina ny NVIDIA rehetra ho an'ny Roblox amin'ny default mpamily. Raha tsy azonao atao ny mamerina azy ireo eto ihany, manavao na apetraho ny mpamily NVIDIA anao mba hamerenana ny default.</value>
@@ -3230,7 +3230,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Cleaner</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap dia hanala ny angona taloha mba hitsitsiana ny habaka</value>
+    <value>MoonBlox dia hanala ny angona taloha mba hitsitsiana ny habaka</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Rahoviana no tokony ho voafafa ny rakitra</value>
@@ -3251,10 +3251,10 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Ho voafafa ny rakitra log taloha.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Takelaka data Voidstrap</value>
+    <value>Takelaka data MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Ny log Voidstrap dia ho voafafa.</value>
+    <value>Ny log MoonBlox dia ho voafafa.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Diovy ny cache Roblox</value>
@@ -3281,7 +3281,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Ahena ny loharanon-karena rehefa tsy mifantoka ny Roblox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Fisafidianana mpizara Voidstrap</value>
+    <value>Fisafidianana mpizara MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Tadiavo</value>
@@ -3293,7 +3293,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Inona no hiarahana</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Ahoana ny fisafidianana ny Voidstrap eo amin'ireo mpizara hitany</value>
+    <value>Ahoana ny fisafidianana ny MoonBlox eo amin'ireo mpizara hitany</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Anontanio alohan'ny hamindrana ireo mpizara</value>
@@ -3311,7 +3311,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Ivotoerana angona tiana</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Ny Voidstrap dia hanandrana ity iray ity foana aloha ary hiverina rehefa tsy misy toerana</value>
+    <value>Ny MoonBlox dia hanandrana ity iray ity foana aloha ary hiverina rehefa tsy misy toerana</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datacenters</value>
@@ -3332,7 +3332,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Rehefa miditra amin'ny namana ianao dia tazomy ny mpizarany fa tsy afindra any amin'ny akaiky kokoa</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Vonoy ny iray mba tsy hapetraka eo mihitsy. Raha mametraka anao ao amin'ny foibem-pandrafetana voasakana ny Roblox, dia mandroaka anao ny Voidstrap.</value>
+    <value>Vonoy ny iray mba tsy hapetraka eo mihitsy. Raha mametraka anao ao amin'ny foibem-pandrafetana voasakana ny Roblox, dia mandroaka anao ny MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Mikaroka araka ny tanàna, faritra, na firenena</value>
@@ -3350,7 +3350,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Lalao natsipy</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ampidiro eto ireo ary ny Voidstrap dia miditra ara-dalàna ary tsy manetsika anao mihitsy.</value>
+    <value>Ampidiro eto ireo ary ny MoonBlox dia miditra ara-dalàna ary tsy manetsika anao mihitsy.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Mitadiava lalao amin'ny anarana, na mametaka toerana id</value>
@@ -3359,13 +3359,13 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Mifohaza</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Aza avela haka mpizara mihitsy ny Voidstrap ho an'ity lalao ity</value>
+    <value>Aza avela haka mpizara mihitsy ny MoonBlox ho an'ity lalao ity</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>toerana id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Avelao ny Voidstrap haka lohamilina ho an'ity lalao ity indray</value>
+    <value>Avelao ny MoonBlox haka lohamilina ho an'ity lalao ity indray</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Advanced</value>
@@ -3383,13 +3383,13 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Ampifandraiso indray ny fetra</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Ny Voidstrap dia mijanona tsy manandrana aorian'ity fampifandraisana maro ity ka tsy afaka miondrika mihitsy.</value>
+    <value>Ny MoonBlox dia mijanona tsy manandrana aorian'ity fampifandraisana maro ity ka tsy afaka miondrika mihitsy.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Midira amin'ny API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Izay Roblox miditra amin'ny endpoint Voidstrap mangataka ny toerana misy ny mpizara. Hanova raha tsy miasa intsony ny fidirana.</value>
+    <value>Izay Roblox miditra amin'ny endpoint MoonBlox mangataka ny toerana misy ny mpizara. Hanova raha tsy miasa intsony ny fidirana.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Fomba ecran feno</value>
@@ -3533,10 +3533,10 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Saraho ny vondrona misy faingo sy fanalahidy misy habaka.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Ao amin'ny Linux, Snap Tap ihany no mandray ny fitendry raha toa ka mifantoka ny Sober ary mamerina izany rehefa miala ianao. Ny Sober dia manomboka amin'ny X11 raha mandeha ny Snap Tap mba ho fantatry ny Voidstrap hoe rahoviana izy no mifantoka.</value>
+    <value>Ao amin'ny Linux, Snap Tap ihany no mandray ny fitendry raha toa ka mifantoka ny Sober ary mamerina izany rehefa miala ianao. Ny Sober dia manomboka amin'ny X11 raha mandeha ny Snap Tap mba ho fantatry ny MoonBlox hoe rahoviana izy no mifantoka.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Amin'ny macOS, avelao ny fidirana amin'ny fidirana ho an'ny Voidstrap. Snap Tap dia manaraka ny fisehon'ny fitendry anao, manova ny lakile mifanandrify raha tsy mifantoka amin'ny Roblox, ary mamerina ny fampidirana mahazatra rehefa miala na mamono azy ianao.</value>
+    <value>Amin'ny macOS, avelao ny fidirana amin'ny fidirana ho an'ny MoonBlox. Snap Tap dia manaraka ny fisehon'ny fitendry anao, manova ny lakile mifanandrify raha tsy mifantoka amin'ny Roblox, ary mamerina ny fampidirana mahazatra rehefa miala na mamono azy ianao.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Startup sy tray</value>
@@ -3596,7 +3596,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Mametraka toerana</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Mandehana any amin'ny toerana misy ny Voidstrap. Manomboka ho azy ny fampiharana rehefa vita.</value>
+    <value>Mandehana any amin'ny toerana misy ny MoonBlox. Manomboka ho azy ny fampiharana rehefa vita.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Hijery...</value>
@@ -3608,10 +3608,10 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fanavaozana ny fanamboarana andrana raha vao navoaka. Ireo dia tsy voasedra kokoa noho ny famoahana mahazatra ary mety ho tapaka, koa avelao ity raha tsy te hanorina aloha ianao.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Alefaso ny Roblox tsy misy Voidstrap</value>
+    <value>Alefaso ny Roblox tsy misy MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ny fidirana amin'ny lalao avy amin'ny navigateur dia manokatra mivantana ny Roblox, ary ny fandefasana avy amin'ny Voidstrap dia manidy azy rehefa manomboka ny Roblox. Ny overlay sy ny hafa rehetra amin'ny lalao Voidstrap dia mijanona tsy miasa.</value>
+    <value>Ny fidirana amin'ny lalao avy amin'ny navigateur dia manokatra mivantana ny Roblox, ary ny fandefasana avy amin'ny MoonBlox dia manidy azy rehefa manomboka ny Roblox. Ny overlay sy ny hafa rehetra amin'ny lalao MoonBlox dia mijanona tsy miasa.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>FANTARO</value>
@@ -3638,13 +3638,13 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fanafainganana ny fitaovana</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Mampiasa ny GPU hamadika Voidstrap. Vonoy ity mba hifanaraka na hampihenana ny fampiasana fitadidiana horonan-tsary.</value>
+    <value>Mampiasa ny GPU hamadika MoonBlox. Vonoy ity mba hifanaraka na hampihenana ny fampiasana fitadidiana horonan-tsary.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Mampiseho RPC fifandirana Voidstraps.</value>
+    <value>Mampiseho RPC fifandirana MoonBloxs.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Famerenana ny orinasa</value>
@@ -3728,7 +3728,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Renderer backend</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Mifidy ny sary backend Voidstrap misintona ny tenany. Mifidy ho azy ny haingana indrindra tohanan'ny rafitrao. Ny fanovana izany dia manan-kery amin'ny fotoana manaraka manomboka ny Voidstrap.</value>
+    <value>Mifidy ny sary backend MoonBlox misintona ny tenany. Mifidy ho azy ny haingana indrindra tohanan'ny rafitrao. Ny fanovana izany dia manan-kery amin'ny fotoana manaraka manomboka ny MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>petaho takela</value>
@@ -3752,7 +3752,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fampandrenesana fitsapana</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Toy izao ny fijerin'ny fampandrenesana Voidstrap.</value>
+    <value>Toy izao ny fijerin'ny fampandrenesana MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Mandefasa fampahafantarana andrana</value>
@@ -3821,7 +3821,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Haingana mivoaka</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Vidin'ny Voidstrap</value>
+    <value>Vidin'ny MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Ny marika sy ny fampahatsiahivana hitsin-dàlana dia manaraka ny Server</value>
@@ -4256,7 +4256,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fikarohana tabilao</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Vidin'ny Voidstrap</value>
+    <value>Vidin'ny MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Namana amin'ity mpizara ity</value>
@@ -4469,7 +4469,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Sokafy amin'ny editor hafa</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Ny fitehirizana ao dia manavao Voidstrap avy hatrany.</value>
+    <value>Ny fitehirizana ao dia manavao MoonBlox avy hatrany.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Safidy fikarohana</value>
@@ -4553,7 +4553,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Studio session</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Ampiharo Voidstrap FastFlags</value>
+    <value>Ampiharo MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Manoratra ny FastFlags avy amin'ny tonian-dahatsoratra mankany amin'ny fanitsiana Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Ampio amin'ny tranombokinao ity lalao ity</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Foana ny tranombokinao. Milalao lalao amin'ny Voidstrap na ampio iray amin'ny PlaceId avy amin'ny sisiny.</value>
+    <value>Foana ny tranombokinao. Milalao lalao amin'ny MoonBlox na ampio iray amin'ny PlaceId avy amin'ny sisiny.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>ZAVA-NITRANGA</value>
@@ -4847,13 +4847,13 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Manara-maso ny hamafin'ny fanamafisana ny frame NVIDIA SILK.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Mikaroka sy mitantana fanitarana ho an'ny Voidstrap sy ny fiarahamoniny.</value>
+    <value>Mikaroka sy mitantana fanitarana ho an'ny MoonBlox sy ny fiarahamoniny.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Fikarohana fanitarana</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap fananana</value>
+    <value>MoonBlox fananana</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Sokafy ny pejy loharano</value>
@@ -5009,7 +5009,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Rojo, misokatra amin'ny Extensions</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio plugin, misokatra amin'ny Extensions</value>
+    <value>MoonBlox Studio plugin, misokatra amin'ny Extensions</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Hanova ny toerana fametrahana</value>
@@ -5024,7 +5024,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Mpandray anjara lehibe</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ireo olona nanao ny Voidstrap azo atao.</value>
+    <value>Ireo olona nanao ny MoonBlox azo atao.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Tiavo ny olona rehetra manana tanjona.</value>
@@ -5048,7 +5048,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fampandrenesan'ny antoko fahatelo</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Ny safidy topbar mahazatra dia manangana mods fiaraha-monina roa. Ny 2014 ka hatramin'ny 2015 topbar sy ny asakanto sy ny fitondran-tena amin'ny lalao dia avy amin'ny "2014 2015 Topbar sy Menu (Improvised GUI)" nataon'i HockuTM. Ny fanafenana ny topbar maoderina dia mampiasa "NoGuiRBX, Hide TopBar!" avy amin'i Einshine. Samy ampiasaina miaraka amin'ny fisaorana izy ireo araka ny fepetra Creative Commons BY NC ND 4.0, alaina mivantana avy ao amin'ny GameBanana ny rakitra fa tsy mitambatra, ary tsy misy mpanoratra mifandray amin'ny Voidstrap.</value>
+    <value>Ny safidy topbar mahazatra dia manangana mods fiaraha-monina roa. Ny 2014 ka hatramin'ny 2015 topbar sy ny asakanto sy ny fitondran-tena amin'ny lalao dia avy amin'ny "2014 2015 Topbar sy Menu (Improvised GUI)" nataon'i HockuTM. Ny fanafenana ny topbar maoderina dia mampiasa "NoGuiRBX, Hide TopBar!" avy amin'i Einshine. Samy ampiasaina miaraka amin'ny fisaorana izy ireo araka ny fepetra Creative Commons BY NC ND 4.0, alaina mivantana avy ao amin'ny GameBanana ny rakitra fa tsy mitambatra, ary tsy misy mpanoratra mifandray amin'ny MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar sy Menu nataon'i HockuTM</value>
@@ -5057,7 +5057,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Mods avy amin'ny vondrom-piarahamonina</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Ny Community Mods dia mitanisa ny fandefasana Roblox avy amin'ny GameBanana sy Kliko's Mods, nokarakarain'ny TheKliko ho an'ny modloader Kliko. Voidstrap dia tsy misy ifandraisany na ankatoavin'ny. Ny mods, ny sary ary ny famaritana rehetra dia an'ny mpanoratra azy ireo, izay nomena ny lisitra tsirairay. Ny Voidstrap dia mamaky fotsiny ny angon-dry zareo ho an'ny daholobe ary tsy mampakatra na inona na inona amin'ny anaranao.</value>
+    <value>Ny Community Mods dia mitanisa ny fandefasana Roblox avy amin'ny GameBanana sy Kliko's Mods, nokarakarain'ny TheKliko ho an'ny modloader Kliko. MoonBlox dia tsy misy ifandraisany na ankatoavin'ny. Ny mods, ny sary ary ny famaritana rehetra dia an'ny mpanoratra azy ireo, izay nomena ny lisitra tsirairay. Ny MoonBlox dia mamaky fotsiny ny angon-dry zareo ho an'ny daholobe ary tsy mampakatra na inona na inona amin'ny anaranao.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Tsy mbola misy vaovao</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Hiseho eto ny fanavaozana sy fanambarana Voidstrap vaovao</value>
+    <value>Hiseho eto ny fanavaozana sy fanambarana MoonBlox vaovao</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Vao maraina</value>
@@ -5468,7 +5468,7 @@ Soraty ny fehezanteny marina aseho etsy ambany mba hanaiky ireo fameperana ireo 
     <value>Fampidirana amin'ny birao Linux</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap dia ampidirina amin'ny menio fampiharana ary misoratra anarana ho an'ny rohy Roblox. Azonao atao koa ny mamorona launcher amin'ny desktop.</value>
+    <value>MoonBlox dia ampidirina amin'ny menio fampiharana ary misoratra anarana ho an'ny rohy Roblox. Azonao atao koa ny mamorona launcher amin'ny desktop.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Mamorona mpandefa desktop</value>
@@ -5659,7 +5659,7 @@ Andramo indray ny fanesorana?</value>
     <value>Miandry ny mod izay efa novolavolaina ho vita</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Mila fidirana amin'ny firaketana an-tsary amin'ny macOS ny fiaviana pejy fandraisana raha te hahita ny efijery Roblox. Avelao ny Voidstrap ao amin'ny Fikirana Rafitra, Fiarovana sy Fiarovana, Fandraketana efijery, ary avereno indray ny Voidstrap. Mamaky ny varavarankely Roblox fotsiny izy io ary tsy mirakitra na mitahiry na inona na inona.</value>
+    <value>Mila fidirana amin'ny firaketana an-tsary amin'ny macOS ny fiaviana pejy fandraisana raha te hahita ny efijery Roblox. Avelao ny MoonBlox ao amin'ny Fikirana Rafitra, Fiarovana sy Fiarovana, Fandraketana efijery, ary avereno indray ny MoonBlox. Mamaky ny varavarankely Roblox fotsiny izy io ary tsy mirakitra na mitahiry na inona na inona.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Pejy mod</value>
@@ -5712,7 +5712,7 @@ Andramo indray ny fanesorana?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Tsy nahavita namorona hitsin-dàlana.
 
-Voidstrap dia tsy afaka nanoratra tamin'ny lahatahiry desktop.</value>
+MoonBlox dia tsy afaka nanoratra tamin'ny lahatahiry desktop.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Shortcut noforonina:
@@ -6286,7 +6286,7 @@ Voidstrap dia tsy afaka nanoratra tamin'ny lahatahiry desktop.</value>
     <value>Mitaky fidirana amin'ny famakiana / dev/input/event* ny fakan-tsary eran-tany amin'ny Linux. Raha tsy misoratra anarana ny fanalahidy, ampio ny mpampiasa anao amin'ny vondrona 'input': sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Alefaso ao amin'ny Fikirana Rafitra, Fiainana Manokana sy Fiarovana, Fanaraha-maso ny Fampidirana ny Voidstrap, dia sokafy indray ny Voidstrap. Mandra-pahatongan'izany dia ny kitika totozy ihany no valian'ny sosona.</value>
+    <value>Alefaso ao amin'ny Fikirana Rafitra, Fiainana Manokana sy Fiarovana, Fanaraha-maso ny Fampidirana ny MoonBlox, dia sokafy indray ny MoonBlox. Mandra-pahatongan'izany dia ny kitika totozy ihany no valian'ny sosona.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Fomba fametahana</value>
@@ -6415,7 +6415,7 @@ Voidstrap dia tsy afaka nanoratra tamin'ny lahatahiry desktop.</value>
     <value>Rosemary {0} dia napetraka</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Tsy mbola napetraka, Voidstrap dia mametraka Rosemary rehefa manomboka ianao</value>
+    <value>Tsy mbola napetraka, MoonBlox dia mametraka Rosemary rehefa manomboka ianao</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} dia vonona</value>
@@ -6505,7 +6505,7 @@ Voidstrap dia tsy afaka nanoratra tamin'ny lahatahiry desktop.</value>
     <value>Asehoy ny ankafizin'ny Roblox ao amin'ny Tranomboky</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Manampy ny lalao tianao indrindra amin'ny Roblox ao amin'ny Tranomboky Voidstrap anao.</value>
+    <value>Manampy ny lalao tianao indrindra amin'ny Roblox ao amin'ny Tranomboky MoonBlox anao.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Fanairana fanavaozana lalao ankafizina</value>
@@ -6543,7 +6543,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Mametraka ny lohamilinao manokana</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Midira ao amin'ny Roblox ao amin'ny Voidstrap raha te hahita ny lohamilinao manokana.</value>
+    <value>Midira ao amin'ny Roblox ao amin'ny MoonBlox raha te hahita ny lohamilinao manokana.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox dia tsy nandefa ny lohamilinao manokana. Andramo indray afaka fotoana fohy.</value>
@@ -6789,7 +6789,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Midira ao amin'ny Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Midira na mamorona kaonty. Ny Voidstrap dia mitahiry izany raha vao tafiditra ianao.</value>
+    <value>Midira na mamorona kaonty. Ny MoonBlox dia mitahiry izany raha vao tafiditra ianao.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Hiditra</value>
@@ -6939,7 +6939,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Roblox tsy azo nakatona. Akatona ny tenanao ary andramo indray.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Esory ny {0} amin'ny Voidstrap? Tsy misy fiantraikany ny kaontinao Roblox.</value>
+    <value>Esory ny {0} amin'ny MoonBlox? Tsy misy fiantraikany ny kaontinao Roblox.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Niala tao amin'ny Roblox</value>
@@ -6957,7 +6957,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>tsy misy</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Midira na misoratra anarana ao amin'ny varavarankely Roblox. Voidstrap dia mitahiry ny kaonty raha vao miditra ianao.</value>
+    <value>Midira na misoratra anarana ao amin'ny varavarankely Roblox. MoonBlox dia mitahiry ny kaonty raha vao miditra ianao.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Tsindrio fanalahidy iray, Esc hanafoana</value>
@@ -7002,7 +7002,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Tsy azo nalaina ny hevitra amin'izao fotoana izao.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Midira ao amin'ny Roblox ao amin'ny Voidstrap mba hitia, hijery ary hamoaka plugins.</value>
+    <value>Midira ao amin'ny Roblox ao amin'ny MoonBlox mba hitia, hijery ary hamoaka plugins.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Nalefa ny hevitrao.</value>
@@ -7131,7 +7131,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Avelao izay fampiharana AI manohana ny MCP hamaky sy hanitsy izany amin'ny fotoana tena izy</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Fidio izay fampiharana AI hifandraisana amin'ny Voidstrap</value>
+    <value>Fidio izay fampiharana AI hifandraisana amin'ny MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>mifandray</value>
@@ -7152,10 +7152,10 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Mampifandray...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Ireo singa mifandraika amin'ny {0} Avereno indray ny {0} mba hamenoana ny Voidstrap.</value>
+    <value>Ireo singa mifandraika amin'ny {0} Avereno indray ny {0} mba hamenoana ny MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Tsy afaka nifandray tamin'ny {0}. Mety ho simba ny rakitra config-ny, jereo ny log Voidstrap.</value>
+    <value>Tsy afaka nifandray tamin'ny {0}. Mety ho simba ny rakitra config-ny, jereo ny log MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Nandika ny fanamboarana. Apetaho ao amin'ny kiran'ny MCP an'ny fampiharana AI izany.</value>
@@ -7164,7 +7164,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Tsy afaka nandika teny amin'ny solaitrabe, andramo indray.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} dia mampiasa Voidstrap</value>
+    <value>{0} dia mampiasa MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Famakiana {0}</value>
@@ -7194,7 +7194,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Manafoana ny fiovana farany nataony</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap amin'izao fotoana izao</value>
+    <value>MoonBlox amin'izao fotoana izao</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>Fikirana</value>
@@ -7215,10 +7215,10 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>kaonty voatahiry</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap olana</value>
+    <value>MoonBlox olana</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Vidin'ny Voidstrap</value>
+    <value>Vidin'ny MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>ny logs</value>
@@ -7302,17 +7302,17 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Tsy afaka nanafatra ilay kisary: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Alefaso ny Voidstrap mod "{0}"? Ny mods
+    <value>Alefaso ny MoonBlox mod "{0}"? Ny mods
 
 {1}
 
- Voidstrap dia afaka manova ny fomba fiasan'ny Voidstrap sy manova ny fandrindrany. Alefaso ihany ny mods atokisanao.</value>
+ MoonBlox dia afaka manova ny fomba fiasan'ny MoonBlox sy manova ny fandrindrany. Alefaso ihany ny mods atokisanao.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Ireo singa mifandraika amin'ny Voidstrap</value>
+    <value>Ireo singa mifandraika amin'ny MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Tsy mbola nisy mod Voidstrap nanokatra varavarankely. Apetraho ao amin'ny lahatahiry mods ny mods ary mandeha ho azy izy ireo.</value>
+    <value>Tsy mbola nisy mod MoonBlox nanokatra varavarankely. Apetraho ao amin'ny lahatahiry mods ny mods ary mandeha ho azy izy ireo.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Sokafy ny lahatahiry mods</value>
@@ -7330,10 +7330,10 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Mod vaovao</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Mamorona mod Voidstrap</value>
+    <value>Mamorona mod MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Misafidiana môdely iray, ampidiro anarana ary manomboka manamboatra Voidstrap avy hatrany.</value>
+    <value>Misafidiana môdely iray, ampidiro anarana ary manomboka manamboatra MoonBlox avy hatrany.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Modely fanombohana</value>
@@ -7375,7 +7375,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Manaova fitsapana</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Fafao ny Voidstrap mod "{0}" sy ny rakitra rehetra?</value>
+    <value>Fafao ny MoonBlox mod "{0}" sy ny rakitra rehetra?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Mpanova mod: {0}</value>
@@ -7432,7 +7432,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Sary kisary (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Tsy kisary.ico manankery io rakitra io.</value>
@@ -7455,7 +7455,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Paneo misy kaontera sy bokotra fitetezana haingana.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Manampy ny pejiny manokana amin'ny sisiny Voidstrap.</value>
+    <value>Manampy ny pejiny manokana amin'ny sisiny MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Manova loko ny fampiharana manontolo ary manova ny zoom sy sora-baventy mivantana.</value>
@@ -7464,7 +7464,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
     <value>Manova anarana, manafina ary manova ny kisary amin'ny singa sidebar.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Manova ny fika FastFlags sy Voidstrap avy amin'ny pane.</value>
+    <value>Manova ny fika FastFlags sy MoonBlox avy amin'ny pane.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Mihetsika amin'ny lalao Roblox dia mitambatra sy manomboka toerana.</value>
@@ -7513,7 +7513,7 @@ Alefaso any amin'izay manampy anao io rakitra io. Ny antsipirian'ny tena manokan
 
 {3}
 
-Voidstrap manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametrahana azy, ary manontany alohan'ny hamelomana ny mod.</value>
+MoonBlox manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametrahana azy, ary manontany alohan'ny hamelomana ny mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" tsy azo apetraka:
@@ -7526,7 +7526,7 @@ Voidstrap manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametr
     <value>hivoaka</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Efa hivoaka ny Voidstrap (@{0}). Tena te hanohy ve ianao?</value>
+    <value>Efa hivoaka ny MoonBlox (@{0}). Tena te hanohy ve ianao?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Midira miaraka amin'ny GitHub hamoahana ny mods anao manokana. Tsy mila kaonty ny fametrahana mods.</value>
@@ -7538,7 +7538,7 @@ Voidstrap manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametr
     <value>Midira miaraka amin'ny GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Sokafy ny GitHub, ampidiro ity kaody ity ary ankatoavy ny Voidstrap. Ny Voidstrap dia tsy mangataka afa-tsy ny fidirana amin'ny trano fitehirizanao ho an'ny daholobe, mba hahafahany manokatra fangatahana fisintonana ho anao.</value>
+    <value>Sokafy ny GitHub, ampidiro ity kaody ity ary ankatoavy ny MoonBlox. Ny MoonBlox dia tsy mangataka afa-tsy ny fidirana amin'ny trano fitehirizanao ho an'ny daholobe, mba hahafahany manokatra fangatahana fisintonana ho anao.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Mandika kaody</value>
@@ -7553,13 +7553,13 @@ Voidstrap manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametr
     <value>Tsy nandeha ny fidirana: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Avoahy amin'ny tranomboky mods Voidstrap ity mod ity</value>
+    <value>Avoahy amin'ny tranomboky mods MoonBlox ity mod ity</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Avoahy ny {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap dia mandefa ity mod ity avy amin'ny kaontinao GitHub @{0} ary manokatra fangatahana fisarihana. Ny mpikarakara dia mandinika azy io alohan'ny ahafahan'ny olona mametraka azy, ary ny kaontinao ihany no afaka manavao izany any aoriana.</value>
+    <value>MoonBlox dia mandefa ity mod ity avy amin'ny kaontinao GitHub @{0} ary manokatra fangatahana fisarihana. Ny mpikarakara dia mandinika azy io alohan'ny ahafahan'ny olona mametraka azy, ary ny kaontinao ihany no afaka manavao izany any aoriana.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Fanamarinana ny mod</value>
@@ -7619,7 +7619,7 @@ Voidstrap manamarina ny rakitra rehetra manohitra ny tranomboky alohan'ny hametr
     <value>Anarana</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ireo mods Voidstrap ireo dia nesorina tao amin'ny tranomboky ary nesorina:
+    <value>Ireo mods MoonBlox ireo dia nesorina tao amin'ny tranomboky ary nesorina:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7665,7 +7665,7 @@ Apetraka ihany?</value>
     <value>esory</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ity mod ity dia mangataka ny hampiasa ny kaontinao Roblox. Ny Voidstrap dia mandefa ny fangatahany amin'ny Roblox ho azy, noho izany dia tsy mahita ny cookie fidiranao ny mod ary tsy afaka mandefa azy na aiza na aiza. Tsy afaka mamaky fampahalalana fotsiny izy io, fa tsy mividy, mivarotra na manova toe-javatra. Avelao fotsiny izany raha matoky ny mod ianao.</value>
+    <value>Ity mod ity dia mangataka ny hampiasa ny kaontinao Roblox. Ny MoonBlox dia mandefa ny fangatahany amin'ny Roblox ho azy, noho izany dia tsy mahita ny cookie fidiranao ny mod ary tsy afaka mandefa azy na aiza na aiza. Tsy afaka mamaky fampahalalana fotsiny izy io, fa tsy mividy, mivarotra na manova toe-javatra. Avelao fotsiny izany raha matoky ny mod ianao.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Mampiasa ny kaontinao Roblox (vakiana fotsiny, tsy mahita ny fidiranao mihitsy)</value>
@@ -7678,7 +7678,7 @@ Apetraka ihany?</value>
 
 {0}
 
-Ny mods mifanipaka dia mety hahatonga ny Roblox hijery na hanao fihetsika hafahafa, saingy tsy afaka midona amin'ny Voidstrap izany. Vonoy ny iray amin'izy ireo raha misy zavatra tsy mety.</value>
+Ny mods mifanipaka dia mety hahatonga ny Roblox hijery na hanao fihetsika hafahafa, saingy tsy afaka midona amin'ny MoonBlox izany. Vonoy ny iray amin'izy ireo raha misy zavatra tsy mety.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Mod Settings</value>
@@ -7690,13 +7690,13 @@ Ny mods mifanipaka dia mety hahatonga ny Roblox hijery na hanao fihetsika hafaha
     <value>Mazava ny olana</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Kaodin'ny mod Voidstrap</value>
+    <value>Kaodin'ny mod MoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kaodin'ny mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Mikaroka sy manova ny kaody Voidstrap mods anao</value>
+    <value>Mikaroka sy manova ny kaody MoonBlox mods anao</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>rakitra</value>
@@ -7786,9 +7786,9 @@ Ny mods mifanipaka dia mety hahatonga ny Roblox hijery na hanao fihetsika hafaha
     <value>Sary|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ity mod ity dia mangataka hery fanampiny. Afaka mampandeha ny kaody manokana ao anatin'ny Voidstrap izy io, mitazona rakitra ao amin'ny lahatahiry manokana na manokatra tranonkala windows.
+    <value>Ity mod ity dia mangataka hery fanampiny. Afaka mampandeha ny kaody manokana ao anatin'ny MoonBlox izy io, mitazona rakitra ao amin'ny lahatahiry manokana na manokatra tranonkala windows.
 
- Voidstrap manakana fandaharana, lahatahiry hafa ary ny fidirana Roblox anao, saingy tsy misy fiarovana tonga lafatra. Tohizo ihany raha matoky tanteraka izay nanao ity mod ity ianao. Hanontaniana indray ianao isaky ny miova ny mod.
+ MoonBlox manakana fandaharana, lahatahiry hafa ary ny fidirana Roblox anao, saingy tsy misy fiarovana tonga lafatra. Tohizo ihany raha matoky tanteraka izay nanao ity mod ity ianao. Hanontaniana indray ianao isaky ny miova ny mod.
 
 Avelao izany?</value>
   </data>
@@ -7992,7 +7992,7 @@ Avelao izany?</value>
     <value>Rahoviana ny maotera Spotify no tokony hanomboka?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Safidio ny fotoana anombohan'i Voidstrap ny mpilalao tafiditra ao aminy. Ny bokotra Alefaso dia manomboka azy foana.</value>
+    <value>Safidio ny fotoana anombohan'i MoonBlox ny mpilalao tafiditra ao aminy. Ny bokotra Alefaso dia manomboka azy foana.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Rehefa manindry ny bokotra Alefaso aho ihany</value>
@@ -8004,7 +8004,7 @@ Avelao izany?</value>
     <value>Rehefa manokatra mpilalao mozika aho</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Rehefa manomboka Voidstrap</value>
+    <value>Rehefa manomboka MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Ny Atsaharo dia manidy ny mpilalao tafiditra ao aminy ary mampiato ny mozika Spotify rehetra milalao ao aminy.</value>
@@ -8049,7 +8049,7 @@ Avelao izany?</value>
     <value>Alefaso Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit dia fanitarana alpha ho an'ny Voidstrap ary mbola miasa amin'izany izahay.</value>
+    <value>Void Edit dia fanitarana alpha ho an'ny MoonBlox ary mbola miasa amin'izany izahay.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Sokafy ao amin'ny Void Edit ny rakitsary</value>
@@ -8283,7 +8283,7 @@ Avelao izany?</value>
     <value>Lalao aloha ity lalao ity vao manome naoty</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Midira amin'ny kaontinao Roblox ao amin'ny Voidstrap mba hifidy</value>
+    <value>Midira amin'ny kaontinao Roblox ao amin'ny MoonBlox mba hifidy</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Afindra any amin'ny farany ambany</value>
@@ -8421,10 +8421,10 @@ Avelao izany?</value>
     <value>Safidio ny fikirana {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Nampidirina avy amin ny {2} ny fikirana {0} sy FastFlags {1}. Tsy nanana fikirana Voidstrap mitovy ny fikirana {3}.</value>
+    <value>Nampidirina avy amin ny {2} ny fikirana {0} sy FastFlags {1}. Tsy nanana fikirana MoonBlox mitovy ny fikirana {3}.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Hampiharina ireo fikirana ireo rehefa mametraka Voidstrap ianao.</value>
+    <value>Hampiharina ireo fikirana ireo rehefa mametraka MoonBlox ianao.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Tsy afaka nampidirina ny fikirana: {0}</value>
@@ -8453,7 +8453,7 @@ Mpilalao: {2}</value>
     <value>Hianatra bebe kokoa</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Araho ny Voidstrap, mahazoa fanampiana ary tohano ny tetikasa.</value>
+    <value>Araho ny MoonBlox, mahazoa fanampiana ary tohano ny tetikasa.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>NAMANA</value>
@@ -8531,7 +8531,7 @@ Mpilalao: {2}</value>
     <value>Tsy misy namana aseho</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Midira ao amin'ny Roblox ao amin'ny Voidstrap raha te hahita ny namanao</value>
+    <value>Midira ao amin'ny Roblox ao amin'ny MoonBlox raha te hahita ny namanao</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox tsy namaly, andramo indray afaka fotoana fohy</value>
@@ -8720,7 +8720,7 @@ Mpilalao: {2}</value>
     <value>Ampiasao ny kisarin'ny lalao rehefa miditra</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Asehoy ao amin'ny varavarankelin'ny fanombohana ny kisarin'ny lalao idiranao fa tsy ny kisarin'i Voidstrap.</value>
+    <value>Asehoy ao amin'ny varavarankelin'ny fanombohana ny kisarin'ny lalao idiranao fa tsy ny kisarin'i MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Afeno ny bara lohateny amin'ny efijery feno</value>
@@ -8744,14 +8744,14 @@ Mpilalao: {2}</value>
     <value>Ny FastFlags anao dia mahatonga ny Roblox ho tian'ny Vulkan, fa ny Roblox VR ihany no miasa amin'ny DirectX 11. Alefaso amin'ny VR ihany ve?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap dia mametraka SteamVR amin'ny Steam ary mandefa Roblox ao amin'ny headset anao, fa ny Voidstrap sasany dia tsy afaka mahatratra ny SteamVR:
+    <value>MoonBlox dia mametraka SteamVR amin'ny Steam ary mandefa Roblox ao amin'ny headset anao, fa ny MoonBlox sasany dia tsy afaka mahatratra ny SteamVR:
 
 • Ny overlay toy ny counter FPS, crosshair, keystrokes ary info server dia tsy miseho ao anaty headset
 • RiShade sy shaders hafa dia tsy mihatra amin'ny VR
 • Hetsika indroa, Snap Tap ary ny virtoaly controller dia tsy miasa amin'ny VR controllers
 • Ny fiambenan'ny titre bar, ny fanovana varavarankely ary ny safidy amin'ny efijery feno dia misy fiantraikany amin'ny fitaratra desktop ihany
 • Ny fanokafana FPS dia tsy mihatra, ny headset anao no mametraka ny tahan'ny frame
-• Ny fanovana SteamVR, ny fanavaozana ary ny overlay azy manokana dia tantanan'ny Steam fa tsy Voidstrap
+• Ny fanovana SteamVR, ny fanavaozana ary ny overlay azy manokana dia tantanan'ny Steam fa tsy MoonBlox
 
 Hametraka SteamVR izao?</value>
   </data>
@@ -9002,13 +9002,13 @@ Hametraka SteamVR izao?</value>
     <value>Ny fanerena ny haavon'ny kalitao FRM dia mety hiteraka olana amin'ny sary amin'ny lalao sasany. Ampiasao amim-pitandremana.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Fomba fiasan’ny varavarankely Voidstrap</value>
+    <value>Fomba fiasan’ny varavarankely MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Avelao hisokatra ny Voidstrap rehefa alefa ny Roblox</value>
+    <value>Avelao hisokatra ny MoonBlox rehefa alefa ny Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Sokafy indray ny Voidstrap rehefa mihidy ny Roblox</value>
+    <value>Sokafy indray ny MoonBlox rehefa mihidy ny Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL 3.0 License</value>
@@ -9146,7 +9146,7 @@ Hametraka SteamVR izao?</value>
     <value>Alefaso Roblox haptic feedback</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox sy Voidstrap dia mety mifanipaka ny valin-kevitry ny mpanara-maso rehefa samy afaka.</value>
+    <value>Roblox sy MoonBlox dia mety mifanipaka ny valin-kevitry ny mpanara-maso rehefa samy afaka.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Ampifanaraho ny vibration controller sy ny trigger adaptive.</value>
@@ -9164,7 +9164,7 @@ Hametraka SteamVR izao?</value>
     <value>Mety haharitra ela ny fampidirana azy</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Ataovy misokatra ny Voidstrap rehefa manomboka ny Roblox, sokafy indray ao amin'ny pejin-trano rehefa mihidy i Roblox, na ataovy izy roa.</value>
+    <value>Ataovy misokatra ny MoonBlox rehefa manomboka ny Roblox, sokafy indray ao amin'ny pejin-trano rehefa mihidy i Roblox, na ataovy izy roa.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>General</value>
@@ -9383,7 +9383,7 @@ Hametraka SteamVR izao?</value>
     <value>manam-petra</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap Motera Fahombiazana Avo (Aotra ny kalitao)</value>
+    <value>MoonBlox Motera Fahombiazana Avo (Aotra ny kalitao)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Alefaso ny maotera avo lenta</value>
@@ -9410,7 +9410,7 @@ Hametraka SteamVR izao?</value>
     <value>Mampiasa buffering telo sosona ny Mailbox tsy misy trano VSync ary mametra ny rafitra NVIDIA efa navoaka mialoha amin'ny filaharana 1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Session sy fampisehoana</value>
+    <value>MoonBlox Linux Session sy fampisehoana</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Tovona baiko azo atao toy ny mangohud na gamemoderun napetraka eo anoloan'ny Mocktail rehefa manomboka.</value>
@@ -9440,7 +9440,7 @@ Hametraka SteamVR izao?</value>
     <value>avy hatrany</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap tsy nahavita ny fametrahana ity toerana ity.{0}
+    <value>MoonBlox tsy nahavita ny fametrahana ity toerana ity.{0}
 
 Mifidiana lahatahiry hafa ary andramo indray.</value>
   </data>
@@ -9529,16 +9529,16 @@ Mifidiana lahatahiry hafa ary andramo indray.</value>
     <value>Sober tsy nesorina</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Miverena amin'ny maody Desktop raha te hampiditra Roblox sy Voidstrap ao amin'ny tranombokinao Steam, Steam dia tsy maintsy mihidy vetivety raha mbola havaozina ny tranomboky.</value>
+    <value>Miverena amin'ny maody Desktop raha te hampiditra Roblox sy MoonBlox ao amin'ny tranombokinao Steam, Steam dia tsy maintsy mihidy vetivety raha mbola havaozina ny tranomboky.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Manampy Roblox sy Voidstrap ao amin'ny tranombokinao Steam miaraka amin'ny sangan-kanto, ka misokatra amin'ny Lalao Mode amin'ny SteamOS sy ny Steam Deck izy ireo.</value>
+    <value>Manampy Roblox sy MoonBlox ao amin'ny tranombokinao Steam miaraka amin'ny sangan-kanto, ka misokatra amin'ny Lalao Mode amin'ny SteamOS sy ny Steam Deck izy ireo.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Efa vonona ny fidirana amin'ny fidirana. Snap Tap ihany no manova lakile mifanandrify raha mifantoka amin'ny Roblox.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Alefaso ny Voidstrap amin'ny Fikirakirana System, Privacy &amp; Security, Accessibility. Miverena eto ary avelao ny Snap Tap rehefa avy nanome fidirana.</value>
+    <value>Alefaso ny MoonBlox amin'ny Fikirakirana System, Privacy &amp; Security, Accessibility. Miverena eto ary avelao ny Snap Tap rehefa avy nanome fidirana.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Omeo fidirana indray mandeha mba hahafahan'ny Snap Tap mandray ny fitendry raha mifantoka amin'ny Roblox.</value>
@@ -9556,7 +9556,7 @@ Mifidiana lahatahiry hafa ary andramo indray.</value>
     <value>Tsy nahitana kitendry</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Mbola tsy afaka mampiasa ny kitendrinao i Voidstrap</value>
+    <value>Mbola tsy afaka mampiasa ny kitendrinao i MoonBlox</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Homena alalana hampiasa ny kitendry ve izao? Indray mandeha ihany no angatahina ny tenimiafinao.</value>
@@ -9998,7 +9998,7 @@ Alefa ve ny RiShade?</value>
     <value>Safidio ny sary ambadika</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Safidio ny toerana fametrahana Voidstrap vaovao</value>
+    <value>Safidio ny toerana fametrahana MoonBlox vaovao</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Mampiditra mods avy amin'ny {0}</value>
@@ -10052,7 +10052,7 @@ Alefa ve ny RiShade?</value>
     <value>Mamindra</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Tadiavo ny lahatahiry VoidstrapClient anao</value>
+    <value>Tadiavo ny lahatahiry MoonBloxClient anao</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Safidio ny lahatahiry tetikasa Rojo</value>
@@ -10061,7 +10061,7 @@ Alefa ve ny RiShade?</value>
     <value>Mitazona ny endriny manokana aloha i Roblox, satria maty ny Fast Flags na mihatra amin'ny Roblox Studio ihany.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Manomboka Voidstrap</value>
+    <value>Manomboka MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Safidio ny feo fahafatesana manokana</value>
@@ -10232,7 +10232,7 @@ Alefa ve ny RiShade?</value>
     <value>Mifandray amin'ny dingana fanaovana sary Vulkan an'ny Roblox ny ReShade ary maka ny tahiry halalina miaraka amin'ny sary swapchain, ka mandeha ny vokatry ny halalina tsy mikitika ny shader an'ny Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Misintona ny fonosana shader ReShade ofisialy ny Voidstrap amin'ny fotoana voalohany ampandehananao azy. Fidio ny vokatra eto ambany, mihatra amin'ny fanombohana manaraka ny Roblox izy ireo. Ao amin'ny lalao, tsindrio Home hanokafana ny menio ReShade ary Scroll Lock hamelomana na hamonoana ireo effet.</value>
+    <value>Misintona ny fonosana shader ReShade ofisialy ny MoonBlox amin'ny fotoana voalohany ampandehananao azy. Fidio ny vokatra eto ambany, mihatra amin'ny fanombohana manaraka ny Roblox izy ireo. Ao amin'ny lalao, tsindrio Home hanokafana ny menio ReShade ary Scroll Lock hamelomana na hamonoana ireo effet.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Fakana halalina</value>
@@ -10271,7 +10271,7 @@ Alefa ve ny RiShade?</value>
     <value>Inspiration sy credits</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap dia tsy hisy raha tsy misy ireo tetikasa sy olona etsy ambany. Misaotra anareo rehetra.</value>
+    <value>MoonBlox dia tsy hisy raha tsy misy ireo tetikasa sy olona etsy ambany. Misaotra anareo rehetra.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>aingam-panahy</value>
@@ -10310,7 +10310,7 @@ Alefa ve ny RiShade?</value>
     <value>Avy amin'i returnrqt, izay voatahiry ny fahazoan-dàlana.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Avy amin'ny lepoco, ny tranomboky UI ao ambadiky ny varavarankely Voidstrap rehetra, ampiasaina amin'ny alàlan'ny fork manokana.</value>
+    <value>Avy amin'ny lepoco, ny tranomboky UI ao ambadiky ny varavarankely MoonBlox rehetra, ampiasaina amin'ny alàlan'ny fork manokana.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Amin'ny crosire, mandeha ny fotoana fiasan'ny shader RiShade.</value>
@@ -10352,10 +10352,10 @@ Alefa ve ny RiShade?</value>
     <value>Hetsika kaonty</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Esory amin'ny Voidstrap</value>
+    <value>Esory amin'ny MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Izany dia mamafa ny fidirana voatahiry ao amin'ny Voidstrap. Tsy miova ny kaontinao Roblox.</value>
+    <value>Izany dia mamafa ny fidirana voatahiry ao amin'ny MoonBlox. Tsy miova ny kaontinao Roblox.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>varotra</value>
@@ -10478,7 +10478,7 @@ Alefa ve ny RiShade?</value>
     <value>Miverina any amin'ny menu fandefasana rehefa mikatona</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Ny fanakatonana ny fandrindrana amin'ny Hidio na ny bokotra X dia mamerina anao any amin'ny menu fandefasana Voidstrap fa tsy mivoaka.</value>
+    <value>Ny fanakatonana ny fandrindrana amin'ny Hidio na ny bokotra X dia mamerina anao any amin'ny menu fandefasana MoonBlox fa tsy mivoaka.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Tsy misy fanaraha-maso DualSense na Xbox. Ampifandraiso iray ary akatony ny fitaovana fanaraha-maso hafa raha sahirana izy.</value>
@@ -10541,13 +10541,13 @@ Alefa ve ny RiShade?</value>
     <value>Vonona ny zava-drehetra</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voapetraka ny Voidstrap. Hampidinina ny Roblox amin'ny voalohany hanokafanao azy.</value>
+    <value>Voapetraka ny MoonBlox. Hampidinina ny Roblox amin'ny voalohany hanokafanao azy.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Apetraka eto koa ny Roblox.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Eto no itahirizan'ny Voidstrap ny fikirany sy ny mods.</value>
+    <value>Eto no itahirizan'ny MoonBlox ny fikirany sy ny mods.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>hifidianana</value>
@@ -10796,7 +10796,7 @@ Alefa ve ny RiShade?</value>
     <value>Nisy olana tamin'ny RoReview, andramo indray afaka kelikely</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Midira amin'ny kaontinao Roblox ao amin'ny Voidstrap mba hampiasa RoReview</value>
+    <value>Midira amin'ny kaontinao Roblox ao amin'ny MoonBlox mba hampiasa RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Hofafana ve ny hevitrao? Tsy azo averina intsony izany.</value>
@@ -11045,7 +11045,7 @@ Alefa ve ny RiShade?</value>
     <value>Tsy misy olona haseho eto.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Midira ao amin'ny Roblox ao amin'ny Voidstrap raha te hahita namana, badge ary sata an-tserasera.</value>
+    <value>Midira ao amin'ny Roblox ao amin'ny MoonBlox raha te hahita namana, badge ary sata an-tserasera.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Tsy azo nalaina ny ampahany sasany amin'ity mombamomba ity.</value>
@@ -11075,7 +11075,7 @@ Alefa ve ny RiShade?</value>
     <value>Velona ny fampandrenesana fidirana</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Mahazoa fampahafantarana avy amin'ny Voidstrap isaky ny miditra amin'ny lalao na inona na inona ity mpampiasa ity. Miasa izany raha misokatra ny Voidstrap na ny Roblox, ary raha zarain'ny mpampiasa aminao ihany izay lalaoviny.</value>
+    <value>Mahazoa fampahafantarana avy amin'ny MoonBlox isaky ny miditra amin'ny lalao na inona na inona ity mpampiasa ity. Miasa izany raha misokatra ny MoonBlox na ny Roblox, ary raha zarain'ny mpampiasa aminao ihany izay lalaoviny.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Niditra tao amin'ny {0}</value>
@@ -11090,6 +11090,6 @@ Alefa ve ny RiShade?</value>
     <value>Tsy ao amin'ny lalao azonao idirana i {0} izao.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Maty ny fampahafantarana avy amin'ny Voidstrap. Velomy ao amin'ny Fikirana izy ireo mba hahazoana fampandrenesana fidirana.</value>
+    <value>Maty ny fampahafantarana avy amin'ny MoonBlox. Velomy ao amin'ny Fikirana izy ireo mba hahazoana fampandrenesana fidirana.</value>
   </data>
 </root>

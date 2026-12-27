@@ -247,10 +247,10 @@ public static class AudioGain
     private static string DescribeFailure(Exception? error)
     {
         if (!Platform.IsWindows)
-            return "This file is not an audio format Voidstrap can decode. Pick an MP3, OGG, WAV, M4A or FLAC file.";
+            return "This file is not an audio format MoonBlox can decode. Pick an MP3, OGG, WAV, M4A or FLAC file.";
         return error?.HResult switch
         {
-            MfUnsupportedByteStream => "This file is not a sound file Voidstrap can read. Pick an MP3, OGG, WAV, M4A or FLAC file.",
+            MfUnsupportedByteStream => "This file is not a sound file MoonBlox can read. Pick an MP3, OGG, WAV, M4A or FLAC file.",
             MfInvalidMediaType or MfCodecNotFound =>
                 "Windows has no decoder for the sound in this file. Convert it to MP3 or OGG, then add it again.",
             _ => "This file is not an audio format Windows can decode"

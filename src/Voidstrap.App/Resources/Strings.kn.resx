@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap ಗೆ Windows ಹೋಸ್ಟ್ಗಳ ಫೈಲ್ನಿಂದ ಉಳಿದ AssetWarp ರೂಟಿಂಗ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. Roblox ಅನ್ನು ತೆಗೆದುಹಾಕುವವರೆಗೆ ಟೆಕಶ್ಚರ್ ಅಥವಾ ಇತರ ಸ್ವತ್ತುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ಅದನ್ನು ತೆರವುಗೊಳಿಸಲುVoidstrap ಅನ್ನು ನಿರ್ವಾಹಕರಾಗಿ ರನ್ ಮಾಡಿ.</value>
+    <value>MoonBlox ಗೆ Windows ಹೋಸ್ಟ್ಗಳ ಫೈಲ್ನಿಂದ ಉಳಿದ AssetWarp ರೂಟಿಂಗ್ ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. Roblox ಅನ್ನು ತೆಗೆದುಹಾಕುವವರೆಗೆ ಟೆಕಶ್ಚರ್ ಅಥವಾ ಇತರ ಸ್ವತ್ತುಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ಅದನ್ನು ತೆರವುಗೊಳಿಸಲುMoonBlox ಅನ್ನು ನಿರ್ವಾಹಕರಾಗಿ ರನ್ ಮಾಡಿ.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox Fleasion ಮತ್ತು AssetWarp ಅನ್ನು ಪ್ಯಾಚ್ ಮಾಡಿದೆ, ಆದ್ದರಿಂದ ಅವು ಇನ್ನು ಮುಂದೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದಿಲ್ಲ. Voidstrap ಈಗ ನಿಮ್ಮ ಸಿಸ್ಟಂನಲ್ಲಿ ಅಸೆಟ್ವಾರ್ಪ್ ಬಿಟ್ಟುಹೋಗಿರುವ ಎಲ್ಲವನ್ನೂ ತೆಗೆದುಹಾಕುತ್ತಿದೆ, ಅದರ ಸಂರಚನೆಗಳು, ಸಂಗ್ರಹ ಮತ್ತು ಭದ್ರತಾ ಪ್ರಮಾಣಪತ್ರ ಸೇರಿದಂತೆ.
+    <value>Roblox Fleasion ಮತ್ತು AssetWarp ಅನ್ನು ಪ್ಯಾಚ್ ಮಾಡಿದೆ, ಆದ್ದರಿಂದ ಅವು ಇನ್ನು ಮುಂದೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದಿಲ್ಲ. MoonBlox ಈಗ ನಿಮ್ಮ ಸಿಸ್ಟಂನಲ್ಲಿ ಅಸೆಟ್ವಾರ್ಪ್ ಬಿಟ್ಟುಹೋಗಿರುವ ಎಲ್ಲವನ್ನೂ ತೆಗೆದುಹಾಕುತ್ತಿದೆ, ಅದರ ಸಂರಚನೆಗಳು, ಸಂಗ್ರಹ ಮತ್ತು ಭದ್ರತಾ ಪ್ರಮಾಣಪತ್ರ ಸೇರಿದಂತೆ.
 
 Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸಲು ನಿಮ್ಮನ್ನು ಕೇಳುತ್ತದೆ. ಶುದ್ಧೀಕರಣವನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಹೌದು ಕ್ಲಿಕ್ ಮಾಡಿ ಆದ್ದರಿಂದRoblox ಸಾಮಾನ್ಯವಾಗಿ ಚಾಲನೆಯಲ್ಲಿದೆ.</value>
   </data>
@@ -129,22 +129,22 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಒಂದೇ ಸಮಯದಲ್ಲಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು Roblox ಚಲಾಯಿಸುವುದು ತನ್ನ ಬಳಕೆಯ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ ಎಂದು Roblox ಹೇಳುತ್ತದೆ. ಇದಕ್ಕಾಗಿ ನಿಮ್ಮ ಖಾತೆಯ ಮೇಲೆ ಕ್ರಮ ಕೈಗೊಳ್ಳಬಹುದು.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>ಎರಡನೇ Roblox ಪ್ರಾರಂಭವಾಯಿತು, ಆದ್ದರಿಂದ Voidstrap ಅದನ್ನು ಮುಚ್ಚಿದೆ.</value>
+    <value>ಎರಡನೇ Roblox ಪ್ರಾರಂಭವಾಯಿತು, ಆದ್ದರಿಂದ MoonBlox ಅದನ್ನು ಮುಚ್ಚಿದೆ.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು Roblox ಚಾಲನೆಯಲ್ಲಿವೆ. ಹೆಚ್ಚುವರಿಯಾದುದನ್ನು ಮುಚ್ಚಿ.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>{0} ಎರಡನೇ Roblox ತೆರೆಯಬಹುದಾದ್ದರಿಂದ Voidstrap ಅದನ್ನು ಪ್ರಾರಂಭಿಸಲಿಲ್ಲ.</value>
+    <value>{0} ಎರಡನೇ Roblox ತೆರೆಯಬಹುದಾದ್ದರಿಂದ MoonBlox ಅದನ್ನು ಪ್ರಾರಂಭಿಸಲಿಲ್ಲ.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು ನೀವು ಮೊದಲು Voidstrap ಅನ್ನು ಸ್ಥಾಪಿಸಬೇಕು.</value>
+    <value>ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು ನೀವು ಮೊದಲು MoonBlox ಅನ್ನು ಸ್ಥಾಪಿಸಬೇಕು.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap ಡೌನ್ಲೋಡ್ ಮಾಡಲು ಮತ್ತು Robloxಅನ್ನು ಸ್ಥಾಪಿಸಲು ಸಾಕಷ್ಟು ಡಿಸ್ಕ್ ಸ್ಥಳವನ್ನು ಹೊಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಡಿಸ್ಕ್ ಜಾಗವನ್ನು ಮುಕ್ತಗೊಳಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
+    <value>MoonBlox ಡೌನ್ಲೋಡ್ ಮಾಡಲು ಮತ್ತು Robloxಅನ್ನು ಸ್ಥಾಪಿಸಲು ಸಾಕಷ್ಟು ಡಿಸ್ಕ್ ಸ್ಥಳವನ್ನು ಹೊಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಡಿಸ್ಕ್ ಜಾಗವನ್ನು ಮುಕ್ತಗೊಳಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Voidstrap ಮಾರ್ಪಾಡುಗಳನ್ನು ಅನ್ವಯಿಸಲಾಗುತ್ತಿದೆ...</value>
+    <value>MoonBlox ಮಾರ್ಪಾಡುಗಳನ್ನು ಅನ್ವಯಿಸಲಾಗುತ್ತಿದೆ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>{product}ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</value>
@@ -337,10 +337,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಸ್ಥಾಪಿಸಲಾಗಿದೆ</value>
+    <value>MoonBlox ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಸ್ಥಾಪಿಸಲಾಗಿದೆ</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox ಪ್ರಸ್ತುತ ಚಾಲನೆಯಲ್ಲಿದೆ, ಆದರೆ Voidstrapಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು ಮುಚ್ಚಬೇಕು. ನೀವು ಇದೀಗRoblox ಅನ್ನು ಮುಚ್ಚಲು ಬಯಸುವಿರಾ?</value>
+    <value>Roblox ಪ್ರಸ್ತುತ ಚಾಲನೆಯಲ್ಲಿದೆ, ಆದರೆ MoonBloxಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವ ಮೊದಲು ಮುಚ್ಚಬೇಕು. ನೀವು ಇದೀಗRoblox ಅನ್ನು ಮುಚ್ಚಲು ಬಯಸುವಿರಾ?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox ಗೆ Windows ಮೀಡಿಯಾ ಫೌಂಡೇಶನ್ ಘಟಕಗಳ ಬಳಕೆಯ ಅಗತ್ಯವಿದೆ. ನೀವು Windows ನ N ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರುವ ಕಾರಣ ನೀವು ಅವುಗಳನ್ನು ಕಳೆದುಕೊಂಡಿರುವಂತೆ ತೋರುತ್ತಿದೆ. ದಯವಿಟ್ಟು ಮೊದಲು ಅವುಗಳನ್ನು ಸ್ಥಾಪಿಸಿ, ತದನಂತರRoblox ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ.</value>
@@ -488,7 +488,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಆ ಸರ್ವರ್ಗೆ ಸೇರಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>ಸೆಟ್ಟಿಂಗ್ಗಳು &gt; ಸರ್ವರ್ ಮ್ಯಾಚ್ಮೇಕರ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ ಇದರಿಂದ Voidstrap ಪ್ರತಿ ಸರ್ವರ್ ಎಲ್ಲಿದೆ ಎಂಬುದನ್ನು ಕಂಡುಹಿಡಿಯಬಹುದು</value>
+    <value>ಸೆಟ್ಟಿಂಗ್ಗಳು &gt; ಸರ್ವರ್ ಮ್ಯಾಚ್ಮೇಕರ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ ಇದರಿಂದ MoonBlox ಪ್ರತಿ ಸರ್ವರ್ ಎಲ್ಲಿದೆ ಎಂಬುದನ್ನು ಕಂಡುಹಿಡಿಯಬಹುದು</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>ನಿಮ್ಮ ಸ್ಥಳವನ್ನು ಕಂಡುಹಿಡಿಯಲಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಸರ್ವರ್ಗಳನ್ನು ಪಿಂಗ್ ಮೂಲಕ ಶ್ರೇಣೀಕರಿಸಲಾಗುವುದಿಲ್ಲ</value>
@@ -557,7 +557,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸಂಪರ್ಕ ದೋಷ</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ಗೆ {0}ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ</value>
+    <value>MoonBlox ಗೆ {0}ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Corestrap/Voidstrapಚಾಲನೆಯಲ್ಲಿರುವಾಗ ಒಂದು ವಿನಾಯಿತಿ ಸಂಭವಿಸಿದೆ</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>ಈ ಸಮಸ್ಯೆಯನ್ನು ಈಗಾಗಲೇ ಪರಿಹಾರದೊಂದಿಗೆ ಪರಿಹರಿಸಲಾಗಿದೆಯೇ ಎಂದು ನೋಡಲು ಮೊದಲು [Voidstrap Wiki]({0}) ಅನ್ನು ಪರಿಶೀಲಿಸಿ.
+    <value>ಈ ಸಮಸ್ಯೆಯನ್ನು ಈಗಾಗಲೇ ಪರಿಹಾರದೊಂದಿಗೆ ಪರಿಹರಿಸಲಾಗಿದೆಯೇ ಎಂದು ನೋಡಲು ಮೊದಲು [MoonBlox Wiki]({0}) ಅನ್ನು ಪರಿಶೀಲಿಸಿ.
 
 ಇಲ್ಲದಿದ್ದರೆ, ದಯವಿಟ್ಟು ರಚಿಸಿದ ಲಾಗ್ ಫೈಲ್ನ ಪ್ರತಿಯೊಂದಿಗೆ [GitHub ಸಂಚಿಕೆ]({1}) ಮೂಲಕ ಈ ವಿನಾಯಿತಿಯನ್ನು ವರದಿ ಮಾಡಿ.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap ವಿನಾಯಿತಿ</value>
+    <value>MoonBlox ವಿನಾಯಿತಿ</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>ಕಸ್ಟಮ್</value>
@@ -587,10 +587,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನಕಲಿ ಬೈಫ್ರಾನ್ (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (ಕ್ಲಾಸಿಕ್)</value>
+    <value>MoonBlox (ಕ್ಲಾಸಿಕ್)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (ಗ್ಲಾಸ್)</value>
+    <value>MoonBlox (ಗ್ಲಾಸ್)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>ಲೆಗಸಿ (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀಲಿ</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಹೊಸ ಆವೃತ್ತಿಗೆ ಅಪ್ಗ್ರೇಡ್ ಮಾಡಲಾಗಿದೆ</value>
+    <value>MoonBlox ಅನ್ನು ಹೊಸ ಆವೃತ್ತಿಗೆ ಅಪ್ಗ್ರೇಡ್ ಮಾಡಲಾಗಿದೆ</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>ನೀವು ಪ್ರಾರಂಭಿಸಿದ Voidstrap ಆವೃತ್ತಿಯು ನೀವು ಪ್ರಸ್ತುತ ಸ್ಥಾಪಿಸಿರುವ ಆವೃತ್ತಿಗಿಂತ ಭಿನ್ನವಾಗಿದೆ.
+    <value>ನೀವು ಪ್ರಾರಂಭಿಸಿದ MoonBlox ಆವೃತ್ತಿಯು ನೀವು ಪ್ರಸ್ತುತ ಸ್ಥಾಪಿಸಿರುವ ಆವೃತ್ತಿಗಿಂತ ಭಿನ್ನವಾಗಿದೆ.
 ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸ್ಥಾಪಿಸಲಾದ ಆವೃತ್ತಿಯನ್ನು ಅಪ್ಗ್ರೇಡ್ ಮಾಡಲು ನೀವು ಬಯಸುವಿರಾ?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವು ಪ್ರಸ್ತುತ ತೆರೆದಿರುವ ಎಲ್ಲಾ Roblox ನಿದರ್ಶನಗಳನ್ನು ಮುಚ್ಚುವವರೆಗೆ ನಿಮ್ಮ ಎಲ್ಲಾ ಬದಲಾವಣೆಗಳು ತಕ್ಷಣವೇ ಅನ್ವಯಿಸುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ದಯವಿಟ್ಟು ಗಮನಿಸಿ.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap ಈಗಾಗಲೇ ಚಾಲನೆಯಲ್ಲಿದೆ</value>
+    <value>MoonBlox ಈಗಾಗಲೇ ಚಾಲನೆಯಲ್ಲಿದೆ</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>ಬೂಟ್ ಸ್ಟ್ರಾಪರ್</value>
@@ -790,7 +790,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಶೀರ್ಷಿಕೆ</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Voidstrap ಹೇಗೆ ಕಾಣಿಸಬೇಕು ಎಂಬುದನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
+    <value>MoonBlox ಹೇಗೆ ಕಾಣಿಸಬೇಕು ಎಂಬುದನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>ಜಾಗತಿಕ ಥೀಮ್</value>
@@ -808,13 +808,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಗೋಚರತೆ</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸುವಾಗVoidstrap ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ನವೀಕರಿಸುತ್ತದೆ.</value>
+    <value>Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸುವಾಗMoonBlox ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ನವೀಕರಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrapಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಿಸಿ</value>
+    <value>MoonBloxಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಿಸಿ</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸುವಾಗ Voidstrap ಏನು ಮಾಡಬೇಕೆಂದು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
+    <value>Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸುವಾಗ MoonBlox ಏನು ಮಾಡಬೇಕೆಂದು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>ಮುಂದಿನ ಉಡಾವಣೆಯಲ್ಲಿRoblox ಅನ್ನು ಹೊಸದಾಗಿ ಸ್ಥಾಪಿಸಲಾಗುತ್ತದೆ.</value>
@@ -893,10 +893,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಐಕಾನ್ ಫೈಲ್ಗಳು</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಇಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಬೇರೆ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಅಥವಾ ಮರುಹೊಂದಿಸುವ ಬಟನ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡುವ ಮೂಲಕ ಡೀಫಾಲ್ಟ್ ಸ್ಥಳವನ್ನು ಬಳಸಿ.</value>
+    <value>MoonBlox ಅನ್ನು ಇಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಬೇರೆ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಅಥವಾ ಮರುಹೊಂದಿಸುವ ಬಟನ್ ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡುವ ಮೂಲಕ ಡೀಫಾಲ್ಟ್ ಸ್ಥಳವನ್ನು ಬಳಸಿ.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಸ್ಥಾಪಿಸಲು ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಫೋಲ್ಡರ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ ಮತ್ತು ಖಾಲಿಯಾಗಿಲ್ಲ. Voidstrap ಅನ್ನು ತನ್ನದೇ ಆದ ಸ್ವತಂತ್ರ ಫೋಲ್ಡರ್ಗೆ ಸ್ಥಾಪಿಸಲು ಬಲವಾಗಿ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.
+    <value>MoonBlox ಅನ್ನು ಸ್ಥಾಪಿಸಲು ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಫೋಲ್ಡರ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ ಮತ್ತು ಖಾಲಿಯಾಗಿಲ್ಲ. MoonBlox ಅನ್ನು ತನ್ನದೇ ಆದ ಸ್ವತಂತ್ರ ಫೋಲ್ಡರ್ಗೆ ಸ್ಥಾಪಿಸಲು ಬಲವಾಗಿ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.
 
 ಕೆಳಗಿನ ಸ್ಥಳಕ್ಕೆ ಬದಲಾಯಿಸುವುದನ್ನು ಸೂಚಿಸಲಾಗಿದೆ:
 {0}
@@ -909,7 +909,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವು ಸ್ಥಾಪಿಸುವ ಸ್ಥಳವನ್ನು ಹೊಂದಿಸಬೇಕು</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಅನುಸ್ಥಾಪನಾ ಸ್ಥಳಕ್ಕೆ ಬರಹ ಪ್ರವೇಶವನ್ನು ಹೊಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಇನ್ನೊಂದು ಸ್ಥಳವನ್ನು ಆಯ್ಕೆಮಾಡಿ.</value>
+    <value>MoonBlox ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಅನುಸ್ಥಾಪನಾ ಸ್ಥಳಕ್ಕೆ ಬರಹ ಪ್ರವೇಶವನ್ನು ಹೊಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ಇನ್ನೊಂದು ಸ್ಥಳವನ್ನು ಆಯ್ಕೆಮಾಡಿ.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>ಚಟುವಟಿಕೆ ಟ್ರ್ಯಾಕಿಂಗ್</value>
@@ -960,7 +960,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಡೆಸ್ಕ್ಟಾಪ್ ಅಪ್ಲಿಕೇಶನ್ಗೆ ನಿರ್ಗಮಿಸಬೇಡಿ</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>ನೀವು ಯಾವ Roblox ಆಟವನ್ನು ಆಡುತ್ತಿರುವಿರಿ ಎಂಬುದನ್ನು ಪತ್ತೆಹಚ್ಚಲು Voidstrap ಗೆ ಅನುಮತಿಸುತ್ತದೆ. ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳಿಗೆ ಇದು ಅಗತ್ಯವಾಗಬಹುದು.</value>
+    <value>ನೀವು ಯಾವ Roblox ಆಟವನ್ನು ಆಡುತ್ತಿರುವಿರಿ ಎಂಬುದನ್ನು ಪತ್ತೆಹಚ್ಚಲು MoonBlox ಗೆ ಅನುಮತಿಸುತ್ತದೆ. ಕೆಲವು ವೈಶಿಷ್ಟ್ಯಗಳಿಗೆ ಇದು ಅಗತ್ಯವಾಗಬಹುದು.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>ಚಟುವಟಿಕೆ ಟ್ರ್ಯಾಕಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</value>
@@ -1033,10 +1033,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವು ಮುಂದಿನ ಬಾರಿ Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸಿದಾಗ ಬದಲಾವಣೆಗಳು ಕಾರ್ಯಗತಗೊಳ್ಳುತ್ತವೆ.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ!</value>
+    <value>MoonBlox ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap ಸೆಟ್ಟಿಂಗ್ಗಳು</value>
+    <value>MoonBlox ಸೆಟ್ಟಿಂಗ್ಗಳು</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</value>
@@ -1061,7 +1061,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸ್ವಯಂ ಭಾಷಾಂತರ ಭಾಷೆ</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>ಸಂಪೂರ್ಣ Voidstrap ಇಂಟರ್ಫೇಸ್ ಅನ್ನು ಯಾವುದೇ ಭಾಷೆಗೆ ಅನುವಾದಿಸಿ. ಸ್ಥಳೀಯ ಅನುವಾದಗಳನ್ನು ಮೊದಲು ಬಳಸಲಾಗುತ್ತದೆ ಮತ್ತು ಉಳಿದ ಪಠ್ಯವನ್ನು ಲೈವ್ ಆಗಿ ಅನುವಾದಿಸಲಾಗುತ್ತದೆ.</value>
+    <value>ಸಂಪೂರ್ಣ MoonBlox ಇಂಟರ್ಫೇಸ್ ಅನ್ನು ಯಾವುದೇ ಭಾಷೆಗೆ ಅನುವಾದಿಸಿ. ಸ್ಥಳೀಯ ಅನುವಾದಗಳನ್ನು ಮೊದಲು ಬಳಸಲಾಗುತ್ತದೆ ಮತ್ತು ಉಳಿದ ಪಠ್ಯವನ್ನು ಲೈವ್ ಆಗಿ ಅನುವಾದಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + ಹೊಸ UI)</value>
@@ -1070,7 +1070,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ರೆಂಡರಿಂಗ್ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Fast Flagsಅನ್ನು ನಿರ್ವಹಿಸಲು Voidstrap ಅನ್ನು ಅನುಮತಿಸಿ</value>
+    <value>Fast Flagsಅನ್ನು ನಿರ್ವಹಿಸಲು MoonBlox ಅನ್ನು ಅನುಮತಿಸಿ</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>ಇದನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದರಿಂದ ಇಲ್ಲಿ ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾದ ಯಾವುದನ್ನೂ Robloxಗೆ ಅನ್ವಯಿಸದಂತೆ ತಡೆಯುತ್ತದೆ.</value>
@@ -1101,7 +1101,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>ಈ ಉಡಾವಣೆಗಾಗಿ ಯಾವುದೇ ಲಾಗ್ ಫೈಲ್ ಅನ್ನು ಬರೆಯಲಾಗುವುದಿಲ್ಲ ಏಕೆಂದರೆ Voidstrap '{0}' ನಲ್ಲಿ ಫೋಲ್ಡರ್ಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ</value>
+    <value>ಈ ಉಡಾವಣೆಗಾಗಿ ಯಾವುದೇ ಲಾಗ್ ಫೈಲ್ ಅನ್ನು ಬರೆಯಲಾಗುವುದಿಲ್ಲ ಏಕೆಂದರೆ MoonBlox '{0}' ನಲ್ಲಿ ಫೋಲ್ಡರ್ಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>ಡೀಫಾಲ್ಟ್</value>
@@ -1113,7 +1113,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸಿಸ್ಟಮ್ ಡೀಫಾಲ್ಟ್</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap ಸ್ಥಾಪಕ</value>
+    <value>MoonBlox ಸ್ಥಾಪಕ</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>ಸ್ವಾಗತ</value>
@@ -1144,7 +1144,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಪ್ರಾರಂಭ ಮೆನು ಐಕಾನ್</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Voidstrapನ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ</value>
+    <value>MoonBloxನ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>ಇದು ನೀಡುವ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳೊಂದಿಗೆ ಟ್ವೀಕ್ ಮಾಡಿ</value>
@@ -1156,10 +1156,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಎಲ್ಲವೂ ಮುಗಿದ ನಂತರ ನಿಮ್ಮನ್ನು ಡೆಸ್ಕ್ಟಾಪ್ ಅಪ್ಲಿಕೇಶನ್ಗೆ ಬಿಡುತ್ತದೆ</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrapಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ</value>
+    <value>MoonBloxಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value> Voidstrap ಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ನಿಮ್ಮ ಸಿಸ್ಟಂನಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಇನ್ನೂ ಸ್ಥಾಪಿಸಿದ್ದರೆ ಡೀಫಾಲ್ಟ್ Roblox ಲಾಂಚರ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತದೆ. 
+    <value> MoonBlox ಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ನಿಮ್ಮ ಸಿಸ್ಟಂನಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಇನ್ನೂ ಸ್ಥಾಪಿಸಿದ್ದರೆ ಡೀಫಾಲ್ಟ್ Roblox ಲಾಂಚರ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತದೆ. 
  
 ಲಾಕ್ ಆಗಿರುವ ಅಥವಾ ಬಳಕೆಯಲ್ಲಿರುವ ಯಾವುದನ್ನಾದರೂ ಬಿಡುಗಡೆ ಮಾಡಿದ ನಂತರ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸ್ವಚ್ಛಗೊಳಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
@@ -1167,7 +1167,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನನ್ನ ಸೆಟ್ಟಿಂಗ್ಗಳು ಮತ್ತು ಮೋಡ್ಗಳನ್ನು ಇರಿಸಿಕೊಳ್ಳಿ</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಸ್ಥಾಪಿಸಿದ ಸ್ಥಳದಲ್ಲಿ ಅವುಗಳನ್ನು ಇರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಮರುಸ್ಥಾಪಿಸಿದಾಗ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತದೆ.</value>
+    <value>MoonBlox ಅನ್ನು ಸ್ಥಾಪಿಸಿದ ಸ್ಥಳದಲ್ಲಿ ಅವುಗಳನ್ನು ಇರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಮರುಸ್ಥಾಪಿಸಿದಾಗ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ</value>
@@ -1176,16 +1176,16 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸಿ</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>ಡೆಸ್ಕ್ಟಾಪ್ ಮತ್ತು ಸ್ಟಾರ್ಟ್ ಮೆನುಗಾಗಿ ಶಾರ್ಟ್ಕಟ್ಗಳನ್ನು ರಚಿಸಲುVoidstrap ಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್ಗಳ ಮೂಲಕ ಅವುಗಳನ್ನು ನಂತರ ರಚಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</value>
+    <value>ಡೆಸ್ಕ್ಟಾಪ್ ಮತ್ತು ಸ್ಟಾರ್ಟ್ ಮೆನುಗಾಗಿ ಶಾರ್ಟ್ಕಟ್ಗಳನ್ನು ರಚಿಸಲುMoonBlox ಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್ಗಳ ಮೂಲಕ ಅವುಗಳನ್ನು ನಂತರ ರಚಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>ಈ ಸಮಸ್ಯೆಯನ್ನು ಈಗಾಗಲೇ ಪರಿಹಾರದೊಂದಿಗೆ ಪರಿಹರಿಸಲಾಗಿದೆಯೇ ಎಂದು ನೋಡಲು ಮೊದಲು [Voidstrap Wiki]({0}) ಅನ್ನು ಪರಿಶೀಲಿಸಿ.
+    <value>ಈ ಸಮಸ್ಯೆಯನ್ನು ಈಗಾಗಲೇ ಪರಿಹಾರದೊಂದಿಗೆ ಪರಿಹರಿಸಲಾಗಿದೆಯೇ ಎಂದು ನೋಡಲು ಮೊದಲು [MoonBlox Wiki]({0}) ಅನ್ನು ಪರಿಶೀಲಿಸಿ.
 
-ಇಲ್ಲದಿದ್ದರೆ, ದಯವಿಟ್ಟು ಈ ಫೋರ್ಕ್ನ ನಿರ್ವಾಹಕರಿಗೆ ಈ ವಿನಾಯಿತಿಯನ್ನು ವರದಿ ಮಾಡಿ.Voidstrap ನ GitHub ಸಮಸ್ಯೆಗಳಿಗೆ ಇದನ್ನು ವರದಿ ಮಾಡಬೇಡಿ, ಏಕೆಂದರೆ ಇದು ಅನಧಿಕೃತ ನಿರ್ಮಾಣವಾಗಿದೆ.</value>
+ಇಲ್ಲದಿದ್ದರೆ, ದಯವಿಟ್ಟು ಈ ಫೋರ್ಕ್ನ ನಿರ್ವಾಹಕರಿಗೆ ಈ ವಿನಾಯಿತಿಯನ್ನು ವರದಿ ಮಾಡಿ.MoonBlox ನ GitHub ಸಮಸ್ಯೆಗಳಿಗೆ ಇದನ್ನು ವರದಿ ಮಾಡಬೇಡಿ, ಏಕೆಂದರೆ ಇದು ಅನಧಿಕೃತ ನಿರ್ಮಾಣವಾಗಿದೆ.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಹೇಗೆ ಸುಲಭವಾಗಿ ಪ್ರಾರಂಭಿಸಬಹುದು ಎಂಬುದನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
+    <value>MoonBlox ಅನ್ನು ಹೇಗೆ ಸುಲಭವಾಗಿ ಪ್ರಾರಂಭಿಸಬಹುದು ಎಂಬುದನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>ಸಾಮಾನ್ಯ</value>
@@ -1215,7 +1215,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಅಸ್ಥಾಪನೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Voidstrapಬಗ್ಗೆ</value>
+    <value>MoonBloxಬಗ್ಗೆ</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>ಪರವಾನಗಿಗಳು</value>
@@ -1225,7 +1225,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಅನುವಾದಕರು</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>ನೀವು ಪ್ರಾರಂಭಿಸಿದ Voidstrap ಆವೃತ್ತಿಯು ನೀವು ಪ್ರಸ್ತುತ ಸ್ಥಾಪಿಸಿರುವ ಆವೃತ್ತಿಗಿಂತ ಹಳೆಯದಾಗಿದೆ.
+    <value>ನೀವು ಪ್ರಾರಂಭಿಸಿದ MoonBlox ಆವೃತ್ತಿಯು ನೀವು ಪ್ರಸ್ತುತ ಸ್ಥಾಪಿಸಿರುವ ಆವೃತ್ತಿಗಿಂತ ಹಳೆಯದಾಗಿದೆ.
 ಸಮಸ್ಯೆಗಳು ಸಂಭವಿಸಬಹುದು ಮತ್ತು ನಿಮ್ಮ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಮರುಸ್ಥಾಪಿಸಲು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.
 ನೀವು ಮುಂದುವರಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</value>
   </data>
@@ -1257,9 +1257,9 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಈ ಮೊದಲು ಈ ಸ್ಥಳಕ್ಕೆ ಸ್ಥಾಪಿಸಲಾಗಿದೆ ಮತ್ತು ಇನ್ನೂ ಪ್ರಸ್ತುತವಾಗಿದೆ, ಆದಾಗ್ಯೂ ಅನುಸ್ಥಾಪಕವು ಹಳೆಯ ಕಾರ್ಯಗತಗೊಳಿಸುವಿಕೆಯನ್ನು ಓವರ್ರೈಟ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. 
+    <value>MoonBlox ಅನ್ನು ಈ ಮೊದಲು ಈ ಸ್ಥಳಕ್ಕೆ ಸ್ಥಾಪಿಸಲಾಗಿದೆ ಮತ್ತು ಇನ್ನೂ ಪ್ರಸ್ತುತವಾಗಿದೆ, ಆದಾಗ್ಯೂ ಅನುಸ್ಥಾಪಕವು ಹಳೆಯ ಕಾರ್ಯಗತಗೊಳಿಸುವಿಕೆಯನ್ನು ಓವರ್ರೈಟ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. 
  
-ದಯವಿಟ್ಟು ಅನುಸ್ಥಾಪನಾ ಸ್ಥಳದಿಂದ Voidstrap.exe ಅನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ಅಳಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಲು ಪ್ರಯತ್ನಿಸಿ, ತದನಂತರ ಅನುಸ್ಥಾಪನೆಯನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ.</value>
+ದಯವಿಟ್ಟು ಅನುಸ್ಥಾಪನಾ ಸ್ಥಳದಿಂದ MoonBlox.exe ಅನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ಅಳಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಸಿಸ್ಟಮ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಲು ಪ್ರಯತ್ನಿಸಿ, ತದನಂತರ ಅನುಸ್ಥಾಪನೆಯನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>ಲಭ್ಯವಿಲ್ಲ</value>
@@ -1274,7 +1274,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>DPI ಸ್ಕೇಲಿಂಗ್ ನಡವಳಿಕೆ ಮತ್ತು [ಫುಲ್ಸ್ಕ್ರೀನ್ ಆಪ್ಟಿಮೈಸೇಶನ್ಗಳು]({0}) ನಂತಹ ಅಪ್ಲಿಕೇಶನ್ ನಿಯತಾಂಕಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox ಅನ್ನು ಇನ್ನೂ ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ. ಈ ಆಯ್ಕೆಯನ್ನು ಬಳಸಲು ಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ದಯವಿಟ್ಟು ಒಮ್ಮೆಯಾದರೂ Voidstrap ಬಳಸಿಕೊಂಡುRoblox ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ.</value>
+    <value>Roblox ಅನ್ನು ಇನ್ನೂ ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ. ಈ ಆಯ್ಕೆಯನ್ನು ಬಳಸಲು ಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ದಯವಿಟ್ಟು ಒಮ್ಮೆಯಾದರೂ MoonBlox ಬಳಸಿಕೊಂಡುRoblox ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>ಅನುಸ್ಥಾಪನೆಯನ್ನು ರದ್ದುಗೊಳಿಸಲು ನೀವು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</value>
@@ -1292,10 +1292,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Roblox ಐಕಾನ್ಗಳನ್ನು ಫೋಲ್ಡರ್ಗೆ ಹೊರತೆಗೆಯಿರಿ</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>ನಿಮ್ಮ ಶಾರ್ಟ್ಕಟ್ಗಳಿಗಾಗಿ Voidstrapನ Roblox ಐಕಾನ್ಗಳ ಶ್ರೇಣಿಯನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ. [ಹೇಗೆ ನೋಡಿ.]({0})</value>
+    <value>ನಿಮ್ಮ ಶಾರ್ಟ್ಕಟ್ಗಳಿಗಾಗಿ MoonBloxನ Roblox ಐಕಾನ್ಗಳ ಶ್ರೇಣಿಯನ್ನು ಬಳಸಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ. [ಹೇಗೆ ನೋಡಿ.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ಗೆ Windows ರಿಜಿಸ್ಟ್ರಿಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ಆಂಟಿವೈರಸ್ ಮಧ್ಯಪ್ರವೇಶಿಸುವ ಮತ್ತು ಸಮಸ್ಯೆಗಳನ್ನು ಉಂಟುಮಾಡುವ ಸಾಧ್ಯತೆಯಿದೆ.Voidstrap ನ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ನಿರ್ಬಂಧಿಸುವ ಯಾವುದೂ ಇಲ್ಲ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</value>
+    <value>MoonBlox ಗೆ Windows ರಿಜಿಸ್ಟ್ರಿಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ. ಆಂಟಿವೈರಸ್ ಮಧ್ಯಪ್ರವೇಶಿಸುವ ಮತ್ತು ಸಮಸ್ಯೆಗಳನ್ನು ಉಂಟುಮಾಡುವ ಸಾಧ್ಯತೆಯಿದೆ.MoonBlox ನ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ನಿರ್ಬಂಧಿಸುವ ಯಾವುದೂ ಇಲ್ಲ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>ಎಲ್ಲವನ್ನೂ ಡೀಫಾಲ್ಟ್ಗೆ ಮರುಹೊಂದಿಸಿ</value>
@@ -1355,7 +1355,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Roblox &amp; Voidstrapಗಾಗಿ ನಿಯೋಜನೆ ಮತ್ತು ಅನುಸ್ಥಾಪನಾ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸಿ.</value>
+    <value>Roblox &amp; MoonBloxಗಾಗಿ ನಿಯೋಜನೆ ಮತ್ತು ಅನುಸ್ಥಾಪನಾ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸಿ.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>ಆವೃತ್ತಿ</value>
@@ -1406,7 +1406,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸಂದೇಶ</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Voidstrapಜೊತೆಗೆ Bloxshade ಅನ್ನು ಬಳಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು</value>
+    <value>MoonBloxಜೊತೆಗೆ Bloxshade ಅನ್ನು ಬಳಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade ಬೆಂಬಲವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</value>
@@ -1424,10 +1424,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಪಠ್ಯವನ್ನು ನಕಲಿಸಿ</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>ಮುಂದಿನ ಬಾರಿ Voidstrap ಪ್ರಾರಂಭವಾದಾಗ ಹಾರ್ಡ್ವೇರ್ ವೇಗವರ್ಧನೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ.</value>
+    <value>ಮುಂದಿನ ಬಾರಿ MoonBlox ಪ್ರಾರಂಭವಾದಾಗ ಹಾರ್ಡ್ವೇರ್ ವೇಗವರ್ಧನೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>ಮುಂದಿನ ಬಾರಿ Voidstrap ಪ್ರಾರಂಭವಾದಾಗ ಹಾರ್ಡ್ವೇರ್ ವೇಗವರ್ಧನೆಯನ್ನು ಮರು-ಸಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ.</value>
+    <value>ಮುಂದಿನ ಬಾರಿ MoonBlox ಪ್ರಾರಂಭವಾದಾಗ ಹಾರ್ಡ್ವೇರ್ ವೇಗವರ್ಧನೆಯನ್ನು ಮರು-ಸಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>ಇತ್ತೀಚಿನ ನವೀಕರಣಗಳು ಮತ್ತು ಪ್ರಕಟಣೆಗಳು</value>
@@ -1436,7 +1436,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Linux ರನ್ಟೈಮ್ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ Voidstrap Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ. Sober ಪ್ಲೇಯರ್ ಅನ್ನು ನಡೆಸುತ್ತದೆ, Vinegar ಸ್ಟುಡಿಯೋವನ್ನು ನಡೆಸುತ್ತದೆ. Voidstrap ನೀವು ಸ್ಪಷ್ಟವಾಗಿ ಅತಿಕ್ರಮಿಸುವ ಆಯ್ಕೆಗಳನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ.</value>
+    <value>Linux ರನ್ಟೈಮ್ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ MoonBlox Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ. Sober ಪ್ಲೇಯರ್ ಅನ್ನು ನಡೆಸುತ್ತದೆ, Vinegar ಸ್ಟುಡಿಯೋವನ್ನು ನಡೆಸುತ್ತದೆ. MoonBlox ನೀವು ಸ್ಪಷ್ಟವಾಗಿ ಅತಿಕ್ರಮಿಸುವ ಆಯ್ಕೆಗಳನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Sober ಡೀಫಾಲ್ಟ್ ಬಳಸಿ</value>
@@ -1544,7 +1544,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಫಾಂಟ್ ತೆರವುಗೊಳಿಸಿ</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Voidstrap ಮರುಪ್ರಾರಂಭಿಸಿದ ನಂತರ ತೀಕ್ಷ್ಣವಾದ ಪಠ್ಯ ರೆಂಡರಿಂಗ್ ಅನ್ನು ಬಳಸುತ್ತದೆ.</value>
+    <value>MoonBlox ಮರುಪ್ರಾರಂಭಿಸಿದ ನಂತರ ತೀಕ್ಷ್ಣವಾದ ಪಠ್ಯ ರೆಂಡರಿಂಗ್ ಅನ್ನು ಬಳಸುತ್ತದೆ.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>ಗ್ರೇಡಿಯಂಟ್ ಅಪಾರದರ್ಶಕತೆ</value>
@@ -1569,7 +1569,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
 
 ಅನ್ನು ಮುಂದುವರಿಸುವ ಮೊದಲು ಓದಿ Roblox VNG ಗೆ ಮೊದಲ ಬಾರಿಗೆ ಲಾಗ್ ಆಗುವುದರಿಂದ ನಿಮ್ಮ ಖಾತೆಯನ್ನು VNG ಗೆ ಸ್ಥಳಾಂತರಿಸುತ್ತದೆ. ಜಾಗತಿಕ Roblox ಅಪ್ಲಿಕೇಶನ್ನಲ್ಲಿ ಆ ಖಾತೆಯನ್ನು ಬಳಸಲು ನಿಮಗೆ ಇನ್ನು ಮುಂದೆ ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ ಎಂದು Roblox ಹೇಳುತ್ತದೆ.
 
-ಈ ಖಾತೆಯ ವಲಸೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಪರಿಗಣಿಸಿ. Voidstrap ಅದನ್ನು ರಿವರ್ಸ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. VNG ಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವುದು ಅಥವಾ ಈ ಆಯ್ಕೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದರಿಂದ ಜಾಗತಿಕ ಖಾತೆ ಪ್ರವೇಶವನ್ನು ಮರುಸ್ಥಾಪಿಸುವುದಿಲ್ಲ. VNG ಖಾತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ನಿರ್ಬಂಧಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.
+ಈ ಖಾತೆಯ ವಲಸೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಪರಿಗಣಿಸಿ. MoonBlox ಅದನ್ನು ರಿವರ್ಸ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. VNG ಅನ್ನು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡುವುದು ಅಥವಾ ಈ ಆಯ್ಕೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದರಿಂದ ಜಾಗತಿಕ ಖಾತೆ ಪ್ರವೇಶವನ್ನು ಮರುಸ್ಥಾಪಿಸುವುದಿಲ್ಲ. VNG ಖಾತೆ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ನಿರ್ಬಂಧಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.
 
 ಕೇವಲ ಫೈಲ್ಗಳನ್ನು ಡೌನ್ಲೋಡ್ ಮಾಡುವುದರಿಂದ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸ್ಥಳಾಂತರಿಸುವುದಿಲ್ಲ. ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಖಾತೆಯೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡುವುದು ಅಥವಾ ಪ್ರಾರಂಭಿಸುವುದು ಆ ಖಾತೆಯನ್ನು ವಲಸೆಗೆ ಒಡ್ಡಬಹುದು.
 
@@ -1579,7 +1579,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವು ಖಚಿತವಾಗಿರುವಿರಾ?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>ಅಂತಿಮ ಎಚ್ಚರಿಕೆ: Roblox VNG ಗೆ ಸೈನ್ ಇನ್ ಮಾಡುವುದರಿಂದ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಸ್ಥಳಾಂತರಿಸಬಹುದು ಮತ್ತು ಜಾಗತಿಕ Roblox ಅಪ್ಲಿಕೇಶನ್ಗೆ ಪ್ರವೇಶವನ್ನು ತೆಗೆದುಹಾಕಬಹುದು. Voidstrap ಇದನ್ನು ರಿವರ್ಸ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.
+    <value>ಅಂತಿಮ ಎಚ್ಚರಿಕೆ: Roblox VNG ಗೆ ಸೈನ್ ಇನ್ ಮಾಡುವುದರಿಂದ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಸ್ಥಳಾಂತರಿಸಬಹುದು ಮತ್ತು ಜಾಗತಿಕ Roblox ಅಪ್ಲಿಕೇಶನ್ಗೆ ಪ್ರವೇಶವನ್ನು ತೆಗೆದುಹಾಕಬಹುದು. MoonBlox ಇದನ್ನು ರಿವರ್ಸ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.
 
 ಈ ನಿರ್ಬಂಧಗಳನ್ನು ಸ್ವೀಕರಿಸಲು ಮತ್ತು ಮುಂದುವರಿಸಲು ಕೆಳಗೆ ತೋರಿಸಿರುವ ನಿಖರವಾದ ಪದಗುಚ್ಛವನ್ನು ಟೈಪ್ ಮಾಡಿ.</value>
   </data>
@@ -1767,7 +1767,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಕ್ರಾಸ್ಹೇರ್ ಅನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ, ಆದರೆ ಈ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಕ್ರಾಸ್ಹೇರ್ ವಿಂಡೋ ಅಥವಾ ಸಕ್ರಿಯ ಸಂಯೋಜಕ ಕ್ರಾಸ್ಹೇರ್ ಕಂಡುಬಂದಿಲ್ಲ.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>ಅಂಕಿಅಂಶಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ, ಆದರೆ ಈ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಯಾವುದೇ ಅಂಕಿಅಂಶಗಳ ವಿಂಡೋ ಕಂಡುಬಂದಿಲ್ಲ. ಇದು ಸೃಷ್ಟಿ ವೈಫಲ್ಯವನ್ನು ಸ್ಥಾಪಿಸುವುದಿಲ್ಲ ಅಥವಾ ಇನ್ನೊಂದು Voidstrap ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಳ್ಳಿಹಾಕುವುದಿಲ್ಲ.</value>
+    <value>ಅಂಕಿಅಂಶಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಲಾಗಿದೆ, ಆದರೆ ಈ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಯಾವುದೇ ಅಂಕಿಅಂಶಗಳ ವಿಂಡೋ ಕಂಡುಬಂದಿಲ್ಲ. ಇದು ಸೃಷ್ಟಿ ವೈಫಲ್ಯವನ್ನು ಸ್ಥಾಪಿಸುವುದಿಲ್ಲ ಅಥವಾ ಇನ್ನೊಂದು MoonBlox ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಳ್ಳಿಹಾಕುವುದಿಲ್ಲ.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>ಬಾರ್ಡರ್ಲೆಸ್ ಕ್ಲೈಂಟ್ ಅದರ ಮಾನಿಟರ್ ಅನ್ನು ಆವರಿಸುತ್ತದೆ</value>
@@ -1812,7 +1812,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಮಾದರಿ {0:HH:mm:ss.fff zzz}, ಪ್ರತಿ ಸೆಕೆಂಡಿಗೆ ರಿಫ್ರೆಶ್ ಮತ್ತು ವಿಂಡೋ ಬದಲಾವಣೆಗಳಲ್ಲಿ</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>ಈ ಓದುವಿಕೆಗಳು ಈ Voidstrap ಪ್ರಕ್ರಿಯೆಯನ್ನು ವಿವರಿಸುತ್ತದೆ. ಮತ್ತೊಂದು ಪ್ರಕ್ರಿಯೆಯ ಮಾಲೀಕತ್ವದ Windows ಅನ್ನು ಪಟ್ಟಿ ಮಾಡಲಾಗುವುದಿಲ್ಲ.</value>
+    <value>ಈ ಓದುವಿಕೆಗಳು ಈ MoonBlox ಪ್ರಕ್ರಿಯೆಯನ್ನು ವಿವರಿಸುತ್ತದೆ. ಮತ್ತೊಂದು ಪ್ರಕ್ರಿಯೆಯ ಮಾಲೀಕತ್ವದ Windows ಅನ್ನು ಪಟ್ಟಿ ಮಾಡಲಾಗುವುದಿಲ್ಲ.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>ಅಂಕಿಅಂಶಗಳ ಮೇಲ್ಪದರ</value>
@@ -2054,7 +2054,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನಿಮ್ಮ ಖಾತೆಯು ನೋಡಬಹುದಾದ ಸರ್ವರ್ ಪಟ್ಟಿಯಲ್ಲಿ ಈ ಖಾಸಗಿ ಸರ್ವರ್ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಅದರ ಆಟಗಾರರ ಸಂಖ್ಯೆಯನ್ನು ಓದಲಾಗುವುದಿಲ್ಲ.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox ಖಾಸಗಿ ಸರ್ವರ್ ಪ್ಲೇಯರ್ ಎಣಿಕೆಗಳನ್ನು ಸೈನ್ ಇನ್ ಮಾಡಿದ ಖಾತೆಯೊಂದಿಗೆ ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ. ಅದನ್ನು ನೋಡಲು Voidstrap ನಲ್ಲಿRoblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
+    <value>Roblox ಖಾಸಗಿ ಸರ್ವರ್ ಪ್ಲೇಯರ್ ಎಣಿಕೆಗಳನ್ನು ಸೈನ್ ಇನ್ ಮಾಡಿದ ಖಾತೆಯೊಂದಿಗೆ ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ. ಅದನ್ನು ನೋಡಲು MoonBlox ನಲ್ಲಿRoblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ಕಾಯ್ದಿರಿಸಿದ ಸರ್ವರ್ಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುವುದಿಲ್ಲ, ಟೆಲಿಪೋರ್ಟ್ಗಳು ಮತ್ತು ಪಾರ್ಟಿಗಳಿಗಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಅವರ ಆಟಗಾರರ ಸಂಖ್ಯೆಯನ್ನು ಓದಲಾಗುವುದಿಲ್ಲ.</value>
@@ -2087,7 +2087,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>ಖಾಸಗಿ ಸರ್ವರ್ಗಳು</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>ಸೆಟ್ಟಿಂಗ್ಗಳ ಪ್ರೊಫೈಲ್ಗಳು</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಹೆಸರು</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>ಉದಾಹರಣೆ: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>ಉದಾಹರಣೆ: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>ಉಳಿಸಿದ ಪ್ರೊಫೈಲ್ಗಳು</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಅನ್ನು ಅನ್ವಯಿಸಿ</value></data>
@@ -2099,8 +2099,8 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಅನ್ನು ಅನ್ವಯಿಸಲಾಗಲಿಲ್ಲ ಮತ್ತು ಹಿಂದಿನ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>ಉಳಿಸಿದ ಪ್ರೊಫೈಲ್ "{0}" ಅನ್ನು ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸೆಟ್ಟಿಂಗ್ಗಳೊಂದಿಗೆ ಬದಲಾಯಿಸುವುದೇ?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>"{0}" ಉಳಿಸಲಾಗಿದೆ</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" ಅನ್ನು ಅನ್ವಯಿಸುವುದೇ? ಇದು ನಿಮ್ಮ ಪ್ರಸ್ತುತ Voidstrap ಸೆಟ್ಟಿಂಗ್ಗಳು ಮತ್ತು FastFlagsಅನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ, ನಂತರ Voidstrap ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಪುನಃ ತೆರೆಯುತ್ತದೆ.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಅನ್ನು ಅನ್ವಯಿಸಲಾಗಿದೆ. ಎಲ್ಲಾ ಸೆಟ್ಟಿಂಗ್ಗಳ ಪುಟಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಲು Voidstrap ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" ಅನ್ನು ಅನ್ವಯಿಸುವುದೇ? ಇದು ನಿಮ್ಮ ಪ್ರಸ್ತುತ MoonBlox ಸೆಟ್ಟಿಂಗ್ಗಳು ಮತ್ತು FastFlagsಅನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ, ನಂತರ MoonBlox ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಪುನಃ ತೆರೆಯುತ್ತದೆ.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>ಪ್ರೊಫೈಲ್ ಅನ್ನು ಅನ್ವಯಿಸಲಾಗಿದೆ. ಎಲ್ಲಾ ಸೆಟ್ಟಿಂಗ್ಗಳ ಪುಟಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಲು MoonBlox ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>ಈಗ ಮರುಪ್ರಾರಂಭಿಸಿ</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>ಉಳಿಸಿದ ಪ್ರೊಫೈಲ್ "{0}" ಅನ್ನು ಅಳಿಸುವುದೇ? ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಸೆಟ್ಟಿಂಗ್ಗಳು ಹಾಗೆಯೇ ಇರುತ್ತವೆ.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>"{0}" ಅಳಿಸಲಾಗಿದೆ.</value></data>
@@ -2132,7 +2132,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel ಅನ್ನು ನೋಂದಾಯಿಸಲಾಗಿದೆ ಆದರೆ ಅದರ ಅಪ್ಲಿಕೇಶನ್ ಫೈಲ್ಗಳು ಕಾಣೆಯಾಗಿವೆ. ಅದನ್ನು ರಿಪೇರಿ ಮಾಡಲು ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ ಮತ್ತು ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>ಇತ್ತೀಚಿನ SwiftTunnel ಬಿಡುಗಡೆಯು ಈ ಕಂಪ್ಯೂಟರ್ಗಾಗಿ ಪರಿಶೀಲಿಸಲಾದ Windows ಅನುಸ್ಥಾಪಕವನ್ನು ಹೊಂದಿಲ್ಲ</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Voidstrap ಡೇಟಾವನ್ನು ಎಲ್ಲಿ ಸಂಗ್ರಹಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ</value>
+    <value>MoonBlox ಡೇಟಾವನ್ನು ಎಲ್ಲಿ ಸಂಗ್ರಹಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>ಇದು Roblox ನ ಡಾರ್ಕ್ ಮೋಡ್‌ನಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ.</value>
@@ -2183,10 +2183,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ವಜಾಗೊಳಿಸಿ</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>ಈ ಬದಲಾವಣೆಯನ್ನು ಅನ್ವಯಿಸಲು Voidstrap ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</value>
+    <value>ಈ ಬದಲಾವಣೆಯನ್ನು ಅನ್ವಯಿಸಲು MoonBlox ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap ಉಳಿಸಲಾಗಿದೆ ಮತ್ತು Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ!</value>
+    <value>MoonBlox ಉಳಿಸಲಾಗಿದೆ ಮತ್ತು Robloxಅನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ.</value>
@@ -2207,7 +2207,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವೆಲ್ಲರೂ ಸಿಕ್ಕಿಬಿದ್ದಿದ್ದೀರಿ</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Voidstrap ನಿಂದ ಕ್ರ್ಯಾಶ್ಗಳು, ದೋಷಗಳು ಮತ್ತು ಪ್ರಮುಖ ನವೀಕರಣಗಳು ಇಲ್ಲಿ ತೋರಿಸುತ್ತವೆ.</value>
+    <value>MoonBlox ನಿಂದ ಕ್ರ್ಯಾಶ್ಗಳು, ದೋಷಗಳು ಮತ್ತು ಪ್ರಮುಖ ನವೀಕರಣಗಳು ಇಲ್ಲಿ ತೋರಿಸುತ್ತವೆ.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>ಮುಂದಕ್ಕೆ</value>
@@ -2222,7 +2222,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಲಾಗ್ ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap ಲಾಗ್ಗಳು</value>
+    <value>MoonBlox ಲಾಗ್ಗಳು</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox ಲಾಗ್ಗಳು</value>
@@ -2237,7 +2237,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಬೆಂಬಲ Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrapಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ</value>
+    <value>MoonBloxಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>ಮೂಲ ಟ್ಯುಟೋರಿಯಲ್</value>
@@ -2249,7 +2249,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಹೋಮ್ ಶೋಗಳು ವೈಶಿಷ್ಟ್ಯಗೊಳಿಸಿದ ಮತ್ತು ಶಿಫಾರಸು ಮಾಡಲಾದ Roblox ಆಟಗಳಾಗಿವೆ. ಆಟವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಅದನ್ನು ಪ್ಲೇ ಮಾಡಿ ಆಯ್ಕೆಮಾಡಿ.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>ಮುಖ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪುಟಗಳ ನಡುವೆ ಬದಲಾಯಿಸಲು ಸೈಡ್‌ಬಾರ್ ಬಳಸಿ. ನಿಯೋಜನೆಯು Roblox ಅನ್ನು ಹೇಗೆ ಪ್ರಾರಂಭಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ ಮತ್ತು Voidstrap ಹೇಗೆ ಕಾಣುತ್ತದೆ ಎಂಬುದನ್ನು ಗೋಚರತೆಯು ಬದಲಾಯಿಸುತ್ತದೆ.</value>
+    <value>ಮುಖ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪುಟಗಳ ನಡುವೆ ಬದಲಾಯಿಸಲು ಸೈಡ್‌ಬಾರ್ ಬಳಸಿ. ನಿಯೋಜನೆಯು Roblox ಅನ್ನು ಹೇಗೆ ಪ್ರಾರಂಭಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ ಮತ್ತು MoonBlox ಹೇಗೆ ಕಾಣುತ್ತದೆ ಎಂಬುದನ್ನು ಗೋಚರತೆಯು ಬದಲಾಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>ಐಕಾನ್‌ಗಳಿಗೆ ಸೈಡ್‌ಬಾರ್ ಅನ್ನು ಕುಗ್ಗಿಸಲು ಅಥವಾ ಪುಟದ ಹೆಸರುಗಳನ್ನು ತೋರಿಸಲು ಅದನ್ನು ವಿಸ್ತರಿಸಲು ಈ ಬಟನ್ ಅನ್ನು ಬಳಸಿ.</value>
@@ -2258,7 +2258,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನೀವು ಉಳಿಸಿದ ಮತ್ತು ಇತ್ತೀಚೆಗೆ ಆಡಿದ Roblox ಆಟಗಳನ್ನು ಲೈಬ್ರರಿ ಗುಂಪುಗಳು. ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪುಟಗಳ ಮೆನುವಿನಿಂದ ಅದನ್ನು ತೆರೆಯಿರಿ.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap ಮೋಡ್ಸ್ ಸಮುದಾಯ ಮೋಡ್‌ಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ. ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಲು ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪುಟಗಳ ಮೆನುವನ್ನು ಬಳಸಿ.</value>
+    <value>MoonBlox ಮೋಡ್ಸ್ ಸಮುದಾಯ ಮೋಡ್‌ಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಲು ನಿಮಗೆ ಅನುಮತಿಸುತ್ತದೆ. ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಲು ಮೇಲಿನ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪುಟಗಳ ಮೆನುವನ್ನು ಬಳಸಿ.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>«ಮೋಡ್ಸ್»ನಲ್ಲಿ «ಕಸ್ಟಮೈಸ್ ಮಾಡಿ» ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಇವುಗಳನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು «ಮೇಲ್ಪದರಗಳು» ತೆರೆಯಿರಿ. ಸೆಷನ್ ಡಾಕ್, ಮುಖಪುಟದ ಹಿನ್ನೆಲೆ, ಪರದೆಯ ಬಣ್ಣ ಮತ್ತು ಆಟದ ಪರಿಕರಗಳಲ್ಲಿ.</value>
@@ -2363,7 +2363,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಹಿನ್ನೆಲೆ ಚಿತ್ರ</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Voidstrap ಹಿನ್ನೆಲೆಯಾಗಿ ಚಿತ್ರ, ವೀಡಿಯೊ ಅಥವಾ GIF ಅನ್ನು ಆಮದು ಮಾಡಿ.</value>
+    <value>MoonBlox ಹಿನ್ನೆಲೆಯಾಗಿ ಚಿತ್ರ, ವೀಡಿಯೊ ಅಥವಾ GIF ಅನ್ನು ಆಮದು ಮಾಡಿ.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>ಆಮದು ಮೇಲೆ ಇಮೇಜ್ ಲೈಟಿಂಗ್ನಿಂದ ಹೊಂದಿಸಿ. ನೀವು ಅದನ್ನು ನಂತರ ಬದಲಾಯಿಸಬಹುದು.</value>
@@ -2375,7 +2375,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಎಲ್ಲೆಡೆ ಹಿನ್ನೆಲೆ ತೋರಿಸಿ</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>ಪ್ರತಿ Voidstrap ವಿಂಡೋದ ಹಿಂದಿನ ಹಿನ್ನೆಲೆಯನ್ನು ಬಳಸುತ್ತದೆ, ಮುಖ್ಯವಾದದ್ದು ಮಾತ್ರವಲ್ಲ.</value>
+    <value>ಪ್ರತಿ MoonBlox ವಿಂಡೋದ ಹಿಂದಿನ ಹಿನ್ನೆಲೆಯನ್ನು ಬಳಸುತ್ತದೆ, ಮುಖ್ಯವಾದದ್ದು ಮಾತ್ರವಲ್ಲ.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>ಹಿಮ</value>
@@ -2393,7 +2393,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಕಿಟಕಿಯ ಮೂಲೆಗಳು</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>ಪ್ರತಿ Voidstrap ವಿಂಡೋದ ಮೂಲೆಗಳು ಎಷ್ಟು ಸುತ್ತಿನಲ್ಲಿವೆ.</value>
+    <value>ಪ್ರತಿ MoonBlox ವಿಂಡೋದ ಮೂಲೆಗಳು ಎಷ್ಟು ಸುತ್ತಿನಲ್ಲಿವೆ.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>ಮೂಲೆಯ ಸುತ್ತು</value>
@@ -2417,13 +2417,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ವಿಂಡೋ ಬ್ಯಾಕ್ಡ್ರಾಪ್</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Voidstrap ವಿಂಡೋಗಳ ಹಿಂದೆ ವಸ್ತುವನ್ನು ಆರಿಸಿ.</value>
+    <value>MoonBlox ವಿಂಡೋಗಳ ಹಿಂದೆ ವಸ್ತುವನ್ನು ಆರಿಸಿ.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>ಅಪ್ಲಿಕೇಶನ್ ಫಾಂಟ್</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Voidstrapನಾದ್ಯಂತ ಬಳಸಲಾದ ಫಾಂಟ್ ಅನ್ನು ಬದಲಾಯಿಸಿ.</value>
+    <value>MoonBloxನಾದ್ಯಂತ ಬಳಸಲಾದ ಫಾಂಟ್ ಅನ್ನು ಬದಲಾಯಿಸಿ.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>ಫಾಂಟ್ ಆಯ್ಕೆಮಾಡಿ...</value>
@@ -2678,7 +2678,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸ್ಕೈಬಾಕ್ಸ್ ಮ್ಯಾನೇಜರ್</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>ಒಮ್ಮೆ ಸ್ಕೈಬಾಕ್ಸ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ. Roblox ಪ್ರಾರಂಭವಾದಾಗ Voidstrap ಡೌನ್ಲೋಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಅನ್ವಯಿಸುತ್ತದೆ.</value>
+    <value>ಒಮ್ಮೆ ಸ್ಕೈಬಾಕ್ಸ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ. Roblox ಪ್ರಾರಂಭವಾದಾಗ MoonBlox ಡೌನ್ಲೋಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಅನ್ವಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>ಕಸ್ಟಮ್ ಸ್ಕೈಬಾಕ್ಸ್</value>
@@ -3197,7 +3197,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>NVIDIA FFlags ಸುಧಾರಿತ ಬಳಕೆದಾರರಿಗೆ ಮಾತ್ರ</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>ಈ ಸೆಟ್ಟಿಂಗ್ಗಳು NVIDIA ಡ್ರೈವರ್ ಪ್ರೊಫೈಲ್ Roblox ರನ್ಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ. ತಪ್ಪಾದ ಮೌಲ್ಯವು ನಿಮ್ಮ FPSಅನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು, ಇನ್ಪುಟ್ ವಿಳಂಬವನ್ನು ಸೇರಿಸಬಹುದು, ತೊದಲುವಿಕೆ, ದೃಷ್ಟಿ ದೋಷಗಳು ಅಥವಾ ಕ್ರ್ಯಾಶ್ಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು ಮತ್ತು Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಬಹುದು. ಬದಲಾವಣೆಗಳನ್ನು ನಿಮ್ಮ NVIDIA ಡ್ರೈವರ್ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ನೀವು Voidstrapಅನ್ನು ಮುಚ್ಚಿದ ನಂತರ ಅಥವಾ ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿದ ನಂತರ ಅವು ಉಳಿಯುತ್ತವೆ.</value>
+    <value>ಈ ಸೆಟ್ಟಿಂಗ್ಗಳು NVIDIA ಡ್ರೈವರ್ ಪ್ರೊಫೈಲ್ Roblox ರನ್ಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ. ತಪ್ಪಾದ ಮೌಲ್ಯವು ನಿಮ್ಮ FPSಅನ್ನು ಕಡಿಮೆ ಮಾಡಬಹುದು, ಇನ್ಪುಟ್ ವಿಳಂಬವನ್ನು ಸೇರಿಸಬಹುದು, ತೊದಲುವಿಕೆ, ದೃಷ್ಟಿ ದೋಷಗಳು ಅಥವಾ ಕ್ರ್ಯಾಶ್ಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು ಮತ್ತು Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಬಹುದು. ಬದಲಾವಣೆಗಳನ್ನು ನಿಮ್ಮ NVIDIA ಡ್ರೈವರ್ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ನೀವು MoonBloxಅನ್ನು ಮುಚ್ಚಿದ ನಂತರ ಅಥವಾ ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿದ ನಂತರ ಅವು ಉಳಿಯುತ್ತವೆ.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>ಅವುಗಳನ್ನು ರದ್ದುಗೊಳಿಸಲು, ಸುಧಾರಿತ ಸಂಪಾದಕವನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು ಮರುಹೊಂದಿಸಿ NIP ಅನ್ನು ಬಳಸಿ, ಇದು Roblox ಗಾಗಿ ಪ್ರತಿ NVIDIA ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಚಾಲಕ ಡೀಫಾಲ್ಟ್ಗೆ ಹಿಂತಿರುಗಿಸುತ್ತದೆ. ನೀವು ಅವುಗಳನ್ನು ಇಲ್ಲಿ ಮರುಹೊಂದಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ಮಾತ್ರ, ಡೀಫಾಲ್ಟ್ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನಿಮ್ಮ NVIDIA ಡ್ರೈವರ್ಗಳನ್ನು ನವೀಕರಿಸಿ ಅಥವಾ ಮರುಸ್ಥಾಪಿಸಿ.</value>
@@ -3230,7 +3230,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಕ್ಲೀನರ್</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>ಜಾಗವನ್ನು ಉಳಿಸಲುVoidstrap ಹಳೆಯ ಡೇಟಾವನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ</value>
+    <value>ಜಾಗವನ್ನು ಉಳಿಸಲುMoonBlox ಹಳೆಯ ಡೇಟಾವನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>ಫೈಲ್ಗಳನ್ನು ಯಾವಾಗ ಅಳಿಸಬೇಕು</value>
@@ -3251,10 +3251,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಹಳೆಯ ಲಾಗ್ ಫೈಲ್ಗಳನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap ದಾಖಲೆಗಳು</value>
+    <value>MoonBlox ದಾಖಲೆಗಳು</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap ಲಾಗ್ಗಳನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ.</value>
+    <value>MoonBlox ಲಾಗ್ಗಳನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox ಸಂಗ್ರಹವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ</value>
@@ -3281,7 +3281,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Roblox ಕೇಂದ್ರೀಕೃತವಾಗಿಲ್ಲದಿದ್ದಾಗ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಕಡಿಮೆ ಮಾಡಿ</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap ಮ್ಯಾಚ್ಮೇಕರ್</value>
+    <value>MoonBlox ಮ್ಯಾಚ್ಮೇಕರ್</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>ಸಕ್ರಿಯಗೊಳಿಸಿ</value>
@@ -3293,7 +3293,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಏನು ಸೇರಬೇಕು</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Voidstrap ಅದು ಕಂಡುಕೊಳ್ಳುವ ಸರ್ವರ್ಗಳ ನಡುವೆ ಹೇಗೆ ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ</value>
+    <value>MoonBlox ಅದು ಕಂಡುಕೊಳ್ಳುವ ಸರ್ವರ್ಗಳ ನಡುವೆ ಹೇಗೆ ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>ಸರ್ವರ್ಗಳನ್ನು ಚಲಿಸುವ ಮೊದಲು ಕೇಳಿ</value>
@@ -3311,7 +3311,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಆದ್ಯತೆಯ ಡೇಟಾಸೆಂಟರ್</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap ಯಾವಾಗಲೂ ಇದನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸುತ್ತದೆ ಮತ್ತು ಅದಕ್ಕೆ ಸ್ಥಳವಿಲ್ಲದಿದ್ದಾಗ ಮಾತ್ರ ಹಿಂತಿರುಗುತ್ತದೆ</value>
+    <value>MoonBlox ಯಾವಾಗಲೂ ಇದನ್ನು ಮೊದಲು ಪ್ರಯತ್ನಿಸುತ್ತದೆ ಮತ್ತು ಅದಕ್ಕೆ ಸ್ಥಳವಿಲ್ಲದಿದ್ದಾಗ ಮಾತ್ರ ಹಿಂತಿರುಗುತ್ತದೆ</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>ಡೇಟಾಸೆಂಟರ್ಗಳು</value>
@@ -3332,7 +3332,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸ್ನೇಹಿತರನ್ನು ಸೇರಿದಾಗ ನಿಮ್ಮನ್ನು ಹತ್ತಿರದ ಸರ್ವರ್‌ಗೆ ಸರಿಸುವ ಬದಲು ಅವರ ಸರ್ವರ್ ಇರಿಸಿ</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>ಎಂದಿಗೂ ಅಲ್ಲಿ ಇರಿಸದಂತೆ ಒಂದನ್ನು ಆಫ್ ಮಾಡಿ. Roblox ನಿಮ್ಮನ್ನು ನಿರ್ಬಂಧಿಸಿದ ಡೇಟಾಸೆಂಟರ್ನಲ್ಲಿ ಇರಿಸಿದರೆ, Voidstrap ನಿಮ್ಮನ್ನು ಹೊರಹಾಕುತ್ತದೆ.</value>
+    <value>ಎಂದಿಗೂ ಅಲ್ಲಿ ಇರಿಸದಂತೆ ಒಂದನ್ನು ಆಫ್ ಮಾಡಿ. Roblox ನಿಮ್ಮನ್ನು ನಿರ್ಬಂಧಿಸಿದ ಡೇಟಾಸೆಂಟರ್ನಲ್ಲಿ ಇರಿಸಿದರೆ, MoonBlox ನಿಮ್ಮನ್ನು ಹೊರಹಾಕುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>ನಗರ, ಪ್ರದೇಶ ಅಥವಾ ದೇಶದ ಮೂಲಕ ಹುಡುಕಿ</value>
@@ -3350,7 +3350,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಆಟಗಳನ್ನು ಬಿಟ್ಟುಬಿಟ್ಟರು</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>ಅವುಗಳನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ ಮತ್ತು Voidstrap ಸಾಮಾನ್ಯವಾಗಿ ಸೇರುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮನ್ನು ಎಂದಿಗೂ ಚಲಿಸುವುದಿಲ್ಲ.</value>
+    <value>ಅವುಗಳನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ ಮತ್ತು MoonBlox ಸಾಮಾನ್ಯವಾಗಿ ಸೇರುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮನ್ನು ಎಂದಿಗೂ ಚಲಿಸುವುದಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>ಹೆಸರಿನ ಮೂಲಕ ಆಟವನ್ನು ಹುಡುಕಿ ಅಥವಾ ಸ್ಥಳದ ಐಡಿಯನ್ನು ಅಂಟಿಸಿ</value>
@@ -3359,13 +3359,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಬಿಟ್ಟುಬಿಡಿ</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Voidstrap ಈ ಆಟಕ್ಕೆ ಸರ್ವರ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಎಂದಿಗೂ ಬಿಡಬೇಡಿ</value>
+    <value>MoonBlox ಈ ಆಟಕ್ಕೆ ಸರ್ವರ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಎಂದಿಗೂ ಬಿಡಬೇಡಿ</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>ಸ್ಥಳ ಐಡಿ</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Voidstrap ಮತ್ತೊಮ್ಮೆ ಈ ಆಟಕ್ಕೆ ಸರ್ವರ್ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡೋಣ</value>
+    <value>MoonBlox ಮತ್ತೊಮ್ಮೆ ಈ ಆಟಕ್ಕೆ ಸರ್ವರ್ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡೋಣ</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>ಸುಧಾರಿತ</value>
@@ -3383,13 +3383,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಮರುಸಂಪರ್ಕ ಮಿತಿ</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap ಹಲವಾರು ಮರುಸಂಪರ್ಕಗಳ ನಂತರ ಪ್ರಯತ್ನಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ ಆದ್ದರಿಂದ ಅದು ಎಂದಿಗೂ ಲೂಪ್ ಆಗುವುದಿಲ್ಲ.</value>
+    <value>MoonBlox ಹಲವಾರು ಮರುಸಂಪರ್ಕಗಳ ನಂತರ ಪ್ರಯತ್ನಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ ಆದ್ದರಿಂದ ಅದು ಎಂದಿಗೂ ಲೂಪ್ ಆಗುವುದಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>APIಗೆ ಸೇರಿ</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>ಯಾವ Roblox ಸೇರ್ಪಡೆಯ ಅಂತ್ಯಬಿಂದು Voidstrap ಸರ್ವರ್ ಸ್ಥಳಗಳನ್ನು ಕೇಳುತ್ತದೆ. ಸೇರ್ಪಡೆಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿದರೆ ಮಾತ್ರ ಬದಲಾಯಿಸಿ.</value>
+    <value>ಯಾವ Roblox ಸೇರ್ಪಡೆಯ ಅಂತ್ಯಬಿಂದು MoonBlox ಸರ್ವರ್ ಸ್ಥಳಗಳನ್ನು ಕೇಳುತ್ತದೆ. ಸೇರ್ಪಡೆಗಳು ಕಾರ್ಯನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿದರೆ ಮಾತ್ರ ಬದಲಾಯಿಸಿ.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>ಪೂರ್ಣಪರದೆ ಮೋಡ್</value>
@@ -3533,10 +3533,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಅಂತರಗಳೊಂದಿಗೆ ಅಲ್ಪವಿರಾಮ ಮತ್ತು ಕೀಲಿಗಳೊಂದಿಗೆ ಪ್ರತ್ಯೇಕ ಗುಂಪುಗಳು.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxನಲ್ಲಿ, Sober ಕೇಂದ್ರೀಕೃತವಾಗಿರುವಾಗ ಮಾತ್ರ Snap ಟ್ಯಾಪ್ ಕೀಬೋರ್ಡ್ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಮತ್ತು ನೀವು ಬದಲಾಯಿಸಿದಾಗ ಅದನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ. Sober ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಆನ್ ಆಗಿರುವಾಗ X11 ನಲ್ಲಿ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ ಆದ್ದರಿಂದ Voidstrap ಯಾವಾಗ ಕೇಂದ್ರೀಕೃತವಾಗಿದೆ ಎಂದು ಹೇಳಬಹುದು.</value>
+    <value>Linuxನಲ್ಲಿ, Sober ಕೇಂದ್ರೀಕೃತವಾಗಿರುವಾಗ ಮಾತ್ರ Snap ಟ್ಯಾಪ್ ಕೀಬೋರ್ಡ್ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ ಮತ್ತು ನೀವು ಬದಲಾಯಿಸಿದಾಗ ಅದನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ. Sober ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಆನ್ ಆಗಿರುವಾಗ X11 ನಲ್ಲಿ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ ಆದ್ದರಿಂದ MoonBlox ಯಾವಾಗ ಕೇಂದ್ರೀಕೃತವಾಗಿದೆ ಎಂದು ಹೇಳಬಹುದು.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOSನಲ್ಲಿ, Voidstrapಗಾಗಿ ಪ್ರವೇಶಿಸುವಿಕೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ. ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ವಿನ್ಯಾಸವನ್ನು ಅನುಸರಿಸುತ್ತದೆ, Roblox ಅನ್ನು ಕೇಂದ್ರೀಕರಿಸಿದಾಗ ಮಾತ್ರ ಜೋಡಿಯಾಗಿರುವ ಕೀಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ ಮತ್ತು ನೀವು ಸ್ವಿಚ್ ಮಾಡಿದಾಗ ಅಥವಾ ಅದನ್ನು ಆಫ್ ಮಾಡಿದಾಗ ಸಾಮಾನ್ಯ ಇನ್ಪುಟ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತದೆ.</value>
+    <value>macOSನಲ್ಲಿ, MoonBloxಗಾಗಿ ಪ್ರವೇಶಿಸುವಿಕೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ. ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ವಿನ್ಯಾಸವನ್ನು ಅನುಸರಿಸುತ್ತದೆ, Roblox ಅನ್ನು ಕೇಂದ್ರೀಕರಿಸಿದಾಗ ಮಾತ್ರ ಜೋಡಿಯಾಗಿರುವ ಕೀಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ ಮತ್ತು ನೀವು ಸ್ವಿಚ್ ಮಾಡಿದಾಗ ಅಥವಾ ಅದನ್ನು ಆಫ್ ಮಾಡಿದಾಗ ಸಾಮಾನ್ಯ ಇನ್ಪುಟ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>ಪ್ರಾರಂಭ ಮತ್ತು ಟ್ರೇ</value>
@@ -3596,7 +3596,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸ್ಥಳವನ್ನು ಸ್ಥಾಪಿಸಿ</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಸ್ಥಾಪಿಸಿದ ಸ್ಥಳಕ್ಕೆ ಸರಿಸಿ. ಪೂರ್ಣಗೊಂಡಾಗ ಅಪ್ಲಿಕೇಶನ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಪ್ರಾರಂಭಗೊಳ್ಳುತ್ತದೆ.</value>
+    <value>MoonBlox ಅನ್ನು ಸ್ಥಾಪಿಸಿದ ಸ್ಥಳಕ್ಕೆ ಸರಿಸಿ. ಪೂರ್ಣಗೊಂಡಾಗ ಅಪ್ಲಿಕೇಶನ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಪ್ರಾರಂಭಗೊಳ್ಳುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>ಬ್ರೌಸ್ ಮಾಡಿ...</value>
@@ -3608,10 +3608,10 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಅವುಗಳನ್ನು ಪ್ರಕಟಿಸಿದ ತಕ್ಷಣ ನಿರ್ಮಾಣಗಳನ್ನು ಪರೀಕ್ಷಿಸಲು ನವೀಕರಣಗಳು. ಇವುಗಳು ಸಾಮಾನ್ಯ ಬಿಡುಗಡೆಗಳಿಗಿಂತ ಕಡಿಮೆ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟಿವೆ ಮತ್ತು ಮುರಿಯಬಹುದು, ಆದ್ದರಿಂದ ನೀವು ಆರಂಭಿಕ ನಿರ್ಮಾಣಗಳನ್ನು ಬಯಸದಿದ್ದರೆ ಇದನ್ನು ಬಿಟ್ಟುಬಿಡಿ.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Voidstrapಇಲ್ಲದೆ Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ</value>
+    <value>MoonBloxಇಲ್ಲದೆ Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>ನಿಮ್ಮ ಬ್ರೌಸರ್ನಿಂದ ಗೇಮ್ಗೆ ಸೇರುವುದು Roblox ಅನ್ನು ನೇರವಾಗಿ ತೆರೆಯುತ್ತದೆ ಮತ್ತು Voidstrap ನಿಂದ ಪ್ರಾರಂಭಿಸುವುದು Roblox ಪ್ರಾರಂಭವಾದ ನಂತರ ಅದನ್ನು ಮುಚ್ಚುತ್ತದೆ. ಓವರ್ಲೇಗಳು ಮತ್ತು ಆಟದ Voidstrap ವೈಶಿಷ್ಟ್ಯದಲ್ಲಿ ಪ್ರತಿಯೊಂದೂ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</value>
+    <value>ನಿಮ್ಮ ಬ್ರೌಸರ್ನಿಂದ ಗೇಮ್ಗೆ ಸೇರುವುದು Roblox ಅನ್ನು ನೇರವಾಗಿ ತೆರೆಯುತ್ತದೆ ಮತ್ತು MoonBlox ನಿಂದ ಪ್ರಾರಂಭಿಸುವುದು Roblox ಪ್ರಾರಂಭವಾದ ನಂತರ ಅದನ್ನು ಮುಚ್ಚುತ್ತದೆ. ಓವರ್ಲೇಗಳು ಮತ್ತು ಆಟದ MoonBlox ವೈಶಿಷ್ಟ್ಯದಲ್ಲಿ ಪ್ರತಿಯೊಂದೂ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>ಗುರುತಿಸಿ</value>
@@ -3638,13 +3638,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಯಂತ್ರಾಂಶ ವೇಗವರ್ಧನೆ</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Voidstrapಅನ್ನು ನಿರೂಪಿಸಲು GPU ಅನ್ನು ಬಳಸುತ್ತದೆ. ಹೊಂದಾಣಿಕೆ ಅಥವಾ ಕಡಿಮೆ ವೀಡಿಯೊ ಮೆಮೊರಿ ಬಳಕೆಗಾಗಿ ಇದನ್ನು ಆಫ್ ಮಾಡಿ.</value>
+    <value>MoonBloxಅನ್ನು ನಿರೂಪಿಸಲು GPU ಅನ್ನು ಬಳಸುತ್ತದೆ. ಹೊಂದಾಣಿಕೆ ಅಥವಾ ಕಡಿಮೆ ವೀಡಿಯೊ ಮೆಮೊರಿ ಬಳಕೆಗಾಗಿ ಇದನ್ನು ಆಫ್ ಮಾಡಿ.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Voidstraps ಡಿಸ್ಕಾರ್ಡ್ RPC ಅನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ.</value>
+    <value>MoonBloxs ಡಿಸ್ಕಾರ್ಡ್ RPC ಅನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>ಫ್ಯಾಕ್ಟರಿ ಮರುಹೊಂದಿಸುವಿಕೆ</value>
@@ -3728,7 +3728,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ರೆಂಡರರ್ ಬ್ಯಾಕೆಂಡ್</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Voidstrap ಸ್ವತಃ ಸೆಳೆಯುವ ಗ್ರಾಫಿಕ್ಸ್ ಬ್ಯಾಕೆಂಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಸಿಸ್ಟಂ ಬೆಂಬಲಿಸುವ ವೇಗವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಮಾಡುತ್ತದೆ. ಇದನ್ನು ಬದಲಾಯಿಸುವುದು ಮುಂದಿನ ಬಾರಿ Voidstrap ಪ್ರಾರಂಭವಾದಾಗ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ.</value>
+    <value>MoonBlox ಸ್ವತಃ ಸೆಳೆಯುವ ಗ್ರಾಫಿಕ್ಸ್ ಬ್ಯಾಕೆಂಡ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ ಸಿಸ್ಟಂ ಬೆಂಬಲಿಸುವ ವೇಗವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಮಾಡುತ್ತದೆ. ಇದನ್ನು ಬದಲಾಯಿಸುವುದು ಮುಂದಿನ ಬಾರಿ MoonBlox ಪ್ರಾರಂಭವಾದಾಗ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>ಮೇಲ್ಪದರ</value>
@@ -3752,7 +3752,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಪರೀಕ್ಷಾ ಅಧಿಸೂಚನೆ</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Voidstrap ಅಧಿಸೂಚನೆಗಳು ಈ ರೀತಿ ಕಾಣುತ್ತವೆ.</value>
+    <value>MoonBlox ಅಧಿಸೂಚನೆಗಳು ಈ ರೀತಿ ಕಾಣುತ್ತವೆ.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>ಪರೀಕ್ಷಾ ಅಧಿಸೂಚನೆಯನ್ನು ಕಳುಹಿಸಿ</value>
@@ -3821,7 +3821,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ನಿರ್ಗಮನ ವೇಗ</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap ಹೆಡರ್</value>
+    <value>MoonBlox ಹೆಡರ್</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>ಬ್ಯಾಡ್ಜ್ಗಳು ಮತ್ತು ಶಾರ್ಟ್ಕಟ್ ರಿಮೈಂಡರ್ ಸರ್ವರ್ ಅನ್ನು ಅನುಸರಿಸುತ್ತದೆ</value>
@@ -4256,7 +4256,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಟ್ಯಾಬ್ಗಳನ್ನು ಹುಡುಕಿ</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap ಸೆಷನ್</value>
+    <value>MoonBlox ಸೆಷನ್</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>ಈ ಸರ್ವರ್ನಲ್ಲಿರುವ ಸ್ನೇಹಿತರು</value>
@@ -4469,7 +4469,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಇನ್ನೊಂದು ಸಂಪಾದಕದಲ್ಲಿ ತೆರೆಯಿರಿ</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>ಈಗಿನಿಂದಲೇ Voidstrap ನವೀಕರಣಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತಿದೆ.</value>
+    <value>ಈಗಿನಿಂದಲೇ MoonBlox ನವೀಕರಣಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತಿದೆ.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>ಹುಡುಕಾಟ ಆಯ್ಕೆಗಳು</value>
@@ -4553,7 +4553,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸ್ಟುಡಿಯೋ ಅಧಿವೇಶನ</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlagsಅನ್ನು ಅನ್ವಯಿಸಿ</value>
+    <value>MoonBlox FastFlagsಅನ್ನು ಅನ್ವಯಿಸಿ</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>FastFlags ಅನ್ನು ಸಂಪಾದಕದಿಂದ Vinegar ಸ್ಟುಡಿಯೋ ಕಾನ್ಫಿಗರೇಶನ್ಗೆ ಬರೆಯುತ್ತದೆ.</value>
@@ -4637,7 +4637,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಈ ಆಟವನ್ನು ನಿಮ್ಮ ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಿ</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>ನಿಮ್ಮ ಲೈಬ್ರರಿ ಖಾಲಿಯಾಗಿದೆ. Voidstrap ಮೂಲಕ ಆಟವನ್ನು ಆಡಿ ಅಥವಾ ಸೈಡ್ಬಾರ್ನಿಂದ ಪ್ಲೇಸ್ಐಡಿ ಮೂಲಕ ಒಂದನ್ನು ಸೇರಿಸಿ.</value>
+    <value>ನಿಮ್ಮ ಲೈಬ್ರರಿ ಖಾಲಿಯಾಗಿದೆ. MoonBlox ಮೂಲಕ ಆಟವನ್ನು ಆಡಿ ಅಥವಾ ಸೈಡ್ಬಾರ್ನಿಂದ ಪ್ಲೇಸ್ಐಡಿ ಮೂಲಕ ಒಂದನ್ನು ಸೇರಿಸಿ.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>ಘಟನೆಗಳು</value>
@@ -4847,13 +4847,13 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>NVIDIA ಸಿಲ್ಕ್ ಫ್ರೇಮ್ ಸರಾಗಗೊಳಿಸುವ ತೀವ್ರತೆಯನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Voidstrap ಮತ್ತು ಅದರ ಸಮುದಾಯಕ್ಕಾಗಿ ವಿಸ್ತರಣೆಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ.</value>
+    <value>MoonBlox ಮತ್ತು ಅದರ ಸಮುದಾಯಕ್ಕಾಗಿ ವಿಸ್ತರಣೆಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>ಹುಡುಕಾಟ ವಿಸ್ತರಣೆಗಳು</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap ಸ್ವತ್ತುಗಳು</value>
+    <value>MoonBlox ಸ್ವತ್ತುಗಳು</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>ಮೂಲ ಪುಟವನ್ನು ತೆರೆಯಿರಿ</value>
@@ -5009,7 +5009,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ರೋಜೋ, ವಿಸ್ತರಣೆಗಳಲ್ಲಿ ತೆರೆಯಿರಿ</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap ಸ್ಟುಡಿಯೋ ಪ್ಲಗಿನ್, ವಿಸ್ತರಣೆಗಳಲ್ಲಿ ತೆರೆಯಿರಿ</value>
+    <value>MoonBlox ಸ್ಟುಡಿಯೋ ಪ್ಲಗಿನ್, ವಿಸ್ತರಣೆಗಳಲ್ಲಿ ತೆರೆಯಿರಿ</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>ಅನುಸ್ಥಾಪನೆಯ ಸ್ಥಳವನ್ನು ಬದಲಾಯಿಸಿ</value>
@@ -5024,7 +5024,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಮುಖ್ಯ ಕೊಡುಗೆದಾರರು</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಸಾಧ್ಯವಾಗಿಸಿದ ಜನರು.</value>
+    <value>MoonBlox ಅನ್ನು ಸಾಧ್ಯವಾಗಿಸಿದ ಜನರು.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>ಎಲ್ಲರನ್ನೂ ಒಂದು ಉದ್ದೇಶದಿಂದ ಪ್ರೀತಿಸಿ.</value>
@@ -5048,7 +5048,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಸೂಚನೆಗಳು</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>ಕ್ಲಾಸಿಕ್ ಟಾಪ್ಬಾರ್ ಆಯ್ಕೆಯು ಎರಡು ಸಮುದಾಯ ಮೋಡ್ಗಳನ್ನು ಮರುನಿರ್ಮಾಣ ಮಾಡುತ್ತದೆ. 2014 ರಿಂದ 2015 ರ ಟಾಪ್ಬಾರ್ ಮತ್ತು ಆಟದ ಮೆನು ಕಲಾಕೃತಿ ಮತ್ತು ನಡವಳಿಕೆಯು HockuTM ನಿಂದ "2014 2015 Topbar ಮತ್ತು ಮೆನು (ಸುಧಾರಿತ GUI)" ನಿಂದ ಬಂದಿದೆ. ಆಧುನಿಕ ಟಾಪ್ಬಾರ್ ಅನ್ನು ಮರೆಮಾಡುವುದು "NoGuiRBX, ಹೈಡ್ ಟಾಪ್ಬಾರ್!" ಐನ್ಶೈನ್ ಅವರಿಂದ. ಎರಡನ್ನೂ ಅವರ ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ನಿಂದ NC ND 4.0 ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಧನ್ಯವಾದಗಳೊಂದಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ, ಅವುಗಳ ಫೈಲ್ಗಳನ್ನು ಬಂಡಲ್ ಮಾಡುವುದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಗೇಮ್ಬನಾನಾದಿಂದ ನೇರವಾಗಿ ಡೌನ್ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ ಮತ್ತು ಯಾವುದೇ ಲೇಖಕರು Voidstrapನೊಂದಿಗೆ ಸಂಯೋಜಿತವಾಗಿಲ್ಲ.</value>
+    <value>ಕ್ಲಾಸಿಕ್ ಟಾಪ್ಬಾರ್ ಆಯ್ಕೆಯು ಎರಡು ಸಮುದಾಯ ಮೋಡ್ಗಳನ್ನು ಮರುನಿರ್ಮಾಣ ಮಾಡುತ್ತದೆ. 2014 ರಿಂದ 2015 ರ ಟಾಪ್ಬಾರ್ ಮತ್ತು ಆಟದ ಮೆನು ಕಲಾಕೃತಿ ಮತ್ತು ನಡವಳಿಕೆಯು HockuTM ನಿಂದ "2014 2015 Topbar ಮತ್ತು ಮೆನು (ಸುಧಾರಿತ GUI)" ನಿಂದ ಬಂದಿದೆ. ಆಧುನಿಕ ಟಾಪ್ಬಾರ್ ಅನ್ನು ಮರೆಮಾಡುವುದು "NoGuiRBX, ಹೈಡ್ ಟಾಪ್ಬಾರ್!" ಐನ್ಶೈನ್ ಅವರಿಂದ. ಎರಡನ್ನೂ ಅವರ ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ನಿಂದ NC ND 4.0 ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಧನ್ಯವಾದಗಳೊಂದಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ, ಅವುಗಳ ಫೈಲ್ಗಳನ್ನು ಬಂಡಲ್ ಮಾಡುವುದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಗೇಮ್ಬನಾನಾದಿಂದ ನೇರವಾಗಿ ಡೌನ್ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ ಮತ್ತು ಯಾವುದೇ ಲೇಖಕರು MoonBloxನೊಂದಿಗೆ ಸಂಯೋಜಿತವಾಗಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 HockuTM ಮೂಲಕ Topbar ಮತ್ತು ಮೆನು</value>
@@ -5057,7 +5057,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಸಮುದಾಯ ಮೋಡ್ಸ್</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>ಸಮುದಾಯ ಮೋಡ್ಗಳು ಗೇಮ್ಬನಾನಾ ಮತ್ತು ಕ್ಲಿಕೋಸ್ ಮೋಡ್ಸ್ನಿಂದ Roblox ಸಲ್ಲಿಕೆಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ, ಇದನ್ನು ಕ್ಲಿಕೋನ ಮೋಡ್ಲೋಡರ್ಗಾಗಿ TheKliko ನಿರ್ವಹಿಸುತ್ತದೆ. Voidstrap ಸಂಯೋಜಿತವಾಗಿಲ್ಲ ಅಥವಾ ಅನುಮೋದಿಸಿಲ್ಲ. ಎಲ್ಲಾ ಮೋಡ್ಗಳು, ಚಿತ್ರಗಳು ಮತ್ತು ವಿವರಣೆಗಳು ಅವರ ಲೇಖಕರಿಗೆ ಸೇರಿವೆ, ಅವರು ಪ್ರತಿ ಪಟ್ಟಿಯಲ್ಲೂ ಸಲ್ಲುತ್ತಾರೆ. Voidstrap ಅವರ ಸಾರ್ವಜನಿಕ ಡೇಟಾವನ್ನು ಮಾತ್ರ ಓದುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಪರವಾಗಿ ಏನನ್ನೂ ಅಪ್ಲೋಡ್ ಮಾಡುವುದಿಲ್ಲ.</value>
+    <value>ಸಮುದಾಯ ಮೋಡ್ಗಳು ಗೇಮ್ಬನಾನಾ ಮತ್ತು ಕ್ಲಿಕೋಸ್ ಮೋಡ್ಸ್ನಿಂದ Roblox ಸಲ್ಲಿಕೆಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ, ಇದನ್ನು ಕ್ಲಿಕೋನ ಮೋಡ್ಲೋಡರ್ಗಾಗಿ TheKliko ನಿರ್ವಹಿಸುತ್ತದೆ. MoonBlox ಸಂಯೋಜಿತವಾಗಿಲ್ಲ ಅಥವಾ ಅನುಮೋದಿಸಿಲ್ಲ. ಎಲ್ಲಾ ಮೋಡ್ಗಳು, ಚಿತ್ರಗಳು ಮತ್ತು ವಿವರಣೆಗಳು ಅವರ ಲೇಖಕರಿಗೆ ಸೇರಿವೆ, ಅವರು ಪ್ರತಿ ಪಟ್ಟಿಯಲ್ಲೂ ಸಲ್ಲುತ್ತಾರೆ. MoonBlox ಅವರ ಸಾರ್ವಜನಿಕ ಡೇಟಾವನ್ನು ಮಾತ್ರ ಓದುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಪರವಾಗಿ ಏನನ್ನೂ ಅಪ್ಲೋಡ್ ಮಾಡುವುದಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಇನ್ನೂ ಸುದ್ದಿ ಇಲ್ಲ</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>ಹೊಸ Voidstrap ನವೀಕರಣಗಳು ಮತ್ತು ಪ್ರಕಟಣೆಗಳು ಇಲ್ಲಿ ತೋರಿಸುತ್ತವೆ</value>
+    <value>ಹೊಸ MoonBlox ನವೀಕರಣಗಳು ಮತ್ತು ಪ್ರಕಟಣೆಗಳು ಇಲ್ಲಿ ತೋರಿಸುತ್ತವೆ</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>ಹಿಂದಿನ</value>
@@ -5468,7 +5468,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>Linux ಡೆಸ್ಕ್ಟಾಪ್ ಏಕೀಕರಣ</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಅಪ್ಲಿಕೇಶನ್ ಮೆನುಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು Roblox ಲಿಂಕ್ಗಳಿಗಾಗಿ ನೋಂದಾಯಿಸಲಾಗುತ್ತದೆ. ನೀವು ಡೆಸ್ಕ್ಟಾಪ್ನಲ್ಲಿ ಲಾಂಚರ್ ಅನ್ನು ಸಹ ರಚಿಸಬಹುದು.</value>
+    <value>MoonBlox ಅನ್ನು ಅಪ್ಲಿಕೇಶನ್ ಮೆನುಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ ಮತ್ತು Roblox ಲಿಂಕ್ಗಳಿಗಾಗಿ ನೋಂದಾಯಿಸಲಾಗುತ್ತದೆ. ನೀವು ಡೆಸ್ಕ್ಟಾಪ್ನಲ್ಲಿ ಲಾಂಚರ್ ಅನ್ನು ಸಹ ರಚಿಸಬಹುದು.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>ಡೆಸ್ಕ್ಟಾಪ್ ಲಾಂಚರ್ ಅನ್ನು ರಚಿಸಿ</value>
@@ -5659,7 +5659,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
     <value>ಈಗಾಗಲೇ ರಚಿಸಲಾಗುತ್ತಿರುವ ಮೋಡ್ ಅನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ನಿರೀಕ್ಷಿಸಲಾಗುತ್ತಿದೆ</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>ಮುಖಪುಟದ ಹಿನ್ನೆಲೆಗೆ Roblox ಮುಖಪುಟ ಪರದೆಯನ್ನು ನೋಡಲು macOS ನಲ್ಲಿ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ. ಸಿಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ನಲ್ಲಿ Voidstrap ಅನ್ನು ಅನುಮತಿಸಿ, ನಂತರ Voidstrap ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ. ಇದು Roblox ವಿಂಡೋವನ್ನು ಮಾತ್ರ ಓದುತ್ತದೆ ಮತ್ತು ಯಾವುದನ್ನೂ ದಾಖಲಿಸುವುದಿಲ್ಲ ಅಥವಾ ಉಳಿಸುವುದಿಲ್ಲ.</value>
+    <value>ಮುಖಪುಟದ ಹಿನ್ನೆಲೆಗೆ Roblox ಮುಖಪುಟ ಪರದೆಯನ್ನು ನೋಡಲು macOS ನಲ್ಲಿ ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ. ಸಿಸ್ಟಮ್ ಸೆಟ್ಟಿಂಗ್ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಸ್ಕ್ರೀನ್ ರೆಕಾರ್ಡಿಂಗ್ನಲ್ಲಿ MoonBlox ಅನ್ನು ಅನುಮತಿಸಿ, ನಂತರ MoonBlox ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ. ಇದು Roblox ವಿಂಡೋವನ್ನು ಮಾತ್ರ ಓದುತ್ತದೆ ಮತ್ತು ಯಾವುದನ್ನೂ ದಾಖಲಿಸುವುದಿಲ್ಲ ಅಥವಾ ಉಳಿಸುವುದಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>ಮಾಡ್ ಪುಟಗಳು</value>
@@ -5716,7 +5716,7 @@ Windows ಮುಂದಿನ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಅಳ�
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>ಶಾರ್ಟ್ಕಟ್ ರಚಿಸಲು ವಿಫಲವಾಗಿದೆ.
 
-Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</value>
+MoonBlox ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>ಶಾರ್ಟ್ಕಟ್ ರಚಿಸಲಾಗಿದೆ:
@@ -6292,7 +6292,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>Linux ನಲ್ಲಿ ಜಾಗತಿಕ ಇನ್ಪುಟ್ ಕ್ಯಾಪ್ಚರ್ಗೆ /dev/input/event* ಗೆ ಓದುವ ಪ್ರವೇಶದ ಅಗತ್ಯವಿದೆ. ಕೀಗಳು ನೋಂದಾಯಿಸದಿದ್ದರೆ, ನಿಮ್ಮ ಬಳಕೆದಾರರನ್ನು 'ಇನ್ಪುಟ್' ಗುಂಪಿಗೆ ಸೇರಿಸಿ: sudo usermod -aG ಇನ್ಪುಟ್ $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಇನ್‌ಪುಟ್ ಮಾನಿಟರಿಂಗ್‌ನಲ್ಲಿ Voidstrap ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ, ನಂತರ Voidstrap ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ. ಅಲ್ಲಿಯವರೆಗೆ ಓವರ್‌ಲೇ ಮೌಸ್ ಕ್ಲಿಕ್‌ಗಳಿಗೆ ಮಾತ್ರ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ.</value>
+    <value>ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಇನ್‌ಪುಟ್ ಮಾನಿಟರಿಂಗ್‌ನಲ್ಲಿ MoonBlox ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ, ನಂತರ MoonBlox ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ. ಅಲ್ಲಿಯವರೆಗೆ ಓವರ್‌ಲೇ ಮೌಸ್ ಕ್ಲಿಕ್‌ಗಳಿಗೆ ಮಾತ್ರ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>ಒವರ್ಲೆ ಶೈಲಿ</value>
@@ -6421,7 +6421,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>Rosemary {0} ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>ಇನ್ನೂ ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ, ನೀವು ಪ್ರಾರಂಭಿಸಿದಾಗ Voidstrap Rosemary ಅನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ</value>
+    <value>ಇನ್ನೂ ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ, ನೀವು ಪ್ರಾರಂಭಿಸಿದಾಗ MoonBlox Rosemary ಅನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} ಸಿದ್ಧವಾಗಿದೆ</value>
@@ -6511,7 +6511,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಲೈಬ್ರರಿಯಲ್ಲಿ Roblox ಮೆಚ್ಚಿನವುಗಳನ್ನು ತೋರಿಸಿ</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Roblox ನಲ್ಲಿ ನೀವು ಮೆಚ್ಚಿದ ಆಟಗಳನ್ನು ನಿಮ್ಮ Voidstrap ಲೈಬ್ರರಿಗೆ ಸೇರಿಸುತ್ತದೆ.</value>
+    <value>Roblox ನಲ್ಲಿ ನೀವು ಮೆಚ್ಚಿದ ಆಟಗಳನ್ನು ನಿಮ್ಮ MoonBlox ಲೈಬ್ರರಿಗೆ ಸೇರಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>ಮೆಚ್ಚಿನ ಆಟದ ನವೀಕರಣ ಎಚ್ಚರಿಕೆಗಳು</value>
@@ -6549,7 +6549,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ನಿಮ್ಮ ಖಾಸಗಿ ಸರ್ವರ್ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>ನಿಮ್ಮ ಖಾಸಗಿ ಸರ್ವರ್ಗಳನ್ನು ನೋಡಲು Voidstrap ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
+    <value>ನಿಮ್ಮ ಖಾಸಗಿ ಸರ್ವರ್ಗಳನ್ನು ನೋಡಲು MoonBlox ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ನಿಮ್ಮ ಖಾಸಗಿ ಸರ್ವರ್ಗಳನ್ನು ಕಳುಹಿಸಲಿಲ್ಲ. ಒಂದು ಕ್ಷಣದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
@@ -6795,7 +6795,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>Robloxಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>ಲಾಗ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ಖಾತೆಯನ್ನು ರಚಿಸಿ. ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿದ ತಕ್ಷಣ Voidstrap ಅದನ್ನು ಉಳಿಸುತ್ತದೆ.</value>
+    <value>ಲಾಗ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ಖಾತೆಯನ್ನು ರಚಿಸಿ. ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿದ ತಕ್ಷಣ MoonBlox ಅದನ್ನು ಉಳಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>ಲಾಗ್ ಇನ್ ಮಾಡಿ</value>
@@ -6945,7 +6945,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>Roblox ಅನ್ನು ಮುಚ್ಚಲಾಗಲಿಲ್ಲ. ಅದನ್ನು ನೀವೇ ಮುಚ್ಚಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Voidstrapನಿಂದ {0} ಅನ್ನು ತೆಗೆದುಹಾಕುವುದೇ? ನಿಮ್ಮ Roblox ಖಾತೆಯು ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</value>
+    <value>MoonBloxನಿಂದ {0} ಅನ್ನು ತೆಗೆದುಹಾಕುವುದೇ? ನಿಮ್ಮ Roblox ಖಾತೆಯು ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Robloxನಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡಲಾಗಿದೆ</value>
@@ -6963,7 +6963,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಯಾವುದೂ ಇಲ್ಲ</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Roblox ವಿಂಡೋದಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ಸೈನ್ ಅಪ್ ಮಾಡಿ. ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿದ ತಕ್ಷಣ Voidstrap ಖಾತೆಯನ್ನು ಉಳಿಸುತ್ತದೆ.</value>
+    <value>Roblox ವಿಂಡೋದಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ ಅಥವಾ ಸೈನ್ ಅಪ್ ಮಾಡಿ. ನೀವು ಸೈನ್ ಇನ್ ಮಾಡಿದ ತಕ್ಷಣ MoonBlox ಖಾತೆಯನ್ನು ಉಳಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>ಕೀಲಿಯನ್ನು ಒತ್ತಿ, Esc ರದ್ದುಗೊಳ್ಳುತ್ತದೆ</value>
@@ -7008,7 +7008,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಇದೀಗ ವಿಮರ್ಶೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>ಪ್ಲಗಿನ್ಗಳನ್ನು ಇಷ್ಟಪಡಲು, ಪರಿಶೀಲಿಸಲು ಮತ್ತು ಪ್ರಕಟಿಸಲು Voidstrap ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
+    <value>ಪ್ಲಗಿನ್ಗಳನ್ನು ಇಷ್ಟಪಡಲು, ಪರಿಶೀಲಿಸಲು ಮತ್ತು ಪ್ರಕಟಿಸಲು MoonBlox ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>ನಿಮ್ಮ ವಿಮರ್ಶೆಯನ್ನು ಪೋಸ್ಟ್ ಮಾಡಲಾಗಿದೆ.</value>
@@ -7137,7 +7137,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>MCP ಅನ್ನು ಬೆಂಬಲಿಸುವ ಯಾವುದೇ AI ಅಪ್ಲಿಕೇಶನ್ ಇದನ್ನು ನೈಜ ಸಮಯದಲ್ಲಿ ಓದಲು ಮತ್ತು ಸಂಪಾದಿಸಲು ಅನುಮತಿಸಿ</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Voidstrapಗೆ ಸಂಪರ್ಕಿಸಲು ಯಾವ AI ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಆರಿಸಿ</value>
+    <value>MoonBloxಗೆ ಸಂಪರ್ಕಿಸಲು ಯಾವ AI ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಆರಿಸಿ</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>ಸಂಪರ್ಕಗೊಂಡಿದೆ</value>
@@ -7158,10 +7158,10 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>{0}ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ. {0}ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ ಇದರಿಂದ ಅದು Voidstrapಅನ್ನು ಲೋಡ್ ಮಾಡುತ್ತದೆ.</value>
+    <value>{0}ಗೆ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ. {0}ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ ಇದರಿಂದ ಅದು MoonBloxಅನ್ನು ಲೋಡ್ ಮಾಡುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>{0}ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದರ ಸಂರಚನಾ ಕಡತವು ಹಾನಿಗೊಳಗಾಗಬಹುದು, Voidstrap ಲಾಗ್ ಅನ್ನು ನೋಡಿ.</value>
+    <value>{0}ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದರ ಸಂರಚನಾ ಕಡತವು ಹಾನಿಗೊಳಗಾಗಬಹುದು, MoonBlox ಲಾಗ್ ಅನ್ನು ನೋಡಿ.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>ಸೆಟಪ್ ಅನ್ನು ನಕಲಿಸಲಾಗಿದೆ. ಅದನ್ನು ನಿಮ್ಮ AI ಅಪ್ಲಿಕೇಶನ್ನ MCP ಸೆಟ್ಟಿಂಗ್ಗಳಲ್ಲಿ ಅಂಟಿಸಿ.</value>
@@ -7170,7 +7170,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಕ್ಲಿಪ್ಬೋರ್ಡ್ಗೆ ನಕಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} Voidstrapಅನ್ನು ಬಳಸುತ್ತಿದೆ</value>
+    <value>{0} MoonBloxಅನ್ನು ಬಳಸುತ್ತಿದೆ</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>{0}ಓದುವಿಕೆ</value>
@@ -7200,7 +7200,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಅದರ ಕೊನೆಯ ಬದಲಾವಣೆಯನ್ನು ರದ್ದುಗೊಳಿಸಲಾಗುತ್ತಿದೆ</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrapನ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ</value>
+    <value>MoonBloxನ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>ಸೆಟ್ಟಿಂಗ್ಗಳು</value>
@@ -7221,10 +7221,10 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಉಳಿಸಿದ ಖಾತೆಗಳು</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap ಸಮಸ್ಯೆಗಳು</value>
+    <value>MoonBlox ಸಮಸ್ಯೆಗಳು</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap ನೋಟ</value>
+    <value>MoonBlox ನೋಟ</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>ದಾಖಲೆಗಳು</value>
@@ -7308,17 +7308,17 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಐಕಾನ್ ಅನ್ನು ಆಮದು ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Voidstrap ಮೋಡ್ "{0}" ಅನ್ನು ಆನ್ ಮಾಡುವುದೇ?
+    <value>MoonBlox ಮೋಡ್ "{0}" ಅನ್ನು ಆನ್ ಮಾಡುವುದೇ?
 
 {1}
 
- Voidstrap ಮೋಡ್ಗಳು Voidstrap ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಅದರ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು. ನೀವು ನಂಬುವ ಮೋಡ್ಗಳನ್ನು ಮಾತ್ರ ಆನ್ ಮಾಡಿ.</value>
+ MoonBlox ಮೋಡ್ಗಳು MoonBlox ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಅದರ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು. ನೀವು ನಂಬುವ ಮೋಡ್ಗಳನ್ನು ಮಾತ್ರ ಆನ್ ಮಾಡಿ.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap ಮೋಡ್ಸ್</value>
+    <value>MoonBlox ಮೋಡ್ಸ್</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>ಯಾವುದೇ Voidstrap ಮೋಡ್ ಇನ್ನೂ ಫಲಕವನ್ನು ತೆರೆದಿಲ್ಲ. ಮೋಡ್ಸ್ ಫೋಲ್ಡರ್ನಲ್ಲಿ ಮೋಡ್ಗಳನ್ನು ಹಾಕಿ ಮತ್ತು ಅವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಲೋಡ್ ಆಗುತ್ತವೆ.</value>
+    <value>ಯಾವುದೇ MoonBlox ಮೋಡ್ ಇನ್ನೂ ಫಲಕವನ್ನು ತೆರೆದಿಲ್ಲ. ಮೋಡ್ಸ್ ಫೋಲ್ಡರ್ನಲ್ಲಿ ಮೋಡ್ಗಳನ್ನು ಹಾಕಿ ಮತ್ತು ಅವು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಲೋಡ್ ಆಗುತ್ತವೆ.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>ಮೋಡ್ಸ್ ಫೋಲ್ಡರ್ ತೆರೆಯಿರಿ</value>
@@ -7336,10 +7336,10 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಹೊಸ ಮೋಡ್</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Voidstrap ಮೋಡ್ ಅನ್ನು ರಚಿಸಿ</value>
+    <value>MoonBlox ಮೋಡ್ ಅನ್ನು ರಚಿಸಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ಹೆಸರನ್ನು ನಮೂದಿಸಿ ಮತ್ತು ಈಗಿನಿಂದಲೇ Voidstrap ಅನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿ.</value>
+    <value>ಟೆಂಪ್ಲೇಟ್ ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ಹೆಸರನ್ನು ನಮೂದಿಸಿ ಮತ್ತು ಈಗಿನಿಂದಲೇ MoonBlox ಅನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿ.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>ಸ್ಟಾರ್ಟರ್ ಟೆಂಪ್ಲೇಟ್</value>
@@ -7381,7 +7381,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಪರೀಕ್ಷೆಗಳನ್ನು ಚಲಾಯಿಸಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Voidstrap mod "{0}" ಮತ್ತು ಅದರ ಎಲ್ಲಾ ಫೈಲ್ಗಳನ್ನು ಅಳಿಸುವುದೇ?</value>
+    <value>MoonBlox mod "{0}" ಮತ್ತು ಅದರ ಎಲ್ಲಾ ಫೈಲ್ಗಳನ್ನು ಅಳಿಸುವುದೇ?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>ಮಾಡ್ ಸಂಪಾದಕ: {0}</value>
@@ -7438,7 +7438,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಐಕಾನ್ ಫೈಲ್ಗಳು (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap ಮೋಡ್ಸ್ (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox ಮೋಡ್ಸ್ (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>ಆ ಫೈಲ್ ಮಾನ್ಯವಾದ .ico ಐಕಾನ್ ಅಲ್ಲ.</value>
@@ -7461,7 +7461,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಕೌಂಟರ್ ಮತ್ತು ಕ್ವಿಕ್ ನ್ಯಾವಿಗೇಶನ್ ಬಟನ್ಗಳನ್ನು ಹೊಂದಿರುವ ಪೇನ್.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Voidstrap ಸೈಡ್ಬಾರ್ಗೆ ತನ್ನದೇ ಆದ ಪುಟವನ್ನು ಸೇರಿಸುತ್ತದೆ.</value>
+    <value>MoonBlox ಸೈಡ್ಬಾರ್ಗೆ ತನ್ನದೇ ಆದ ಪುಟವನ್ನು ಸೇರಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>ಇಡೀ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪುನಃ ಬಣ್ಣಿಸುತ್ತದೆ ಮತ್ತು ಜೂಮ್ ಮತ್ತು ಬ್ಯಾನರ್ಗಳನ್ನು ಲೈವ್ ಆಗಿ ಬದಲಾಯಿಸುತ್ತದೆ.</value>
@@ -7470,7 +7470,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
     <value>ಸೈಡ್ಬಾರ್ ಐಟಂಗಳ ಐಕಾನ್ಗಳನ್ನು ಮರುಹೆಸರಿಸಿ, ಮರೆಮಾಡಿ ಮತ್ತು ಬದಲಾಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>ಪೇನ್ನಿಂದ FastFlags ಮತ್ತು Voidstrap ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಸಂಪಾದಿಸುತ್ತದೆ.</value>
+    <value>ಪೇನ್ನಿಂದ FastFlags ಮತ್ತು MoonBlox ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಸಂಪಾದಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Roblox ಆಟದ ಸೇರ್ಪಡೆಗಳಿಗೆ ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ ಮತ್ತು ಸ್ಥಳಗಳನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.</value>
@@ -7519,7 +7519,7 @@ Voidstrap ಡೆಸ್ಕ್ಟಾಪ್ ಫೋಲ್ಡರ್ಗೆ ಬರೆ�
 
 {3}
 
-Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸುವ ಮೊದಲು ಲೈಬ್ರರಿಯ ವಿರುದ್ಧ ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ಮೋಡ್ ಅನ್ನು ಆನ್ ಮಾಡುವ ಮೊದಲು ಕೇಳುತ್ತದೆ.</value>
+MoonBlox ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸುವ ಮೊದಲು ಲೈಬ್ರರಿಯ ವಿರುದ್ಧ ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ಮೋಡ್ ಅನ್ನು ಆನ್ ಮಾಡುವ ಮೊದಲು ಕೇಳುತ್ತದೆ.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಲಿಲ್ಲ:
@@ -7532,7 +7532,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಸೈನ್ ಔಟ್ ಮಾಡಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>ನೀವು Voidstrap (@{0}) ನಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡಲಿರುವಿರಿ. ನೀವು ಮುಂದುವರಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</value>
+    <value>ನೀವು MoonBlox (@{0}) ನಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡಲಿರುವಿರಿ. ನೀವು ಮುಂದುವರಿಸಲು ಖಚಿತವಾಗಿ ಬಯಸುವಿರಾ?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>ನಿಮ್ಮ ಸ್ವಂತ ಮೋಡ್ಗಳನ್ನು ಪ್ರಕಟಿಸಲು GitHub ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ. ಮೋಡ್ಸ್ ಅನ್ನು ಸ್ಥಾಪಿಸಲು ಯಾವುದೇ ಖಾತೆಯ ಅಗತ್ಯವಿಲ್ಲ.</value>
@@ -7544,7 +7544,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>GitHubನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>GitHubತೆರೆಯಿರಿ, ಈ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ ಮತ್ತು Voidstrapಅನ್ನು ಅನುಮೋದಿಸಿ. Voidstrapನಿಮ್ಮ ಸಾರ್ವಜನಿಕ ರೆಪೊಸಿಟರಿಗಳಿಗೆ ಮಾತ್ರ ಪ್ರವೇಶವನ್ನು ಕೇಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಅದು ನಿಮಗಾಗಿ ಪುಲ್ ವಿನಂತಿಗಳನ್ನು ತೆರೆಯಬಹುದು.</value>
+    <value>GitHubತೆರೆಯಿರಿ, ಈ ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ ಮತ್ತು MoonBloxಅನ್ನು ಅನುಮೋದಿಸಿ. MoonBloxನಿಮ್ಮ ಸಾರ್ವಜನಿಕ ರೆಪೊಸಿಟರಿಗಳಿಗೆ ಮಾತ್ರ ಪ್ರವೇಶವನ್ನು ಕೇಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಅದು ನಿಮಗಾಗಿ ಪುಲ್ ವಿನಂತಿಗಳನ್ನು ತೆರೆಯಬಹುದು.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>ಕೋಡ್ ನಕಲಿಸಿ</value>
@@ -7559,13 +7559,13 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಸೈನ್ ಇನ್ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>ಈ ಮೋಡ್ ಅನ್ನು Voidstrap ಮೋಡ್ಸ್ ಲೈಬ್ರರಿಗೆ ಪ್ರಕಟಿಸಿ</value>
+    <value>ಈ ಮೋಡ್ ಅನ್ನು MoonBlox ಮೋಡ್ಸ್ ಲೈಬ್ರರಿಗೆ ಪ್ರಕಟಿಸಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}ಅನ್ನು ಪ್ರಕಟಿಸಿ</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap ನಿಮ್ಮ GitHub ಖಾತೆ @{0} ನಿಂದ ಈ ಮೋಡ್ ಅನ್ನು ಅಪ್ಲೋಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಪುಲ್ ವಿನಂತಿಯನ್ನು ತೆರೆಯುತ್ತದೆ. ಯಾರಾದರೂ ಅದನ್ನು ಸ್ಥಾಪಿಸುವ ಮೊದಲು ನಿರ್ವಾಹಕರು ಅದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ ಮತ್ತು ನಿಮ್ಮ ಖಾತೆ ಮಾತ್ರ ಅದನ್ನು ನಂತರ ನವೀಕರಿಸಬಹುದು.</value>
+    <value>MoonBlox ನಿಮ್ಮ GitHub ಖಾತೆ @{0} ನಿಂದ ಈ ಮೋಡ್ ಅನ್ನು ಅಪ್ಲೋಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಪುಲ್ ವಿನಂತಿಯನ್ನು ತೆರೆಯುತ್ತದೆ. ಯಾರಾದರೂ ಅದನ್ನು ಸ್ಥಾಪಿಸುವ ಮೊದಲು ನಿರ್ವಾಹಕರು ಅದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ ಮತ್ತು ನಿಮ್ಮ ಖಾತೆ ಮಾತ್ರ ಅದನ್ನು ನಂತರ ನವೀಕರಿಸಬಹುದು.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>ಮೋಡ್ ಅನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ</value>
@@ -7625,7 +7625,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಹೆಸರು</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>ಈ Voidstrap ಮೋಡ್ಗಳನ್ನು ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ ಮತ್ತು ಆಫ್ ಮಾಡಲಾಗಿದೆ:
+    <value>ಈ MoonBlox ಮೋಡ್ಗಳನ್ನು ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ ಮತ್ತು ಆಫ್ ಮಾಡಲಾಗಿದೆ:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಅನ್ಇನ್ಸ್ಟಾಲ್ ಮಾಡಿ</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>ಈ ಮೋಡ್ ನಿಮ್ಮ Roblox ಖಾತೆಯನ್ನು ಬಳಸಲು ಕೇಳುತ್ತದೆ. Voidstrap ಅದರ ವಿನಂತಿಗಳನ್ನು Roblox ಗೆ ಕಳುಹಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಮಾಡ್ ಎಂದಿಗೂ ನಿಮ್ಮ ಲಾಗಿನ್ ಕುಕೀಯನ್ನು ನೋಡುವುದಿಲ್ಲ ಮತ್ತು ಅದನ್ನು ಎಲ್ಲಿಯೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಇದು ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಓದಬಹುದು, ಖರೀದಿ, ವ್ಯಾಪಾರ ಅಥವಾ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸುವುದಿಲ್ಲ. ನೀವು ಮೋಡ್ ಅನ್ನು ನಂಬಿದರೆ ಮಾತ್ರ ಇದನ್ನು ಅನುಮತಿಸಿ.</value>
+    <value>ಈ ಮೋಡ್ ನಿಮ್ಮ Roblox ಖಾತೆಯನ್ನು ಬಳಸಲು ಕೇಳುತ್ತದೆ. MoonBlox ಅದರ ವಿನಂತಿಗಳನ್ನು Roblox ಗೆ ಕಳುಹಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಮಾಡ್ ಎಂದಿಗೂ ನಿಮ್ಮ ಲಾಗಿನ್ ಕುಕೀಯನ್ನು ನೋಡುವುದಿಲ್ಲ ಮತ್ತು ಅದನ್ನು ಎಲ್ಲಿಯೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಇದು ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಓದಬಹುದು, ಖರೀದಿ, ವ್ಯಾಪಾರ ಅಥವಾ ಸೆಟ್ಟಿಂಗ್ಗಳನ್ನು ಬದಲಾಯಿಸುವುದಿಲ್ಲ. ನೀವು ಮೋಡ್ ಅನ್ನು ನಂಬಿದರೆ ಮಾತ್ರ ಇದನ್ನು ಅನುಮತಿಸಿ.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>ನಿಮ್ಮ Roblox ಖಾತೆಯನ್ನು ಬಳಸುತ್ತದೆ (ಓದಲು ಮಾತ್ರ, ನಿಮ್ಮ ಲಾಗಿನ್ ಅನ್ನು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ)</value>
@@ -7684,7 +7684,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
 
 {0}
 
-ಅತಿಕ್ರಮಿಸುವ ಮೋಡ್ಗಳು Roblox ಅನ್ನು ವಿಚಿತ್ರವಾಗಿ ಕಾಣುವಂತೆ ಅಥವಾ ವರ್ತಿಸುವಂತೆ ಮಾಡಬಹುದು, ಆದರೆ ಇದು Voidstrapಅನ್ನು ಕ್ರ್ಯಾಶ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಏನಾದರೂ ತಪ್ಪಾದಲ್ಲಿ ಅವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಆಫ್ ಮಾಡಿ.</value>
+ಅತಿಕ್ರಮಿಸುವ ಮೋಡ್ಗಳು Roblox ಅನ್ನು ವಿಚಿತ್ರವಾಗಿ ಕಾಣುವಂತೆ ಅಥವಾ ವರ್ತಿಸುವಂತೆ ಮಾಡಬಹುದು, ಆದರೆ ಇದು MoonBloxಅನ್ನು ಕ್ರ್ಯಾಶ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಏನಾದರೂ ತಪ್ಪಾದಲ್ಲಿ ಅವುಗಳಲ್ಲಿ ಒಂದನ್ನು ಆಫ್ ಮಾಡಿ.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>ಮಾಡ್ ಸೆಟ್ಟಿಂಗ್ಗಳು</value>
@@ -7696,13 +7696,13 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಸಮಸ್ಯೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap ಮಾಡ್ ಕೋಡ್</value>
+    <value>MoonBlox ಮಾಡ್ ಕೋಡ್</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>ಮಾಡ್ ಕೋಡ್</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>ನಿಮ್ಮ Voidstrap ಮೋಡ್ಗಳ ಕೋಡ್ ಅನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ ಮತ್ತು ಸಂಪಾದಿಸಿ</value>
+    <value>ನಿಮ್ಮ MoonBlox ಮೋಡ್ಗಳ ಕೋಡ್ ಅನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ ಮತ್ತು ಸಂಪಾದಿಸಿ</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>ಫೈಲ್</value>
@@ -7792,9 +7792,9 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಚಿತ್ರಗಳು|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>ಈ ಮೋಡ್ ಹೆಚ್ಚುವರಿ ಶಕ್ತಿಯನ್ನು ಕೇಳುತ್ತದೆ. ಇದು Voidstrapಒಳಗೆ ತನ್ನದೇ ಆದ ಕೋಡ್ ಅನ್ನು ಚಲಾಯಿಸಬಹುದು, ಫೈಲ್ಗಳನ್ನು ತನ್ನದೇ ಆದ ಫೋಲ್ಡರ್ನಲ್ಲಿ ಇರಿಸಬಹುದು ಅಥವಾ ವೆಬ್ ವಿಂಡೋಗಳನ್ನು ತೆರೆಯಬಹುದು.
+    <value>ಈ ಮೋಡ್ ಹೆಚ್ಚುವರಿ ಶಕ್ತಿಯನ್ನು ಕೇಳುತ್ತದೆ. ಇದು MoonBloxಒಳಗೆ ತನ್ನದೇ ಆದ ಕೋಡ್ ಅನ್ನು ಚಲಾಯಿಸಬಹುದು, ಫೈಲ್ಗಳನ್ನು ತನ್ನದೇ ಆದ ಫೋಲ್ಡರ್ನಲ್ಲಿ ಇರಿಸಬಹುದು ಅಥವಾ ವೆಬ್ ವಿಂಡೋಗಳನ್ನು ತೆರೆಯಬಹುದು.
 
- Voidstrapಪ್ರೋಗ್ರಾಂಗಳು, ಇತರ ಫೋಲ್ಡರ್ಗಳು ಮತ್ತು ನಿಮ್ಮ Roblox ಲಾಗಿನ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತದೆ, ಆದರೆ ಯಾವುದೇ ರಕ್ಷಣೆ ಪರಿಪೂರ್ಣವಾಗಿಲ್ಲ. ಈ ಮೋಡ್ ಅನ್ನು ಯಾರು ಮಾಡಿದ್ದಾರೆಂದು ನೀವು ಸಂಪೂರ್ಣವಾಗಿ ನಂಬಿದರೆ ಮಾತ್ರ ಮುಂದುವರಿಯಿರಿ. ಮೋಡ್ ಬದಲಾದಾಗ ನಿಮ್ಮನ್ನು ಮತ್ತೆ ಕೇಳಲಾಗುತ್ತದೆ.
+ MoonBloxಪ್ರೋಗ್ರಾಂಗಳು, ಇತರ ಫೋಲ್ಡರ್ಗಳು ಮತ್ತು ನಿಮ್ಮ Roblox ಲಾಗಿನ್ ಅನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತದೆ, ಆದರೆ ಯಾವುದೇ ರಕ್ಷಣೆ ಪರಿಪೂರ್ಣವಾಗಿಲ್ಲ. ಈ ಮೋಡ್ ಅನ್ನು ಯಾರು ಮಾಡಿದ್ದಾರೆಂದು ನೀವು ಸಂಪೂರ್ಣವಾಗಿ ನಂಬಿದರೆ ಮಾತ್ರ ಮುಂದುವರಿಯಿರಿ. ಮೋಡ್ ಬದಲಾದಾಗ ನಿಮ್ಮನ್ನು ಮತ್ತೆ ಕೇಳಲಾಗುತ್ತದೆ.
 
 ಇದನ್ನು ಅನುಮತಿಸುವುದೇ?</value>
   </data>
@@ -7998,7 +7998,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>Spotify ಎಂಜಿನ್ ಯಾವಾಗ ಪ್ರಾರಂಭವಾಗಬೇಕು?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Voidstrap ಒಳಗೊಂಡಿರುವ ಪ್ಲೇಯರ್ ಅನ್ನು ಯಾವಾಗ ಪ್ರಾರಂಭಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ. ಪ್ರಾರಂಭಿಸಿ ಬಟನ್ ಯಾವಾಗಲೂ ಅದನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.</value>
+    <value>MoonBlox ಒಳಗೊಂಡಿರುವ ಪ್ಲೇಯರ್ ಅನ್ನು ಯಾವಾಗ ಪ್ರಾರಂಭಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ. ಪ್ರಾರಂಭಿಸಿ ಬಟನ್ ಯಾವಾಗಲೂ ಅದನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>ನಾನು ಪ್ರಾರಂಭಿಸಿ ಒತ್ತಿದಾಗ ಮಾತ್ರ</value>
@@ -8010,7 +8010,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ನಾನು ಸಂಗೀತ ಪ್ಲೇಯರ್ ತೆರೆದಾಗ</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Voidstrap ಪ್ರಾರಂಭವಾದಾಗ</value>
+    <value>MoonBlox ಪ್ರಾರಂಭವಾದಾಗ</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>ನಿಲ್ಲಿಸಿ ಒಳಗೊಂಡಿರುವ ಪ್ಲೇಯರ್ ಅನ್ನು ಮುಚ್ಚುತ್ತದೆ ಮತ್ತು Spotify ಚಾಲನೆ ಮಾಡುತ್ತಿರುವ ಯಾವುದೇ ಸಂಗೀತವನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</value>
@@ -8055,7 +8055,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>Spotify ಪ್ರಾರಂಭಿಸಿ</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit ಎಂಬುದು Voidstrap ಗಾಗಿ ಆಲ್ಫಾ ವಿಸ್ತರಣೆಯಾಗಿದ್ದು, ಅದರ ಮೇಲೆ ಇನ್ನೂ ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ.</value>
+    <value>Void Edit ಎಂಬುದು MoonBlox ಗಾಗಿ ಆಲ್ಫಾ ವಿಸ್ತರಣೆಯಾಗಿದ್ದು, ಅದರ ಮೇಲೆ ಇನ್ನೂ ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>ರೆಕಾರ್ಡಿಂಗ್‌ಗಳನ್ನು Void Edit ನಲ್ಲಿ ತೆರೆಯಿರಿ</value>
@@ -8289,7 +8289,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ರೇಟಿಂಗ್ ನೀಡುವ ಮೊದಲು ಈ ಆಟವನ್ನು ಆಡಿ</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>ಮತ ಹಾಕಲು Voidstrap ನಲ್ಲಿ ನಿಮ್ಮ Roblox ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
+    <value>ಮತ ಹಾಕಲು MoonBlox ನಲ್ಲಿ ನಿಮ್ಮ Roblox ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>ಕೆಳಕ್ಕೆ ಸರಿಸಿ</value>
@@ -8427,10 +8427,10 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>{0} ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{2} ನಿಂದ {0} ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು {1} FastFlags ಆಮದು ಮಾಡಲಾಗಿದೆ. {3} ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೊಂದುವ Voidstrap ಸೆಟ್ಟಿಂಗ್ ಇರಲಿಲ್ಲ.</value>
+    <value>{2} ನಿಂದ {0} ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು {1} FastFlags ಆಮದು ಮಾಡಲಾಗಿದೆ. {3} ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೊಂದುವ MoonBlox ಸೆಟ್ಟಿಂಗ್ ಇರಲಿಲ್ಲ.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Voidstrap ಸ್ಥಾಪಿಸಿದಾಗ ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅನ್ವಯವಾಗುತ್ತವೆ.</value>
+    <value>MoonBlox ಸ್ಥಾಪಿಸಿದಾಗ ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಅನ್ವಯವಾಗುತ್ತವೆ.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಲಿಲ್ಲ: {0}</value>
@@ -8459,7 +8459,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಫಾಲೋ ಮಾಡಿ, ಸಹಾಯ ಪಡೆಯಿರಿ ಮತ್ತು ಯೋಜನೆಯನ್ನು ಬೆಂಬಲಿಸಿ.</value>
+    <value>MoonBlox ಅನ್ನು ಫಾಲೋ ಮಾಡಿ, ಸಹಾಯ ಪಡೆಯಿರಿ ಮತ್ತು ಯೋಜನೆಯನ್ನು ಬೆಂಬಲಿಸಿ.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>ಸ್ನೇಹಿತರು</value>
@@ -8537,7 +8537,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ತೋರಿಸಲು ಸ್ನೇಹಿತರಿಲ್ಲ</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>ನಿಮ್ಮ ಸ್ನೇಹಿತರನ್ನು ನೋಡಲು Voidstrap ರಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
+    <value>ನಿಮ್ಮ ಸ್ನೇಹಿತರನ್ನು ನೋಡಲು MoonBlox ರಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ಪ್ರತಿಕ್ರಿಯಿಸಲಿಲ್ಲ, ಒಂದು ಕ್ಷಣದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</value>
@@ -8726,7 +8726,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಸೇರುವಾಗ ಆಟದ ಐಕಾನ್ ಬಳಸಿ</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>ಲಾಂಚ್ ವಿಂಡೋದಲ್ಲಿ Voidstrap ಐಕಾನ್ ಬದಲಿಗೆ ನೀವು ಸೇರುತ್ತಿರುವ ಆಟದ ಐಕಾನ್ ತೋರಿಸಿ.</value>
+    <value>ಲಾಂಚ್ ವಿಂಡೋದಲ್ಲಿ MoonBlox ಐಕಾನ್ ಬದಲಿಗೆ ನೀವು ಸೇರುತ್ತಿರುವ ಆಟದ ಐಕಾನ್ ತೋರಿಸಿ.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>ಪೂರ್ಣಪರದೆ ಶೀರ್ಷಿಕೆ ಪಟ್ಟಿಯನ್ನು ಮರೆಮಾಡಿ</value>
@@ -8750,14 +8750,14 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ನಿಮ್ಮ FastFlags Roblox ಗೆ Vulkan ಆದ್ಯತೆ ನೀಡುತ್ತದೆ, ಆದರೆ Roblox VR ಮಾತ್ರ DirectX 11 ನೊಂದಿಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ಹೇಗಾದರೂ VR ನಲ್ಲಿ ಪ್ರಾರಂಭಿಸುವುದೇ?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap Steam ಮೂಲಕ SteamVR ಅನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಹೆಡ್‌ಸೆಟ್‌ನಲ್ಲಿ Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ, ಆದರೆ ಕೆಲವು Voidstrap ವೈಶಿಷ್ಟ್ಯಗಳು SteamVR ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ:
+    <value>MoonBlox Steam ಮೂಲಕ SteamVR ಅನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಹೆಡ್‌ಸೆಟ್‌ನಲ್ಲಿ Roblox ಅನ್ನು ಪ್ರಾರಂಭಿಸುತ್ತದೆ, ಆದರೆ ಕೆಲವು MoonBlox ವೈಶಿಷ್ಟ್ಯಗಳು SteamVR ಅನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ:
 
 • FPS ಕೌಂಟರ್, ಕ್ರಾಸ್‌ಹೇರ್, ಕೀಸ್ಟ್ರೋಕ್‌ಗಳು ಮತ್ತು ಸರ್ವರ್ ಮಾಹಿತಿಯಂತಹ ಓವರ್‌ಲೇಗಳು ಹೆಡ್‌ಸೆಟ್‌ನಲ್ಲಿ ತೋರಿಸುವುದಿಲ್ಲ
 • RiShade ಮತ್ತು ಇತರ ಶೇಡರ್‌ಗಳು VR ನಲ್ಲಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ
 • ಡಬಲ್ ಚಲನೆ, Snap Tap ಮತ್ತು ವರ್ಚುವಲ್ ನಿಯಂತ್ರಕವು VR ನಿಯಂತ್ರಕಗಳೊಂದಿಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದಿಲ್ಲ
 • ಟೈಟಲ್ ಬಾರ್ ಗಾರ್ಡ್, ವಿಂಡೋ ಟ್ವೀಕ್‌ಗಳು ಮತ್ತು ಫುಲ್‌ಸ್ಕ್ರೀನ್ ಆಯ್ಕೆಗಳು ಡೆಸ್ಕ್‌ಟಾಪ್ ಮಿರರ್‌ನ ಮೇಲೆ ಮಾತ್ರ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ
 • FPS ಅನ್‌ಲಾಕ್ ಅನ್ವಯಿಸುವುದಿಲ್ಲ, ನಿಮ್ಮ ಹೆಡ್‌ಸೆಟ್ ಫ್ರೇಮ್ ದರವನ್ನು ಹೊಂದಿಸುತ್ತದೆ
-• SteamVR ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ನವೀಕರಣಗಳು ಮತ್ತು ಅದರ ಸ್ವಂತ ಓವರ್‌ಲೇಗಳನ್ನು Steam ನಿಂದ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ, Voidstrap ಅಲ್ಲ
+• SteamVR ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ನವೀಕರಣಗಳು ಮತ್ತು ಅದರ ಸ್ವಂತ ಓವರ್‌ಲೇಗಳನ್ನು Steam ನಿಂದ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ, MoonBlox ಅಲ್ಲ
 
 ಈಗ SteamVR ಅನ್ನು ಸ್ಥಾಪಿಸುವುದೇ?</value>
   </data>
@@ -9008,13 +9008,13 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>FRM ಗುಣಮಟ್ಟದ ಮಟ್ಟವನ್ನು ಬಲವಂತವಾಗಿ ಹೊಂದಿಸುವುದರಿಂದ ಕೆಲವು ಆಟಗಳಲ್ಲಿ ದೃಶ್ಯ ಸಮಸ್ಯೆಗಳು ಉಂಟಾಗಬಹುದು. ಎಚ್ಚರಿಕೆಯಿಂದ ಬಳಸಿ.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap ವಿಂಡೋದ ವರ್ತನೆ</value>
+    <value>MoonBlox ವಿಂಡೋದ ವರ್ತನೆ</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Roblox ಆರಂಭಿಸಿದ ನಂತರ Voidstrap ತೆರೆದಿರಲಿ</value>
+    <value>Roblox ಆರಂಭಿಸಿದ ನಂತರ MoonBlox ತೆರೆದಿರಲಿ</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Roblox ಮುಚ್ಚಿದ ನಂತರ Voidstrap ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ</value>
+    <value>Roblox ಮುಚ್ಚಿದ ನಂತರ MoonBlox ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL ಪರವಾನಗಿ 3.0</value>
@@ -9152,7 +9152,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>Roblox ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>ಎರಡೂ ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ Roblox ಮತ್ತು Voidstrap ಪರಸ್ಪರ ನಿಯಂತ್ರಕ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ತಿದ್ದಿ ಬರೆಯಬಹುದು.</value>
+    <value>ಎರಡೂ ಸಕ್ರಿಯಗೊಳಿಸಿದಾಗ Roblox ಮತ್ತು MoonBlox ಪರಸ್ಪರ ನಿಯಂತ್ರಕ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ತಿದ್ದಿ ಬರೆಯಬಹುದು.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>ನಿಯಂತ್ರಕ ಕಂಪನ ಮತ್ತು ಅಡಾಪ್ಟಿವ್ ಟ್ರಿಗ್ಗರ್‌ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</value>
@@ -9170,7 +9170,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಲೋಡ್ ಆಗಲು ಬಹಳ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Roblox ಪ್ರಾರಂಭಿಸಿದಾಗ Voidstrap ಅನ್ನು ತೆರೆದಿಡಿ, Roblox ಮುಚ್ಚಿದಾಗ ಮುಖಪುಟದಲ್ಲಿ ಅದನ್ನು ಪುನಃ ತೆರೆಯಿರಿ ಅಥವಾ ಎರಡನ್ನೂ ಮಾಡಿ.</value>
+    <value>Roblox ಪ್ರಾರಂಭಿಸಿದಾಗ MoonBlox ಅನ್ನು ತೆರೆದಿಡಿ, Roblox ಮುಚ್ಚಿದಾಗ ಮುಖಪುಟದಲ್ಲಿ ಅದನ್ನು ಪುನಃ ತೆರೆಯಿರಿ ಅಥವಾ ಎರಡನ್ನೂ ಮಾಡಿ.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>ಸಾಮಾನ್ಯ</value>
@@ -9389,7 +9389,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಅನಿಯಮಿತ</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆಯ ಎಂಜಿನ್ (ಶೂನ್ಯ ಗುಣಮಟ್ಟದ ನಷ್ಟ)</value>
+    <value>MoonBlox ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆಯ ಎಂಜಿನ್ (ಶೂನ್ಯ ಗುಣಮಟ್ಟದ ನಷ್ಟ)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>ಹೆಚ್ಚಿನ ಕಾರ್ಯಕ್ಷಮತೆಯ ಎಂಜಿನ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</value>
@@ -9416,7 +9416,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>VSync ಸ್ಟಾಲ್ ಇಲ್ಲದೆಯೇ ಮೇಲ್‌ಬಾಕ್ಸ್ ಟ್ರಿಪಲ್ ಬಫರಿಂಗ್ ಅನ್ನು ಬಳಸುತ್ತದೆ ಮತ್ತು NVIDIA ಪೂರ್ವ ರೆಂಡರ್ಡ್ ಫ್ರೇಮ್ ಕ್ಯೂಯಿಂಗ್ ಅನ್ನು 1 ಫ್ರೇಮ್‌ಗೆ ಮಿತಿಗೊಳಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux ಸೆಷನ್ ಮತ್ತು ಡಿಸ್ಪ್ಲೇ</value>
+    <value>MoonBlox Linux ಸೆಷನ್ ಮತ್ತು ಡಿಸ್ಪ್ಲೇ</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>ಪ್ರಾರಂಭಿಸುವಾಗ Mocktail ನ ಮುಂದೆ mangohud ಅಥವಾ gamemoderun ನಂತಹ ಐಚ್ಛಿಕ ಕಮಾಂಡ್ ಪೂರ್ವಪ್ರತ್ಯಯವನ್ನು ಇರಿಸಲಾಗುತ್ತದೆ.</value>
@@ -9446,7 +9446,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ತಕ್ಷಣ</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ಈ ಸ್ಥಳಕ್ಕೆ ಸ್ಥಾಪಿಸುವುದನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.{0}
+    <value>MoonBlox ಈ ಸ್ಥಳಕ್ಕೆ ಸ್ಥಾಪಿಸುವುದನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.{0}
 
 ಬೇರೆ ಫೋಲ್ಡರ್ ಅನ್ನು ಆರಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
   </data>
@@ -9535,16 +9535,16 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>Sober ಅನ್ನು ತೆಗೆದುಹಾಕಲಾಗಲಿಲ್ಲ</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>ನಿಮ್ಮ Steam ಲೈಬ್ರರಿಗೆ Roblox ಮತ್ತು Voidstrap ಅನ್ನು ಸೇರಿಸಲು ಡೆಸ್ಕ್‌ಟಾಪ್ ಮೋಡ್‌ಗೆ ಬದಲಿಸಿ, ಅದರ ಲೈಬ್ರರಿಯನ್ನು ನವೀಕರಿಸಿದಾಗ Steam ಒಂದು ಕ್ಷಣ ಮುಚ್ಚಬೇಕಾಗುತ್ತದೆ.</value>
+    <value>ನಿಮ್ಮ Steam ಲೈಬ್ರರಿಗೆ Roblox ಮತ್ತು MoonBlox ಅನ್ನು ಸೇರಿಸಲು ಡೆಸ್ಕ್‌ಟಾಪ್ ಮೋಡ್‌ಗೆ ಬದಲಿಸಿ, ಅದರ ಲೈಬ್ರರಿಯನ್ನು ನವೀಕರಿಸಿದಾಗ Steam ಒಂದು ಕ್ಷಣ ಮುಚ್ಚಬೇಕಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Roblox ಮತ್ತು Voidstrap ಅನ್ನು ಕಲಾಕೃತಿಯೊಂದಿಗೆ ನಿಮ್ಮ Steam ಲೈಬ್ರರಿಗೆ ಸೇರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಅವುಗಳು SteamOS ಮತ್ತು Steam Deck ನಲ್ಲಿ ಗೇಮ್ ಮೋಡ್‌ನಿಂದ ತೆರೆದುಕೊಳ್ಳುತ್ತವೆ.</value>
+    <value>Roblox ಮತ್ತು MoonBlox ಅನ್ನು ಕಲಾಕೃತಿಯೊಂದಿಗೆ ನಿಮ್ಮ Steam ಲೈಬ್ರರಿಗೆ ಸೇರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಅವುಗಳು SteamOS ಮತ್ತು Steam Deck ನಲ್ಲಿ ಗೇಮ್ ಮೋಡ್‌ನಿಂದ ತೆರೆದುಕೊಳ್ಳುತ್ತವೆ.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>ಪ್ರವೇಶಿಸುವಿಕೆ ಪ್ರವೇಶ ಸಿದ್ಧವಾಗಿದೆ. Roblox ಕೇಂದ್ರೀಕೃತವಾಗಿರುವಾಗ ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಜೋಡಿಯಾಗಿರುವ ಕೀಗಳನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಪ್ರವೇಶಿಸುವಿಕೆಯಲ್ಲಿ Voidstrap ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಪ್ರವೇಶವನ್ನು ನೀಡಿದ ನಂತರ ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.</value>
+    <value>ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಗೌಪ್ಯತೆ ಮತ್ತು ಭದ್ರತೆ, ಪ್ರವೇಶಿಸುವಿಕೆಯಲ್ಲಿ MoonBlox ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ. ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ ಮತ್ತು ಪ್ರವೇಶವನ್ನು ನೀಡಿದ ನಂತರ ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. ಒಮ್ಮೆ ಪ್ರವೇಶವನ್ನು ನೀಡಿ ಆದ್ದರಿಂದ Roblox ಕೇಂದ್ರೀಕೃತವಾಗಿರುವಾಗ ಸ್ನ್ಯಾಪ್ ಟ್ಯಾಪ್ ಕೀಬೋರ್ಡ್ ಅನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.</value>
@@ -9562,7 +9562,7 @@ Voidstrap ಪ್ರತಿ ಫೈಲ್ ಅನ್ನು ಸ್ಥಾಪಿಸು�
     <value>ಯಾವುದೇ ಕೀಬೋರ್ಡ್ ಕಂಡುಬಂದಿಲ್ಲ</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap ಇನ್ನೂ ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ</value>
+    <value>MoonBlox ಇನ್ನೂ ನಿಮ್ಮ ಕೀಬೋರ್ಡ್ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>ಈಗ ಕೀಬೋರ್ಡ್ ಪ್ರವೇಶವನ್ನು ನೀಡಬೇಕೆ? ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಒಮ್ಮೆ ಕೇಳಲಾಗುತ್ತದೆ.</value>
@@ -10004,7 +10004,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಹಿನ್ನೆಲೆ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Voidstrap ಸ್ಥಾಪನೆಗೆ ಹೊಸ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ</value>
+    <value>MoonBlox ಸ್ಥಾಪನೆಗೆ ಹೊಸ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡಿ</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>{0} ನಿಂದ ಮಾಡ್ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ</value>
@@ -10058,7 +10058,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಸರಿಸಲಾಗುತ್ತಿದೆ</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>ನಿಮ್ಮ VoidstrapClient ಫೋಲ್ಡರ್ ಹುಡುಕಿ</value>
+    <value>ನಿಮ್ಮ MoonBloxClient ಫೋಲ್ಡರ್ ಹುಡುಕಿ</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo ಯೋಜನೆ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ</value>
@@ -10067,7 +10067,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>Fast Flags ಆಫ್ ಆಗಿರುವುದರಿಂದ ಅಥವಾ Roblox Studio ಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುವುದರಿಂದ Roblox ಸದ್ಯಕ್ಕೆ ತನ್ನದೇ ಟೆಕಶ್ಚರ್‌ಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳುತ್ತದೆ.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ</value>
+    <value>MoonBlox ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>ಕಸ್ಟಮ್ ಸಾವಿನ ಶಬ್ದ ಆಯ್ಕೆಮಾಡಿ</value>
@@ -10238,7 +10238,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ReShade Roblox ನ Vulkan ರೆಂಡರ್ ಪಾಸ್‌ಗಳಿಗೆ ಜೋಡಿಸಿಕೊಂಡು swapchain ಚಿತ್ರಗಳೊಂದಿಗೆ ಡೆಪ್ತ್ ಬಫರ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ, ಆದ್ದರಿಂದ Roblox ಶೇಡರ್‌ಗಳನ್ನು ಮುಟ್ಟದೆ ಆಳದ ಪರಿಣಾಮಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>ಮೊದಲ ಬಾರಿ ಆನ್ ಮಾಡಿದಾಗ Voidstrap ಅಧಿಕೃತ ReShade ಶೇಡರ್ ಪ್ಯಾಕ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಕೆಳಗೆ ಪರಿಣಾಮಗಳನ್ನು ಆರಿಸಿ, Roblox ಮುಂದಿನ ಬಾರಿ ಪ್ರಾರಂಭವಾದಾಗ ಅನ್ವಯವಾಗುತ್ತವೆ. ಆಟದಲ್ಲಿ ReShade ಮೆನು ತೆರೆಯಲು Home ಮತ್ತು ಪರಿಣಾಮಗಳನ್ನು ಆನ್ ಅಥವಾ ಆಫ್ ಮಾಡಲು Scroll Lock ಒತ್ತಿ.</value>
+    <value>ಮೊದಲ ಬಾರಿ ಆನ್ ಮಾಡಿದಾಗ MoonBlox ಅಧಿಕೃತ ReShade ಶೇಡರ್ ಪ್ಯಾಕ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ. ಕೆಳಗೆ ಪರಿಣಾಮಗಳನ್ನು ಆರಿಸಿ, Roblox ಮುಂದಿನ ಬಾರಿ ಪ್ರಾರಂಭವಾದಾಗ ಅನ್ವಯವಾಗುತ್ತವೆ. ಆಟದಲ್ಲಿ ReShade ಮೆನು ತೆರೆಯಲು Home ಮತ್ತು ಪರಿಣಾಮಗಳನ್ನು ಆನ್ ಅಥವಾ ಆಫ್ ಮಾಡಲು Scroll Lock ಒತ್ತಿ.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>ಆಳ ಸೆರೆಹಿಡಿಯುವಿಕೆ</value>
@@ -10277,7 +10277,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಸ್ಫೂರ್ತಿ ಮತ್ತು ಸಾಲಗಳು</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>ಕೆಳಗಿನ ಯೋಜನೆಗಳು ಮತ್ತು ಜನರಿಲ್ಲದೆ Voidstrap ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ. ಎಲ್ಲರಿಗೂ ಧನ್ಯವಾದಗಳು.</value>
+    <value>ಕೆಳಗಿನ ಯೋಜನೆಗಳು ಮತ್ತು ಜನರಿಲ್ಲದೆ MoonBlox ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ. ಎಲ್ಲರಿಗೂ ಧನ್ಯವಾದಗಳು.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>ಸ್ಫೂರ್ತಿ</value>
@@ -10316,7 +10316,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>returnrqt ಮೂಲಕ, ಅವರ ಪರವಾನಗಿಯನ್ನು ಸಂರಕ್ಷಿಸಲಾಗಿದೆ.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>lepoco ಮೂಲಕ, ಪ್ರತಿ Voidstrap ಕಿಟಕಿಯ ಹಿಂದೆ UI ಲೈಬ್ರರಿ, ನಮ್ಮದೇ ಫೋರ್ಕ್ ಮೂಲಕ ಬಳಸಲಾಗಿದೆ.</value>
+    <value>lepoco ಮೂಲಕ, ಪ್ರತಿ MoonBlox ಕಿಟಕಿಯ ಹಿಂದೆ UI ಲೈಬ್ರರಿ, ನಮ್ಮದೇ ಫೋರ್ಕ್ ಮೂಲಕ ಬಳಸಲಾಗಿದೆ.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>crosire ಮೂಲಕ, ಶೇಡರ್ ರನ್‌ಟೈಮ್ RiShade ರನ್ ಆಗುತ್ತದೆ.</value>
@@ -10358,10 +10358,10 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಖಾತೆ ಕ್ರಮಗಳು</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Voidstrap ನಿಂದ ತೆಗೆದುಹಾಕಿ</value>
+    <value>MoonBlox ನಿಂದ ತೆಗೆದುಹಾಕಿ</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>ಇದು Voidstrap ನಿಂದ ಉಳಿಸಿದ ಲಾಗಿನ್ ಅನ್ನು ಅಳಿಸುತ್ತದೆ. ನಿಮ್ಮ Roblox ಖಾತೆಯನ್ನು ಬದಲಾಯಿಸಲಾಗಿಲ್ಲ.</value>
+    <value>ಇದು MoonBlox ನಿಂದ ಉಳಿಸಿದ ಲಾಗಿನ್ ಅನ್ನು ಅಳಿಸುತ್ತದೆ. ನಿಮ್ಮ Roblox ಖಾತೆಯನ್ನು ಬದಲಾಯಿಸಲಾಗಿಲ್ಲ.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>ವಹಿವಾಟುಗಳು</value>
@@ -10484,7 +10484,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಮುಚ್ಚಿದಾಗ ಲಾಂಚರ್ ಮೆನುಗೆ ಹಿಂತಿರುಗಿ</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>ಮುಚ್ಚು ಅಥವಾ X ಬಟನ್‌ನಿಂದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮುಚ್ಚಿದರೆ ನಿರ್ಗಮಿಸುವ ಬದಲು Voidstrap ಲಾಂಚರ್ ಮೆನುಗೆ ಹಿಂತಿರುಗುತ್ತದೆ.</value>
+    <value>ಮುಚ್ಚು ಅಥವಾ X ಬಟನ್‌ನಿಂದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮುಚ್ಚಿದರೆ ನಿರ್ಗಮಿಸುವ ಬದಲು MoonBlox ಲಾಂಚರ್ ಮೆನುಗೆ ಹಿಂತಿರುಗುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>ಯಾವುದೇ DualSense ಅಥವಾ Xbox ನಿಯಂತ್ರಕ ಲಭ್ಯವಿಲ್ಲ. ಒಂದನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ಅದು ಕಾರ್ಯನಿರತವಾಗಿದ್ದರೆ ಇತರ ನಿಯಂತ್ರಕ ಪರಿಕರಗಳನ್ನು ಮುಚ್ಚಿ.</value>
@@ -10547,13 +10547,13 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಎಲ್ಲವೂ ಸಿದ್ಧವಾಗಿದೆ</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ನೀವು Roblox ಅನ್ನು ಮೊದಲ ಬಾರಿಗೆ ಪ್ರಾರಂಭಿಸಿದಾಗ ಅದು ಡೌನ್ಲೋಡ್ ಆಗುತ್ತದೆ.</value>
+    <value>MoonBlox ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ನೀವು Roblox ಅನ್ನು ಮೊದಲ ಬಾರಿಗೆ ಪ್ರಾರಂಭಿಸಿದಾಗ ಅದು ಡೌನ್ಲೋಡ್ ಆಗುತ್ತದೆ.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox ಕೂಡ ಇಲ್ಲಿಯೇ ಸ್ಥಾಪನೆಯಾಗುತ್ತದೆ.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap ತನ್ನ ಸೆಟ್ಟಿಂಗ್ಗಳು ಮತ್ತು ಮೋಡ್ಗಳನ್ನು ಇಲ್ಲಿ ಇರಿಸುತ್ತದೆ.</value>
+    <value>MoonBlox ತನ್ನ ಸೆಟ್ಟಿಂಗ್ಗಳು ಮತ್ತು ಮೋಡ್ಗಳನ್ನು ಇಲ್ಲಿ ಇರಿಸುತ್ತದೆ.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>ಆಯ್ಕೆ ಮಾಡಲು</value>
@@ -10802,7 +10802,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>RoReview ನಲ್ಲಿ ಏನೋ ತಪ್ಪಾಗಿದೆ, ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>RoReview ಬಳಸಲು Voidstrap ನಲ್ಲಿ ನಿಮ್ಮ Roblox ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
+    <value>RoReview ಬಳಸಲು MoonBlox ನಲ್ಲಿ ನಿಮ್ಮ Roblox ಖಾತೆಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>ನಿಮ್ಮ ವಿಮರ್ಶೆಯನ್ನು ಅಳಿಸಬೇಕೇ? ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</value>
@@ -11051,7 +11051,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಇಲ್ಲಿ ತೋರಿಸಲು ಯಾರೂ ಇಲ್ಲ.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>ಸ್ನೇಹಿತರು, ಬ್ಯಾಡ್ಜ್‌ಗಳು ಮತ್ತು ಆನ್‌ಲೈನ್ ಸ್ಥಿತಿಯನ್ನು ನೋಡಲು Voidstrap ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
+    <value>ಸ್ನೇಹಿತರು, ಬ್ಯಾಡ್ಜ್‌ಗಳು ಮತ್ತು ಆನ್‌ಲೈನ್ ಸ್ಥಿತಿಯನ್ನು ನೋಡಲು MoonBlox ನಲ್ಲಿ Roblox ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>ಈ ಪ್ರೊಫೈಲ್‌ನ ಕೆಲವು ಭಾಗಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ.</value>
@@ -11081,7 +11081,7 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>ಸೇರ್ಪಡೆ ಸೂಚನೆಗಳು ಆನ್</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>ಈ ಬಳಕೆದಾರರು ಯಾವುದೇ ಗೇಮ್ ಸೇರಿದಾಗಲೆಲ್ಲಾ Voidstrap ಅಧಿಸೂಚನೆ ಪಡೆಯಿರಿ. Voidstrap ಅಥವಾ Roblox ತೆರೆದಿರುವಾಗ ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಮತ್ತು ಬಳಕೆದಾರರು ಏನು ಆಡುತ್ತಿದ್ದಾರೆ ಎಂಬುದನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಂಡರೆ ಮಾತ್ರ.</value>
+    <value>ಈ ಬಳಕೆದಾರರು ಯಾವುದೇ ಗೇಮ್ ಸೇರಿದಾಗಲೆಲ್ಲಾ MoonBlox ಅಧಿಸೂಚನೆ ಪಡೆಯಿರಿ. MoonBlox ಅಥವಾ Roblox ತೆರೆದಿರುವಾಗ ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಮತ್ತು ಬಳಕೆದಾರರು ಏನು ಆಡುತ್ತಿದ್ದಾರೆ ಎಂಬುದನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಂಡರೆ ಮಾತ್ರ.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>{0} ಸೇರಿದ್ದಾರೆ</value>
@@ -11096,6 +11096,6 @@ RiShade ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</value>
     <value>{0} ಈಗ ನೀವು ಸೇರಬಹುದಾದ ಗೇಮ್ನಲ್ಲಿ ಇಲ್ಲ.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Voidstrap ಅಧಿಸೂಚನೆಗಳು ಆಫ್ ಆಗಿವೆ. ಸೇರ್ಪಡೆ ಸೂಚನೆಗಳನ್ನು ಪಡೆಯಲು ಅವುಗಳನ್ನು ಸೆಟ್ಟಿಂಗ್ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ.</value>
+    <value>MoonBlox ಅಧಿಸೂಚನೆಗಳು ಆಫ್ ಆಗಿವೆ. ಸೇರ್ಪಡೆ ಸೂಚನೆಗಳನ್ನು ಪಡೆಯಲು ಅವುಗಳನ್ನು ಸೆಟ್ಟಿಂಗ್ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ.</value>
   </data>
 </root>

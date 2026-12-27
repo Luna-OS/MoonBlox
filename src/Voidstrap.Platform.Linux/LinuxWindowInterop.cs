@@ -498,7 +498,7 @@ public static partial class LinuxWindowInterop
 					continue;
 				if (TryGetClassHint(display, window, out string name, out string className)
 					&& (name.Contains("vinegar", StringComparison.OrdinalIgnoreCase) && !name.Contains("studio", StringComparison.OrdinalIgnoreCase)
-						|| className.Contains("voidstrap", StringComparison.OrdinalIgnoreCase)))
+						|| className.Contains("moonblox", StringComparison.OrdinalIgnoreCase)))
 					continue;
 				return title;
 			}
@@ -512,8 +512,8 @@ public static partial class LinuxWindowInterop
 	private static bool HasVoidstrapClass(nint display, nint window)
 	{
 		return TryGetClassHint(display, window, out string name, out string className)
-			&& (name.Contains("voidstrap", StringComparison.OrdinalIgnoreCase)
-				|| className.Contains("voidstrap", StringComparison.OrdinalIgnoreCase));
+			&& (name.Contains("moonblox", StringComparison.OrdinalIgnoreCase)
+				|| className.Contains("moonblox", StringComparison.OrdinalIgnoreCase));
 	}
 
 	private static bool IsSoberWindow(nint display, nint window)
@@ -675,7 +675,7 @@ public static partial class LinuxWindowInterop
 					_focusAnchor = XCreateSimpleWindow(display, root, left, top, 1, 1, 0, 0, 0);
 					if (_focusAnchor == 0)
 						return false;
-					XStoreName(display, _focusAnchor, "Voidstrap");
+					XStoreName(display, _focusAnchor, "MoonBlox");
 					nint type = XInternAtom(display, "_NET_WM_WINDOW_TYPE", false);
 					nint utility = XInternAtom(display, "_NET_WM_WINDOW_TYPE_UTILITY", false);
 					if (type != 0 && utility != 0)

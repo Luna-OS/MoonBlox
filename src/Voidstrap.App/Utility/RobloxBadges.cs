@@ -753,7 +753,7 @@ public static class RobloxBadges
                 handler.AutomaticDecompression = System.Net.DecompressionMethods.GZip | System.Net.DecompressionMethods.Deflate;
             }
         );
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox/1.0");
         return client;
     }
 

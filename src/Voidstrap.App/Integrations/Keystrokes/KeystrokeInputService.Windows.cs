@@ -83,7 +83,7 @@ internal static partial class KeystrokeInputService
 
         Dispatcher dispatcher = Dispatcher.CurrentDispatcher;
         _windowsSession = session;
-        using HwndSource source = new(new HwndSourceParameters("Voidstrap key input") { ParentWindow = new IntPtr(-3) });
+        using HwndSource source = new(new HwndSourceParameters("MoonBlox key input") { ParentWindow = new IntPtr(-3) });
         source.AddHook(OnWindowsMessage);
         DispatcherTimer heldCheck = new(DispatcherPriority.Normal, dispatcher) { Interval = TimeSpan.FromMilliseconds(HeldCheckMilliseconds) };
         heldCheck.Tick += OnHeldCheck;

@@ -12,7 +12,7 @@ namespace Voidstrap.Utility;
 
 public static class InstallManifest
 {
-    public const string FileName = ".voidstrap-files";
+    public const string FileName = ".moonblox-files";
 
     public sealed record Entry(string Path, long Size, uint? Crc);
 

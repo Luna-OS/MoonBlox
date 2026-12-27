@@ -30,7 +30,7 @@
               <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
             <Image Grid.Column="0" Width="30" Height="30" Source="pack://application:,,,/Voidstrap.png" RenderOptions.BitmapScalingMode="HighQuality" />
-            <TextBlock Name="VersionTextBlock" Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" FontSize="14" FontWeight="SemiBold" Text="Voidstrap v2.4.1" />
+            <TextBlock Name="VersionTextBlock" Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" FontSize="14" FontWeight="SemiBold" Text="MoonBlox v2.4.1" />
           </Grid>
         </HeaderedItemsControl.Header>
       </MenuItem>

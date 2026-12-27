@@ -215,7 +215,7 @@ public partial class MenuContainer : WpfUiWindow
         }
         SyncFrameGenItems();
         SyncSpotifyItems();
-        VersionTextBlock.Text = "Voidstrap v" + App.Version;
+        VersionTextBlock.Text = "MoonBlox v" + App.Version;
         if (!string.IsNullOrEmpty(_activityWatcher?.LogLocation))
             LogTracerMenuItem.Visibility = Visibility.Visible;
         if (_activityWatcher?.InGame == true)
@@ -1345,7 +1345,7 @@ public partial class MenuContainer : WpfUiWindow
             startInfo.ArgumentList.Add($"roblox://experiences/start?placeId={placeId}&gameInstanceId={Uri.EscapeDataString(serverId)}");
             using Process? successor = Process.Start(startInfo);
             if (successor == null)
-                throw new InvalidOperationException("Voidstrap did not start.");
+                throw new InvalidOperationException("MoonBlox did not start.");
             _watcher.KillRobloxProcess();
             Application.Current.Shutdown();
         }
@@ -1639,7 +1639,7 @@ public partial class MenuContainer : WpfUiWindow
                 App.State.SaveDeferred();
             }
             notificationWindow.ShowNotification(
-                "Voidstrap overlay is ready",
+                "MoonBlox overlay is ready",
                 "Press " + shortcut + " to open it.",
                 null,
                 7.0,
@@ -1667,7 +1667,7 @@ public partial class MenuContainer : WpfUiWindow
             NotificationWindow
                 .Shared.ReplaceNotification(
                     "Test notification",
-                    "This is how Voidstrap notifications look.",
+                    "This is how MoonBlox notifications look.",
                     CurrentGameIcon.Source as BitmapSource,
                     Voidstrap.UI.NotificationKind.Server
                 );

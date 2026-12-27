@@ -7,7 +7,7 @@ internal static class RobloxLocalReset
 {
     private const string LogIdent = "RobloxLocalReset";
 
-    public const string BackupFolderName = "VoidstrapCacheBackup";
+    public const string BackupFolderName = "MoonBloxCacheBackup";
 
     private static readonly string[] CacheEntries =
     [

@@ -54,7 +54,7 @@ public static class LinuxAudioSessions
 		}
 	}
 
-	public static FileStream? TryAcquireOwnership(string name = "voidstrap-audio")
+	public static FileStream? TryAcquireOwnership(string name = "moonblox-audio")
 	{
 		string directory = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR") is { Length: > 0 } runtime ? runtime : Path.GetTempPath();
 		try

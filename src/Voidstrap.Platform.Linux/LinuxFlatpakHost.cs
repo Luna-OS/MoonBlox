@@ -184,7 +184,7 @@ public static class LinuxFlatpakHost
 		OperationResult<ProcessExecution> result;
 		try
 		{
-			result = await processes.ExecuteAsync(new ProcessCommand(spawn, ["--host", "--directory=/", "sh", "-c", probe.Replace("\r\n", "\n", StringComparison.Ordinal), "voidstrap", instance]), timeout.Token).ConfigureAwait(false);
+			result = await processes.ExecuteAsync(new ProcessCommand(spawn, ["--host", "--directory=/", "sh", "-c", probe.Replace("\r\n", "\n", StringComparison.Ordinal), "moonblox", instance]), timeout.Token).ConfigureAwait(false);
 		}
 		catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
 		{
@@ -225,7 +225,7 @@ public static class LinuxFlatpakHost
 		cancellationToken.ThrowIfCancellationRequested();
 		if (!IsSandboxed)
 			return processes.FindExecutable(fileName);
-		if (!TryCreateHostCommand(processes, "sh", ["-c", "command -v \"$1\"", "voidstrap", fileName], out ProcessCommand command))
+		if (!TryCreateHostCommand(processes, "sh", ["-c", "command -v \"$1\"", "moonblox", fileName], out ProcessCommand command))
 			return null;
 
 		OperationResult<ProcessExecution> result = await processes.ExecuteAsync(command, cancellationToken).ConfigureAwait(false);

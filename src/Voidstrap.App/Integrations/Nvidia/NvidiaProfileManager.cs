@@ -251,7 +251,7 @@ public static class NvidiaProfileManager
     private static bool RunElevated(List<Change> changes)
     {
         const string LOG_IDENT = "NvidiaProfileManager::RunElevated";
-        string path = Path.Combine(Path.GetTempPath(), "Voidstrap", Path.GetRandomFileName() + ".json");
+        string path = Path.Combine(Path.GetTempPath(), "MoonBlox", Path.GetRandomFileName() + ".json");
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(path)!);

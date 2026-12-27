@@ -395,7 +395,7 @@ internal static class LinuxWindowMode
 		RoundedWindowChrome.Refresh(window);
 		window.UpdateLayout();
 		window.InvalidateVisual();
-		App.Logger?.WriteLine("LinuxWindowMode", window.Title + " was restored from outside Voidstrap, drawing resumed");
+		App.Logger?.WriteLine("LinuxWindowMode", window.Title + " was restored from outside MoonBlox, drawing resumed");
 	}
 #endif
 

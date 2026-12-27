@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap galan AssetWarp marşrutyny Windows host faýlyndan aýryp bilmedi. Roblox aýrylýança dokumalary ýa-da beýleki emläkleri ýükläp bilmez. Arassalamak üçinVoidstrap dolandyryjy hökmünde işlediň.</value>
+    <value>MoonBlox galan AssetWarp marşrutyny Windows host faýlyndan aýryp bilmedi. Roblox aýrylýança dokumalary ýa-da beýleki emläkleri ýükläp bilmez. Arassalamak üçinVoidstrap dolandyryjy hökmünde işlediň.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox Fleasion we AssetWarp-y ýasady, şonuň üçin indi işlemeýärler. Voidstrap indi AssetWarp ulgamyňyzda galan zatlary, şol sanda sazlamalary, keş we howpsuzlyk şahadatnamasyny aýyrýar.
+    <value>Roblox Fleasion we AssetWarp-y ýasady, şonuň üçin indi işlemeýärler. MoonBlox indi AssetWarp ulgamyňyzda galan zatlary, şol sanda sazlamalary, keş we howpsuzlyk şahadatnamasyny aýyrýar.
 
 Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Arassalamany gutarmak üçin Hawa basyň, şonuň üçinRoblox kadaly işleýär.</value>
   </data>
@@ -129,22 +129,22 @@ Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Ar
     <value>Roblox-yň aýtmagyna görä, bir wagtda birden köp Roblox işletmek onuň Ulanyş şertlerini bozýar. Munuň üçin hasabyňyza çäre görlüp bilner.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Ikinji Roblox işledildi, şonuň üçin Voidstrap ony ýapdy.</value>
+    <value>Ikinji Roblox işledildi, şonuň üçin MoonBlox ony ýapdy.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Birden köp Roblox işleýär. Artykmajyny ýapyň.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap {0} programmasyny işletmedi, sebäbi ol ikinji Roblox açyp biler.</value>
+    <value>MoonBlox {0} programmasyny işletmedi, sebäbi ol ikinji Roblox açyp biler.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Aýyrmazdan ozal Voidstrap gurmaly.</value>
+    <value>Aýyrmazdan ozal MoonBlox gurmaly.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap-de Roblox-i göçürip almak we gurmak üçin ýeterlik disk ýok. Käbir disk ýerini boşadyň we gaýtadan synanyşyň.</value>
+    <value>MoonBlox-de Roblox-i göçürip almak we gurmak üçin ýeterlik disk ýok. Käbir disk ýerini boşadyň we gaýtadan synanyşyň.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Voidstrap üýtgeşmelerini ulanmak ...</value>
+    <value>MoonBlox üýtgeşmelerini ulanmak ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>{product}sazlamak ...</value>
@@ -337,10 +337,10 @@ Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Ar
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap üstünlikli aýyrdy</value>
+    <value>MoonBlox üstünlikli aýyrdy</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox häzirki wagtda işleýär, ýöne Voidstrap-i aýyrmazdan öň ýapyk bolmaly. IndiRoblox ýapmak isleýärsiňizmi?</value>
+    <value>Roblox häzirki wagtda işleýär, ýöne MoonBlox-i aýyrmazdan öň ýapyk bolmaly. IndiRoblox ýapmak isleýärsiňizmi?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox , Windows Media gaznasynyň komponentleriniň ulanylmagyny talap edýär. Olary ýitiren ýaly görünýärsiňiz, Windows-iň N neşirini ulanýandygyňyz üçin. Ilki bilen guruň, soňra bolsaRoblox işe giriziň.</value>
@@ -488,7 +488,7 @@ Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Ar
     <value>Şol serwere goşulyp bilmedim</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Voidstrap her serweriň nirededigini tapyp biler ýaly Sazlamalar&gt; Serwer Matchmaker arkaly giriň</value>
+    <value>MoonBlox her serweriň nirededigini tapyp biler ýaly Sazlamalar&gt; Serwer Matchmaker arkaly giriň</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Locationeriňizi tapyp bolmady, şonuň üçin serwerleri ping bilen tertipläp bolmaz</value>
@@ -557,7 +557,7 @@ Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Ar
     <value>Birikdiriş säwligi</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap {0}-e birigip bilmeýär</value>
+    <value>MoonBlox {0}-e birigip bilmeýär</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows indiki şahadatnamanyň öçürilendigini tassyklamagyňyzy soraýar. Ar
     <value>Corestrap /Voidstrapişledilende kadadan çykma boldy</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Bu meseläniň eýýäm düzediş bilen çözülendigini ýa-da ýokdugyny bilmek üçin ilki bilen [Voidstrap Wiki] ({0}) barlaň.
+    <value>Bu meseläniň eýýäm düzediş bilen çözülendigini ýa-da ýokdugyny bilmek üçin ilki bilen [MoonBlox Wiki] ({0}) barlaň.
 
 Eger ýok bolsa, bu kadadan çykmany döredilen gündelik faýlyň göçürmesi bilen bilelikde [GitHub meselesi] ({1}) arkaly habar bermegiňizi haýyş edýäris.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap kadadan çykma</value>
+    <value>MoonBlox kadadan çykma</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Omörite</value>
@@ -587,10 +587,10 @@ Eger ýok bolsa, bu kadadan çykmany döredilen gündelik faýlyň göçürmesi 
     <value>Galp Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klassiki)</value>
+    <value>MoonBlox (Klassiki)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Aýna)</value>
+    <value>MoonBlox (Aýna)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Miras (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Eger ýok bolsa, bu kadadan çykmany döredilen gündelik faýlyň göçürmesi 
     <value>Gök</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap täze wersiýa täzelendi</value>
+    <value>MoonBlox täze wersiýa täzelendi</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Başlatan Voidstrap wersiýa, häzirki gurnan wersiýaňyzdan tapawutlanýar.
+    <value>Başlatan MoonBlox wersiýa, häzirki gurnan wersiýaňyzdan tapawutlanýar.
 Häzirki gurnalan wersiýaňyzy täzelemek isleýärsiňizmi?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Häzirki gurnalan wersiýaňyzy täzelemek isleýärsiňizmi?</value>
     <value>Häzirki wagtda açylýan Roblox ýagdaýlaryny ýapýançaňyz, ähli üýtgeşmeleriňiz derrew ulanylmajakdygyny ýadyňyzdan çykarmaň.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap eýýäm işleýär</value>
+    <value>MoonBlox eýýäm işleýär</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Häzirki gurnalan wersiýaňyzy täzelemek isleýärsiňizmi?</value>
     <value>Ady</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Voidstrap-iň nähili bolmalydygyny sazlaň.</value>
+    <value>MoonBlox-iň nähili bolmalydygyny sazlaň.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Global mowzuk</value>
@@ -808,13 +808,13 @@ Häzirki gurnalan wersiýaňyzy täzelemek isleýärsiňizmi?</value>
     <value>Daş görnüşi</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap Robloxişe girizilende awtomatiki barlanar we täzelener.</value>
+    <value>MoonBlox Robloxişe girizilende awtomatiki barlanar we täzelener.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrap-i awtomatiki täzeläň</value>
+    <value>MoonBlox-i awtomatiki täzeläň</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Robloxişe girizilende Voidstrap näme etmelidigini düzüň.</value>
+    <value>Robloxişe girizilende MoonBlox näme etmelidigini düzüň.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>“Roblox ” indiki satuwda täze gurlar.</value>
@@ -896,7 +896,7 @@ Muny beýleki adamlar tarapyndan öndürilen ýa-da şuňa meňzeş uly "baýdak
     <value>Bu ýerdeVoidstrap gurup bolmaýar. Başga bir ýeri saýlaň ýa-da täzeden düzmek düwmesine basyp, deslapky ýeri ulanmagyňyzy haýyş edýäris.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Voidstrap gurmak üçin saýlan bukjanyňyz eýýäm bar we boş däl. Voidstrap-iň özbaşdak bukjasyna gurulmagy maslahat berilýär.
+    <value>MoonBlox gurmak üçin saýlan bukjanyňyz eýýäm bar we boş däl. MoonBlox-iň özbaşdak bukjasyna gurulmagy maslahat berilýär.
 
 Aşakdaky ýeri üýtgetmek teklip edilýär:
 {0}
@@ -909,7 +909,7 @@ Teklip edilýän ýere üýtgetmek isleýärsiňizmi?
     <value>Gurnama ýerini bellemeli</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap-yň saýlan gurnama ýeriňize ýazuw ygtyýary ýok. Başga bir ýeri saýlaň.</value>
+    <value>MoonBlox-yň saýlan gurnama ýeriňize ýazuw ygtyýary ýok. Başga bir ýeri saýlaň.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Işleri yzarlamak</value>
@@ -960,7 +960,7 @@ Teklip edilýän ýere üýtgetmek isleýärsiňizmi?
     <value>Stol programmasyna çykmaň</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Voidstrap oýnaýan Roblox oýnuňyzy kesgitlemäge mümkinçilik berýär. Käbir aýratynlyklar muny talap edip biler.</value>
+    <value>MoonBlox oýnaýan Roblox oýnuňyzy kesgitlemäge mümkinçilik berýär. Käbir aýratynlyklar muny talap edip biler.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Hereket yzarlamagyny işjeňleşdiriň</value>
@@ -1033,10 +1033,10 @@ Teklip edilýän ýere üýtgetmek isleýärsiňizmi?
     <value>Üýtgeşmeler indiki gezek Robloxişe girizilende güýje girer.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap sazlamalary saklandy!</value>
+    <value>MoonBlox sazlamalary saklandy!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap sazlamalary</value>
+    <value>MoonBlox sazlamalary</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Iň gowy görülýän dili saýlaň</value>
@@ -1061,7 +1061,7 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <value>Awto terjime dili</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Xhli Voidstrap interfeýsini islendik dile terjime ediň. Translationserli terjimeler ilki ulanylýar, galan tekst göni ýaýlymda terjime edilýär.</value>
+    <value>Xhli MoonBlox interfeýsini islendik dile terjime ediň. Translationserli terjimeler ilki ulanylýar, galan tekst göni ýaýlymda terjime edilýär.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Täze UI)</value>
@@ -1070,7 +1070,7 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <value>Görkeziş we grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Voidstrap-e Fast Flagsdolandyrmagyna rugsat beriň</value>
+    <value>MoonBlox-e Fast Flagsdolandyrmagyna rugsat beriň</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Muny öçürmek, bu ýerde düzülen islendik zadyň Robloxulanylmagyna ýol bermez.</value>
@@ -1101,7 +1101,7 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Bu başlangyç üçin hiç hili hasaba alyş faýly ýazylmaz, sebäbi Voidstrap '{0}' bukjasyna ýazyp bilmeýär.</value>
+    <value>Bu başlangyç üçin hiç hili hasaba alyş faýly ýazylmaz, sebäbi MoonBlox '{0}' bukjasyna ýazyp bilmeýär.</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Bellenen</value>
@@ -1113,7 +1113,7 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <value>Ulgam standarty</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Gurnaýjy</value>
+    <value>MoonBlox Gurnaýjy</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Hoş geldiňiz</value>
@@ -1144,7 +1144,7 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <value>Menýu nyşany</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Voidstrapsazlamalaryny düzüň</value>
+    <value>MoonBloxsazlamalaryny düzüň</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Hödürleýän ähli aýratynlyklary bilen siňdiriň</value>
@@ -1156,10 +1156,10 @@ Käbir tekstleri ileri tutulýan dile terjime edip bolmaz.</value>
     <value>Everythinghli zat gutaransoň, iş stoly programmasyna düşer</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrapaýyryň</value>
+    <value>MoonBloxaýyryň</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value> Voidstrap-ny aýyrmak, ulgamyňyzdan aýyrar we gurnalan bolsa, adaty Roblox işledijisini dikelder. 
+    <value> MoonBlox-ny aýyrmak, ulgamyňyzdan aýyrar we gurnalan bolsa, adaty Roblox işledijisini dikelder. 
  
 Gulplanan ýa-da ulanylýan islendik zat çykandan soň awtomatiki arassalanar.</value>
   </data>
@@ -1167,7 +1167,7 @@ Gulplanan ýa-da ulanylýan islendik zat çykandan soň awtomatiki arassalanar.<
     <value>Sazlamalarymy we rejelerimi saklaň</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Olary Voidstrap gurlan ýerinde saklarlar we täzeden gurmakda awtomatiki ýagdaýda dikeldiler.</value>
+    <value>Olary MoonBlox gurlan ýerinde saklarlar we täzeden gurmakda awtomatiki ýagdaýda dikeldiler.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Aýyr</value>
@@ -1176,16 +1176,16 @@ Gulplanan ýa-da ulanylýan islendik zat çykandan soň awtomatiki arassalanar.<
     <value>Robloxişe giriziň</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap Iş stoly we Başlangyç menýusy üçin gysga ýollary döredip bilmedi. Olary sazlamalar arkaly soňrak döredip görüň.</value>
+    <value>MoonBlox Iş stoly we Başlangyç menýusy üçin gysga ýollary döredip bilmedi. Olary sazlamalar arkaly soňrak döredip görüň.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Bu meseläniň eýýäm düzediş bilen çözülendigini ýa-da ýokdugyny bilmek üçin ilki bilen [Voidstrap Wiki] ({0}) barlaň.
+    <value>Bu meseläniň eýýäm düzediş bilen çözülendigini ýa-da ýokdugyny bilmek üçin ilki bilen [MoonBlox Wiki] ({0}) barlaň.
 
 Eger ýok bolsa, bu çatryk saklaýanlara bu kadadan çykmany habar bermegiňizi haýyş edýäris. MunyVoidstrap -iň GitHub meselelerine habar bermäň, sebäbi bu resmi däl gurluş.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Voidstrap-iň aňsatlyk bilen işe girizilip bilinjekdigini düzüň.</value>
+    <value>MoonBlox-iň aňsatlyk bilen işe girizilip bilinjekdigini düzüň.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>General</value>
@@ -1215,7 +1215,7 @@ Eger ýok bolsa, bu çatryk saklaýanlara bu kadadan çykmany habar bermegiňizi
     <value>Aýyrmagyň gutarmagyna garaşyň.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Voidstraphakda</value>
+    <value>MoonBloxhakda</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Ygtyýarnamalar</value>
@@ -1225,7 +1225,7 @@ Eger ýok bolsa, bu çatryk saklaýanlara bu kadadan çykmany habar bermegiňizi
     <value>Terjimeler</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Başlatan Voidstrap wersiýa, häzirki gurnan wersiýaňyzdan has köne.
+    <value>Başlatan MoonBlox wersiýa, häzirki gurnan wersiýaňyzdan has köne.
 Meseleler bolup biler we sazlamalaryňyz üýtgedilip bilner. Gaýtadan gurmak maslahat berilýär.
 Dowam etmek isleýändigiňize ynanýarsyňyzmy?</value>
   </data>
@@ -1259,7 +1259,7 @@ Dowam etmek isleýändigiňize ynanýarsyňyzmy?</value>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
     <value>Bu ýereVoidstrap öň gurlupdy we häzirem bar, ýöne gurnaýjy köne ýerine ýetirip bolýan zady ýazyp bilmeýär. 
  
-Gurmak ýerinden Voidstrap.exe -i el bilen pozuň ýa-da ulgamyňyzy täzeden açyp görüň, soň bolsa gurnamany täzeden synap görüň.</value>
+Gurmak ýerinden MoonBlox.exe -i el bilen pozuň ýa-da ulgamyňyzy täzeden açyp görüň, soň bolsa gurnamany täzeden synap görüň.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Elýeterli däl</value>
@@ -1274,7 +1274,7 @@ Gurmak ýerinden Voidstrap.exe -i el bilen pozuň ýa-da ulgamyňyzy täzeden a�
     <value>DPI masştablaşdyryş häsiýeti we [doly ekran optimizasiýasy] ({0}) ýaly programma parametrlerini sazlaň.</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox entek gurulmady. Bu opsiýany ulanmaga synanyşmazdan ozal Voidstrap ulanyp,Roblox ulanyp başlamagyňyzy haýyş edýäris.</value>
+    <value>Roblox entek gurulmady. Bu opsiýany ulanmaga synanyşmazdan ozal MoonBlox ulanyp,Roblox ulanyp başlamagyňyzy haýyş edýäris.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Gurluşy ýatyrmak isleýändigiňize ynanýarsyňyzmy?</value>
@@ -1292,10 +1292,10 @@ Gurmak ýerinden Voidstrap.exe -i el bilen pozuň ýa-da ulgamyňyzy täzeden a�
     <value>Roblox nyşanlaryny bukja göçüriň</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Gysga ýollaryňyz üçin Voidstrapdiapazony Roblox nyşanlaryny ulanmaga mümkinçilik berýär. [Nädip serediň.] ({0})</value>
+    <value>Gysga ýollaryňyz üçin MoonBloxdiapazony Roblox nyşanlaryny ulanmaga mümkinçilik berýär. [Nädip serediň.] ({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap Windows Hasaba alyş kitabyna ýazyp bilmeýär. Bir wirusa päsgel berýän we problema döredýän bolmagy ähtimal.Voidstrap-iň işini çäklendirip biljek zadyň ýokdugyna göz ýetiriň.</value>
+    <value>MoonBlox Windows Hasaba alyş kitabyna ýazyp bilmeýär. Bir wirusa päsgel berýän we problema döredýän bolmagy ähtimal.MoonBlox-iň işini çäklendirip biljek zadyň ýokdugyna göz ýetiriň.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Hemme zady deslapky görnüşe gaýtaryň</value>
@@ -1355,7 +1355,7 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Roblox &amp; Voidstrapüçin ýerleşdiriş we gurnama sazlamalaryny üýtgediň.</value>
+    <value>Roblox &amp; MoonBloxüçin ýerleşdiriş we gurnama sazlamalaryny üýtgediň.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Wersiýa</value>
@@ -1406,7 +1406,7 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
     <value>Habar</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>“Bloxshade” -ni Voidstrapbilen ulananyňyz üçin sag boluň</value>
+    <value>“Bloxshade” -ni MoonBloxbilen ulananyňyz üçin sag boluň</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade goldawy işledildi</value>
@@ -1424,10 +1424,10 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
     <value>Teksti göçüriň</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Indiki gezek Voidstrap işe başlanda enjamyň tizlenmegi ýapylar.</value>
+    <value>Indiki gezek MoonBlox işe başlanda enjamyň tizlenmegi ýapylar.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Indiki gezek Voidstrap işe başlanda, enjam tizlenmesi gaýtadan işlediler.</value>
+    <value>Indiki gezek MoonBlox işe başlanda, enjam tizlenmesi gaýtadan işlediler.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Iň soňky täzelenmeler we bildirişler</value>
@@ -1436,7 +1436,7 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Linux iş wagtyny sazlaň Voidstrap Roblox bilen işleýär. Sober pleýer, Vinegar studiýa işleýär. Voidstrap diňe aç-açan ýok edýän opsiýalaryňyzy üýtgedýär.</value>
+    <value>Linux iş wagtyny sazlaň MoonBlox Roblox bilen işleýär. Sober pleýer, Vinegar studiýa işleýär. MoonBlox diňe aç-açan ýok edýän opsiýalaryňyzy üýtgedýär.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Dymmaklyk Sober ulanyň</value>
@@ -1544,7 +1544,7 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
     <value>Şrift arassala</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Voidstrap täzeden başlandan soň has ýiti tekst görnüşini ulanýar.</value>
+    <value>MoonBlox täzeden başlandan soň has ýiti tekst görnüşini ulanýar.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Gradient açyklygy</value>
@@ -1569,7 +1569,7 @@ Synag re modeimini işletmek isleýärsiňizmi?</value>
 
 -i dowam etdirmezden ozal okaň Roblox VNG hasabyňyza ilkinji gezek girmek hasabyňyzy VNG -e geçirýär. Roblox , bu hasaby global Roblox programmasynda ulanyp bilmejekdigiňizi aýdýar.
 
-Bu hasabyň göçmegini hemişelik hasaplaň. Voidstrap tersine bolup bilmez. VNG -ny aýyrmak ýa-da bu opsiýany öçürmek, global hasaby açmagy dikeltmeýär. VNG hasaby we sebit çäklendirmeleri ulanylar.
+Bu hasabyň göçmegini hemişelik hasaplaň. MoonBlox tersine bolup bilmez. VNG -ny aýyrmak ýa-da bu opsiýany öçürmek, global hasaby açmagy dikeltmeýär. VNG hasaby we sebit çäklendirmeleri ulanylar.
 
 Diňe faýllary göçürip almak hasabyňyzy göçürmeýär. Bar bolan hasap bilen girmek ýa-da işe başlamak, bu hasaby göçürmä sezewar edip biler.
 
@@ -1579,7 +1579,7 @@ Diňe VNG bilen ulanýan islendik hasabyňyz üçin global programma girişini �
     <value>Ynanýarsyňyzmy?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Jemleýji duýduryş: Roblox VNG hasabyňyza girmek hasabyňyzy hemişelik göçürip biler we global Roblox programmasyna girişi aýryp biler. Voidstrap muny tersine edip bilmez.
+    <value>Jemleýji duýduryş: Roblox VNG hasabyňyza girmek hasabyňyzy hemişelik göçürip biler we global Roblox programmasyna girişi aýryp biler. MoonBlox muny tersine edip bilmez.
 
 Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk sözlemi ýazyň.</value>
   </data>
@@ -1767,7 +1767,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Krossaýr düzüldi, ýöne bu amalda ne krossower penjiresi, ne-de işjeň kompozitor krossower tapyldy.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistikalar düzüldi, ýöne bu amalda statistika penjiresi tapylmady. Bu, döredijilik şowsuzlygyny kesgitlemeýär ýa-da başga bir Voidstrap amalyny aradan aýyrmaýar.</value>
+    <value>Statistikalar düzüldi, ýöne bu amalda statistika penjiresi tapylmady. Bu, döredijilik şowsuzlygyny kesgitlemeýär ýa-da başga bir MoonBlox amalyny aradan aýyrmaýar.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Serhetsiz müşderi monitory ýapýar</value>
@@ -1812,7 +1812,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Nusga alnan {0:HH:mm:ss.fff zzz}, her sekuntda täzelenýär we penjire üýtgeýär</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Bu okalyşlar bu Voidstrap amalyny suratlandyrýar. Başga bir prosese degişli Windows sanawda bolup bilmez.</value>
+    <value>Bu okalyşlar bu MoonBlox amalyny suratlandyrýar. Başga bir prosese degişli Windows sanawda bolup bilmez.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Statistikalar</value>
@@ -2054,7 +2054,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Bu hususy serwer, hasabyňyzy görüp bilýän serwer sanawynda ýok, şonuň üçin pleýer sanyny okap bolmaýar.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox diňe gol çekilen hasap bilen şahsy serwer pleýer sanlaryny paýlaşýar. Ony görmek üçin Voidstrap-deRoblox -e giriň.</value>
+    <value>Roblox diňe gol çekilen hasap bilen şahsy serwer pleýer sanlaryny paýlaşýar. Ony görmek üçin MoonBlox-deRoblox -e giriň.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox teleportlar we partiýalar üçin ulanylýan ätiýaçlandyrylan serwerleri görkezmeýär, şonuň üçin olaryň oýunçy sanyny okap bolmaýar.</value>
@@ -2087,7 +2087,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Hususy serwerler</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Sazlamalaryň tertibi</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Profiliň ady</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mysal: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mysal: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Profil ýazdyryň</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Saklanan profiller</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Profil ulanyň</value></data>
@@ -2099,8 +2099,8 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Profil ulanylyp bilinmedi we öňki sazlamalar dikeldilip bilinmedi.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Saklanan profil "{0}" -ni häzirki sazlamalaryňyz bilen çalyşyň?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>"{0}" ýatda saklandy</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" ulanyň? Bu, häzirki Voidstrap sazlamalaryňyzy we FastFlagsçalyşýar, soňra Voidstrap sazlamalaryny açýar.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Profil ulanyldy. Settingshli sazlamalar sahypalaryny täzelemek üçin Voidstrap-i täzeden açyň.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" ulanyň? Bu, häzirki MoonBlox sazlamalaryňyzy we FastFlagsçalyşýar, soňra MoonBlox sazlamalaryny açýar.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Profil ulanyldy. Settingshli sazlamalar sahypalaryny täzelemek üçin MoonBlox-i täzeden açyň.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Indi täzeden başlaň</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Saklanan "{0}" profilini pozuň? Häzirki sazlamalaryňyz bolşy ýaly galar.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>"{0}" öçürildi.</value></data>
@@ -2132,7 +2132,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel hasaba alyndy, ýöne programma faýllary ýok. Ony bejermek we aýyrmak üçin täzeden guruň</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Iň soňky SwiftTunnel goýberilişinde bu kompýuter üçin tassyklanan Windows gurnawçysy ýok</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Voidstrap maglumatlary nirede saklamalydygyny saýlaň</value>
+    <value>MoonBlox maglumatlary nirede saklamalydygyny saýlaň</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Bu diňe Roblox garaňky tertibinde işleýär.</value>
@@ -2183,10 +2183,10 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Ret etmek</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Bu üýtgetmäni ulanmak üçin Voidstrap-i täzeden açyň.</value>
+    <value>Bu üýtgetmäni ulanmak üçin MoonBlox-i täzeden açyň.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Robloxtygşytlandy we işe girizildi!</value>
+    <value>MoonBlox Robloxtygşytlandy we işe girizildi!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Üýtgeşmeler saklandy.</value>
@@ -2207,7 +2207,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Siziň hemmäňiz tutuldyňyz</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Bu ýerde Voidstrap-den heläkçilikler, ýalňyşlyklar we möhüm täzelenmeler görkezilýär.</value>
+    <value>Bu ýerde MoonBlox-den heläkçilikler, ýalňyşlyklar we möhüm täzelenmeler görkezilýär.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Öňe</value>
@@ -2222,7 +2222,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Logurnal bukjasyny açyň</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap surnallary</value>
+    <value>MoonBlox surnallary</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox surnallary</value>
@@ -2237,7 +2237,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Voidstrapgoldawy</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrap-i täzeden açyň</value>
+    <value>MoonBlox-i täzeden açyň</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Esasy sapak</value>
@@ -2249,7 +2249,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Öý görkezişleri Roblox oýunlaryny görkezýär we maslahat berýär. Başlamak üçin bir oýunda oýnamak saýlaň.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Esasy sazlamalar sahypalarynyň arasynda geçmek üçin gapdal paneli ulanyň. Gurnama, Roblox-yň işleýşine gözegçilik edýär we Daş görnüşi Voidstrap-yň keşbini üýtgedýär.</value>
+    <value>Esasy sazlamalar sahypalarynyň arasynda geçmek üçin gapdal paneli ulanyň. Gurnama, Roblox-yň işleýşine gözegçilik edýär we Daş görnüşi MoonBlox-yň keşbini üýtgedýär.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Bu düwmäni ulanyp, gapdal paneli nyşanlara ýykmak ýa-da sahypanyň atlaryny görkezmek üçin giňeltmek.</value>
@@ -2258,7 +2258,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Kitaphana siziň halas eden we ýakynda Roblox oýunlaryny oýnaýar. Topokarky setirdäki Sahypalar menýusyndan açyň.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>“Voidstrap Mods” jemgyýetçilik modalaryna göz aýlamaga mümkinçilik berýär. Bu ýere gaýdyp gelmek üçin ýokarky setirdäki Sahypalar menýusyny ulanyň.</value>
+    <value>“MoonBlox Mods” jemgyýetçilik modalaryna göz aýlamaga mümkinçilik berýär. Bu ýere gaýdyp gelmek üçin ýokarky setirdäki Sahypalar menýusyny ulanyň.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>«Modler» bölüminde «Düzelt» saýlaň, soňra bu zatlary sazlamak üçin «Örtükler» bölümini açyň. Sessiýa duralgasy, baş sahypanyň fon, ekranyň reňki we oýun gurallarynda.</value>
@@ -2363,7 +2363,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Fon suraty</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Voidstrap fon hökmünde şekil, wideo ýa-da GIF import ediň.</value>
+    <value>MoonBlox fon hökmünde şekil, wideo ýa-da GIF import ediň.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Importda şekil yşyklandyryşyndan düzüň. Ondan soň üýtgedip bilersiňiz.</value>
@@ -2375,7 +2375,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Fon hemme ýerde görkez</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Diňe esasy penjire däl, her Voidstrap penjiresiniň fonuny ulanýar.</value>
+    <value>Diňe esasy penjire däl, her MoonBlox penjiresiniň fonuny ulanýar.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Gar</value>
@@ -2393,7 +2393,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Penjiräniň burçlary</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Her Voidstrap penjiresiniň burçlary nähili tegelek.</value>
+    <value>Her MoonBlox penjiresiniň burçlary nähili tegelek.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Burç tegelekligi</value>
@@ -2417,13 +2417,13 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Penjiräniň fonunda</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Voidstrap penjireleriniň arkasyndaky materialy saýlaň.</value>
+    <value>MoonBlox penjireleriniň arkasyndaky materialy saýlaň.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Programma şrifti</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Voidstrap-iň hemmesinde ulanylýan şrifti üýtgediň.</value>
+    <value>MoonBlox-iň hemmesinde ulanylýan şrifti üýtgediň.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Şrift saýlaň ...</value>
@@ -2678,7 +2678,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Skybox dolandyryjysy</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Asman gutusyny bir gezek saýlaň. Voidstrap göçürip alýar we Roblox başlanda howpsuz ulanýar.</value>
+    <value>Asman gutusyny bir gezek saýlaň. MoonBlox göçürip alýar we Roblox başlanda howpsuz ulanýar.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skyörite skybox</value>
@@ -3197,7 +3197,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>NVIDIA FFlags diňe ösen ulanyjylar üçin</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Bu sazlamalar üýtgedýär NVIDIA sürüjiniň tertibi Roblox bilen işleýär. Nädogry baha sizi peseldip biler FPS, giriş gijikdirmesini goşuň, gykylyklara, wizual çişirmelere ýa-da heläkçilige sebäp boluň, hatda durup biler Roblox başyndan Üýtgeşmeler sizde saklanýar NVIDIA sürüji, şonuň üçin ýapanyňyzdan ýa-da aýyranyňyzdan soň galýarlar Voidstrap.</value>
+    <value>Bu sazlamalar üýtgedýär NVIDIA sürüjiniň tertibi Roblox bilen işleýär. Nädogry baha sizi peseldip biler FPS, giriş gijikdirmesini goşuň, gykylyklara, wizual çişirmelere ýa-da heläkçilige sebäp boluň, hatda durup biler Roblox başyndan Üýtgeşmeler sizde saklanýar NVIDIA sürüji, şonuň üçin ýapanyňyzdan ýa-da aýyranyňyzdan soň galýarlar MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Olary yzyna gaýtarmak üçin, Öňdebaryjy redaktory açyň we Roblox üçin her NVIDIA sazlamasyny sürüjiniň asyl ýerine goýýan NIP Reset ulanyň. Diňe bu ýerde täzeden düzüp bilmeýän bolsaňyz, NVIDIA draýwerleriňizi täzeläň ýa-da täzeden guruň.</value>
@@ -3230,7 +3230,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Arassalaýjy</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap giňişlikde tygşytlamak üçin köne maglumatlary aýyrar</value>
+    <value>MoonBlox giňişlikde tygşytlamak üçin köne maglumatlary aýyrar</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Faýllar haçan pozulmaly</value>
@@ -3251,10 +3251,10 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Köne gündelik faýllar öçüriler.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap surnallary</value>
+    <value>MoonBlox surnallary</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap surnallary pozular.</value>
+    <value>MoonBlox surnallary pozular.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox keşini arassalaň</value>
@@ -3281,7 +3281,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Roblox işlenmedik ýagdaýynda çeşmeleri azaldyň</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap serwer saýlawy</value>
+    <value>MoonBlox serwer saýlawy</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Işlet</value>
@@ -3293,7 +3293,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Näme goşulmaly</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Voidstrap tapýan serwerleriň arasynda nädip saýlaýar</value>
+    <value>MoonBlox tapýan serwerleriň arasynda nädip saýlaýar</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Serwerleri göçürmezden ozal soraň</value>
@@ -3311,7 +3311,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Iň gowy görülýän maglumat merkezi</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap muny hemişe ilki synap görer we diňe ýer ýok wagty yza çekiler</value>
+    <value>MoonBlox muny hemişe ilki synap görer we diňe ýer ýok wagty yza çekiler</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Maglumatlar merkezi</value>
@@ -3332,7 +3332,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Dostuňyza goşulanyňyzda sizi has ýakyn serwere geçirmegiň ýerine onuň serwerinde saklaň</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Hiç haçan şol ýerde goýulmaz ýaly birini öçüriň. Roblox sizi petiklenen maglumat merkezine salsa, Voidstrap sizi daşlaşdyrýar.</value>
+    <value>Hiç haçan şol ýerde goýulmaz ýaly birini öçüriň. Roblox sizi petiklenen maglumat merkezine salsa, MoonBlox sizi daşlaşdyrýar.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Şäher, sebit ýa-da ýurt boýunça gözläň</value>
@@ -3350,7 +3350,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Geçirilen oýunlar</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Bulary goşuň we Voidstrap adaty birleşýär we sizi hiç wagt göçürmeýär.</value>
+    <value>Bulary goşuň we MoonBlox adaty birleşýär we sizi hiç wagt göçürmeýär.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Oýun adyny gözläň ýa-da ýer idini goýuň</value>
@@ -3359,13 +3359,13 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Geçmek</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Hiç haçan Voidstrap-iň bu oýun üçin serwer saýlamagyna ýol bermäň</value>
+    <value>Hiç haçan MoonBlox-iň bu oýun üçin serwer saýlamagyna ýol bermäň</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Id belgisi</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Voidstrap bu oýun üçin serwerleri täzeden saýlasyn</value>
+    <value>MoonBlox bu oýun üçin serwerleri täzeden saýlasyn</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Ösen</value>
@@ -3383,13 +3383,13 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Çäklendiriň</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap bu köp täzeden birikdirilenden soň synanyşmagyny bes edýär, şonuň üçin hiç haçan aýlanmaz.</value>
+    <value>MoonBlox bu köp täzeden birikdirilenden soň synanyşmagyny bes edýär, şonuň üçin hiç haçan aýlanmaz.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>API-e goşulyň</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Haýsy Roblox ahyrky nokada goşulýar Voidstrap serwer ýerlerini soraýar. Diňe goşulmak işlemegi bes eden ýagdaýynda üýtgediň.</value>
+    <value>Haýsy Roblox ahyrky nokada goşulýar MoonBlox serwer ýerlerini soraýar. Diňe goşulmak işlemegi bes eden ýagdaýynda üýtgediň.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Doly ekran tertibi</value>
@@ -3533,10 +3533,10 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Toparlary boşluklar we düwmeler bilen bölüň.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linux-de, Snap Tap klawiaturany diňe Sober gönükdirilen mahaly alýar we öçüreniňizde yzyna berýär. Sober , Snap Tap açyk wagty X11-den başlaýar, şonuň üçin Voidstrap haçan gönükdirilendigini aýdyp biler.</value>
+    <value>Linux-de, Snap Tap klawiaturany diňe Sober gönükdirilen mahaly alýar we öçüreniňizde yzyna berýär. Sober , Snap Tap açyk wagty X11-den başlaýar, şonuň üçin MoonBlox haçan gönükdirilendigini aýdyp biler.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOS-de, Voidstrapüçin elýeterlilige rugsat beriň. “Snap Tap” klawiaturanyň ýerleşişine eýerýär, jübüt düwmeleri diňe Roblox gönükdirilen wagty üýtgedýär we öçüreniňizde ýa-da öçüreniňizde adaty girişi dikeldýär.</value>
+    <value>macOS-de, MoonBloxüçin elýeterlilige rugsat beriň. “Snap Tap” klawiaturanyň ýerleşişine eýerýär, jübüt düwmeleri diňe Roblox gönükdirilen wagty üýtgedýär we öçüreniňizde ýa-da öçüreniňizde adaty girişi dikeldýär.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Başlangyç we tarelka</value>
@@ -3596,7 +3596,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Locationerleşişini guruň</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Voidstrap gurlan ýerine süýşüriň. Doneerine ýetirilenden soň programma awtomatiki açylýar.</value>
+    <value>MoonBlox gurlan ýerine süýşüriň. Doneerine ýetirilenden soň programma awtomatiki açylýar.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Göz aýla ...</value>
@@ -3608,10 +3608,10 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Synag üçin täzelenmeler çap edilen badyna gurulýar. Bular adaty goýberilişlerden has az synagdan geçirilýär we döwüp biler, şonuň üçin ir gurmak islemeseňiz goýuň.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Roblox-ni Voidstrapbolmasa işe giriziň</value>
+    <value>Roblox-ni MoonBloxbolmasa işe giriziň</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Brauzeriňizden bir oýuna goşulmak göni Roblox açýar we Voidstrap-den başlamak Roblox başlansoň ýapylýar. Voidstrap oýnundaky örtükler we beýleki zatlar işlemegi bes edýär.</value>
+    <value>Brauzeriňizden bir oýuna goşulmak göni Roblox açýar we MoonBlox-den başlamak Roblox başlansoň ýapylýar. MoonBlox oýnundaky örtükler we beýleki zatlar işlemegi bes edýär.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tanaň</value>
@@ -3638,13 +3638,13 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Enjamlaryň tizlenmegi</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Voidstrapgörkezmek üçin GPU ulanýar. Utgaşyk ýa-da wideo ýadyny pes ulanmak üçin muny öçüriň.</value>
+    <value>MoonBloxgörkezmek üçin GPU ulanýar. Utgaşyk ýa-da wideo ýadyny pes ulanmak üçin muny öçüriň.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>“Voidstraps” nägileligini görkezýär RPC.</value>
+    <value>“MoonBloxs” nägileligini görkezýär RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Zawody täzeden düzmek</value>
@@ -3728,7 +3728,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Berýän arkasy</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Voidstrap bilen çekilen grafiki arkasyny saýlaýar. Awtomatiki ulgamyňyzyň goldaýan iň çalt birini saýlaýar. Muny üýtgetmek indiki gezek Voidstrap başlanda güýje girer.</value>
+    <value>MoonBlox bilen çekilen grafiki arkasyny saýlaýar. Awtomatiki ulgamyňyzyň goldaýan iň çalt birini saýlaýar. Muny üýtgetmek indiki gezek MoonBlox başlanda güýje girer.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Örtük</value>
@@ -3752,7 +3752,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Synag habarnamasy</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Ine, Voidstrap habarnamalary.</value>
+    <value>Ine, MoonBlox habarnamalary.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Synag habarnamasyny iberiň</value>
@@ -3821,7 +3821,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Çykyş tizligi</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap sözbaşy</value>
+    <value>MoonBlox sözbaşy</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Nyşanlar we gysga ýol ýatlatmasy Serweri yzarlaýar</value>
@@ -4256,7 +4256,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Gözleg bellikleri</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap sessiýasy</value>
+    <value>MoonBlox sessiýasy</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Bu serwerdäki dostlar</value>
@@ -4469,7 +4469,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Başga bir redaktorda açyň</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Şol ýerde saklamak, derrew Voidstrap täzelenýär.</value>
+    <value>Şol ýerde saklamak, derrew MoonBlox täzelenýär.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Gözleg opsiýalary</value>
@@ -4553,7 +4553,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Studiýa sessiýasy</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlagsulanyň</value>
+    <value>MoonBlox FastFlagsulanyň</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Redaktordan FastFlags Vinegar studiýa konfigurasiýasyna ýazýar.</value>
@@ -4637,7 +4637,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Bu oýny kitaphanaňyza goşuň</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Kitaphanaňyz boş. Voidstrap arkaly oýun oýnaň ýa-da gapdal panelden “PlaceId” -i goşuň.</value>
+    <value>Kitaphanaňyz boş. MoonBlox arkaly oýun oýnaň ýa-da gapdal panelden “PlaceId” -i goşuň.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Wakalar</value>
@@ -4847,13 +4847,13 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>NVIDIA SILK çarçuwasynyň tekizleýiş intensiwligini dolandyrýar.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Voidstrap we onuň jemgyýeti üçin giňeltmelere göz aýlaň we dolandyryň.</value>
+    <value>MoonBlox we onuň jemgyýeti üçin giňeltmelere göz aýlaň we dolandyryň.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Giňeldişleri gözläň</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Aktiwleri</value>
+    <value>MoonBlox Aktiwleri</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Çeşme sahypasyny açyň</value>
@@ -5009,7 +5009,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Rojo, giňeltmelerde açyň</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio plugin, giňeltmelerde açyk</value>
+    <value>MoonBlox Studio plugin, giňeltmelerde açyk</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Gurmak ýerini üýtgediň</value>
@@ -5024,7 +5024,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Esasy goşant goşanlar</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Voidstrap mümkin eden adamlar.</value>
+    <value>MoonBlox mümkin eden adamlar.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Hemmäni bir maksat bilen söýüň.</value>
@@ -5048,7 +5048,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Üçünji tarapyň habarnamalary</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Klassiki topbar görnüşi iki jemgyýetçilik rejesini täzeden gurýar. 2014 - 2015 topbar we oýun menýusynyň çeper eserleri we özüni alyp barşy HockuTM tarapyndan "2014 2015 Topbar we Menýu (Improvised GUI)" -den gelýär. Döwrebap topbagy gizlemek "NoGuiRBX, TopBar-y gizläň!" Einshine tarapyndan Bularyň ikisi hem Creative Commons BY NC ND 4.0 şertlerinde minnetdarlyk bilen ulanylýar, faýllary birleşdirilmän, göni GameBanana-dan göçürilýär we hiç bir ýazyjy Voidstrapbilen baglanyşykly däl.</value>
+    <value>Klassiki topbar görnüşi iki jemgyýetçilik rejesini täzeden gurýar. 2014 - 2015 topbar we oýun menýusynyň çeper eserleri we özüni alyp barşy HockuTM tarapyndan "2014 2015 Topbar we Menýu (Improvised GUI)" -den gelýär. Döwrebap topbagy gizlemek "NoGuiRBX, TopBar-y gizläň!" Einshine tarapyndan Bularyň ikisi hem Creative Commons BY NC ND 4.0 şertlerinde minnetdarlyk bilen ulanylýar, faýllary birleşdirilmän, göni GameBanana-dan göçürilýär we hiç bir ýazyjy MoonBloxbilen baglanyşykly däl.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar we menýu HockuTM</value>
@@ -5057,7 +5057,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Jemgyýet tertibi</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Community Mods, Kliko modloader üçin TheKliko tarapyndan goldanýan GameBanana we Kliko's Mods-dan Roblox iberişleriniň sanawyny görkezýär. Voidstrap ikisi bilen baglanyşykly däl ýa-da goldanylmaýar. Modhli modlar, suratlar we düşündirişler her sanawda hasaba alnan awtorlaryna degişlidir. Voidstrap diňe köpçülige açyk maglumatlary okaýar we hiç wagt adyňyzdan hiç zat ýüklemeýär.</value>
+    <value>Community Mods, Kliko modloader üçin TheKliko tarapyndan goldanýan GameBanana we Kliko's Mods-dan Roblox iberişleriniň sanawyny görkezýär. MoonBlox ikisi bilen baglanyşykly däl ýa-da goldanylmaýar. Modhli modlar, suratlar we düşündirişler her sanawda hasaba alnan awtorlaryna degişlidir. MoonBlox diňe köpçülige açyk maglumatlary okaýar we hiç wagt adyňyzdan hiç zat ýüklemeýär.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader / bazar</value>
@@ -5246,7 +5246,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Entek habar ýok</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Täze Voidstrap täzelenmeleri we bildirişleri şu ýerde görkeziler</value>
+    <value>Täze MoonBlox täzelenmeleri we bildirişleri şu ýerde görkeziler</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Ozal</value>
@@ -5468,7 +5468,7 @@ Bu çäklendirmeleri kabul etmek we dowam etmek üçin aşakda görkezilen takyk
     <value>Linux iş stoly integrasiýasy</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap programma menýusyna goşular we Roblox baglanyşyklary üçin hasaba alynar. Şeýle hem, iş stolunda işlediji döredip bilersiňiz.</value>
+    <value>MoonBlox programma menýusyna goşular we Roblox baglanyşyklary üçin hasaba alynar. Şeýle hem, iş stolunda işlediji döredip bilersiňiz.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Stol işledijisini dörediň</value>
@@ -5659,7 +5659,7 @@ Aýyrmagy täzeden synap görüň?</value>
     <value>Eýýäm döredilýän moduň gutarmagyna garaşmak</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Baş sahypanyň fonunda, Roblox baş ekrany görmek üçin macOS-de Ekrana ýazgy girişi gerek. Ulgam sazlamalarynda, Gizlinlik we Howpsuzlyk, Ekranda ýazgyda Voidstrap-e rugsat beriň, soňra Voidstrap-i täzeden açyň. Diňe Roblox penjiresini okaýar we hiç zady ýazdyrmaýar we ýatda saklamaýar.</value>
+    <value>Baş sahypanyň fonunda, Roblox baş ekrany görmek üçin macOS-de Ekrana ýazgy girişi gerek. Ulgam sazlamalarynda, Gizlinlik we Howpsuzlyk, Ekranda ýazgyda MoonBlox-e rugsat beriň, soňra MoonBlox-i täzeden açyň. Diňe Roblox penjiresini okaýar we hiç zady ýazdyrmaýar we ýatda saklamaýar.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod sahypalary</value>
@@ -5716,7 +5716,7 @@ roralňyşlyk: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Salgylanma döredip bilmedi.
 
-Voidstrap iş stolunyň bukjasyna ýazyp bilmedi.</value>
+MoonBlox iş stolunyň bukjasyna ýazyp bilmedi.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Döredilen salgylanma:
@@ -6292,7 +6292,7 @@ roralňyşlyk: {0}</value>
     <value>Linux-de global giriş ýazgysy / dev / giriş / hadysa * okalmagyny talap edýär. Düwmeler hasaba alynmasa, ulanyjyňyzy 'giriş' toparyna goşuň: sudo usermod -aG giriş $ USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Ulgam sazlamalary, Gizlinlik we howpsuzlyk, Giriş gözegçiligi bölüminde Voidstrap-i işlediň, soňra Voidstrap-i täzeden açyň. Şoňa çenli örtük diňe syçanjygyň basyşlaryna jogap berýär.</value>
+    <value>Ulgam sazlamalary, Gizlinlik we howpsuzlyk, Giriş gözegçiligi bölüminde MoonBlox-i işlediň, soňra MoonBlox-i täzeden açyň. Şoňa çenli örtük diňe syçanjygyň basyşlaryna jogap berýär.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Örtük stili</value>
@@ -6421,7 +6421,7 @@ roralňyşlyk: {0}</value>
     <value>Rosemary {0} gurnaldy</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Entek gurulmady, işe başlanyňyzda Voidstrap Rosemary gurýar</value>
+    <value>Entek gurulmady, işe başlanyňyzda MoonBlox Rosemary gurýar</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} taýýar</value>
@@ -6511,7 +6511,7 @@ roralňyşlyk: {0}</value>
     <value>Kitaphanada Roblox halanýanlaryny görkeziň</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Roblox-da halaýan oýunlaryňyzy Voidstrap kitaphanaňyza goşýar.</value>
+    <value>Roblox-da halaýan oýunlaryňyzy MoonBlox kitaphanaňyza goşýar.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Halaýan oýun täzeleniş duýduryşlary</value>
@@ -6549,7 +6549,7 @@ roralňyşlyk: {0}</value>
     <value>Şahsy serwerleriňizi ýüklemek</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Şahsy serwerleriňizi görmek üçin Voidstrap-de Roblox-e giriň.</value>
+    <value>Şahsy serwerleriňizi görmek üçin MoonBlox-de Roblox-e giriň.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox şahsy serwerleriňizi ibermedi. Bir salymdan gaýtadan synanyşyň.</value>
@@ -6795,7 +6795,7 @@ roralňyşlyk: {0}</value>
     <value>Roblox-a giriň</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Hasaba giriň ýa-da hasap dörediň. Voidstrap giren badyňyza tygşytlaýar.</value>
+    <value>Hasaba giriň ýa-da hasap dörediň. MoonBlox giren badyňyza tygşytlaýar.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Giriň</value>
@@ -6945,7 +6945,7 @@ roralňyşlyk: {0}</value>
     <value>Roblox ýapylyp bilinmedi. Özüňiz ýapyň we gaýtadan synanyşyň.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>{0} -ni Voidstrap-den aýyryň? Roblox hasabyňyz täsir etmeýär.</value>
+    <value>{0} -ni MoonBlox-den aýyryň? Roblox hasabyňyz täsir etmeýär.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Roblox-den çykdy</value>
@@ -6963,7 +6963,7 @@ roralňyşlyk: {0}</value>
     <value>Hiç</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Roblox penjiresine giriň ýa-da hasaba alyň. Voidstrap hasabyňyza giren badyňyza ýazdyrýar.</value>
+    <value>Roblox penjiresine giriň ýa-da hasaba alyň. MoonBlox hasabyňyza giren badyňyza ýazdyrýar.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Esc düwmesini basyň</value>
@@ -7008,7 +7008,7 @@ roralňyşlyk: {0}</value>
     <value>Synlary şu wagt ýükläp bolmaýar.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Plaginleri halamak, gözden geçirmek we neşir etmek üçin Voidstrap-de Roblox-e giriň.</value>
+    <value>Plaginleri halamak, gözden geçirmek we neşir etmek üçin MoonBlox-de Roblox-e giriň.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Synyňyz ýerleşdirildi</value>
@@ -7137,7 +7137,7 @@ roralňyşlyk: {0}</value>
     <value>MCP-ni goldaýan islendik AI programmasy muny hakyky wagtda okasyn we redaktirlesin</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Haýsy AI programmasyny Voidstrapbilen birikdirmelidigini saýlaň</value>
+    <value>Haýsy AI programmasyny MoonBloxbilen birikdirmelidigini saýlaň</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Birikdirildi</value>
@@ -7158,10 +7158,10 @@ roralňyşlyk: {0}</value>
     <value>Birikdirmek ...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>{0}birikdirildi. Voidstrapýüklemek üçin {0}-i täzeden açyň.</value>
+    <value>{0}birikdirildi. MoonBloxýüklemek üçin {0}-i täzeden açyň.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>{0}-a birigip bilmedim. Onuň konfigurasiýa faýly zaýalanmagy mümkin, Voidstrap gündeligine serediň.</value>
+    <value>{0}-a birigip bilmedim. Onuň konfigurasiýa faýly zaýalanmagy mümkin, MoonBlox gündeligine serediň.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Sazlamany göçürdi. AI programmaňyzyň MCP sazlamalaryna goýuň.</value>
@@ -7170,7 +7170,7 @@ roralňyşlyk: {0}</value>
     <value>Paneli göçürip alyp bolmaýar, gaýtadan synanyşyň.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} Voidstrapulanýar</value>
+    <value>{0} MoonBloxulanýar</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>{0}okamak</value>
@@ -7200,7 +7200,7 @@ roralňyşlyk: {0}</value>
     <value>Soňky üýtgeşmesini yzyna almak</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap-iň häzirki ýagdaýy</value>
+    <value>MoonBlox-iň häzirki ýagdaýy</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>sazlamalar</value>
@@ -7221,10 +7221,10 @@ roralňyşlyk: {0}</value>
     <value>saklanan hasaplar</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap problemalary</value>
+    <value>MoonBlox problemalary</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap görnüşi</value>
+    <value>MoonBlox görnüşi</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>surnallar</value>
@@ -7308,17 +7308,17 @@ roralňyşlyk: {0}</value>
     <value>Nyşanany import edip bolmady: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Voidstrap mod "{0}" açyň?
+    <value>MoonBlox mod "{0}" açyň?
 
 {1}
 
- Voidstrap modlary, Voidstrap-iň işleýşini üýtgedip, sazlamalaryny üýtgedip biler. Diňe ynanýan modlaryňyzy açyň.</value>
+ MoonBlox modlary, MoonBlox-iň işleýşini üýtgedip, sazlamalaryny üýtgedip biler. Diňe ynanýan modlaryňyzy açyň.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modlary</value>
+    <value>MoonBlox modlary</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Hiç hili Voidstrap mod entek panel açmady. Modleri mods bukjasyna salyň we olar awtomatiki ýüklenýärler.</value>
+    <value>Hiç hili MoonBlox mod entek panel açmady. Modleri mods bukjasyna salyň we olar awtomatiki ýüklenýärler.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Mods bukjasyny açyň</value>
@@ -7336,10 +7336,10 @@ roralňyşlyk: {0}</value>
     <value>Täze mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Voidstrap mod dörediň</value>
+    <value>MoonBlox mod dörediň</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Şablon saýlaň, bir at giriziň we derrew Voidstrap sazlamaga başlaň.</value>
+    <value>Şablon saýlaň, bir at giriziň we derrew MoonBlox sazlamaga başlaň.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Başlangyç şablon</value>
@@ -7381,7 +7381,7 @@ roralňyşlyk: {0}</value>
     <value>Synaglary işlediň</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Voidstrap mod "{0}" we ähli faýllaryny pozuň?</value>
+    <value>MoonBlox mod "{0}" we ähli faýllaryny pozuň?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Mod redaktory: {0}</value>
@@ -7438,7 +7438,7 @@ roralňyşlyk: {0}</value>
     <value>Nyşan faýllary (* .ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modlary (* .vsmod, * .zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox modlary (* .vsmod, * .zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Şol faýl dogry .ico nyşany däl.</value>
@@ -7461,7 +7461,7 @@ roralňyşlyk: {0}</value>
     <value>Hasaplaýjy we çalt nawigasiýa düwmeleri bolan panel.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Voidstrap gapdal paneline öz sahypasyny goşýar.</value>
+    <value>MoonBlox gapdal paneline öz sahypasyny goşýar.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Apphli programmany ýada salýar we ýakynlaşdyrma we bannerleri göni efirde üýtgedýär.</value>
@@ -7470,7 +7470,7 @@ roralňyşlyk: {0}</value>
     <value>Gapdal elementleriň nyşanlarynyň adyny üýtgedýär, gizleýär we üýtgedýär.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Bir panelden FastFlags we Voidstrap sazlamalaryny redaktirleýär.</value>
+    <value>Bir panelden FastFlags we MoonBlox sazlamalaryny redaktirleýär.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Roblox oýnuna reaksiýalar birleşýär we başlaýar.</value>
@@ -7519,7 +7519,7 @@ roralňyşlyk: {0}</value>
 
 {3}
 
-Voidstrap , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açmazdan ozal soraýar.</value>
+MoonBlox , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açmazdan ozal soraýar.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" gurup bolmady:
@@ -7532,7 +7532,7 @@ Voidstrap , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açma
     <value>Hasabyňyzdan çykyň</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Voidstrap-den (@{0}) çykmakçy. Dowam etmek isleýändigiňize ynanýarsyňyzmy?</value>
+    <value>MoonBlox-den (@{0}) çykmakçy. Dowam etmek isleýändigiňize ynanýarsyňyzmy?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Öz modlaryňyzy çap etmek üçin GitHub bilen giriň. Modleri gurmak üçin hasap gerek däl.</value>
@@ -7544,7 +7544,7 @@ Voidstrap , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açma
     <value>GitHubbilen giriň</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>GitHubaçyň, bu kody giriziň we Voidstraptassyklaň. Voidstrapdiňe köpçülikleýin ammarlaryňyza girmegi soraýar, şonuň üçin size çekiş haýyşlaryny açyp biler.</value>
+    <value>GitHubaçyň, bu kody giriziň we MoonBloxtassyklaň. MoonBloxdiňe köpçülikleýin ammarlaryňyza girmegi soraýar, şonuň üçin size çekiş haýyşlaryny açyp biler.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Kody göçüriň</value>
@@ -7559,13 +7559,13 @@ Voidstrap , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açma
     <value>Giriş işlemedi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bu modany Voidstrap mods kitaphanasyna çap ediň</value>
+    <value>Bu modany MoonBlox mods kitaphanasyna çap ediň</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}çap ediň</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap bu mody GitHub hasabyňyzdan @{0} ýükleýär we çekmek haýyşyny açýar. Hyzmat ediji ony hiç kim gurmazdan ozal gözden geçirýär we diňe hasabyňyz soňrak täzeläp biler.</value>
+    <value>MoonBlox bu mody GitHub hasabyňyzdan @{0} ýükleýär we çekmek haýyşyny açýar. Hyzmat ediji ony hiç kim gurmazdan ozal gözden geçirýär we diňe hasabyňyz soňrak täzeläp biler.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Modi barlamak</value>
@@ -7625,7 +7625,7 @@ Voidstrap , gurnamazdan ozal her faýly kitaphana garşy barlaýar we mody açma
     <value>Ady</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Bu Voidstrap modlary kitaphanadan çykaryldy we öçürildi:
+    <value>Bu MoonBlox modlary kitaphanadan çykaryldy we öçürildi:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Her niçigem bolsa guruň?</value>
     <value>Aýyr</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Bu mod, Roblox hasabyňyzy ulanmagy soraýar. Voidstrap isleglerini Roblox-e iberýär, şonuň üçin mod giriş gutapjygyňyzy hiç haçan görmeýär we hiç ýere iberip bilmeýär. Diňe maglumatlary okap biler, satyn alyp, söwda edip ýa-da sazlamalary üýtgedip bilmez. Diňe moda ynanýan bolsaňyz muňa rugsat beriň.</value>
+    <value>Bu mod, Roblox hasabyňyzy ulanmagy soraýar. MoonBlox isleglerini Roblox-e iberýär, şonuň üçin mod giriş gutapjygyňyzy hiç haçan görmeýär we hiç ýere iberip bilmeýär. Diňe maglumatlary okap biler, satyn alyp, söwda edip ýa-da sazlamalary üýtgedip bilmez. Diňe moda ynanýan bolsaňyz muňa rugsat beriň.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Roblox hasabyňyzy ulanýar (diňe okaň, girişiňizi hiç haçan görmeýär)</value>
@@ -7684,7 +7684,7 @@ Her niçigem bolsa guruň?</value>
 
 {0}
 
-Gabat gelýän modlar Roblox görnüşini ýa-da üýtgeşik hereket edip biler, ýöne bu Voidstrap-ny ýykyp bilmez. Bir zat nädogry görünýän bolsa, birini öçüriň.</value>
+Gabat gelýän modlar Roblox görnüşini ýa-da üýtgeşik hereket edip biler, ýöne bu MoonBlox-ny ýykyp bilmez. Bir zat nädogry görünýän bolsa, birini öçüriň.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Mod sazlamalary</value>
@@ -7696,13 +7696,13 @@ Gabat gelýän modlar Roblox görnüşini ýa-da üýtgeşik hereket edip biler,
     <value>Meseleleri arassalaň</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Mod kody</value>
+    <value>MoonBlox Mod kody</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Mod kody</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Voidstrap modlaryňyzyň koduna göz aýlaň we redaktirläň</value>
+    <value>MoonBlox modlaryňyzyň koduna göz aýlaň we redaktirläň</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Faýl</value>
@@ -7792,9 +7792,9 @@ Gabat gelýän modlar Roblox görnüşini ýa-da üýtgeşik hereket edip biler,
     <value>Suratlar|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Bu mod goşmaça güýç soraýar. Voidstrap-iň içinde öz koduny işledip, faýllary öz bukjasynda saklap ýa-da web penjirelerini açyp biler.
+    <value>Bu mod goşmaça güýç soraýar. MoonBlox-iň içinde öz koduny işledip, faýllary öz bukjasynda saklap ýa-da web penjirelerini açyp biler.
 
- Voidstrapprogrammalary, beýleki bukjalary we Roblox girişiňizi bloklaýar, ýöne gorag kämil däl. Diňe şu mody kimiň edenine doly ynanýan bolsaňyz dowam ediň. Mod üýtgese, sizden ýene soralar.
+ MoonBloxprogrammalary, beýleki bukjalary we Roblox girişiňizi bloklaýar, ýöne gorag kämil däl. Diňe şu mody kimiň edenine doly ynanýan bolsaňyz dowam ediň. Mod üýtgese, sizden ýene soralar.
 
 Rugsat beriň?</value>
   </data>
@@ -7997,7 +7997,7 @@ Rugsat beriň?</value>
     <value>Spotify hereketlendirijisi haçan başlamaly?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Voidstrap-yň içindäki pleýeri haçan başlajakdygyny saýlaň. Başla düwmesi ony hemişe başladýar.</value>
+    <value>MoonBlox-yň içindäki pleýeri haçan başlajakdygyny saýlaň. Başla düwmesi ony hemişe başladýar.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Diňe men Başla düwmesine basanymda</value>
@@ -8009,7 +8009,7 @@ Rugsat beriň?</value>
     <value>Men aýdym-saz pleýerini açanymda</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Voidstrap başlanynda</value>
+    <value>MoonBlox başlanynda</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Dur içindäki pleýeri ýapýar we onuň çalýan islendik Spotify aýdymyny bes edýär.</value>
@@ -8054,7 +8054,7 @@ Rugsat beriň?</value>
     <value>Spotify-y başlaň</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit Voidstrap üçin alfa giňeltmesidir we onuň üstünde henizem işlenýär.</value>
+    <value>Void Edit MoonBlox üçin alfa giňeltmesidir we onuň üstünde henizem işlenýär.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Ýazgylary Void Edit-de aç</value>
@@ -8288,7 +8288,7 @@ Rugsat beriň?</value>
     <value>Baha bermezden öň bu oýny oýnaň</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ses bermek üçin Voidstrap-da Roblox hasabyňyza giriň</value>
+    <value>Ses bermek üçin MoonBlox-da Roblox hasabyňyza giriň</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Iň aşak geçir</value>
@@ -8426,10 +8426,10 @@ Rugsat beriň?</value>
     <value>{0} sazlamalaryny saýlaň</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{2} programmasyndan {0} sazlama we {1} FastFlags getirildi. {3} sazlamanyň Voidstrap da laýyk sazlamasy ýokdy.</value>
+    <value>{2} programmasyndan {0} sazlama we {1} FastFlags getirildi. {3} sazlamanyň MoonBlox da laýyk sazlamasy ýokdy.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Bu sazlamalar Voidstrap gurnalanda ulanylar.</value>
+    <value>Bu sazlamalar MoonBlox gurnalanda ulanylar.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Sazlamalary getirip bolmady: {0}</value>
@@ -8458,7 +8458,7 @@ Oýunçylar: {2}</value>
     <value>Has giňişleýin</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Voidstrap-y yzarlaň, kömek alyň we taslamany goldaň.</value>
+    <value>MoonBlox-y yzarlaň, kömek alyň we taslamany goldaň.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Dostlar</value>
@@ -8536,7 +8536,7 @@ Oýunçylar: {2}</value>
     <value>Görkezjek dostlar ýok</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Dostlaryňyzy görmek üçin Voidstrap-de giriň</value>
+    <value>Dostlaryňyzy görmek üçin MoonBlox-de giriň</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox jogap bermedi, sähel salymdan gaýtadan synanyşyň</value>
@@ -8725,7 +8725,7 @@ Oýunçylar: {2}</value>
     <value>Goşulanyňda oýnuň nyşanyny ulan</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Başlatma penjiresinde Voidstrap nyşanynyň ýerine goşulýan oýnuňyzyň nyşanyny görkez.</value>
+    <value>Başlatma penjiresinde MoonBlox nyşanynyň ýerine goşulýan oýnuňyzyň nyşanyny görkez.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Doly ekran sözbaşy zolagyny gizle</value>
@@ -8749,14 +8749,14 @@ Oýunçylar: {2}</value>
     <value>FastFlags-iňiz Roblox-ni Vulkan-ny makul bilýär, ýöne Roblox VR diňe DirectX 11 bilen işleýär. Her niçigem bolsa VR-de işe başlamaly?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap SteamVR arkaly SteamVR gurýar we nauşnikde Roblox işe girizýär, ýöne käbir Voidstrap aýratynlyklary SteamVR-e ýetip bilmeýär:
+    <value>MoonBlox SteamVR arkaly SteamVR gurýar we nauşnikde Roblox işe girizýär, ýöne käbir MoonBlox aýratynlyklary SteamVR-e ýetip bilmeýär:
 
 • FPS hasaplaýjy, kreslo, klawişler we serwer maglumatlary ýaly örtükler nauşnigiň içinde görkezilmeýär
 • RiShade we beýleki kölegeler VR-de ulanylmaýar
 • Iki gezek hereket, Snap Tap we wirtual kontrol VR dolandyryjylary bilen işlemeýär
 • Adyň çyzgysy, penjiräni üýtgetmek we doly ekran görnüşleri diňe iş stolunyň aýnasyna täsir edýär
 • FPS gulpy açylmaýar, nauşnik çarçuwanyň tizligini kesgitleýär
-• SteamVR sazlamalary, täzelenmeler we öz örtükleri Voidstrap däl-de, Steam tarapyndan dolandyrylýar
+• SteamVR sazlamalary, täzelenmeler we öz örtükleri MoonBlox däl-de, Steam tarapyndan dolandyrylýar
 
 Indi SteamVR guruň?</value>
   </data>
@@ -9007,13 +9007,13 @@ Indi SteamVR guruň?</value>
     <value>FRM hil derejesini mejbury etmek käbir oýunlarda wizual meselelere sebäp bolup biler. Ony seresaplylyk bilen ulanyň.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap penjiresiniň hereketi</value>
+    <value>MoonBlox penjiresiniň hereketi</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Roblox işe girizilenden soň Voidstrap açyk galsyn</value>
+    <value>Roblox işe girizilenden soň MoonBlox açyk galsyn</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Roblox ýapylandan soň Voidstrap täzeden açylsyn</value>
+    <value>Roblox ýapylandan soň MoonBlox täzeden açylsyn</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL ygtyýarnamasy 3.0</value>
@@ -9151,7 +9151,7 @@ Indi SteamVR guruň?</value>
     <value>“Roblox” -yň gysga seslenmesini işjeňleşdiriň</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>“Roblox” we “Voidstrap” ikisi açyk bolanda biri-biriniň gözegçilik ediji seslenmelerini ýazyp bilerler.</value>
+    <value>“Roblox” we “MoonBlox” ikisi açyk bolanda biri-biriniň gözegçilik ediji seslenmelerini ýazyp bilerler.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Dolandyryjy titremäni we uýgunlaşdyrylan triggerleri sazlaň.</value>
@@ -9169,7 +9169,7 @@ Indi SteamVR guruň?</value>
     <value>Ýüklemek köp wagt alyp biler</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Roblox işe başlanda Voidstrap-y açyk saklaň, Roblox ýapylanda Baş sahypada açyň ýa-da ikisini hem ediň.</value>
+    <value>Roblox işe başlanda MoonBlox-y açyk saklaň, Roblox ýapylanda Baş sahypada açyň ýa-da ikisini hem ediň.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>General</value>
@@ -9388,7 +9388,7 @@ Indi SteamVR guruň?</value>
     <value>Çäklendirilmedik</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap ýokary öndürijilikli hereketlendiriji (hiliň ýitmegi)</value>
+    <value>MoonBlox ýokary öndürijilikli hereketlendiriji (hiliň ýitmegi)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Perokary öndürijilikli hereketlendirijini işlediň</value>
@@ -9415,7 +9415,7 @@ Indi SteamVR guruň?</value>
     <value>Poçta gutusy üç gezek buferlenmegi VSync duralgasyz ulanýar we NVIDIA öňünden görkezilen çarçuwanyň nobatyny 1 kadr bilen çäklendirýär.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sessiýa we Ekran</value>
+    <value>MoonBlox Linux Sessiýa we Ekran</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Mocktail işledilende onuň öňünde goýulýan mangohud ýa-da gamemoderun ýaly goşmaça buýruk prefiksi.</value>
@@ -9445,7 +9445,7 @@ Indi SteamVR guruň?</value>
     <value>Derrew</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap bu ýere gurnamagy gutaryp bilmedi.{0}
+    <value>MoonBlox bu ýere gurnamagy gutaryp bilmedi.{0}
 
 Başga bukjany saýlaň we gaýtadan synanyşyň.</value>
   </data>
@@ -9534,16 +9534,16 @@ Başga bukjany saýlaň we gaýtadan synanyşyň.</value>
     <value>Sober aýryp bolmady</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Steam kitaphanaňyza Roblox we Voidstrap goşmak üçin Iş stoly reodeimine geçiň, kitaphanasy täzelenen mahaly Steam bir salym ýapylmaly.</value>
+    <value>Steam kitaphanaňyza Roblox we MoonBlox goşmak üçin Iş stoly reodeimine geçiň, kitaphanasy täzelenen mahaly Steam bir salym ýapylmaly.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Roblox we Voidstrap çeper eserler bilen Steam kitaphanaňyza goşýar, şonuň üçin SteamOS we Steam Deck-de Oýun reodeiminden açylýar.</value>
+    <value>Roblox we MoonBlox çeper eserler bilen Steam kitaphanaňyza goşýar, şonuň üçin SteamOS we Steam Deck-de Oýun reodeiminden açylýar.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Elýeterlilik elýeterlidir. “Snap Tap” diňe Roblox ünsi jemlenen jübüt düwmeleri üýtgedýär.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ulgam sazlamalarynda, Gizlinlik we Howpsuzlyk, Elýeterlilikde Voidstrap-i işlediň. Bu ýere gaýdyp, ygtyýar berenden soň “Snap Tap” -y işlediň.</value>
+    <value>Ulgam sazlamalarynda, Gizlinlik we Howpsuzlyk, Elýeterlilikde MoonBlox-i işlediň. Bu ýere gaýdyp, ygtyýar berenden soň “Snap Tap” -y işlediň.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. “Roblox” ünsi jemlän mahaly “Snap Tap” klawiaturany alyp biler ýaly bir gezek girmäge rugsat beriň.</value>
@@ -9561,7 +9561,7 @@ Başga bukjany saýlaň we gaýtadan synanyşyň.</value>
     <value>Klawiatura tapylmady</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap heniz klawiaturaňyzy ulanyp bilmeýär</value>
+    <value>MoonBlox heniz klawiaturaňyzy ulanyp bilmeýär</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Klawiatura rugsady häzir berilsinmi? Parolyňyz bir gezek soralýar.</value>
@@ -10003,7 +10003,7 @@ RiShade açylsynmy?</value>
     <value>Fon suratyny saýlaň</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Voidstrap üçin täze gurnalýan ýeri saýlaň</value>
+    <value>MoonBlox üçin täze gurnalýan ýeri saýlaň</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>{0} ýerinden modlary ýüklenýär</value>
@@ -10057,7 +10057,7 @@ RiShade açylsynmy?</value>
     <value>Geçirilýär</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>VoidstrapClient papkanyzy tapyň</value>
+    <value>MoonBloxClient papkanyzy tapyň</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo taslama papkasyny saýlaň</value>
@@ -10066,7 +10066,7 @@ RiShade açylsynmy?</value>
     <value>Fast Flags öçürilendigi ýa-da diňe Roblox Studio üçin ulanylýandygy sebäpli, Roblox häzirlikçe öz dokumalaryny saklaýar.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap açylýar</value>
+    <value>MoonBlox açylýar</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Ýörite ölüm sesini saýlaň</value>
@@ -10237,7 +10237,7 @@ RiShade açylsynmy?</value>
     <value>ReShade Roblox-yň Vulkan render geçişlerine birigýär we çuňluk buferini swapchain suratlary bilen bile alýar, şonuň üçin çuňluk effektleri Roblox şeýderlerine degmezden işleýär.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Ilkinji gezek açanyňyzda Voidstrap resmi ReShade şeýder bukjasyny ýükleýär. Aşakda effektleri saýlaň, olar Roblox indiki gezek başlananda ulanylýar. Oýunda ReShade menýusyny açmak üçin Home, effektleri açmak ýa-da öçürmek üçin Scroll Lock basyň.</value>
+    <value>Ilkinji gezek açanyňyzda MoonBlox resmi ReShade şeýder bukjasyny ýükleýär. Aşakda effektleri saýlaň, olar Roblox indiki gezek başlananda ulanylýar. Oýunda ReShade menýusyny açmak üçin Home, effektleri açmak ýa-da öçürmek üçin Scroll Lock basyň.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Çuňluk tutmak</value>
@@ -10276,7 +10276,7 @@ RiShade açylsynmy?</value>
     <value>Ylham we karzlar</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap aşakdaky taslamalar we adamlar bolmasa bolmazdy. Hemmäňize sag boluň.</value>
+    <value>MoonBlox aşakdaky taslamalar we adamlar bolmasa bolmazdy. Hemmäňize sag boluň.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Ylham</value>
@@ -10315,7 +10315,7 @@ RiShade açylsynmy?</value>
     <value>Ygtyýarnamasy saklanan returnrqt tarapyndan.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>lepoco bilen, öz çeňňegimiz arkaly ulanylýan her Voidstrap penjiräniň aňyrsynda UI kitaphanasy.</value>
+    <value>lepoco bilen, öz çeňňegimiz arkaly ulanylýan her MoonBlox penjiräniň aňyrsynda UI kitaphanasy.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>crosire bilen, kölegäniň iş wagty RiShade işleýär.</value>
@@ -10357,10 +10357,10 @@ RiShade açylsynmy?</value>
     <value>Hasap amallary</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Voidstrap-dan aýyryň</value>
+    <value>MoonBlox-dan aýyryň</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Bu, Voidstrap-dan saklanan logini pozýar. Roblox hasabyňyz üýtgedilmedi.</value>
+    <value>Bu, MoonBlox-dan saklanan logini pozýar. Roblox hasabyňyz üýtgedilmedi.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Geleşikler</value>
@@ -10483,7 +10483,7 @@ RiShade açylsynmy?</value>
     <value>Ýapylanda başladyjy menýusyna dolan</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Sazlamalary Ýap ýa X düwmesi bilen ýapanyňyzda çykmagyň ýerine Voidstrap başladyjy menýusyna dolanýarsyňyz.</value>
+    <value>Sazlamalary Ýap ýa X düwmesi bilen ýapanyňyzda çykmagyň ýerine MoonBlox başladyjy menýusyna dolanýarsyňyz.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Elýeterli DualSense ýa-da Xbox kontrolleri ýok. Birini birikdiriň we işli bolsa, beýleki kontroller gurallaryny ýapyň.</value>
@@ -10546,13 +10546,13 @@ RiShade açylsynmy?</value>
     <value>Hemme zat taýýar</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap guruldy. Roblox ony ilkinji gezek işe girizeniňizde ýüklenip alnar.</value>
+    <value>MoonBlox guruldy. Roblox ony ilkinji gezek işe girizeniňizde ýüklenip alnar.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox hem şu ýere gurnalýar.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap sazlamalaryny we modlaryny şu ýerde saklaýar.</value>
+    <value>MoonBlox sazlamalaryny we modlaryny şu ýerde saklaýar.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>saýlamak üçin</value>
@@ -10801,7 +10801,7 @@ RiShade açylsynmy?</value>
     <value>RoReview bilen näsazlyk ýüze çykdy, birazdan täzeden synanyşyň</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>RoReview ulanmak üçin Voidstrap-da Roblox hasabyňyza giriň</value>
+    <value>RoReview ulanmak üçin MoonBlox-da Roblox hasabyňyza giriň</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Synyňyz pozulsynmy? Muny yzyna gaýtaryp bolmaýar.</value>
@@ -11050,7 +11050,7 @@ RiShade açylsynmy?</value>
     <value>Bu ýerde görkezere hiç kim ýok.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Dostlary, nyşanlary we onlaýn ýagdaýy görmek üçin Voidstrap içinde Roblox hasabyna giriň.</value>
+    <value>Dostlary, nyşanlary we onlaýn ýagdaýy görmek üçin MoonBlox içinde Roblox hasabyna giriň.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Bu profiliň käbir bölekleri ýüklenip bilinmedi.</value>
@@ -11080,7 +11080,7 @@ RiShade açylsynmy?</value>
     <value>Goşulma duýduryşlary açyk</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Bu ulanyjy islendik oýna goşulanda Voidstrap duýduryşyny alyň. Bu Voidstrap ýa-da Roblox açyk wagty we diňe ulanyjy näme oýnaýandygyny siziň bilen paýlaşsa işleýär.</value>
+    <value>Bu ulanyjy islendik oýna goşulanda MoonBlox duýduryşyny alyň. Bu MoonBlox ýa-da Roblox açyk wagty we diňe ulanyjy näme oýnaýandygyny siziň bilen paýlaşsa işleýär.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>{0} oýnuna goşuldy</value>
@@ -11095,6 +11095,6 @@ RiShade açylsynmy?</value>
     <value>{0} häzir siziň goşulyp biljek oýnuňyzda däl.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Voidstrap duýduryşlary öçük. Goşulma duýduryşlaryny almak üçin olary Sazlamalarda açyň.</value>
+    <value>MoonBlox duýduryşlary öçük. Goşulma duýduryşlaryny almak üçin olary Sazlamalarda açyň.</value>
   </data>
 </root>

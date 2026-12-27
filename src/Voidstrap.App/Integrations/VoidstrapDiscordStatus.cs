@@ -13,8 +13,6 @@ internal static class VoidstrapDiscordStatus
 
     private const string LogIdent = "DiscordRPC";
 
-    private const string DiscordInvite = "https://discord.gg/bzdbHHytFR";
-
     private static readonly TimeSpan SettleDelay = TimeSpan.FromSeconds(1);
 
     private static readonly DateTime SessionStart = DateTime.UtcNow;
@@ -243,7 +241,7 @@ internal static class VoidstrapDiscordStatus
         _confirmedClient = sender;
         _failureLogged = false;
         _clearedLogged = false;
-        App.Logger.WriteLine(LogIdent, "Discord confirmed the Voidstrap activity");
+        App.Logger.WriteLine(LogIdent, "Discord confirmed the MoonBlox activity");
     }
 
     private static void Client_OnReady(object sender, ReadyMessage e) => Post(() => OnReady(sender));
@@ -297,7 +295,7 @@ internal static class VoidstrapDiscordStatus
         if (!_clearedLogged)
         {
             _clearedLogged = true;
-            App.Logger.WriteLine(LogIdent, "Cleared the Voidstrap status and closed the connection");
+            App.Logger.WriteLine(LogIdent, "Cleared the MoonBlox status and closed the connection");
         }
     }
 
@@ -396,7 +394,7 @@ internal static class VoidstrapDiscordStatus
                 }
                 catch { }
                 _suppressed = true;
-                App.Logger.WriteLine(LogIdent, "Roblox is running, hid the Voidstrap status so the game status shows");
+                App.Logger.WriteLine(LogIdent, "Roblox is running, hid the MoonBlox status so the game status shows");
                 ForgetShown();
             }
             return;
@@ -444,7 +442,7 @@ internal static class VoidstrapDiscordStatus
         string image = VoidstrapPresence.IsWebUrl(context.ImageUrl) ? DiscordPresenceGuard.Key(context.ImageUrl) : "";
         string? link = VoidstrapPresence.IsWebUrl(context.ButtonUrl) ? context.ButtonUrl : null;
 
-        Assets assets = new() { LargeImageUrl = link ?? App.ProjectWebsite };
+        Assets assets = new() { LargeImageUrl = link ?? App.ProjectHelpLink };
         if (image.Length > 0)
         {
             (assets.LargeImageKey, assets.LargeImageText) = (image, details);
@@ -470,7 +468,7 @@ internal static class VoidstrapDiscordStatus
         DiscordRPC.Button[] buttons =
             link != null
                 ? [new() { Label = context.ButtonLabel, Url = link }, download]
-                : [download, new() { Label = Voidstrap.Utility.RpcText.Mark("Join the Discord"), Url = DiscordInvite }];
+                : [download, new() { Label = DiscordPresenceGuard.Label(Strings.Ui_About_BasedOnVoidstrap, Upstream.Name), Url = Upstream.Repository }];
         return new DiscordRPC.RichPresence
         {
             Details = details.Length >= 2 ? details : name,

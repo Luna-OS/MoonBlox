@@ -141,7 +141,7 @@ public static partial class McpTools
                             ReapplyAppTheme();
                         }
                     );
-                    return new McpToolResult($"Switched Voidstrap to the {theme} theme.");
+                    return new McpToolResult($"Switched MoonBlox to the {theme} theme.");
                 }
             case "list_profiles":
                 return new McpToolResult(
@@ -233,7 +233,7 @@ public static partial class McpTools
             }
         );
         string warnings = result.Warnings.Count > 0 ? " Warnings: " + string.Join(" ", result.Warnings.Take(3)) : "";
-        return new McpToolResult("Applied the theme to every open Voidstrap window. undo_last_change reverts it." + warnings);
+        return new McpToolResult("Applied the theme to every open MoonBlox window. undo_last_change reverts it." + warnings);
     }
 
     private static void ReapplyAppTheme()

@@ -2,7 +2,7 @@
   <FrameworkElement.Resources>
     <ResourceDictionary>
       <ResourceDictionary.MergedDictionaries>
-        <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Controls/ServerCardResources.xaml" />
+        <ResourceDictionary Source="/MoonBlox;component/UI/Elements/Controls/ServerCardResources.xaml" />
       </ResourceDictionary.MergedDictionaries>
       <BooleanToVisibilityConverter x:Key="BoolToVis" />
       <Style x:Key="LibraryShelfStyle" TargetType="{x:Type ItemsControl}">

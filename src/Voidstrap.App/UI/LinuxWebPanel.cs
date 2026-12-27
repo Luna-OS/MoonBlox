@@ -254,7 +254,7 @@ internal sealed class LinuxWebPanel : FrameworkElement, IDisposable
                 })
                 {
                     IsBackground = true,
-                    Name = "Voidstrap web panel"
+                    Name = "MoonBlox web panel"
                 };
 
                 _gtkThread.Start();

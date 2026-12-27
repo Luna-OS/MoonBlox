@@ -8,7 +8,7 @@ internal sealed class NvidiaDriverException(string action, NvStatus status) : Ex
 
 internal sealed unsafe class NvidiaDriverSession : IDisposable
 {
-    private const string FallbackProfile = "Voidstrap";
+    private const string FallbackProfile = "MoonBlox";
 
     private const int ReadChunk = 64;
 

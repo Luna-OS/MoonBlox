@@ -178,7 +178,7 @@ internal sealed partial class MusicIslandOverlayWindow : Window
     {
         Voidstrap.UI.CornerStyle.SetKeep(this, true);
         _interactive = interactive;
-        Title = "Voidstrap Music";
+        Title = "MoonBlox Music";
         AllowsTransparency = true;
         Background = Brushes.Transparent;
         WindowStyle = WindowStyle.None;

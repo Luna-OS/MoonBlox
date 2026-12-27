@@ -7,11 +7,11 @@ public static class EmulationBypassService
 {
     private const string LayersKeyPath = "SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Layers";
 
-    private const string BackupKeyPath = "Software\\Voidstrap\\EmulationBypass";
+    private const string BackupKeyPath = "Software\\MoonBlox\\EmulationBypass";
 
     private const string GpuPreferencesKeyPath = "Software\\Microsoft\\DirectX\\UserGpuPreferences";
 
-    private const string GpuBackupKeyPath = "Software\\Voidstrap\\EmulationBypass\\Gpu";
+    private const string GpuBackupKeyPath = "Software\\MoonBlox\\EmulationBypass\\Gpu";
 
     public static void RestoreCompatLayers()
     {

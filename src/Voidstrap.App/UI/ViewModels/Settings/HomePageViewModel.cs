@@ -224,8 +224,8 @@ namespace Voidstrap.UI.ViewModels.Pages
 
         public string SkipMatchmakerTooltip =>
             ExcludedFromMatchmaker
-                ? "Voidstrap joins this game normally. Click to let it pick servers again."
-                : "For games that put you in their own server when you pick a map or a village. Click so Voidstrap joins normally and never moves you.";
+                ? "MoonBlox joins this game normally. Click to let it pick servers again."
+                : "For games that put you in their own server when you pick a map or a village. Click so MoonBlox joins normally and never moves you.";
 
         public ICommand ToggleSkipMatchmakerCommand => new RelayCommand(ToggleSkipMatchmaker);
 
@@ -826,7 +826,7 @@ namespace Voidstrap.UI.ViewModels.Pages
         {
             List<DatacenterOption> global =
             [
-                new DatacenterOption { Key = "", Display = "Closest server (Auto)" },
+                new DatacenterOption { Key = "", Display = Strings.Ui_Home_ClosestServerAuto },
                 .. built.Where(o => o.Key.Length > 0),
             ];
             string saved = (App.Settings.Prop.VoidstrapMatchmakerPreferredDatacenter ?? "").Trim();

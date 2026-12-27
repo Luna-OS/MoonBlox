@@ -1047,11 +1047,11 @@ public partial class DiscordRichPresence : IDisposable
         string largeText = BuildServerText(activity.ServerType, reservedName, knownLocation);
         bool showAccount = App.Settings.Prop.ShowAccountOnRichPresence && activity.UserId > 0;
         string smallImage = App.RpcVoidstrapImageUrl;
-        string smallText = "Voidstrap";
+        string smallText = "MoonBlox";
         if (showAccount && smallImageTask.IsCompletedSuccessfully)
             (smallImage, smallText) = smallImageTask.Result;
         else if (showAccount && !string.IsNullOrEmpty(knownSmallKey))
-            (smallImage, smallText) = (knownSmallKey, knownSmallText ?? "Voidstrap");
+            (smallImage, smallText) = (knownSmallKey, knownSmallText ?? "MoonBlox");
         else if (showAccount)
             (smallImage, smallText) = (App.RpcLoadingImageUrl, string.Empty);
         await RefreshPartyCountAsync().ConfigureAwait(false);
@@ -1141,7 +1141,7 @@ public partial class DiscordRichPresence : IDisposable
             else if (gamePresence.Assets.SmallImageKey == App.RpcLoadingImageUrl && gamePresence.Assets.SmallImageKey == original.SmallImageKey)
             {
                 gamePresence.Assets.SmallImageKey = original.SmallImageKey = App.RpcVoidstrapImageUrl;
-                gamePresence.Assets.SmallImageText = original.SmallImageText = "Voidstrap";
+                gamePresence.Assets.SmallImageText = original.SmallImageText = "MoonBlox";
             }
             string imageSignature = BuildPresenceSignature(gamePresence);
             if (imageSignature != _lastPresenceSignature)
@@ -1326,7 +1326,7 @@ public partial class DiscordRichPresence : IDisposable
             string? cookie = RobloxCookie.Get();
             if (!string.IsNullOrEmpty(cookie))
                 request.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
-            request.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            request.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             using HttpResponseMessage response = await App.HttpClient.SendAsync(request, timeout.Token).ConfigureAwait(false);
             if (!response.IsSuccessStatusCode)
                 return (string.Empty, string.Empty);
@@ -1489,7 +1489,7 @@ public partial class DiscordRichPresence : IDisposable
                 idleToken = _gameCancellation?.Token ?? _lifetimeToken;
             ClearGameMessages();
             string smallImage = App.RpcVoidstrapImageUrl;
-            string smallText = "Voidstrap";
+            string smallText = "MoonBlox";
             try
             {
                 ActivityData data = _activityWatcher.Data;
@@ -1573,7 +1573,7 @@ public partial class DiscordRichPresence : IDisposable
                 return;
             _lastPresenceSignature = signature;
             UpdatePresence(force: true);
-            App.Logger.WriteLine("DiscordRichPresence", "Set idle presence (Inside Voidstrap).");
+            App.Logger.WriteLine("DiscordRichPresence", "Set idle presence (Inside MoonBlox).");
         }
     }
 
@@ -1706,7 +1706,7 @@ public partial class DiscordRichPresence : IDisposable
     {
         if (!App.Settings.Prop.ShowAccountOnRichPresence || userId <= 0 || token.IsCancellationRequested)
         {
-            return (key: App.RpcVoidstrapImageUrl, text: "Voidstrap");
+            return (key: App.RpcVoidstrapImageUrl, text: "MoonBlox");
         }
         try
         {
@@ -1715,7 +1715,7 @@ public partial class DiscordRichPresence : IDisposable
             UserDetails userDetails = await UserDetails.Fetch(userId, timeout.Token).ConfigureAwait(continueOnCapturedContext: false);
             if (userDetails?.Data == null)
             {
-                return (key: App.RpcVoidstrapImageUrl, text: "Voidstrap");
+                return (key: App.RpcVoidstrapImageUrl, text: "MoonBlox");
             }
             string avatar = Voidstrap.Utility.DiscordPresenceGuard.Key(userDetails.Thumbnail?.ImageUrl);
             return (
@@ -1725,7 +1725,7 @@ public partial class DiscordRichPresence : IDisposable
         }
         catch
         {
-            return (key: App.RpcVoidstrapImageUrl, text: "Voidstrap");
+            return (key: App.RpcVoidstrapImageUrl, text: "MoonBlox");
         }
     }
 

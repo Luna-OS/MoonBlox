@@ -66,7 +66,7 @@ public sealed partial class NewsPost : ObservableObject
 
     public bool HasLinks => Links.Count > 0;
 
-    public bool HasVotes => !string.IsNullOrEmpty(Id);
+    public bool HasVotes => false;
 
     public string VoteId => "news/" + Id;
 

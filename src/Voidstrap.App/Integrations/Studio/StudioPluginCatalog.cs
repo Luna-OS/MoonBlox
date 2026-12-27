@@ -82,7 +82,7 @@ public static partial class StudioPluginCatalog
         {
             Timeout = TimeSpan.FromSeconds(60),
         };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 

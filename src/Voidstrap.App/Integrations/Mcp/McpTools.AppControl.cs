@@ -14,9 +14,9 @@ public static partial class McpTools
         if (string.IsNullOrWhiteSpace(topic))
         {
             return new McpToolResult(
-                "Voidstrap documentation sections: "
+                "MoonBlox documentation sections: "
                     + string.Join(", ", McpGuides.TopicNames)
-                    + ". Call get_docs again with a topic to read it. Topic architecture covers the launch pipeline, the mods systems and every major service. Topic mod_api is the full $ API reference. Topic app_control covers live text and background control. Topic app_code covers reading and editing the app source inside Voidstrap."
+                    + ". Call get_docs again with a topic to read it. Topic architecture covers the launch pipeline, the mods systems and every major service. Topic mod_api is the full $ API reference. Topic app_control covers live text and background control. Topic app_code covers reading and editing the app source inside MoonBlox."
             );
         }
         string? doc = McpGuides.Get(topic);
@@ -86,7 +86,7 @@ public static partial class McpTools
                         string? file = McpArgs.String(args, "file");
                         if (string.IsNullOrWhiteSpace(file))
                             return new McpToolResult(
-                                "background_set needs file, the full path to an image or video. It is copied into the Voidstrap data folder.",
+                                "background_set needs file, the full path to an image or video. It is copied into the MoonBlox data folder.",
                                 true
                             );
                         double? gradient =
@@ -107,7 +107,7 @@ public static partial class McpTools
                 case "background_clear":
                     {
                         AppControl.ClearBackground();
-                        return new McpToolResult("Background removed, Voidstrap is back to its default look.");
+                        return new McpToolResult("Background removed, MoonBlox is back to its default look.");
                     }
                 default:
                     return new McpToolResult(
@@ -135,7 +135,7 @@ public static partial class McpTools
                     {
                         if (!AppSourceStore.Available)
                             return new McpToolResult(
-                                "This Voidstrap build does not carry the source list. Run a full build of Voidstrap to embed it.",
+                                "This MoonBlox build does not carry the source list. Run a full build of MoonBlox to embed it.",
                                 true
                             );
                         string? folder = McpArgs.String(args, "path");
@@ -196,7 +196,7 @@ public static partial class McpTools
                         return new McpToolResult(
                             "Saved an edited copy of "
                                 + path
-                                + ". The running app never changes, and the edit cannot crash or break it. Export all with the export action, build the exported folder, and replace Voidstrap to run the change. undo_last_change reverts the edit."
+                                + ". The running app never changes, and the edit cannot crash or break it. Export all with the export action, build the exported folder, and replace MoonBlox to run the change. undo_last_change reverts the edit."
                         );
                     }
                 case "reset":
@@ -245,7 +245,7 @@ public static partial class McpTools
                                 + written
                                 + " files to "
                                 + destination
-                                + ", including every edited copy. Open that folder, build Voidstrap.sln inside it, and the edits run for real."
+                                + ", including every edited copy. Open that folder, build MoonBlox.sln inside it, and the edits run for real."
                         );
                     }
                 default:

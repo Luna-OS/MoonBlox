@@ -4,7 +4,7 @@ namespace Voidstrap.Utility;
 
 internal static partial class ModInstallLink
 {
-    public const string Scheme = "voidstrap";
+    public const string Scheme = "moonblox";
 
     private static string PendingPath
     {
@@ -14,15 +14,15 @@ internal static partial class ModInstallLink
             {
                 string? xdgRuntime = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR");
                 if (!string.IsNullOrWhiteSpace(xdgRuntime) && Directory.Exists(xdgRuntime))
-                    return Path.Combine(xdgRuntime, "VoidstrapPendingModInstall");
+                    return Path.Combine(xdgRuntime, "MoonBloxPendingModInstall");
                 string? xdgCache = Environment.GetEnvironmentVariable("XDG_CACHE_HOME");
                 string cacheRoot = !string.IsNullOrWhiteSpace(xdgCache)
                     ? xdgCache
                     : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".cache");
                 if (!string.IsNullOrWhiteSpace(cacheRoot))
-                    return Path.Combine(cacheRoot, "voidstrap", "PendingModInstall");
+                    return Path.Combine(cacheRoot, "moonblox", "PendingModInstall");
             }
-            return Path.Combine(Path.GetTempPath(), "VoidstrapPendingModInstall");
+            return Path.Combine(Path.GetTempPath(), "MoonBloxPendingModInstall");
         }
     }
 

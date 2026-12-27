@@ -111,7 +111,7 @@ namespace Voidstrap.Integrations.RiShade
         private static async Task ProvisionRuntimeAsync()
         {
             const string LOG_IDENT = "StudioReShadeSetup::ProvisionRuntimeAsync";
-            string stagingDir = Path.Combine(Path.GetTempPath(), "Voidstrap-StudioReShade-" + Guid.NewGuid().ToString("N"));
+            string stagingDir = Path.Combine(Path.GetTempPath(), "MoonBlox-StudioReShade-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(stagingDir);
             try
             {
@@ -126,7 +126,7 @@ namespace Voidstrap.Integrations.RiShade
                         throw new InvalidDataException("The ReShade setup download failed its pinned SHA 256 check");
                 }
 
-                string appExe = Environment.ProcessPath ?? throw new InvalidOperationException("Voidstrap's executable path is unavailable");
+                string appExe = Environment.ProcessPath ?? throw new InvalidOperationException("MoonBlox's executable path is unavailable");
                 string targetExe = Path.Combine(stagingDir, "StudioReShadeTarget.exe");
                 File.Copy(appExe, targetExe);
 
@@ -190,7 +190,7 @@ namespace Voidstrap.Integrations.RiShade
         private static async Task InstallShadersAsync()
         {
             const string LOG_IDENT = "StudioReShadeSetup::InstallShadersAsync";
-            string stagingDir = Path.Combine(Path.GetTempPath(), "Voidstrap-StudioShaders-" + Guid.NewGuid().ToString("N"));
+            string stagingDir = Path.Combine(Path.GetTempPath(), "MoonBlox-StudioShaders-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(stagingDir);
             try
             {

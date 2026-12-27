@@ -66,7 +66,7 @@ namespace Voidstrap.Integrations.RiShade
                         {
                             App.Logger.WriteLine(
                                 LogIdent,
-                                "Studio already has a dxgi.dll that Voidstrap did not install, it is left untouched"
+                                "Studio already has a dxgi.dll that MoonBlox did not install, it is left untouched"
                             );
                             return;
                         }

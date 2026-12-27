@@ -172,7 +172,7 @@ namespace Voidstrap.UI.Elements.Crosshair
                 CrosshairCanvas.Opacity = _screenDragHidden ? 0 : 1;
                 Voidstrap.Integrations.Overlays.LinuxOverlaySurface.ReleaseMainWindowClaim(this);
 
-                Title = "Voidstrap Crosshair";
+                Title = "MoonBlox Crosshair";
                 WindowStyle = WindowStyle.None;
                 AllowsTransparency = true;
                 Background = Brushes.Transparent;

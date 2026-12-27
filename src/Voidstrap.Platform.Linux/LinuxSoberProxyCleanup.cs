@@ -77,7 +77,7 @@ public static class LinuxSoberProxyCleanup
 				output.Add(line);
 			}
 
-			string temporary = path + ".voidstrap.tmp";
+			string temporary = path + ".moonblox.tmp";
 			File.WriteAllLines(temporary, output);
 			File.Move(temporary, path, true);
 		}

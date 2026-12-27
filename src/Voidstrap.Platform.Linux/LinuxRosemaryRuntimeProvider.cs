@@ -27,7 +27,7 @@ public sealed class LinuxRosemaryRuntimeProvider : IRobloxRuntimeProvider
 	public CapabilityDescriptor PrerequisiteCapability => LinuxRosemary.IsSupportedHost
 		? LinuxRosemary.IsRuntimeInstalled
 			? new CapabilityDescriptor(_feature, CapabilityState.Experimental, "Roblox runs through Rosemary", null, true)
-			: new CapabilityDescriptor(_feature, CapabilityState.RequiresExternalRuntime, "Rosemary is not installed. Voidstrap downloads it automatically on the first launch.", "Install Rosemary", true)
+			: new CapabilityDescriptor(_feature, CapabilityState.RequiresExternalRuntime, "Rosemary is not installed. MoonBlox downloads it automatically on the first launch.", "Install Rosemary", true)
 		: new CapabilityDescriptor(_feature, CapabilityState.Unavailable, "Rosemary only runs on x86_64 FreeBSD, this machine is " + RuntimeInformation.OSArchitecture);
 
 	public Task<RuntimeInstallation> FindInstallationAsync(CancellationToken cancellationToken = default)

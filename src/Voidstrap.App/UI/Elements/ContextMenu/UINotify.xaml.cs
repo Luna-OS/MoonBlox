@@ -64,7 +64,7 @@ namespace Voidstrap.UI.Elements.Overlay
 
         public NotificationWindow()
         {
-            Title = "Voidstrap Notification";
+            Title = "MoonBlox Notification";
             Voidstrap.UI.CornerStyle.SetKeep(this, true);
             InitializeComponent();
             PortableOverlay.Prepare(this, compositeIntoGame: true);
@@ -121,7 +121,7 @@ namespace Voidstrap.UI.Elements.Overlay
             }
             int separator = message.IndexOf('\n');
             ShowNotification(
-                separator < 0 ? "Voidstrap" : message[..separator],
+                separator < 0 ? "MoonBlox" : message[..separator],
                 separator < 0 ? message : message[(separator + 1)..],
                 image,
                 durationSeconds,
@@ -135,7 +135,7 @@ namespace Voidstrap.UI.Elements.Overlay
             BitmapSource? image,
             double durationSeconds,
             BitmapSource? flag,
-            string status = "Voidstrap",
+            string status = "MoonBlox",
             CancellationToken token = default,
             Voidstrap.UI.NotificationKind kind = Voidstrap.UI.NotificationKind.General
         )
@@ -566,7 +566,7 @@ namespace Voidstrap.UI.Elements.Overlay
             if (_closed || _isProcessing)
                 return;
 
-            NotificationText.Text = "Voidstrap\nServer location • 0 players";
+            NotificationText.Text = "MoonBlox\nServer location • 0 players";
             NotificationBorder.Opacity = 1;
             TimeSpan length = TimeSpan.FromMilliseconds(LinuxWarmMs);
             DoubleAnimation slide = new(_slideDistance, 0, TimeSpan.FromMilliseconds(IntroSlideMs))
@@ -1076,7 +1076,7 @@ namespace Voidstrap.UI.Elements.Overlay
         {
             if (!Voidstrap.Utility.Platform.IsWindows)
             {
-                Title = "Voidstrap Notification";
+                Title = "MoonBlox Notification";
                 PortableOverlay.Handle(this);
                 return;
             }
@@ -1171,7 +1171,7 @@ namespace Voidstrap.UI.Elements.Overlay
         private sealed partial class NotificationItem
         {
             public string Title { get; set; } = string.Empty;
-            public string Status { get; set; } = "Voidstrap";
+            public string Status { get; set; } = "MoonBlox";
             public CancellationToken Token { get; set; }
             public string Text { get; set; } = null!;
             public BitmapSource? Image { get; set; }

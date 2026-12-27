@@ -18,7 +18,7 @@ namespace Voidstrap.Integrations.Overlays
     internal sealed partial class OverlayCompositor
     {
         private const string ClassName = "VoidstrapOverlayCompositor";
-        private const string CaptureWindowName = "Voidstrap Game Output";
+        private const string CaptureWindowName = "MoonBlox Game Output";
         private const string LOG_IDENT = "Overlays";
         private const int HudX = 18;
         private const int HudY = 120;
@@ -526,7 +526,7 @@ namespace Voidstrap.Integrations.Overlays
             _recordingVisible = visible;
             App.Logger.WriteLine(
                 LOG_IDENT,
-                visible ? "OBS output ready as Voidstrap Game Output" : "OBS output paused while screen capture fallback prevents feedback"
+                visible ? "OBS output ready as MoonBlox Game Output" : "OBS output paused while screen capture fallback prevents feedback"
             );
         }
 

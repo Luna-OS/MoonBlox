@@ -121,7 +121,7 @@
     <value>Ni allaiVoidstrap ddileu llwybro AssetWarp dros ben o'r ffeil gwesteiwr Windows . Ni fydd Roblox yn gallu llwytho gweadau nac asedau eraill nes iddo gael ei ddileu. RhedegVoidstrap fel gweinyddwr i'w glirio.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>MaeRoblox wedi clytio Flesion ac AssetWarp, felly nid ydynt yn gweithio mwyach. Mae Voidstrap bellach yn dileu popeth AssetWarp sydd ar ôl ar eich system, gan gynnwys ei gyfluniadau, storfa a thystysgrif diogelwch.
+    <value>MaeRoblox wedi clytio Flesion ac AssetWarp, felly nid ydynt yn gweithio mwyach. Mae MoonBlox bellach yn dileu popeth AssetWarp sydd ar ôl ar eich system, gan gynnwys ei gyfluniadau, storfa a thystysgrif diogelwch.
 
 ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orffen y glanhau fel bodRoblox yn rhedeg fel arfer.</value>
   </data>
@@ -129,22 +129,22 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>Mae Roblox yn dweud bod rhedeg mwy nag un Roblox ar yr un pryd yn torri ei Delerau Defnyddio. Gallai eich cyfrif gael ei gymedroli am hynny.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Cafodd ail Roblox ei gychwyn, felly caeodd Voidstrap ef.</value>
+    <value>Cafodd ail Roblox ei gychwyn, felly caeodd MoonBlox ef.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Mae mwy nag un Roblox yn rhedeg. Caewch yr un ychwanegol.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Ni chychwynnodd Voidstrap {0} oherwydd gallai agor ail Roblox.</value>
+    <value>Ni chychwynnodd MoonBlox {0} oherwydd gallai agor ail Roblox.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Rhaid i chi osod Voidstrap yn gyntaf cyn dadosod.</value>
+    <value>Rhaid i chi osod MoonBlox yn gyntaf cyn dadosod.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
     <value>Nid oes ganVoidstrap ddigon o le ar y ddisg i lawrlwytho a gosod Roblox. Rhyddhewch ychydig o le ar y ddisg a cheisiwch eto.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Wrthi'n cymhwyso addasiadau Voidstrap ...</value>
+    <value>Wrthi'n cymhwyso addasiadau MoonBlox ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Wrthi'n ffurfweddu {product}...</value>
@@ -340,7 +340,7 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>MaeVoidstrap wedi dadosod yn llwyddiannus</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>MaeRoblox yn rhedeg ar hyn o bryd, ond rhaid ei gau cyn dadosod Voidstrap. Hoffech chi gauRoblox nawr?</value>
+    <value>MaeRoblox yn rhedeg ar hyn o bryd, ond rhaid ei gau cyn dadosod MoonBlox. Hoffech chi gauRoblox nawr?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>MaeRoblox yn gofyn am ddefnyddio cydrannau Windows Media Foundation. Mae'n ymddangos eich bod yn eu colli, mae'n debyg oherwydd eich bod yn defnyddio rhifyn N o Windows . Gosodwch nhw yn gyntaf, ac yna lansiwchRoblox .</value>
@@ -488,7 +488,7 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>Methu ymuno â'r gweinydd hwnnw</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Mewngofnodwch trwy Gosodiadau&gt; Server Matchmaker fel y gall Voidstrap ddarganfod ble mae pob gweinydd</value>
+    <value>Mewngofnodwch trwy Gosodiadau&gt; Server Matchmaker fel y gall MoonBlox ddarganfod ble mae pob gweinydd</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Nid oedd modd dod o hyd i'ch lleoliad, felly ni all gweinyddwyr gael eu rhestru yn ôl ping</value>
@@ -567,12 +567,12 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>Digwyddodd eithriad wrth redeg Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Gwiriwch y [Voidstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
+    <value>Gwiriwch y [MoonBlox Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
 
 Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â chopi o'r ffeil log a grëwyd.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Eithriad Voidstrap</value>
+    <value>Eithriad MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Custom</value>
@@ -587,10 +587,10 @@ Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Clasurol)</value>
+    <value>MoonBlox (Clasurol)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Gwydr)</value>
+    <value>MoonBlox (Gwydr)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Etifeddiaeth (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â
     <value>Glas</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
     <value>MaeVoidstrap wedi'i uwchraddio i fersiwn newydd</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Mae'r fersiwn o Voidstrap rydych chi wedi'i lansio yn wahanol i'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
+    <value>Mae'r fersiwn o MoonBlox rydych chi wedi'i lansio yn wahanol i'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
 Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -790,7 +790,7 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>Teitl</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Ffurfweddwch sut y dylai Voidstrap edrych.</value>
+    <value>Ffurfweddwch sut y dylai MoonBlox edrych.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Thema Fyd-eang</value>
@@ -811,10 +811,10 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>ByddVoidstrap yn gwirio ac yn diweddaru ei hun yn awtomatig wrth lansio Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Diweddaru Voidstrapyn awtomatig</value>
+    <value>Diweddaru MoonBloxyn awtomatig</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Ffurfweddwch beth ddylai Voidstrap ei wneud wrth lansio Roblox.</value>
+    <value>Ffurfweddwch beth ddylai MoonBlox ei wneud wrth lansio Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>ByddRoblox yn cael ei osod yn ffres ar y lansiad nesaf.</value>
@@ -896,7 +896,7 @@ PEIDIWCH â defnyddio hwn i fewnforio "rhestrau baner" mawr a wneir gan bobl era
     <value>Ni ellir gosodVoidstrap yma. Dewiswch leoliad gwahanol, neu trowch at ddefnyddio'r lleoliad rhagosodedig trwy glicio ar y botwm ailosod.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mae'r ffolder rydych chi wedi dewis gosod Voidstrap iddo eisoes yn bodoli ac NID yw'n wag. Argymhellir yn gryf bod Voidstrap yn cael ei osod yn ei ffolder annibynnol ei hun.
+    <value>Mae'r ffolder rydych chi wedi dewis gosod MoonBlox iddo eisoes yn bodoli ac NID yw'n wag. Argymhellir yn gryf bod MoonBlox yn cael ei osod yn ei ffolder annibynnol ei hun.
 
 Awgrymir newid i'r lleoliad canlynol:
 {0}
@@ -960,7 +960,7 @@ Bydd dewis 'Na' yn anwybyddu'r rhybudd hwn ac yn parhau â'r gosodiad.</value>
     <value>Peidiwch â gadael i ap bwrdd gwaith</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Yn caniatáu i Voidstrap ganfod pa gêm Roblox rydych chi'n ei chwarae. Efallai y bydd angen hyn ar rai nodweddion.</value>
+    <value>Yn caniatáu i MoonBlox ganfod pa gêm Roblox rydych chi'n ei chwarae. Efallai y bydd angen hyn ar rai nodweddion.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Galluogi olrhain gweithgaredd</value>
@@ -1061,7 +1061,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Cyfieithu Iaith yn Awtomatig</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Cyfieithwch y rhyngwyneb Voidstrap cyfan i unrhyw iaith. Defnyddir cyfieithiadau brodorol yn gyntaf, a chyfieithir y testun sy'n weddill yn fyw.</value>
+    <value>Cyfieithwch y rhyngwyneb MoonBlox cyfan i unrhyw iaith. Defnyddir cyfieithiadau brodorol yn gyntaf, a chyfieithir y testun sy'n weddill yn fyw.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Newydd)</value>
@@ -1070,7 +1070,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Rendro a Graffeg</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Caniatáu i Voidstrap reoli Fast Flags</value>
+    <value>Caniatáu i MoonBlox reoli Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Bydd analluogi hyn yn atal unrhyw beth sydd wedi'i ffurfweddu yma rhag cael ei gymhwyso i Roblox.</value>
@@ -1101,7 +1101,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Ni fydd ffeil log yn cael ei ysgrifennu ar gyfer y lansiad hwn oherwydd nid yw Voidstrap yn gallu ysgrifennu i'r ffolder yn '{0}'</value>
+    <value>Ni fydd ffeil log yn cael ei ysgrifennu ar gyfer y lansiad hwn oherwydd nid yw MoonBlox yn gallu ysgrifennu i'r ffolder yn '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Diofyn</value>
@@ -1144,7 +1144,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Eicon Dewislen Cychwyn</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Ffurfweddu gosodiadau Voidstrap</value>
+    <value>Ffurfweddu gosodiadau MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak gyda'r holl nodweddion sydd ganddo i'w cynnig</value>
@@ -1156,10 +1156,10 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Bydd yn eich gollwng i'r app bwrdd gwaith unwaith y bydd popeth wedi'i wneud</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Dadosod Voidstrap</value>
+    <value>Dadosod MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Bydd dadosod Voidstrap yn ei dynnu o'ch system ac yn adfer y lansiwr Roblox rhagosodedig os yw'n dal i gael ei osod. 
+    <value>Bydd dadosod MoonBlox yn ei dynnu o'ch system ac yn adfer y lansiwr Roblox rhagosodedig os yw'n dal i gael ei osod. 
  
 Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau'n awtomatig unwaith y caiff ei ryddhau.</value>
   </data>
@@ -1167,7 +1167,7 @@ Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau
     <value>Cadwch fy gosodiadau a mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Byddant yn cael eu cadw lle gosodwyd Voidstrap , a byddant yn cael eu hadfer yn awtomatig wrth ailosod.</value>
+    <value>Byddant yn cael eu cadw lle gosodwyd MoonBlox , a byddant yn cael eu hadfer yn awtomatig wrth ailosod.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Dadosod</value>
@@ -1179,13 +1179,13 @@ Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau
     <value>Nid oeddVoidstrap yn gallu creu llwybrau byr ar gyfer y ddewislen Penbwrdd a Chychwyn. Ceisiwch eu creu yn nes ymlaen trwy'r gosodiadau.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Gwiriwch y [Voidstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
+    <value>Gwiriwch y [MoonBlox Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
 
-Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi gwybod i faterion GitHub Voidstrap am hyn, gan mai adeilad answyddogol yw hwn.</value>
+Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi gwybod i faterion GitHub MoonBlox am hyn, gan mai adeilad answyddogol yw hwn.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Ffurfweddu sut y gellir lansio Voidstrap yn rhwydd.</value>
+    <value>Ffurfweddu sut y gellir lansio MoonBlox yn rhwydd.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Cyffredinol</value>
@@ -1215,7 +1215,7 @@ Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi
     <value>Arhoswch i'r dadosod orffen.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Ynglŷn â Voidstrap</value>
+    <value>Ynglŷn â MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Trwyddedau</value>
@@ -1225,7 +1225,7 @@ Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi
     <value>Cyfieithwyr</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Mae'r fersiwn o Voidstrap rydych chi wedi'i lansio yn hŷn na'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
+    <value>Mae'r fersiwn o MoonBlox rydych chi wedi'i lansio yn hŷn na'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
 Gall problemau godi ac efallai y bydd eich gosodiadau'n cael eu newid. Argymhellir ailosod.
 Ydych chi'n siŵr eich bod am barhau?</value>
   </data>
@@ -1259,7 +1259,7 @@ Ydych chi'n siŵr eich bod am barhau?</value>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
     <value>MaeVoidstrap wedi'i osod yn y lleoliad hwn o'r blaen ac mae'n dal i fod yn bresennol, fodd bynnag ni all y gosodwr drosysgrifo'r hen weithredadwy. 
  
-Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich system, ac yna ceisiwch ei osod eto wedyn.</value>
+Dilëwch MoonBlox.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich system, ac yna ceisiwch ei osod eto wedyn.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ddim ar gael</value>
@@ -1274,7 +1274,7 @@ Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich s
     <value>Ffurfweddu paramedrau cymhwysiad fel ymddygiad graddio DPI ac [optimeiddio sgrin lawn] ({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Nid ywRoblox wedi'i osod eto. LansiwchRoblox gan ddefnyddio Voidstrap o leiaf unwaith cyn ceisio defnyddio'r opsiwn hwn.</value>
+    <value>Nid ywRoblox wedi'i osod eto. LansiwchRoblox gan ddefnyddio MoonBlox o leiaf unwaith cyn ceisio defnyddio'r opsiwn hwn.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Ydych chi'n siŵr eich bod am ganslo'r gosodiad?</value>
@@ -1292,7 +1292,7 @@ Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich s
     <value>Echdynnu eiconau Roblox i ffolder</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Yn eich galluogi i ddefnyddio ystod Voidstrapo eiconau Roblox ar gyfer eich llwybrau byr. [Gweler sut.]({0})</value>
+    <value>Yn eich galluogi i ddefnyddio ystod MoonBloxo eiconau Roblox ar gyfer eich llwybrau byr. [Gweler sut.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
     <value>Nid ywVoidstrap yn gallu ysgrifennu at y Gofrestrfa Windows . Mae gwrthfeirws yn debygol o ymyrryd ac achosi problemau. Gwiriwch i wneud yn siŵr nad oes unrhyw beth a fyddai'n cyfyngu ar weithrediadVoidstrap .</value>
@@ -1355,7 +1355,7 @@ Hoffech chi alluogi modd prawf?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Newid gosodiadau lleoli a gosod ar gyfer Roblox &amp; Voidstrap.</value>
+    <value>Newid gosodiadau lleoli a gosod ar gyfer Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Fersiwn</value>
@@ -1406,7 +1406,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Neges</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Diolch am ddefnyddio Bloxshade gyda Voidstrap</value>
+    <value>Diolch am ddefnyddio Bloxshade gyda MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Mae cymorth Bloxshade wedi'i alluogi</value>
@@ -1424,10 +1424,10 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Copïo testun</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Bydd cyflymiad caledwedd yn cael ei analluogi y tro nesaf y bydd Voidstrap yn dechrau.</value>
+    <value>Bydd cyflymiad caledwedd yn cael ei analluogi y tro nesaf y bydd MoonBlox yn dechrau.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Bydd cyflymiad caledwedd yn cael ei ail-alluogi y tro nesaf y bydd Voidstrap yn dechrau.</value>
+    <value>Bydd cyflymiad caledwedd yn cael ei ail-alluogi y tro nesaf y bydd MoonBlox yn dechrau.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Diweddariadau a chyhoeddiadau diweddaraf</value>
@@ -1436,7 +1436,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Ffurfweddu'r Linux runtimes Voidstrap yn lansio Roblox gyda. Mae Sober yn rhedeg y chwaraewr, mae Vinegar yn rhedeg Stiwdio. Mae Voidstrap yn newid opsiynau rydych chi'n eu diystyru'n benodol yn unig.</value>
+    <value>Ffurfweddu'r Linux runtimes MoonBlox yn lansio Roblox gyda. Mae Sober yn rhedeg y chwaraewr, mae Vinegar yn rhedeg Stiwdio. Mae MoonBlox yn newid opsiynau rydych chi'n eu diystyru'n benodol yn unig.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Defnyddiwch Sober rhagosodedig</value>
@@ -1544,7 +1544,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Clirio'r ffont</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Yn defnyddio rendrad testun cliriach ar ôl ailgychwyn Voidstrap .</value>
+    <value>Yn defnyddio rendrad testun cliriach ar ôl ailgychwyn MoonBlox .</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Anhryloywder graddiant</value>
@@ -1569,7 +1569,7 @@ Hoffech chi alluogi modd prawf?</value>
 
 Mewngofnodi i Roblox Mae VNG am y tro cyntaf yn mudo'ch cyfrif i VNG . Mae Roblox yn nodi na fyddwch bellach yn gallu defnyddio'r cyfrif hwnnw yn yr app Roblox byd-eang.
 
-Trin y mudo cyfrif hwn fel un parhaol. Ni all Voidstrap ei wrthdroi. Nid yw dadosod VNG neu analluogi'r opsiwn hwn yn adfer mynediad cyfrif byd-eang. Bydd cyfyngiadau cyfrif a rhanbarthol VNG yn berthnasol.
+Trin y mudo cyfrif hwn fel un parhaol. Ni all MoonBlox ei wrthdroi. Nid yw dadosod VNG neu analluogi'r opsiwn hwn yn adfer mynediad cyfrif byd-eang. Bydd cyfyngiadau cyfrif a rhanbarthol VNG yn berthnasol.
 
 Nid yw lawrlwytho'r ffeiliau yn unig yn mudo'ch cyfrif. Gall mewngofnodi neu lansio gyda chyfrif sy'n bodoli olygu bod y cyfrif hwnnw'n agored i fudo.
 
@@ -1579,7 +1579,7 @@ Parhewch dim ond os ydych yn derbyn colli mynediad ap byd-eang ar gyfer unrhyw g
     <value>Ydych chi'n siŵr?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Rhybudd terfynol: gall arwyddo i mewn i Roblox VNG fudo'ch cyfrif yn barhaol a dileu mynediad i'r app Roblox byd-eang. Ni all Voidstrap wrthdroi hyn.
+    <value>Rhybudd terfynol: gall arwyddo i mewn i Roblox VNG fudo'ch cyfrif yn barhaol a dileu mynediad i'r app Roblox byd-eang. Ni all MoonBlox wrthdroi hyn.
 
 Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharhau.</value>
   </data>
@@ -1767,7 +1767,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Mae Crosshair wedi'i ffurfweddu, ond ni ddaethpwyd o hyd i ffenestr croeswallt na chroeswallt cyfansawdd gweithredol yn y broses hon.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Mae ystadegau wedi'u ffurfweddu, ond ni chanfuwyd ffenestr ystadegau yn y broses hon. Nid yw hyn yn sefydlu methiant creu nac yn diystyru proses Voidstrap arall.</value>
+    <value>Mae ystadegau wedi'u ffurfweddu, ond ni chanfuwyd ffenestr ystadegau yn y broses hon. Nid yw hyn yn sefydlu methiant creu nac yn diystyru proses MoonBlox arall.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Mae cleient heb ffiniau yn cwmpasu ei fonitor</value>
@@ -1812,7 +1812,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Wedi samplu {0:HH:mm:ss.fff zzz}, yn cael ei adnewyddu bob eiliad ac ar newidiadau ffenestr</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Mae'r darlleniadau hyn yn disgrifio'r broses Voidstrap hon. Mae'n bosibl na fydd Windows sy'n eiddo i broses arall wedi'i restru.</value>
+    <value>Mae'r darlleniadau hyn yn disgrifio'r broses MoonBlox hon. Mae'n bosibl na fydd Windows sy'n eiddo i broses arall wedi'i restru.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Troshaen ystadegau</value>
@@ -2054,7 +2054,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Nid yw'r gweinydd preifat hwn yn y rhestr gweinyddwyr y gall eich cyfrif ei gweld, felly nid oes modd darllen ei gyfrif chwaraewyr.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Dim ond gyda chyfrif wedi'i lofnodi i mewn y maeRoblox yn rhannu cyfrif chwaraewr gweinydd preifat. Mewngofnodwch iRoblox yn Voidstrap i'w weld.</value>
+    <value>Dim ond gyda chyfrif wedi'i lofnodi i mewn y maeRoblox yn rhannu cyfrif chwaraewr gweinydd preifat. Mewngofnodwch iRoblox yn MoonBlox i'w weld.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Nid ywRoblox yn rhestru gweinyddwyr neilltuedig, a ddefnyddir ar gyfer teleports a phartïon, felly ni ellir darllen eu cyfrif chwaraewyr.</value>
@@ -2087,7 +2087,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Gweinyddion Preifat</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Proffiliau gosodiadau</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Enw proffil</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Enghraifft: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Enghraifft: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Cadw proffil</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Proffiliau wedi'u cadw</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Cymhwyso proffil</value></data>
@@ -2099,8 +2099,8 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Nid oedd modd cymhwyso'r proffil ac nid oedd modd adfer y gosodiadau blaenorol.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Disodli'r proffil "{0}" a gadwyd gyda'ch gosodiadau cyfredol?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Cadwyd "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Gwneud cais "{0}" ? Mae hyn yn disodli eich gosodiadau Voidstrap cyfredol a FastFlags, yna'n ailagor gosodiadau Voidstrap .</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Cymhwyswyd y proffil. Ailgychwyn Voidstrap i adnewyddu pob tudalen gosodiadau.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Gwneud cais "{0}" ? Mae hyn yn disodli eich gosodiadau MoonBlox cyfredol a FastFlags, yna'n ailagor gosodiadau MoonBlox .</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Cymhwyswyd y proffil. Ailgychwyn MoonBlox i adnewyddu pob tudalen gosodiadau.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Ailgychwyn nawr</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Dileu'r proffil "{0}" sydd wedi'i gadw? Bydd eich gosodiadau presennol yn aros fel y maent.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Wedi dileu "{0}" .</value></data>
@@ -2132,7 +2132,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>MaeSwiftTunnel wedi'i gofrestru ond mae ei ffeiliau app ar goll. Dadosodwch a'i osod eto i'w atgyweirio</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Nid oes gan y datganiad SwiftTunnel diweddaraf osodwr Windows wedi'i ddilysu ar gyfer y cyfrifiadur hwn</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Dewiswch ble i storio data Voidstrap</value>
+    <value>Dewiswch ble i storio data MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Dim ond ym modd tywyll Roblox y mae hwn yn gweithio.</value>
@@ -2183,10 +2183,10 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Diystyru</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Ailgychwyn Voidstrap i gymhwyso'r newid hwn.</value>
+    <value>Ailgychwyn MoonBlox i gymhwyso'r newid hwn.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Wedi'i Gadw A'i Lansio Roblox!</value>
+    <value>MoonBlox Wedi'i Gadw A'i Lansio Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Mae newidiadau wedi'u cadw.</value>
@@ -2207,7 +2207,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Rydych chi i gyd wedi'ch dal i fyny</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Mae damweiniau, gwallau a diweddariadau pwysig o Voidstrap yn ymddangos yma.</value>
+    <value>Mae damweiniau, gwallau a diweddariadau pwysig o MoonBlox yn ymddangos yma.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Ymlaen</value>
@@ -2237,7 +2237,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Cefnogi Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Ailgychwyn Voidstrap</value>
+    <value>Ailgychwyn MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tiwtorial sylfaenol</value>
@@ -2249,7 +2249,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Roedd sioeau cartref yn cynnwys ac yn argymell gemau Roblox. Dewiswch Chwarae ar gêm i'w lansio.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Defnyddiwch y bar ochr i newid rhwng y prif dudalennau gosodiadau. Mae lleoli yn rheoli sut mae Roblox yn lansio, ac mae Appearance yn newid sut mae Voidstrap yn edrych.</value>
+    <value>Defnyddiwch y bar ochr i newid rhwng y prif dudalennau gosodiadau. Mae lleoli yn rheoli sut mae Roblox yn lansio, ac mae Appearance yn newid sut mae MoonBlox yn edrych.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Defnyddiwch y botwm hwn i gwympo'r bar ochr i eiconau neu ei ehangu i ddangos enwau tudalennau.</value>
@@ -2258,7 +2258,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Mae'r llyfrgell yn grwpio'ch gemau Roblox sydd wedi'u cadw ac a chwaraewyd yn ddiweddar. Agorwch ef o'r ddewislen Tudalennau yn y bar uchaf.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Mae Voidstrap Mods yn gadael ichi bori trwy mods cymunedol. Defnyddiwch y ddewislen Tudalennau yn y bar uchaf i ddod yn ôl yma.</value>
+    <value>Mae MoonBlox Mods yn gadael ichi bori trwy mods cymunedol. Defnyddiwch y ddewislen Tudalennau yn y bar uchaf i ddod yn ôl yma.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Yn «Mods», dewiswch «Addasu», yna agorwch «Troshaenau» i addasu’r elfennau hyn. Doc sesiwn, cefndir tudalen gartref, lliw sgrin ac mewn offer gêm.</value>
@@ -2363,7 +2363,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Delwedd gefndir</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Mewnforio delwedd, fideo neu GIF fel cefndir Voidstrap .</value>
+    <value>Mewnforio delwedd, fideo neu GIF fel cefndir MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Wedi'i osod o'r ddelwedd goleuo wrth fewnforio. Gallwch ei newid wedyn.</value>
@@ -2375,7 +2375,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Dangos cefndir ym mhobman</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Yn defnyddio'r cefndir y tu ôl i bob ffenestr Voidstrap , nid yn unig y prif un.</value>
+    <value>Yn defnyddio'r cefndir y tu ôl i bob ffenestr MoonBlox , nid yn unig y prif un.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Eira</value>
@@ -2393,7 +2393,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Corneli ffenestri</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Pa mor rownd corneli pob ffenestr Voidstrap .</value>
+    <value>Pa mor rownd corneli pob ffenestr MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Crwnder cornel</value>
@@ -2417,13 +2417,13 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Cefndir Ffenestr</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Dewiswch y deunydd y tu ôl i ffenestri Voidstrap .</value>
+    <value>Dewiswch y deunydd y tu ôl i ffenestri MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Ffont Cais</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Newidiwch y ffont a ddefnyddir ar draws yr holl Voidstrap.</value>
+    <value>Newidiwch y ffont a ddefnyddir ar draws yr holl MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Dewiswch Ffont...</value>
@@ -2678,7 +2678,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Rheolwr Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Dewiswch blwch awyr unwaith. Mae Voidstrap yn ei lawrlwytho a'i gymhwyso'n ddiogel pan fydd Roblox yn dechrau.</value>
+    <value>Dewiswch blwch awyr unwaith. Mae MoonBlox yn ei lawrlwytho a'i gymhwyso'n ddiogel pan fydd Roblox yn dechrau.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Blwch awyr personol</value>
@@ -3197,7 +3197,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>MaeNVIDIA FFlags ar gyfer defnyddwyr uwch yn unig</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Mae'r gosodiadau hyn yn newid y proffil gyrrwr NVIDIA y mae Roblox yn rhedeg ag ef. Gall gwerth anghywir ostwng eich FPS, ychwanegu oedi mewn mewnbwn, achosi tagwyr, diffygion gweledol neu ddamweiniau, a gall hyd yn oed atal Roblox rhag cychwyn. Mae'r newidiadau yn cael eu cadw yn eich gyrrwr NVIDIA , felly maen nhw'n aros ar ôl i chi gau neu ddadosod Voidstrap.</value>
+    <value>Mae'r gosodiadau hyn yn newid y proffil gyrrwr NVIDIA y mae Roblox yn rhedeg ag ef. Gall gwerth anghywir ostwng eich FPS, ychwanegu oedi mewn mewnbwn, achosi tagwyr, diffygion gweledol neu ddamweiniau, a gall hyd yn oed atal Roblox rhag cychwyn. Mae'r newidiadau yn cael eu cadw yn eich gyrrwr NVIDIA , felly maen nhw'n aros ar ôl i chi gau neu ddadosod MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>I'w dadwneud, agorwch y Golygydd Uwch a defnyddiwch Ailosod NIP, sy'n rhoi pob gosodiad NVIDIA ar gyfer Roblox yn ôl i'r rhagosodiad gyrrwr. Dim ond os na allwch eu hailosod yma, diweddarwch neu ailosodwch eich gyrwyr NVIDIA i adfer y rhagosodiadau.</value>
@@ -3281,7 +3281,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Lleihau adnoddau pan nad yw Roblox yn canolbwyntio</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Dewis gweinydd Voidstrap</value>
+    <value>Dewis gweinydd MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Galluogi</value>
@@ -3293,7 +3293,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Beth i ymuno</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Sut mae Voidstrap yn dewis rhwng y gweinyddwyr y mae'n dod o hyd iddynt</value>
+    <value>Sut mae MoonBlox yn dewis rhwng y gweinyddwyr y mae'n dod o hyd iddynt</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Gofynnwch cyn symud gweinyddwyr</value>
@@ -3332,7 +3332,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Pan fyddwch yn ymuno â ffrind, cadw ei weinydd yn lle eich symud i un agosach</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Trowch un i ffwrdd i beidio byth â chael ei osod yno. Os yw Roblox yn eich rhoi mewn canolfan ddata wedi'i blocio, mae Voidstrap yn eich symud allan.</value>
+    <value>Trowch un i ffwrdd i beidio byth â chael ei osod yno. Os yw Roblox yn eich rhoi mewn canolfan ddata wedi'i blocio, mae MoonBlox yn eich symud allan.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Chwiliwch yn ôl dinas, rhanbarth neu wlad</value>
@@ -3350,7 +3350,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Gemau wedi'u hepgor</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ychwanegwch y rheini yma ac mae Voidstrap yn ymuno fel arfer a byth yn eich symud.</value>
+    <value>Ychwanegwch y rheini yma ac mae MoonBlox yn ymuno fel arfer a byth yn eich symud.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Chwiliwch am gêm yn ôl enw, neu gludwch id lle</value>
@@ -3359,13 +3359,13 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Sgipio</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Peidiwch byth â gadael i Voidstrap ddewis gweinydd ar gyfer y gêm hon</value>
+    <value>Peidiwch byth â gadael i MoonBlox ddewis gweinydd ar gyfer y gêm hon</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Lle id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Gadewch i Voidstrap ddewis gweinyddwyr ar gyfer y gêm hon eto</value>
+    <value>Gadewch i MoonBlox ddewis gweinyddwyr ar gyfer y gêm hon eto</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Uwch</value>
@@ -3389,7 +3389,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Ymunwch â API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Pa Roblox ymuno endpoint Voidstrap yn gofyn am leoliadau gweinydd. Newidiwch dim ond os bydd ymuno yn rhoi'r gorau i weithio.</value>
+    <value>Pa Roblox ymuno endpoint MoonBlox yn gofyn am leoliadau gweinydd. Newidiwch dim ond os bydd ymuno yn rhoi'r gorau i weithio.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Modd sgrin lawn</value>
@@ -3533,10 +3533,10 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Gwahanwch grwpiau gydag atalnodau ac allweddi gyda bylchau.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Ar Linux, mae Snap Tap yn cymryd drosodd y bysellfwrdd dim ond tra bod Sober yn canolbwyntio ac yn ei roi yn ôl pan fyddwch chi'n newid i ffwrdd. Mae Sober yn dechrau ar X11 tra bod Snap Tap ymlaen felly gall Voidstrap ddweud pryd mae'n canolbwyntio.</value>
+    <value>Ar Linux, mae Snap Tap yn cymryd drosodd y bysellfwrdd dim ond tra bod Sober yn canolbwyntio ac yn ei roi yn ôl pan fyddwch chi'n newid i ffwrdd. Mae Sober yn dechrau ar X11 tra bod Snap Tap ymlaen felly gall MoonBlox ddweud pryd mae'n canolbwyntio.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Ar macOS, caniatewch fynediad Hygyrchedd ar gyfer Voidstrap. Mae Snap Tap yn dilyn cynllun eich bysellfwrdd, yn newid allweddi pâr yn unig tra bod Roblox yn canolbwyntio, ac yn adfer mewnbwn arferol pan fyddwch chi'n diffodd neu'n ei ddiffodd.</value>
+    <value>Ar macOS, caniatewch fynediad Hygyrchedd ar gyfer MoonBlox. Mae Snap Tap yn dilyn cynllun eich bysellfwrdd, yn newid allweddi pâr yn unig tra bod Roblox yn canolbwyntio, ac yn adfer mewnbwn arferol pan fyddwch chi'n diffodd neu'n ei ddiffodd.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Cychwyn a hambwrdd</value>
@@ -3596,7 +3596,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Gosod Lleoliad</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Symudwch lle mae Voidstrap wedi'i osod. Mae'r app yn ailgychwyn yn awtomatig pan gaiff ei wneud.</value>
+    <value>Symudwch lle mae MoonBlox wedi'i osod. Mae'r app yn ailgychwyn yn awtomatig pan gaiff ei wneud.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Pori...</value>
@@ -3608,10 +3608,10 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Diweddariadau i adeiladau prawf cyn gynted ag y cânt eu cyhoeddi. Nid yw'r rhain wedi'u profi cymaint na datganiadau arferol a gallant dorri, felly gadewch hwn i ffwrdd oni bai eich bod am gael adeiladau cynnar.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Lansio Roblox heb Voidstrap</value>
+    <value>Lansio Roblox heb MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Mae ymuno â gêm o'ch porwr yn agor Roblox yn uniongyrchol, ac mae lansio o Voidstrap yn ei chau unwaith y bydd Roblox yn dechrau. Mae troshaenau a phob un arall yn nodwedd gêm Voidstrap yn rhoi'r gorau i weithio.</value>
+    <value>Mae ymuno â gêm o'ch porwr yn agor Roblox yn uniongyrchol, ac mae lansio o MoonBlox yn ei chau unwaith y bydd Roblox yn dechrau. Mae troshaenau a phob un arall yn nodwedd gêm MoonBlox yn rhoi'r gorau i weithio.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Adnabod</value>
@@ -3638,13 +3638,13 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Cyflymiad caledwedd</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Yn defnyddio'r GPU i rendro Voidstrap. Trowch hwn i ffwrdd ar gyfer cydnawsedd neu leihau defnydd cof fideo.</value>
+    <value>Yn defnyddio'r GPU i rendro MoonBlox. Trowch hwn i ffwrdd ar gyfer cydnawsedd neu leihau defnydd cof fideo.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Yn arddangos RPC anghytgord Voidstraps.</value>
+    <value>Yn arddangos RPC anghytgord MoonBloxs.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Ailosod ffatri</value>
@@ -3728,7 +3728,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Ôl rendr</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Yn dewis yr backend graffeg Voidstrap yn tynnu ei hun gyda. Mae awtomatig yn dewis yr un cyflymaf y mae eich system yn ei gefnogi. Mae newid hyn yn dod i rym y tro nesaf y bydd Voidstrap yn dechrau.</value>
+    <value>Yn dewis yr backend graffeg MoonBlox yn tynnu ei hun gyda. Mae awtomatig yn dewis yr un cyflymaf y mae eich system yn ei gefnogi. Mae newid hyn yn dod i rym y tro nesaf y bydd MoonBlox yn dechrau.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Troshaen</value>
@@ -3752,7 +3752,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Hysbysiad prawf</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Dyma sut mae hysbysiadau Voidstrap yn edrych.</value>
+    <value>Dyma sut mae hysbysiadau MoonBlox yn edrych.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Anfon hysbysiad prawf</value>
@@ -4469,7 +4469,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Agor mewn golygydd arall</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Mae arbed yno yn diweddaru Voidstrap ar unwaith.</value>
+    <value>Mae arbed yno yn diweddaru MoonBlox ar unwaith.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Dewisiadau chwilio</value>
@@ -4553,7 +4553,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Sesiwn stiwdio</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Gwnewch gais Voidstrap FastFlags</value>
+    <value>Gwnewch gais MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Yn ysgrifennu'r FastFlags o'r golygydd i ffurfwedd Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Ychwanegwch y gêm hon i'ch llyfrgell</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Mae eich llyfrgell yn wag. Chwaraewch gêm trwy Voidstrap neu ychwanegwch un gan PlaceId o'r bar ochr.</value>
+    <value>Mae eich llyfrgell yn wag. Chwaraewch gêm trwy MoonBlox neu ychwanegwch un gan PlaceId o'r bar ochr.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Digwyddiadau</value>
@@ -4847,7 +4847,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Yn rheoli dwyster llyfnu ffrâm SILK NVIDIA .</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Pori a rheoli estyniadau ar gyfer Voidstrap a'i gymuned.</value>
+    <value>Pori a rheoli estyniadau ar gyfer MoonBlox a'i gymuned.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Chwilio estyniadau</value>
@@ -5024,7 +5024,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Prif Gyfranwyr</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Y bobl a wnaeth Voidstrap yn bosibl.</value>
+    <value>Y bobl a wnaeth MoonBlox yn bosibl.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Caru Pawb Gyda Phwrpas.</value>
@@ -5048,7 +5048,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Hysbysiadau Trydydd Parti</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Mae'r opsiwn topbar clasurol yn ailadeiladu dau fodd cymunedol. Daw'r topbar 2014 i 2015 a gwaith celf bwydlen gêm ac ymddygiad o "2014 2015 Topbar a Dewislen (GUI Byrfyfyr)" gan HockuTM. Mae cuddio'r bar uchaf modern yn defnyddio "NoGuiRBX, Hide TopBar!" gan Einshine. Defnyddir y ddau gyda diolch o dan eu telerau Creative Commons BY NC ND 4.0, mae eu ffeiliau'n cael eu llwytho i lawr yn syth o GameBanana yn hytrach na'u bwndelu, ac nid yw'r naill awdur na'r llall yn gysylltiedig â Voidstrap.</value>
+    <value>Mae'r opsiwn topbar clasurol yn ailadeiladu dau fodd cymunedol. Daw'r topbar 2014 i 2015 a gwaith celf bwydlen gêm ac ymddygiad o "2014 2015 Topbar a Dewislen (GUI Byrfyfyr)" gan HockuTM. Mae cuddio'r bar uchaf modern yn defnyddio "NoGuiRBX, Hide TopBar!" gan Einshine. Defnyddir y ddau gyda diolch o dan eu telerau Creative Commons BY NC ND 4.0, mae eu ffeiliau'n cael eu llwytho i lawr yn syth o GameBanana yn hytrach na'u bwndelu, ac nid yw'r naill awdur na'r llall yn gysylltiedig â MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar a Dewislen gan HockuTM</value>
@@ -5057,7 +5057,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Mods Cymunedol</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mae Community Mods yn rhestru cyflwyniadau Roblox o GameBanana a Mods Kliko, a gynhelir gan TheKliko ar gyfer modloader Kliko. Nid yw Voidstrap yn gysylltiedig nac yn cael ei gymeradwyo gan y naill na'r llall. Mae pob mod, delwedd a disgrifiad yn perthyn i'w hawduron, sy'n cael eu credydu ar bob rhestriad. Dim ond eu data cyhoeddus y mae Voidstrap yn eu darllen ac nid yw byth yn uwchlwytho unrhyw beth ar eich rhan.</value>
+    <value>Mae Community Mods yn rhestru cyflwyniadau Roblox o GameBanana a Mods Kliko, a gynhelir gan TheKliko ar gyfer modloader Kliko. Nid yw MoonBlox yn gysylltiedig nac yn cael ei gymeradwyo gan y naill na'r llall. Mae pob mod, delwedd a disgrifiad yn perthyn i'w hawduron, sy'n cael eu credydu ar bob rhestriad. Dim ond eu data cyhoeddus y mae MoonBlox yn eu darllen ac nid yw byth yn uwchlwytho unrhyw beth ar eich rhan.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Dim newyddion eto</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Bydd diweddariadau a chyhoeddiadau Voidstrap newydd yn ymddangos yma</value>
+    <value>Bydd diweddariadau a chyhoeddiadau MoonBlox newydd yn ymddangos yma</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Yn gynharach</value>
@@ -5659,7 +5659,7 @@ Ceisiwch dynnu eto?</value>
     <value>Aros am y mod sydd eisoes yn cael ei gynhyrchu i orffen</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Mae angen mynediad Recordio Sgrin ar gefndir y dudalen gartref ar macOS i weld sgrin gartref Roblox . Caniatáu Voidstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Recordio Sgrin, yna ailgychwyn Voidstrap . Dim ond y ffenestr Roblox y mae'n ei darllen ac nid yw byth yn cofnodi nac yn arbed unrhyw beth.</value>
+    <value>Mae angen mynediad Recordio Sgrin ar gefndir y dudalen gartref ar macOS i weld sgrin gartref Roblox . Caniatáu MoonBlox mewn Gosodiadau System, Preifatrwydd a Diogelwch, Recordio Sgrin, yna ailgychwyn MoonBlox . Dim ond y ffenestr Roblox y mae'n ei darllen ac nid yw byth yn cofnodi nac yn arbed unrhyw beth.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Tudalennau Mod</value>
@@ -6292,7 +6292,7 @@ Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
     <value>Mae cipio mewnbwn byd-eang ar Linux yn gofyn am fynediad darllen i /dev/input/event*. Os nad yw bysellau yn cofrestru, ychwanegwch eich defnyddiwr i'r grŵp 'mewnbwn': mewnbwn sudo usermod -aG $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Galluogwch Voidstrap yng Ngosodiadau System, Preifatrwydd a Diogelwch, Monitro Mewnbwn, yna ailagorwch Voidstrap. Tan hynny dim ond i gliciau llygoden y mae'r troshaen yn ymateb.</value>
+    <value>Galluogwch MoonBlox yng Ngosodiadau System, Preifatrwydd a Diogelwch, Monitro Mewnbwn, yna ailagorwch MoonBlox. Tan hynny dim ond i gliciau llygoden y mae'r troshaen yn ymateb.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Arddull troshaen</value>
@@ -6421,7 +6421,7 @@ Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
     <value>Rosemary {0} wedi'i osod</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Heb ei osod eto, mae Voidstrap yn gosod Rosemary pan fyddwch chi'n lansio</value>
+    <value>Heb ei osod eto, mae MoonBlox yn gosod Rosemary pan fyddwch chi'n lansio</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>MaemacOS Roblox {0} yn barod</value>
@@ -6511,7 +6511,7 @@ Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
     <value>Dangos ffefrynnau Roblox yn y Llyfrgell</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Yn ychwanegu'r gemau roeddech chi'n eu ffafrio ar Roblox i'ch Llyfrgell Voidstrap .</value>
+    <value>Yn ychwanegu'r gemau roeddech chi'n eu ffafrio ar Roblox i'ch Llyfrgell MoonBlox .</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Hoff rybuddion diweddaru gêm</value>
@@ -6549,7 +6549,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Wrthi'n llwytho eich gweinyddion preifat</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i weld eich gweinyddwyr preifat.</value>
+    <value>Mewngofnodwch i Roblox yn MoonBlox i weld eich gweinyddwyr preifat.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Ni anfonoddRoblox eich gweinyddwyr preifat. Ceisiwch eto mewn eiliad.</value>
@@ -6795,7 +6795,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Mewngofnodwch i Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Mewngofnodi neu greu cyfrif. Mae Voidstrap yn ei arbed cyn gynted ag y byddwch wedi mewngofnodi.</value>
+    <value>Mewngofnodi neu greu cyfrif. Mae MoonBlox yn ei arbed cyn gynted ag y byddwch wedi mewngofnodi.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Mewngofnodi</value>
@@ -6945,7 +6945,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Ni ellid cauRoblox . Caewch ef eich hun a rhowch gynnig arall arni.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Tynnu {0} o Voidstrap? Nid yw eich cyfrif Roblox yn cael ei effeithio.</value>
+    <value>Tynnu {0} o MoonBlox? Nid yw eich cyfrif Roblox yn cael ei effeithio.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Wedi'i lofnodi allan o Roblox</value>
@@ -6963,7 +6963,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Dim</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Mewngofnodwch neu cofrestrwch yn y ffenestr Roblox . Mae Voidstrap yn cadw'r cyfrif cyn gynted ag y byddwch wedi mewngofnodi.</value>
+    <value>Mewngofnodwch neu cofrestrwch yn y ffenestr Roblox . Mae MoonBlox yn cadw'r cyfrif cyn gynted ag y byddwch wedi mewngofnodi.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pwyswch allwedd, mae Esc yn canslo</value>
@@ -7008,7 +7008,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Nid oedd modd llwytho adolygiadau ar hyn o bryd.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i hoffi, adolygu a chyhoeddi ategion.</value>
+    <value>Mewngofnodwch i Roblox yn MoonBlox i hoffi, adolygu a chyhoeddi ategion.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Cafodd eich adolygiad ei bostio.</value>
@@ -7137,7 +7137,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Gadewch i unrhyw app AI sy'n cefnogi MCP ddarllen a golygu hwn mewn amser real</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Dewiswch pa ap AI i gysylltu â Voidstrap</value>
+    <value>Dewiswch pa ap AI i gysylltu â MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Wedi'i gysylltu</value>
@@ -7158,10 +7158,10 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Wrthi'n cysylltu...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Wedi'i gysylltu â {0}. Ailgychwyn {0}fel ei fod yn llwytho Voidstrap.</value>
+    <value>Wedi'i gysylltu â {0}. Ailgychwyn {0}fel ei fod yn llwytho MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Methu cysylltu i {0}. Gall ei ffeil ffurfweddu gael ei niweidio, gweler y log Voidstrap .</value>
+    <value>Methu cysylltu i {0}. Gall ei ffeil ffurfweddu gael ei niweidio, gweler y log MoonBlox .</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Copïo'r gosodiad. Gludwch ef i mewn i osodiadau MCP eich app AI.</value>
@@ -7170,7 +7170,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Methu â chopïo i'r clipfwrdd, ceisiwch eto.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>Mae{0} yn defnyddio Voidstrap</value>
+    <value>Mae{0} yn defnyddio MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Darllen {0}</value>
@@ -7224,7 +7224,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>ProblemauVoidstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>yr olwg Voidstrap</value>
+    <value>yr olwg MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>y boncyffion</value>
@@ -7308,17 +7308,17 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Methu mewnforio'r eicon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Trowch y mod Voidstrap "{0}" ymlaen? Gall mods
+    <value>Trowch y mod MoonBlox "{0}" ymlaen? Gall mods
 
 {1}
 
- Voidstrap newid sut mae Voidstrap yn gweithio a newid ei osodiadau. Trowch mods rydych chi'n ymddiried ynddynt yn unig.</value>
+ MoonBlox newid sut mae MoonBlox yn gweithio a newid ei osodiadau. Trowch mods rydych chi'n ymddiried ynddynt yn unig.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>mods Voidstrap</value>
+    <value>mods MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Nid oes unrhyw mod Voidstrap wedi agor cwarel eto. Rhowch mods yn y ffolder mods ac maen nhw'n llwytho'n awtomatig.</value>
+    <value>Nid oes unrhyw mod MoonBlox wedi agor cwarel eto. Rhowch mods yn y ffolder mods ac maen nhw'n llwytho'n awtomatig.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Agorwch y ffolder mods</value>
@@ -7336,10 +7336,10 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Mod newydd</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Creu mod Voidstrap</value>
+    <value>Creu mod MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Dewiswch dempled, rhowch enw a dechreuwch addasu Voidstrap ar unwaith.</value>
+    <value>Dewiswch dempled, rhowch enw a dechreuwch addasu MoonBlox ar unwaith.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Templed cychwynnol</value>
@@ -7381,7 +7381,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Rhedeg profion</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Dileu'r mod Voidstrap "{0}" a'i holl ffeiliau?</value>
+    <value>Dileu'r mod MoonBlox "{0}" a'i holl ffeiliau?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Golygydd y mod: {0}</value>
@@ -7461,7 +7461,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Cwarel gyda rhifydd a botymau llywio cyflym.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Yn ychwanegu ei dudalen ei hun at y bar ochr Voidstrap .</value>
+    <value>Yn ychwanegu ei dudalen ei hun at y bar ochr MoonBlox .</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Yn ail-liwio'r ap cyfan ac yn newid chwyddo a baneri yn fyw.</value>
@@ -7470,7 +7470,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Yn ailenwi, cuddio a newid eiconau eitemau bar ochr.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Yn golygu gosodiadau FastFlags a Voidstrap o cwarel.</value>
+    <value>Yn golygu gosodiadau FastFlags a MoonBlox o cwarel.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Yn ymateb i gêm Roblox yn ymuno ac yn lansio lleoedd.</value>
@@ -7519,7 +7519,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
 
 {3}
 
-Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn troi'r mod ymlaen.</value>
+MoonBlox yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn troi'r mod ymlaen.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Ni fu modd gosod "{0}" :
@@ -7532,7 +7532,7 @@ Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn
     <value>Arwyddo allan</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Rydych ar fin allgofnodi o Voidstrap ( @{0}). Ydych chi'n siŵr eich bod am barhau?</value>
+    <value>Rydych ar fin allgofnodi o MoonBlox ( @{0}). Ydych chi'n siŵr eich bod am barhau?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Mewngofnodwch gyda GitHub i gyhoeddi eich mods eich hun. Nid oes angen cyfrif wrth osod mods.</value>
@@ -7544,7 +7544,7 @@ Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn
     <value>Mewngofnodwch gyda GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Agor GitHub, teipiwch y cod hwn a chymeradwywch Voidstrap. Mae Voidstrapond yn gofyn am fynediad i'ch cadwrfeydd cyhoeddus, felly gall agor ceisiadau tynnu i chi.</value>
+    <value>Agor GitHub, teipiwch y cod hwn a chymeradwywch MoonBlox. Mae MoonBloxond yn gofyn am fynediad i'ch cadwrfeydd cyhoeddus, felly gall agor ceisiadau tynnu i chi.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Copïo cod</value>
@@ -7559,7 +7559,7 @@ Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn
     <value>Ni weithiodd y mewngofnodi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Cyhoeddwch y mod hwn i lyfrgell mods Voidstrap</value>
+    <value>Cyhoeddwch y mod hwn i lyfrgell mods MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Cyhoeddi {0}</value>
@@ -7625,7 +7625,7 @@ Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn
     <value>Enw</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Tynnwyd y mods Voidstrap hyn i lawr o'r llyfrgell ac maent wedi'u diffodd:
+    <value>Tynnwyd y mods MoonBlox hyn i lawr o'r llyfrgell ac maent wedi'u diffodd:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Gosod beth bynnag?</value>
     <value>Dadosod</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mae'r mod hwn yn gofyn am ddefnyddio'ch cyfrif Roblox . Mae Voidstrap yn anfon ei geisiadau i Roblox amdano, felly nid yw'r mod byth yn gweld eich cwci mewngofnodi ac ni all ei anfon i unrhyw le. Gall ddarllen gwybodaeth yn unig, nid prynu, masnachu neu newid gosodiadau. Dim ond os ydych chi'n ymddiried yn y mod y dylech ganiatáu hyn.</value>
+    <value>Mae'r mod hwn yn gofyn am ddefnyddio'ch cyfrif Roblox . Mae MoonBlox yn anfon ei geisiadau i Roblox amdano, felly nid yw'r mod byth yn gweld eich cwci mewngofnodi ac ni all ei anfon i unrhyw le. Gall ddarllen gwybodaeth yn unig, nid prynu, masnachu neu newid gosodiadau. Dim ond os ydych chi'n ymddiried yn y mod y dylech ganiatáu hyn.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Yn defnyddio'ch cyfrif Roblox (darllen yn unig, byth yn gweld eich mewngofnodi)</value>
@@ -7684,7 +7684,7 @@ Gosod beth bynnag?</value>
 
 {0}
 
-wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Voidstrap. Trowch un ohonyn nhw i ffwrdd os yw rhywbeth yn edrych o'i le.</value>
+wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain MoonBlox. Trowch un ohonyn nhw i ffwrdd os yw rhywbeth yn edrych o'i le.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Gosodiadau Mod</value>
@@ -7702,7 +7702,7 @@ wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Voidstrap.
     <value>Cod Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Pori a golygu cod eich mods Voidstrap</value>
+    <value>Pori a golygu cod eich mods MoonBlox</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Ffeil</value>
@@ -7792,9 +7792,9 @@ wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Voidstrap.
     <value>Delweddau|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mae'r mod hwn yn gofyn am bŵer ychwanegol. Gall redeg ei god ei hun y tu mewn i Voidstrap, cadw ffeiliau yn ei ffolder ei hun neu agor ffenestri gwe. Mae
+    <value>Mae'r mod hwn yn gofyn am bŵer ychwanegol. Gall redeg ei god ei hun y tu mewn i MoonBlox, cadw ffeiliau yn ei ffolder ei hun neu agor ffenestri gwe. Mae
 
- Voidstrapyn blocio rhaglenni, ffolderi eraill a'ch mewngofnodi Roblox , ond nid oes unrhyw amddiffyniad yn berffaith. Parhewch dim ond os ydych chi'n ymddiried yn llwyr pwy wnaeth y mod hwn. Gofynnir i chi eto pryd bynnag y bydd y mod yn newid.
+ MoonBloxyn blocio rhaglenni, ffolderi eraill a'ch mewngofnodi Roblox , ond nid oes unrhyw amddiffyniad yn berffaith. Parhewch dim ond os ydych chi'n ymddiried yn llwyr pwy wnaeth y mod hwn. Gofynnir i chi eto pryd bynnag y bydd y mod yn newid.
 
 Caniatáu iddo?</value>
   </data>
@@ -7997,7 +7997,7 @@ Caniatáu iddo?</value>
     <value>Pryd ddylai injan Spotify ddechrau?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Dewiswch pryd mae Voidstrap yn dechrau'r chwaraewr sydd wedi'i fewnosod. Mae'r botwm Dechrau Spotify yn ei ddechrau bob tro.</value>
+    <value>Dewiswch pryd mae MoonBlox yn dechrau'r chwaraewr sydd wedi'i fewnosod. Mae'r botwm Dechrau Spotify yn ei ddechrau bob tro.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Dim ond pan fyddaf yn pwyso Dechrau</value>
@@ -8009,7 +8009,7 @@ Caniatáu iddo?</value>
     <value>Pan fyddaf yn agor chwaraewr cerddoriaeth</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Pan fydd Voidstrap yn dechrau</value>
+    <value>Pan fydd MoonBlox yn dechrau</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Mae atal yn cau'r chwaraewr sydd wedi'i fewnosod ac yn atal unrhyw gerddoriaeth Spotify sy'n chwarae.</value>
@@ -8054,7 +8054,7 @@ Caniatáu iddo?</value>
     <value>Dechrau Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Mae Void Edit yn estyniad alffa ar gyfer Voidstrap ac mae gwaith yn dal i fynd rhagddo arno.</value>
+    <value>Mae Void Edit yn estyniad alffa ar gyfer MoonBlox ac mae gwaith yn dal i fynd rhagddo arno.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Agor recordiadau yn Void Edit</value>
@@ -8288,7 +8288,7 @@ Caniatáu iddo?</value>
     <value>Chwaraewch y gêm hon cyn ei graddio</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i'ch cyfrif Roblox yn Voidstrap i bleidleisio</value>
+    <value>Mewngofnodwch i'ch cyfrif Roblox yn MoonBlox i bleidleisio</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Symud i'r gwaelod</value>
@@ -8426,10 +8426,10 @@ Caniatáu iddo?</value>
     <value>Dewiswch osodiadau {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Mewnforiwyd {0} gosodiad a {1} FastFlags o {2}. Nid oedd gan {3} gosodiad osodiad Voidstrap cyfatebol.</value>
+    <value>Mewnforiwyd {0} gosodiad a {1} FastFlags o {2}. Nid oedd gan {3} gosodiad osodiad MoonBlox cyfatebol.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Bydd y gosodiadau hyn yn cael eu rhoi ar waith pan fyddwch yn gosod Voidstrap.</value>
+    <value>Bydd y gosodiadau hyn yn cael eu rhoi ar waith pan fyddwch yn gosod MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Nid oedd modd mewnforio’r gosodiadau: {0}</value>
@@ -8458,7 +8458,7 @@ Chwaraewyr: {2}</value>
     <value>Dysgu mwy</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Dilynwch Voidstrap, cewch help a chefnogwch y prosiect.</value>
+    <value>Dilynwch MoonBlox, cewch help a chefnogwch y prosiect.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ffrindiau</value>
@@ -8536,7 +8536,7 @@ Chwaraewyr: {2}</value>
     <value>Dim ffrindiau i ddangos</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i weld eich ffrindiau</value>
+    <value>Mewngofnodwch i Roblox yn MoonBlox i weld eich ffrindiau</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Ni wnaeth Roblox ymateb, ceisiwch eto mewn eiliad</value>
@@ -8725,7 +8725,7 @@ Chwaraewyr: {2}</value>
     <value>Defnyddio eicon y gêm wrth ymuno</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Dangos eicon y gêm rydych chi'n ymuno â hi yn y ffenestr lansio yn lle eicon Voidstrap.</value>
+    <value>Dangos eicon y gêm rydych chi'n ymuno â hi yn y ffenestr lansio yn lle eicon MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Cuddio'r bar teitl sgrin lawn</value>
@@ -8749,14 +8749,14 @@ Chwaraewyr: {2}</value>
     <value>Mae eich FastFlags yn golygu bod yn well gan Roblox Vulkan, ond dim ond gyda DirectX 11 y mae Roblox VR yn gweithio. Lansio yn VR beth bynnag?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Mae Voidstrap yn gosod SteamVR trwy Steam ac yn lansio Roblox yn eich clustffonau, ond ni all rhai nodweddion Voidstrap gyrraedd SteamVR:
+    <value>Mae MoonBlox yn gosod SteamVR trwy Steam ac yn lansio Roblox yn eich clustffonau, ond ni all rhai nodweddion MoonBlox gyrraedd SteamVR:
 
 • Nid yw troshaenau fel cownter FPS, croeswallt, trawiadau bysell a gwybodaeth gweinydd yn dangos y tu mewn i'r clustffonau
 • Nid yw RiShade ac arlliwwyr eraill yn berthnasol yn VR
 • Nid yw symudiad dwbl, Snap Tap a'r rheolydd rhithwir yn gweithio gyda rheolwyr VR
 • Mae'r gard bar teitl, tweaks ffenestr ac opsiynau sgrin lawn yn effeithio ar y drych bwrdd gwaith yn unig
 • Nid yw'r datgloi FPS yn berthnasol, mae eich headset yn gosod y gyfradd ffrâm
-• Rheolir gosodiadau SteamVR, diweddariadau a'i droshaenau ei hun gan Steam, nid Voidstrap
+• Rheolir gosodiadau SteamVR, diweddariadau a'i droshaenau ei hun gan Steam, nid MoonBlox
 
 Gosod SteamVR nawr?</value>
   </data>
@@ -9007,13 +9007,13 @@ Gosod SteamVR nawr?</value>
     <value>Gall gorfodi lefel ansawdd FRM achosi problemau gweledol mewn rhai gemau. Defnyddia fe'n ofalus.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Ymddygiad ffenestr Voidstrap</value>
+    <value>Ymddygiad ffenestr MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Cadw Voidstrap ar agor ar ôl lansio Roblox</value>
+    <value>Cadw MoonBlox ar agor ar ôl lansio Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Ailagor Voidstrap ar ôl i Roblox gau</value>
+    <value>Ailagor MoonBlox ar ôl i Roblox gau</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Trwydded GNU GPL 3.0</value>
@@ -9151,7 +9151,7 @@ Gosod SteamVR nawr?</value>
     <value>Galluogi adborth haptig Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Gall Roblox a Voidstrap drosysgrifo adborth rheolwyr ei gilydd pan fydd y ddau wedi&#x27;u galluogi.</value>
+    <value>Gall Roblox a MoonBlox drosysgrifo adborth rheolwyr ei gilydd pan fydd y ddau wedi&#x27;u galluogi.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Ffurfweddu dirgryniad rheolydd a sbardunau addasol.</value>
@@ -9169,7 +9169,7 @@ Gosod SteamVR nawr?</value>
     <value>Gall hyn gymryd amser hir i’w lwytho</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Cadwch Voidstrap ar agor pan fydd Roblox yn lansio, ei ailagor ar yr Hafan pan fydd Roblox yn cau, neu gwnewch y ddau.</value>
+    <value>Cadwch MoonBlox ar agor pan fydd Roblox yn lansio, ei ailagor ar yr Hafan pan fydd Roblox yn cau, neu gwnewch y ddau.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Cyffredinol</value>
@@ -9388,7 +9388,7 @@ Gosod SteamVR nawr?</value>
     <value>Diderfyn</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Peiriant Perfformiad Uchel Voidstrap (Dim Colli Ansawdd)</value>
+    <value>Peiriant Perfformiad Uchel MoonBlox (Dim Colli Ansawdd)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Galluogi Peiriant Perfformiad Uchel</value>
@@ -9415,7 +9415,7 @@ Gosod SteamVR nawr?</value>
     <value>Yn defnyddio byffro triphlyg Blwch Post heb stondin VSync ac yn cyfyngu ar giwio ffrâm NVIDIA wedi'i rendro ymlaen llaw i 1 ffrâm.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sesiwn ac Arddangos</value>
+    <value>MoonBlox Linux Sesiwn ac Arddangos</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Rhagddodiad gorchymyn dewisol fel mangohud neu gamemoderun wedi'i osod o flaen Mocktail wrth lansio.</value>
@@ -9445,7 +9445,7 @@ Gosod SteamVR nawr?</value>
     <value>Ar unwaith</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Ni allai Voidstrap orffen gosod i'r lleoliad hwn.{0}
+    <value>Ni allai MoonBlox orffen gosod i'r lleoliad hwn.{0}
 
 Dewiswch ffolder gwahanol a rhowch gynnig arall arni.</value>
   </data>
@@ -9534,16 +9534,16 @@ Dewiswch ffolder gwahanol a rhowch gynnig arall arni.</value>
     <value>Nid oedd modd tynnu Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Newidiwch i'r Modd Penbwrdd i ychwanegu Roblox ac Voidstrap i'ch llyfrgell Steam, mae'n rhaid i Steam gau am eiliad tra bod ei lyfrgell yn cael ei diweddaru.</value>
+    <value>Newidiwch i'r Modd Penbwrdd i ychwanegu Roblox ac MoonBlox i'ch llyfrgell Steam, mae'n rhaid i Steam gau am eiliad tra bod ei lyfrgell yn cael ei diweddaru.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Yn ychwanegu Roblox ac Voidstrap i'ch llyfrgell Steam gyda gwaith celf, fel eu bod yn agor o Game Mode ar SteamOS a'r Steam Deck.</value>
+    <value>Yn ychwanegu Roblox ac MoonBlox i'ch llyfrgell Steam gyda gwaith celf, fel eu bod yn agor o Game Mode ar SteamOS a'r Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Mae mynediad hygyrchedd yn barod. Mae Snap Tap ond yn newid allweddi pâr tra bod Roblox yn canolbwyntio.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Galluogi Voidstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Hygyrchedd. Dychwelwch yma a galluogi Snap Tap ar ôl caniatáu mynediad.</value>
+    <value>Galluogi MoonBlox mewn Gosodiadau System, Preifatrwydd a Diogelwch, Hygyrchedd. Dychwelwch yma a galluogi Snap Tap ar ôl caniatáu mynediad.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Caniatáu mynediad unwaith fel y gall Snap Tap gymryd drosodd y bysellfwrdd tra bod Roblox yn canolbwyntio.</value>
@@ -9561,7 +9561,7 @@ Dewiswch ffolder gwahanol a rhowch gynnig arall arni.</value>
     <value>Ni chanfuwyd bysellfwrdd</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Ni all Voidstrap ddefnyddio eich bysellfwrdd eto</value>
+    <value>Ni all MoonBlox ddefnyddio eich bysellfwrdd eto</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Caniatáu mynediad i'r bysellfwrdd nawr? Gofynnir am eich cyfrinair unwaith.</value>
@@ -10003,7 +10003,7 @@ Galluogi RiShade?</value>
     <value>Dewiswch lun cefndir</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Dewiswch leoliad gosod Voidstrap newydd</value>
+    <value>Dewiswch leoliad gosod MoonBlox newydd</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Yn llwytho mods o {0}</value>
@@ -10057,7 +10057,7 @@ Galluogi RiShade?</value>
     <value>Yn symud</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Dewch o hyd i'ch ffolder VoidstrapClient</value>
+    <value>Dewch o hyd i'ch ffolder MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Dewiswch ffolder prosiect Rojo</value>
@@ -10066,7 +10066,7 @@ Galluogi RiShade?</value>
     <value>Mae Roblox yn cadw ei weadau ei hun am y tro, oherwydd bod Fast Flags wedi'u diffodd neu'n berthnasol i Roblox Studio yn unig.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Yn cychwyn Voidstrap</value>
+    <value>Yn cychwyn MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Dewiswch sain marwolaeth addasedig</value>
@@ -10237,7 +10237,7 @@ Galluogi RiShade?</value>
     <value>Mae ReShade yn bachu i basiau rendro Vulkan Roblox ac yn cymryd y byffer dyfnder gyda delweddau'r swapchain, felly mae effeithiau dyfnder yn gweithio heb newid arlliwwyr Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Mae Voidstrap yn lawrlwytho pecyn arlliwwyr swyddogol ReShade y tro cyntaf i chi ei droi ymlaen. Dewiswch effeithiau isod, maen nhw'n berthnasol y tro nesaf y bydd Roblox yn cychwyn. Yn y gêm, pwyswch Home i agor dewislen ReShade a Scroll Lock i droi'r effeithiau ymlaen neu i ffwrdd.</value>
+    <value>Mae MoonBlox yn lawrlwytho pecyn arlliwwyr swyddogol ReShade y tro cyntaf i chi ei droi ymlaen. Dewiswch effeithiau isod, maen nhw'n berthnasol y tro nesaf y bydd Roblox yn cychwyn. Yn y gêm, pwyswch Home i agor dewislen ReShade a Scroll Lock i droi'r effeithiau ymlaen neu i ffwrdd.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Dal dyfnder</value>
@@ -10276,7 +10276,7 @@ Galluogi RiShade?</value>
     <value>Ysbrydoliaeth a chredydau</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Ni fyddai Voidstrap yn bodoli heb y prosiectau a'r bobl isod. Diolch i chi gyd.</value>
+    <value>Ni fyddai MoonBlox yn bodoli heb y prosiectau a'r bobl isod. Diolch i chi gyd.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Ysbrydoliaeth</value>
@@ -10315,7 +10315,7 @@ Galluogi RiShade?</value>
     <value>Gan returnrqt, y mae ei drwydded wedi'i chadw.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Gan lepoco, y llyfrgell UI y tu ôl i bob Voidstrap ffenestr, a ddefnyddir trwy ein fforc ein hunain.</value>
+    <value>Gan lepoco, y llyfrgell UI y tu ôl i bob MoonBlox ffenestr, a ddefnyddir trwy ein fforc ein hunain.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Erbyn crosire, mae'r amser rhedeg shader RiShade yn rhedeg.</value>
@@ -10357,10 +10357,10 @@ Galluogi RiShade?</value>
     <value>Gweithredoedd cyfrif</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Tynnwch o Voidstrap</value>
+    <value>Tynnwch o MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Mae hyn yn dileu'r mewngofnodi sydd wedi'i gadw o Voidstrap. Nid yw eich cyfrif Roblox wedi'i newid.</value>
+    <value>Mae hyn yn dileu'r mewngofnodi sydd wedi'i gadw o MoonBlox. Nid yw eich cyfrif Roblox wedi'i newid.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Trafodion</value>
@@ -10483,7 +10483,7 @@ Galluogi RiShade?</value>
     <value>Dychwelyd i ddewislen y lansiwr wrth gau</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Mae cau'r gosodiadau gyda Cau neu'r botwm X yn mynd yn ôl i ddewislen lansiwr Voidstrap yn lle gadael.</value>
+    <value>Mae cau'r gosodiadau gyda Cau neu'r botwm X yn mynd yn ôl i ddewislen lansiwr MoonBlox yn lle gadael.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Dim rheolydd DualSense nac Xbox ar gael. Cysylltwch un a chau offer rheolydd eraill os yw&#x27;n brysur.</value>
@@ -10546,13 +10546,13 @@ Galluogi RiShade?</value>
     <value>Mae popeth yn barod</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Mae Voidstrap wedi'i osod. Bydd Roblox yn cael ei lawrlwytho y tro cyntaf i chi ei lansio.</value>
+    <value>Mae MoonBlox wedi'i osod. Bydd Roblox yn cael ei lawrlwytho y tro cyntaf i chi ei lansio.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Mae Roblox yn cael ei osod yma hefyd.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Mae Voidstrap yn cadw ei osodiadau a'i mods yma.</value>
+    <value>Mae MoonBlox yn cadw ei osodiadau a'i mods yma.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>i ddewis</value>
@@ -10801,7 +10801,7 @@ Galluogi RiShade?</value>
     <value>Aeth rhywbeth o'i le gyda RoReview, rhowch gynnig arall arni mewn munud</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Mewngofnodwch i'ch cyfrif Roblox yn Voidstrap i ddefnyddio RoReview</value>
+    <value>Mewngofnodwch i'ch cyfrif Roblox yn MoonBlox i ddefnyddio RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Dileu eich adolygiad? Does dim modd dadwneud hyn.</value>
@@ -11050,7 +11050,7 @@ Galluogi RiShade?</value>
     <value>Does neb i'w ddangos yma.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i weld ffrindiau, bathodynnau a statws ar-lein.</value>
+    <value>Mewngofnodwch i Roblox yn MoonBlox i weld ffrindiau, bathodynnau a statws ar-lein.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Ni ellid llwytho rhai rhannau o'r proffil hwn.</value>
@@ -11080,7 +11080,7 @@ Galluogi RiShade?</value>
     <value>Rhybuddion ymuno ymlaen</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Cewch hysbysiad Voidstrap pryd bynnag y bydd y defnyddiwr hwn yn ymuno ag unrhyw gêm. Mae hyn yn gweithio tra bod Voidstrap neu Roblox ar agor, a dim ond os yw'r defnyddiwr yn rhannu gyda chi beth mae'n ei chwarae.</value>
+    <value>Cewch hysbysiad MoonBlox pryd bynnag y bydd y defnyddiwr hwn yn ymuno ag unrhyw gêm. Mae hyn yn gweithio tra bod MoonBlox neu Roblox ar agor, a dim ond os yw'r defnyddiwr yn rhannu gyda chi beth mae'n ei chwarae.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Wedi ymuno â {0}</value>
@@ -11095,6 +11095,6 @@ Galluogi RiShade?</value>
     <value>Nid yw {0} mewn gêm y gallwch ymuno â hi ar hyn o bryd.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Mae hysbysiadau Voidstrap wedi'u diffodd. Trowch nhw ymlaen yn Gosodiadau i gael rhybuddion ymuno.</value>
+    <value>Mae hysbysiadau MoonBlox wedi'u diffodd. Trowch nhw ymlaen yn Gosodiadau i gael rhybuddion ymuno.</value>
   </data>
 </root>

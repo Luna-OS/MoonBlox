@@ -10,17 +10,17 @@ namespace Voidstrap.Utility;
 
 internal static class InstallLocationResolver
 {
-    private const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap";
+    private const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox";
 
-    private const string ApiKey = "Software\\Voidstrap";
+    private const string ApiKey = "Software\\MoonBlox";
 
-    private static string DefaultLocation => Path.Combine(Paths.LocalAppData, "Voidstrap");
+    private static string DefaultLocation => Path.Combine(Paths.LocalAppData, "MoonBlox");
 
-    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Voidstrap.lnk");
+    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "MoonBlox.lnk");
 
-    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk");
+    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "MoonBlox.lnk");
 
-    private static string ApplicationFileName => Platform.IsWindows ? "Voidstrap.exe" : "Voidstrap";
+    private static string ApplicationFileName => Platform.IsWindows ? "MoonBlox.exe" : "MoonBlox";
 
     public static string? Resolve()
     {

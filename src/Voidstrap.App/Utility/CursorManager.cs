@@ -501,7 +501,7 @@ internal static class CursorManager
     {
         string name = UniqueSetName(SanitizeName(Path.GetFileNameWithoutExtension(zipPath)));
         string folder = Path.Combine(SetsFolder, name);
-        string temporary = Path.Combine(Path.GetTempPath(), "VoidstrapCursorImport" + Guid.NewGuid().ToString("N"));
+        string temporary = Path.Combine(Path.GetTempPath(), "MoonBloxCursorImport" + Guid.NewGuid().ToString("N"));
         try
         {
             Directory.CreateDirectory(temporary);

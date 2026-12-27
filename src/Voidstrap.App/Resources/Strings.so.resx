@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap way ka saari kari wayday hadhaaga habaynta AssetWarp ee faylka martida loo yahay Windows. Roblox ma awoodi doonto inay rarto textures ama hantida kale ilaa laga saaro. Orod Voidstrap maamule ahaan si aad u nadiifiso.</value>
+    <value>MoonBlox way ka saari kari wayday hadhaaga habaynta AssetWarp ee faylka martida loo yahay Windows. Roblox ma awoodi doonto inay rarto textures ama hantida kale ilaa laga saaro. Orod MoonBlox maamule ahaan si aad u nadiifiso.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox waxa ay dhejisay Fleasion iyo AssetWarp, markaa hadda ma shaqeeyaan. Voidstrap waxay hadda meesha ka saaraysaa wax kasta oo AssetWarp uga hadhay nidaamkaaga, oo ay ku jiraan habaynteeda, kaydka iyo shahaadada amniga.
+    <value>Roblox waxa ay dhejisay Fleasion iyo AssetWarp, markaa hadda ma shaqeeyaan. MoonBlox waxay hadda meesha ka saaraysaa wax kasta oo AssetWarp uga hadhay nidaamkaaga, oo ay ku jiraan habaynteeda, kaydka iyo shahaadada amniga.
 
 Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji Haa si aad u dhamaystirto nadiifinta si Roblox uu si caadi ah u shaqeeyo.</value>
   </data>
@@ -129,22 +129,22 @@ Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji H
     <value>Roblox waxay sheegaysaa in la wado wax ka badan hal Roblox isku mar ay jebinayso Shuruudaha Isticmaalka. Akoonkaaga tallaabo ayaa laga qaadi karaa arrintaas darteed.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Roblox labaad ayaa la bilaabay, markaa Voidstrap ayaa xirtay.</value>
+    <value>Roblox labaad ayaa la bilaabay, markaa MoonBlox ayaa xirtay.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Wax ka badan hal Roblox ayaa socda. Xir kan dheeraadka ah.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap ma bilaabin {0} sababtoo ah waxay furi kartaa Roblox labaad.</value>
+    <value>MoonBlox ma bilaabin {0} sababtoo ah waxay furi kartaa Roblox labaad.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Waa inaad marka hore rakibtaa Voidstrap ka hor intaanad dajin.</value>
+    <value>Waa inaad marka hore rakibtaa MoonBlox ka hor intaanad dajin.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap ma haysto meel saxan ku filan oo lagu soo dejiyo oo lagu rakibo Roblox. Fadlan bandhi meel diskooga oo mar kale isku day.</value>
+    <value>MoonBlox ma haysto meel saxan ku filan oo lagu soo dejiyo oo lagu rakibo Roblox. Fadlan bandhi meel diskooga oo mar kale isku day.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Dalbanaya wax ka beddelka Voidstrap...</value>
+    <value>Dalbanaya wax ka beddelka MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Dejinta {product}...</value>
@@ -337,10 +337,10 @@ Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji H
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap si guul leh ayaa loo furay</value>
+    <value>MoonBlox si guul leh ayaa loo furay</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox hadda wuu socdaa, laakiin waa in la xidhaa ka hor inta aan la saarin Voidstrap. Ma jeclaan lahayd inaad xidho Roblox hadda?</value>
+    <value>Roblox hadda wuu socdaa, laakiin waa in la xidhaa ka hor inta aan la saarin MoonBlox. Ma jeclaan lahayd inaad xidho Roblox hadda?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox waxay u baahan tahay isticmaalka qaybaha Aasaaska Warbaahinta Windows. Waxaad u muuqataa inaad ka maqan tahay, waxay u badan tahay sababtoo ah waxaad isticmaalaysaa daabacaadda N ee Windows. Fadlan marka hore ku rakib, ka dibna billow Roblox.</value>
@@ -488,7 +488,7 @@ Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji H
     <value>Ku biiri kari waayay serfarkaas</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Ka soo gal Settings&gt; Matchmaker Server si Voidstrap u helo halka uu ku jiro server kasta</value>
+    <value>Ka soo gal Settings&gt; Matchmaker Server si MoonBlox u helo halka uu ku jiro server kasta</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Meeshaada waa la heli waayay, markaa seerfarada laguma qiimayn karo ping</value>
@@ -557,7 +557,7 @@ Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji H
     <value>Cilada isku xidhka</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ma awoodo inuu ku xidhmo {0}</value>
+    <value>MoonBlox ma awoodo inuu ku xidhmo {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows ayaa ku weydiin doona inaad xaqiijiso tirtirida shahaadada xigta. Guji H
     <value>Ka reeban ayaa dhacay markii uu socday Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Hubi [Voidstrap Wiki]({0}) marka hore si aad u aragto in dhibkan mar hore wax lagaga qabtay hagaajin.
+    <value>Hubi [MoonBlox Wiki]({0}) marka hore si aad u aragto in dhibkan mar hore wax lagaga qabtay hagaajin.
 
 Haddaysan ahayn, markaa fadlan ka warbixi marka laga reebo tan [GitHub issue]({1}) oo ay la socoto nuqulka faylka log ee la abuuray.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Khalad Voidstrap</value>
+    <value>Khalad MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Caadiyan</value>
@@ -587,10 +587,10 @@ Haddaysan ahayn, markaa fadlan ka warbixi marka laga reebo tan [GitHub issue]({1
     <value>Byfron been abuur ah (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Caasi ah)</value>
+    <value>MoonBlox (Caasi ah)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Muraayad)</value>
+    <value>MoonBlox (Muraayad)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Dhaxalka (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Haddaysan ahayn, markaa fadlan ka warbixi marka laga reebo tan [GitHub issue]({1
     <value>Buluug</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap ayaa loo cusboonaysiiyay nooc cusub</value>
+    <value>MoonBlox ayaa loo cusboonaysiiyay nooc cusub</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Nooca Voidstrap ee aad furtay wuu ka duwan yahay nooca aad hadda rakibtay.
+    <value>Nooca MoonBlox ee aad furtay wuu ka duwan yahay nooca aad hadda rakibtay.
 Ma jeclaan lahayd inaad cusboonaysiiso noocaaga hadda lagu rakibay?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Ma jeclaan lahayd inaad cusboonaysiiso noocaaga hadda lagu rakibay?</value>
     <value>Fadlan ogow in dhammaan isbeddelladaadu aanay isla markaaba socon doonin ilaa aad xidhid dhammaan kiisaska hadda furan ee Roblox.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap waa horeba u socday</value>
+    <value>MoonBlox waa horeba u socday</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Ma jeclaan lahayd inaad cusboonaysiiso noocaaga hadda lagu rakibay?</value>
     <value>Ciwaanka</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Habee sida Voidstrap u ekaan doono.</value>
+    <value>Habee sida MoonBlox u ekaan doono.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Mawduuca Caalamiga ah</value>
@@ -808,13 +808,13 @@ Ma jeclaan lahayd inaad cusboonaysiiso noocaaga hadda lagu rakibay?</value>
     <value>Muuqashada</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap si otomaatig ah ayuu isu hubin doonaa oo is cusboonaysiin doonaa marka uu bilaabayo Roblox.</value>
+    <value>MoonBlox si otomaatig ah ayuu isu hubin doonaa oo is cusboonaysiin doonaa marka uu bilaabayo Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Si toos ah u cusboonaysii Voidstrap</value>
+    <value>Si toos ah u cusboonaysii MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Habee waxa ay tahay in Voidstrap sameeyo marka la bilaabayo Roblox.</value>
+    <value>Habee waxa ay tahay in MoonBlox sameeyo marka la bilaabayo Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox waxa lagu rakibi doonaa mid cusub bilawga soo socda.</value>
@@ -893,10 +893,10 @@ Ha u isticmaalin kan si aad u soo dejiso "liiska calanka" ee waaweyn oo ay samee
     <value>Astaanta faylasha</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap halkan laguma rakibi karo Fadlan dooro meel kale, ama isticmaal goobta caadiga ah adigoo gujinaya badhanka dib u dejinta.</value>
+    <value>MoonBlox halkan laguma rakibi karo Fadlan dooro meel kale, ama isticmaal goobta caadiga ah adigoo gujinaya badhanka dib u dejinta.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Galka aad dooratay inaad ku rakibto Voidstrap inuu hore u jiray oo AAN madhnayn. Waxaa aad loogu talinayaa Voidstrap in lagu rakibo galkeeda madax banaan.
+    <value>Galka aad dooratay inaad ku rakibto MoonBlox inuu hore u jiray oo AAN madhnayn. Waxaa aad loogu talinayaa MoonBlox in lagu rakibo galkeeda madax banaan.
 
 U beddelashada goobta soo socota ayaa la soo jeediyay:
 {0}
@@ -909,7 +909,7 @@ Xulashada 'Maya' way iska indho tiri doontaa digniintan oo way sii wadi doontaa 
     <value>Waa inaad dejisaa meel lagu rakibo</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap ma laha galaangal qoraal ah goobta rakibida aad dooratay. Fadlan dooro meel kale</value>
+    <value>MoonBlox ma laha galaangal qoraal ah goobta rakibida aad dooratay. Fadlan dooro meel kale</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Dabagalka dhaqdhaqaaqa</value>
@@ -960,7 +960,7 @@ Xulashada 'Maya' way iska indho tiri doontaa digniintan oo way sii wadi doontaa 
     <value>Ha ka bixin abka desktop</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Waxay u ogolaataa Voidstrap inuu ogaado ciyaarta Roblox ee aad ciyaareyso. Astaamaha qaarkood ayaa laga yaabaa inay u baahdaan tan.</value>
+    <value>Waxay u ogolaataa MoonBlox inuu ogaado ciyaarta Roblox ee aad ciyaareyso. Astaamaha qaarkood ayaa laga yaabaa inay u baahdaan tan.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Daar raadraaca dhaqdhaqaaqa</value>
@@ -1033,10 +1033,10 @@ Xulashada 'Maya' way iska indho tiri doontaa digniintan oo way sii wadi doontaa 
     <value>Isbeddellada ayaa dhaqan geli doona marka xigta ee aad bilowdo Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Dejinta Voidstrap waa la badbaadiyay!</value>
+    <value>Dejinta MoonBlox waa la badbaadiyay!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Dejinta Voidstrap</value>
+    <value>Dejinta MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Dooro luqadda la door bidayo</value>
@@ -1061,7 +1061,7 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <value>Luqadda Toos u Turjum</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>U tarjun dhammaan interface-ka Voidstrap luqad kasta. Turjumaada asalka ah ayaa marka hore la adeegsadaa, qoraalka soo harayna si toos ah ayaa loo turjumay.</value>
+    <value>U tarjun dhammaan interface-ka MoonBlox luqad kasta. Turjumaada asalka ah ayaa marka hore la adeegsadaa, qoraalka soo harayna si toos ah ayaa loo turjumay.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI cusub)</value>
@@ -1070,7 +1070,7 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <value>Soo bandhigida iyo Sawirada</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>U ogolow Voidstrap inuu maamulo Fast Flags</value>
+    <value>U ogolow MoonBlox inuu maamulo Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Joojinta tan waxay ka hortagaysaa wax kasta oo halkan lagu habeeyey in lagu dabaqo Roblox.</value>
@@ -1101,7 +1101,7 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Ma jiro fayl log loo qori doono bilawgan sababtoo ah Voidstrap ma awoodo inuu wax ku qoro galka '{0}'</value>
+    <value>Ma jiro fayl log loo qori doono bilawgan sababtoo ah MoonBlox ma awoodo inuu wax ku qoro galka '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Asal ahaan</value>
@@ -1113,7 +1113,7 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <value>Nidaamka Default</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Rakibaye Voidstrap</value>
+    <value>Rakibaye MoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Soo dhawoow</value>
@@ -1144,7 +1144,7 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <value>Astaanta Start Menu</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Habee dejinta Voidstrap</value>
+    <value>Habee dejinta MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Ku hagaaji dhammaan sifooyinka ay leedahay inay bixiso</value>
@@ -1156,10 +1156,10 @@ Qoraalada qaar ayaa laga yaabaa inaan loo turjumin luqadda la doorbido.</value>
     <value>Waxay kugu ridi doontaa abka desktop-ka marka wax walba la sameeyo</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Ka saar Voidstrap</value>
+    <value>Ka saar MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Dejinta Voidstrap waxay ka saari doontaa nidaamkaaga oo waxay soo celin doontaa bilawga Roblox hadday wali ku rakiban tahay.
+    <value>Dejinta MoonBlox waxay ka saari doontaa nidaamkaaga oo waxay soo celin doontaa bilawga Roblox hadday wali ku rakiban tahay.
 
 Wax kasta oo xiran ama la isticmaalayo si toos ah ayaa loo nadiifin doonaa marka la sii daayo.</value>
   </data>
@@ -1167,7 +1167,7 @@ Wax kasta oo xiran ama la isticmaalayo si toos ah ayaa loo nadiifin doonaa marka
     <value>Hayso habayntayda iyo qaabkayga</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Waxaa lagu hayn doonaa meeshii Voidstrap lagu rakibay, oo si toos ah ayaa loo soo celin doonaa marka dib loo rakibo.</value>
+    <value>Waxaa lagu hayn doonaa meeshii MoonBlox lagu rakibay, oo si toos ah ayaa loo soo celin doonaa marka dib loo rakibo.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Ka saar</value>
@@ -1176,16 +1176,16 @@ Wax kasta oo xiran ama la isticmaalayo si toos ah ayaa loo nadiifin doonaa marka
     <value>Bilaw Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap waa uu awoodi waayay in uu u sameeyo habab-gaabyada Desktop-ka iyo menu-ka Start. Isku day inaad hadhow ka abuurto habaynta</value>
+    <value>MoonBlox waa uu awoodi waayay in uu u sameeyo habab-gaabyada Desktop-ka iyo menu-ka Start. Isku day inaad hadhow ka abuurto habaynta</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Hubi [Voidstrap Wiki]({0}) marka hore si aad u aragto in dhibkan mar hore wax lagaga qabtay hagaajin.
+    <value>Hubi [MoonBlox Wiki]({0}) marka hore si aad u aragto in dhibkan mar hore wax lagaga qabtay hagaajin.
 
-Haddaysan ahayn, markaa fadlan ka reeban u soo sheeg kuwa haysta fargeetada. Tan ha u sheegin Voidstrap arrimaha GitHub, waayo kani waa dhismo aan rasmi ahayn.</value>
+Haddaysan ahayn, markaa fadlan ka reeban u soo sheeg kuwa haysta fargeetada. Tan ha u sheegin MoonBlox arrimaha GitHub, waayo kani waa dhismo aan rasmi ahayn.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Habee sida Voidstrap si diyaar ah loogu bilaabi karo.</value>
+    <value>Habee sida MoonBlox si diyaar ah loogu bilaabi karo.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Guud ahaan</value>
@@ -1215,7 +1215,7 @@ Haddaysan ahayn, markaa fadlan ka reeban u soo sheeg kuwa haysta fargeetada. Tan
     <value>Fadlan sug inta uninstall-ka uu dhammaanayo.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>ku saabsan Voidstrap</value>
+    <value>ku saabsan MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Shatiyada</value>
@@ -1225,7 +1225,7 @@ Haddaysan ahayn, markaa fadlan ka reeban u soo sheeg kuwa haysta fargeetada. Tan
     <value>Turjubaano</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Nooca Voidstrap ee aad furtay wuu ka weyn yahay nooca aad hadda rakibtay. Arrimaha
+    <value>Nooca MoonBlox ee aad furtay wuu ka weyn yahay nooca aad hadda rakibtay. Arrimaha
 ayaa dhici kara waxaana laga yaabaa in habayntaada la beddelo. Dib u rakib ayaa lagula talinayaa
 Ma hubtaa inaad doonayso inaad sii waddo?</value>
   </data>
@@ -1257,9 +1257,9 @@ Ma hubtaa inaad doonayso inaad sii waddo?</value>
     <value>Fadlan isku day mar kale hadhow</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap ayaa lagu rakibay goobtan ka hor walina waa jirtaa, si kastaba ha ahaatee rakibayuhu ma qori karo kii hore ee la fulin karo.
+    <value>MoonBlox ayaa lagu rakibay goobtan ka hor walina waa jirtaa, si kastaba ha ahaatee rakibayuhu ma qori karo kii hore ee la fulin karo.
 
-Fadlan gacanta ka tirtir Voidstrap.exe goobta rakibaadda ama isku day inaad dib u bilowdo nidaamkaaga, ka dibna isku day rakibidda ka dib.</value>
+Fadlan gacanta ka tirtir MoonBlox.exe goobta rakibaadda ama isku day inaad dib u bilowdo nidaamkaaga, ka dibna isku day rakibidda ka dib.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Lama heli karo</value>
@@ -1274,7 +1274,7 @@ Fadlan gacanta ka tirtir Voidstrap.exe goobta rakibaadda ama isku day inaad dib 
     <value>Habee cabbirada arjiga sida DPI habdhaqanka miisaanaynta iyo [wax-ka-qabashada shaashadda oo dhan]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox weli lama rakibin Fadlan bilaw Roblox adoo isticmaalaya Voidstrap ugu yaraan hal mar ka hor intaadan isku dayin inaad isticmaasho ikhtiyaarkan.</value>
+    <value>Roblox weli lama rakibin Fadlan bilaw Roblox adoo isticmaalaya MoonBlox ugu yaraan hal mar ka hor intaadan isku dayin inaad isticmaasho ikhtiyaarkan.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Ma hubtaa inaad rabto inaad tirtirto rakibaadda?</value>
@@ -1292,10 +1292,10 @@ Fadlan gacanta ka tirtir Voidstrap.exe goobta rakibaadda ama isku day inaad dib 
     <value>Soo saar astaanta Roblox gal</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Kuu ogolaanayaa inaad isticmaasho noocyada kala duwan ee Voidstrap ee astaanta Roblox ee jidadkaaga gaaban. [Fiiri sida.]({0})</value>
+    <value>Kuu ogolaanayaa inaad isticmaasho noocyada kala duwan ee MoonBlox ee astaanta Roblox ee jidadkaaga gaaban. [Fiiri sida.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ma awoodo inuu wax u qoro Diiwaanka Windows. Anti-virus-ku waxay u badan tahay inuu faragelinayo oo uu sababo. Fadlan hubi si aad u hubiso inaysan jirin wax xaddidaya hawlgalka Voidstrap.</value>
+    <value>MoonBlox ma awoodo inuu wax u qoro Diiwaanka Windows. Anti-virus-ku waxay u badan tahay inuu faragelinayo oo uu sababo. Fadlan hubi si aad u hubiso inaysan jirin wax xaddidaya hawlgalka MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Wax walba dib ugu deji</value>
@@ -1355,7 +1355,7 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Beddel dejinta iyo rakibidda Roblox &amp; Voidstrap.</value>
+    <value>Beddel dejinta iyo rakibidda Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Nooca</value>
@@ -1406,7 +1406,7 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
     <value>Fariinta</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Waad ku mahadsan tahay isticmaalka Bloxshade ee Voidstrap</value>
+    <value>Waad ku mahadsan tahay isticmaalka Bloxshade ee MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Taageerada Bloxshade waa la dajiyay</value>
@@ -1424,10 +1424,10 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
     <value>Nuqul qoraalka</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Dardargelinta qalabka waa la joojin doonaa marka xigta ee Voidstrap bilaabato.</value>
+    <value>Dardargelinta qalabka waa la joojin doonaa marka xigta ee MoonBlox bilaabato.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Dardargelinta qalabka dib ayaa loo hawlgelin doonaa marka xigta ee Voidstrap bilaabato.</value>
+    <value>Dardargelinta qalabka dib ayaa loo hawlgelin doonaa marka xigta ee MoonBlox bilaabato.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Wararkii ugu dambeeyay iyo ogeysiisyada</value>
@@ -1436,7 +1436,7 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Ku habee Linux runtimes Voidstrap wuxuu ku bilaabay Roblox Sober wuxuu maamulaa cayaartoyga, Vinegar wuxuu wadaa Studio. Voidstrap waxay beddeshaa kaliya xulashooyinka aad si cad u tirtirto.</value>
+    <value>Ku habee Linux runtimes MoonBlox wuxuu ku bilaabay Roblox Sober wuxuu maamulaa cayaartoyga, Vinegar wuxuu wadaa Studio. MoonBlox waxay beddeshaa kaliya xulashooyinka aad si cad u tirtirto.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Isticmaal Sober default</value>
@@ -1544,7 +1544,7 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
     <value>Nadiifi farta</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Wuxuu adeegsadaa qoraal fiiqan ka dib marka Voidstrap uu dib u bilaabo.</value>
+    <value>Wuxuu adeegsadaa qoraal fiiqan ka dib marka MoonBlox uu dib u bilaabo.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>mugdi yar</value>
@@ -1569,7 +1569,7 @@ Ma jeclaan lahayd inaad karti u yeelato qaabka tijaabada?</value>
 
 Gelida Roblox VNG markii ugu horaysay waxay akoonkaaga u guuraysaa VNG. Roblox waxay sheegaysaa inaadan awoodin inaad ku isticmaasho akoonkaas abka caalamiga ah ee Roblox.
 
-Ula dhaqan guuritaanka akoonkan mid joogto ah. Voidstrap ma rogi karo. Dejinta VNG ama curyaaminta ikhtiyaarkan ma soo celinayso gelitaanka akoonnada adduunka. Koontada VNG iyo xayiraadaha gobolka ayaa lagu dabaqi doonaa
+Ula dhaqan guuritaanka akoonkan mid joogto ah. MoonBlox ma rogi karo. Dejinta VNG ama curyaaminta ikhtiyaarkan ma soo celinayso gelitaanka akoonnada adduunka. Koontada VNG iyo xayiraadaha gobolka ayaa lagu dabaqi doonaa
 
 Soo dejinta faylalka kaligeed ma guurto akoonkaaga. Ku-soo-galitaanka ama ku-furitaanka akoon hadda jira waxay soo bandhigi kartaa koontada socdaalka.
 
@@ -1579,7 +1579,7 @@ Sii wad kaliya haddii aad aqbasho inaad lumiso gelitaanka abka caalamiga ah akoo
     <value>Ma hubtaa?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Digniinta kama dambaysta ah: saxiixida Roblox VNG waxay si joogto ah u haajiri kartaa akoonkaaga oo waxay ka saari kartaa gelitaanka abka caalamiga ah ee Roblox. Voidstrap ma beddeli karo tan.
+    <value>Digniinta kama dambaysta ah: saxiixida Roblox VNG waxay si joogto ah u haajiri kartaa akoonkaaga oo waxay ka saari kartaa gelitaanka abka caalamiga ah ee Roblox. MoonBlox ma beddeli karo tan.
 
 Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u sii wado.</value>
   </data>
@@ -1767,7 +1767,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Crosshair waa la habeeyey, laakiin daaqadda timaha isgooska ah iyo timaha isgooska ah ee firfircoon lagama helin habkan.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Stats waa la habeeyey, laakiin ma jiro daaqad xisaabeed oo laga helay habkan. Tani ma aasaasin fashil abuur ama meesha kama saarayso hannaan kale oo Voidstrap.</value>
+    <value>Stats waa la habeeyey, laakiin ma jiro daaqad xisaabeed oo laga helay habkan. Tani ma aasaasin fashil abuur ama meesha kama saarayso hannaan kale oo MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Macmiil aan xuduud lahayn ayaa daboosha kormeerkiisa</value>
@@ -1812,7 +1812,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Tusaalaha {0:HH:mm:ss.fff zzz}, oo la cusboonaysiiyay ilbiriqsi kasta iyo isbeddelada daaqadaha</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Akhrintaani waxay qeexaysaa habkan Voidstrap. Windows oo ay leedahay hab kale ayaa laga yaabaa inaan la qorin.</value>
+    <value>Akhrintaani waxay qeexaysaa habkan MoonBlox. Windows oo ay leedahay hab kale ayaa laga yaabaa inaan la qorin.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Istaatistikada dulsaar</value>
@@ -2054,7 +2054,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Serfarkan gaarka ahi kuma jiro liiska server-ka ee akoonkaaga arki karto, sidaa darteed ciyaartoygiisa lama akhrin karo.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox waxay la wadaagtaa oo keliya tirinta ciyaartoyga serferka gaarka ah oo leh akoon saxeexan. Gal Roblox gudaha Voidstrap si aad u aragto.</value>
+    <value>Roblox waxay la wadaagtaa oo keliya tirinta ciyaartoyga serferka gaarka ah oo leh akoon saxeexan. Gal Roblox gudaha MoonBlox si aad u aragto.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ma liis garayso server-yada gaarka ah, ee loo isticmaalo teleports-ka iyo xafladaha, sidaa darteed tirada ciyaartoygooda lama akhrin karo.</value>
@@ -2087,7 +2087,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Adeegayaasha gaarka ah</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Dejinta profiles</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Magaca astaanta</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Tusaale: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Tusaale: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Keydi astaanta guud</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>profiles la keydiyay</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Codso profile</value></data>
@@ -2099,8 +2099,8 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Profile-ka lama dabaqi karo oo dejintii hore lama soo celin karo</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Ku beddel astaanta la kaydiyay "{0}" goobahaaga hadda?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>La kaydiyay "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Codso "{0}"? Tani waxay bedeshaa goobahaaga Voidstrap ee hadda iyo FastFlags, ka dib waxay dib u fureysaa dejinta Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>profile-ka waa la dabaqay Dib u bilow Voidstrap si aad dib u cusboonaysiiso dhammaan boggaga dejinta.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Codso "{0}"? Tani waxay bedeshaa goobahaaga MoonBlox ee hadda iyo FastFlags, ka dib waxay dib u fureysaa dejinta MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>profile-ka waa la dabaqay Dib u bilow MoonBlox si aad dib u cusboonaysiiso dhammaan boggaga dejinta.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Hadda dib u bilow</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ma tirtirtaa astaanta la kaydiyay "{0}"? Dejintaada hadda waxay ahaan doonaan siday yihiin.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>La tirtiray "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel waa diiwaan gashan tahay laakiin abka faylasheeda ayaa maqan. Ka saar oo dib u rakib si aad u hagaajiso</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Siideynta SwiftTunnel ee ugu dambeysay malaha rakibe Windows oo la xaqiijiyay kombuyutarkan</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Dooro halka lagu kaydiyo xogta Voidstrap</value>
+    <value>Dooro halka lagu kaydiyo xogta MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Tani waxay ku shaqaysaa oo keliya qaabka madow ee Roblox.</value>
@@ -2183,10 +2183,10 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Xir</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Dib u bilow Voidstrap si aad u isticmaasho isbeddelkan.</value>
+    <value>Dib u bilow MoonBlox si aad u isticmaasho isbeddelkan.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap waa la badbaadiyay oo la bilaabay Roblox!</value>
+    <value>MoonBlox waa la badbaadiyay oo la bilaabay Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Isbedelada waa la badbaadiyay</value>
@@ -2207,7 +2207,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Dhammaantiin waa la idin qabsaday</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Shilalka, khaladaadka iyo wararka muhiimka ah ee ka imanaya Voidstrap ayaa halkan ka muuqda.</value>
+    <value>Shilalka, khaladaadka iyo wararka muhiimka ah ee ka imanaya MoonBlox ayaa halkan ka muuqda.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Horey</value>
@@ -2222,7 +2222,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Fur Folder Logs</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Diiwaanka Voidstrap</value>
+    <value>Diiwaanka MoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Diiwaanka Roblox</value>
@@ -2237,7 +2237,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Taageerada Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Dib u bilow Voidstrap</value>
+    <value>Dib u bilow MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Waxbarashada aasaasiga ah</value>
@@ -2249,7 +2249,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Bandhigyada guriga ee la soo bandhigay laguna taliyay ciyaaraha Roblox. Dooro Play ciyaarta si aad u bilowdo.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Isticmaal bar-geeska si aad u kala beddesho boggaga habaynta muhiimka ah. Gelintu waxay xakamaysaa sida Roblox u bilaabo, iyo Muuqaalku wuu beddelaa sida uu u ekaado Voidstrap.</value>
+    <value>Isticmaal bar-geeska si aad u kala beddesho boggaga habaynta muhiimka ah. Gelintu waxay xakamaysaa sida Roblox u bilaabo, iyo Muuqaalku wuu beddelaa sida uu u ekaado MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Isticmaal badhankan si aad u burburiso bar-side-ka si aad u sawirto ama u ballaariso si aad u muujiso magacyada bogga.</value>
@@ -2258,7 +2258,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Kooxaha maktabadda ee aad kaydisay oo dhawaan ciyaartay ciyaaraha Roblox Ka fur liiska boggaga ee bar sare.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods wuxuu kuu ogolaanayaa inaad baadho qaababka bulshada. Isticmaal liiska boggaga ku yaal bar sare si aad halkan ugu soo noqoto.</value>
+    <value>MoonBlox Mods wuxuu kuu ogolaanayaa inaad baadho qaababka bulshada. Isticmaal liiska boggaga ku yaal bar sare si aad halkan ugu soo noqoto.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Qaybta «Hababka», ka dooro «Habbee», ka dibna fur «dulsaar» si aad u habayso waxyaabahan. Fadhiga fadhiga, asalka bogga hore, midabka shaashadda iyo qalabka ciyaarta.</value>
@@ -2363,7 +2363,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Sawirka asalka ah</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Soo deji sawir, muuqaal ama GIF sida asalka Voidstrap.</value>
+    <value>Soo deji sawir, muuqaal ama GIF sida asalka MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Ka daji iftiinka sawirka soo dejinta. Waad bedeli kartaa ka dib.</value>
@@ -2375,7 +2375,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Muuji taariikhda meel kasta</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Wuxuu adeegsadaa gadaal ka dambeeya daaqad kasta oo Voidstrap ah, ma aha oo kaliya kan ugu weyn.</value>
+    <value>Wuxuu adeegsadaa gadaal ka dambeeya daaqad kasta oo MoonBlox ah, ma aha oo kaliya kan ugu weyn.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Baraf</value>
@@ -2393,7 +2393,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>geesaha daaqada</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Sidee u wareegsan yihiin geesaha daaqad kasta Voidstrap.</value>
+    <value>Sidee u wareegsan yihiin geesaha daaqad kasta MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Wareega geeska</value>
@@ -2417,13 +2417,13 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Backdrop daaqada</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Dooro shayga ka dambeeya daaqadaha Voidstrap.</value>
+    <value>Dooro shayga ka dambeeya daaqadaha MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Codsiga Farta</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Beddel farta loo isticmaalo dhammaan Voidstrap</value>
+    <value>Beddel farta loo isticmaalo dhammaan MoonBlox</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Dooro Farta...</value>
@@ -2678,7 +2678,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Maareeyaha Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Dooro skybox hal mar. Voidstrap wuxuu soo dejiyaa oo ku dabaqaa si badbaado leh marka Roblox uu bilaabo.</value>
+    <value>Dooro skybox hal mar. MoonBlox wuxuu soo dejiyaa oo ku dabaqaa si badbaado leh marka Roblox uu bilaabo.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>skybox gaar ah</value>
@@ -3197,7 +3197,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>NVIDIA FFlags waxaa loogu talagalay isticmaalayaasha horumarsan oo keliya</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Goobahani waxay beddelaan astaanta darawalka ee NVIDIA ee Roblox oo la socota. Qiimaha khaldan wuxuu hoos u dhigi karaa FPSkaaga, wuxuu ku dari karaa dib u dhigista, wuxuu sababi karaa dhufaano, cillado muuqaal ah ama shilal, oo xitaa joojin kara Roblox inuu bilaabo. Isbeddellada waxa lagu kaydiyaa darawalkaaga NVIDIA, si ay u joogaan ka dib markaad xidhid ama ka saarto Voidstrap.</value>
+    <value>Goobahani waxay beddelaan astaanta darawalka ee NVIDIA ee Roblox oo la socota. Qiimaha khaldan wuxuu hoos u dhigi karaa FPSkaaga, wuxuu ku dari karaa dib u dhigista, wuxuu sababi karaa dhufaano, cillado muuqaal ah ama shilal, oo xitaa joojin kara Roblox inuu bilaabo. Isbeddellada waxa lagu kaydiyaa darawalkaaga NVIDIA, si ay u joogaan ka dib markaad xidhid ama ka saarto MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Si aad iyaga u tirtirto, fur Tifaftiraha Sare oo isticmaal Dib-u-dejinta NIP, kaas oo dejin kasta oo NVIDIA ah ee Roblox dib ugu celinaya darawalka default. Kaliya haddii aadan dib u dajin karin halkan, cusboonaysii ama dib u rakib darawaladaada NVIDIA si aad u soo celiso khaladaadka.</value>
@@ -3230,7 +3230,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Nadiifiye</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap waxay tirtiri doontaa xogtii hore si ay u kaydiso meel bannaan</value>
+    <value>MoonBlox waxay tirtiri doontaa xogtii hore si ay u kaydiso meel bannaan</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Goorma ayay tahay in faylasha la tirtiro</value>
@@ -3251,10 +3251,10 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Faylasha loggii hore waa la tirtiri doonaa</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Diiwaanka Voidstrap</value>
+    <value>Diiwaanka MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Diiwaanada Voidstrap waa la tirtiri doonaa</value>
+    <value>Diiwaanada MoonBlox waa la tirtiri doonaa</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Nadiifi kaydka Roblox</value>
@@ -3281,7 +3281,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Yaree kheyraadka marka Roblox aan diiradda la saarin</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Daar</value>
@@ -3293,7 +3293,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Maxaa lagu biiraa</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Sidee Voidstrap u kala doorataa server-yada ay hesho</value>
+    <value>Sidee MoonBlox u kala doorataa server-yada ay hesho</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Weydii ka hor intaadan guurin server-yada</value>
@@ -3311,7 +3311,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Xarunta xogta ee la door biday</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap had iyo jeer isku dayi doonaa kan marka hore oo kaliya dib u dhaca marka aysan haysan meel</value>
+    <value>MoonBlox had iyo jeer isku dayi doonaa kan marka hore oo kaliya dib u dhaca marka aysan haysan meel</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datacenters</value>
@@ -3332,7 +3332,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Markaad ku biirto saaxiib, ku hay server-kiisa halkii laguu wareejin lahaa mid ka dhow</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Mid dami si aan weligii halkaas loo dhigin. Haddii Roblox uu ku geliyo xarun xogeed xanniban, Voidstrap ayaa ku saaraysa.</value>
+    <value>Mid dami si aan weligii halkaas loo dhigin. Haddii Roblox uu ku geliyo xarun xogeed xanniban, MoonBlox ayaa ku saaraysa.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Ka raadi magaalo, gobol, ama waddan</value>
@@ -3350,7 +3350,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ciyaaraha la booday</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ku dar kuwa halkan oo Voidstrap si caadi ah ayuu ugu biirayaa waligiina kuma dhaqaajin.</value>
+    <value>Ku dar kuwa halkan oo MoonBlox si caadi ah ayuu ugu biirayaa waligiina kuma dhaqaajin.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Ku raadi ciyaarta magac ahaan, ama ku dheji aqoonsiga goobta</value>
@@ -3359,13 +3359,13 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ka bood</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Waligaa ha u ogolaan Voidstrap inuu u doorto server ciyaartan</value>
+    <value>Waligaa ha u ogolaan MoonBlox inuu u doorto server ciyaartan</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Goobta aqoonsiga</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Voidstrap ha soo xusho adeegayaasha ciyaartan mar kale</value>
+    <value>MoonBlox ha soo xusho adeegayaasha ciyaartan mar kale</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Sareeye</value>
@@ -3383,13 +3383,13 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Xadka dib ugu xidhidh</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap waxay joojisaa isku dayga ka dib dib u xidhidhyo badan si aanay waligii u soo xidhmin.</value>
+    <value>MoonBlox waxay joojisaa isku dayga ka dib dib u xidhidhyo badan si aanay waligii u soo xidhmin.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Ku biir API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Kee Roblox ku biira barta dhamaadka Voidstrap ayaa waydiisa goobaha serverka. Beddel kaliya haddii ku biirista ay joojiyaan shaqada.</value>
+    <value>Kee Roblox ku biira barta dhamaadka MoonBlox ayaa waydiisa goobaha serverka. Beddel kaliya haddii ku biirista ay joojiyaan shaqada.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Qaabka shaashada buuxda</value>
@@ -3533,10 +3533,10 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Kala sooc kooxo leh hakabado iyo fureyaal meelo bannaan leh.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>On Linux, Snap Tap waxay la wareegaysaa kiiboodhka kaliya halka Sober diirada saarayo oo dib u soo celi markaad ka guurto. Sober wuxuu ku bilaabmayaa X11 halka Snap Tap uu shid si Voidstrap uu u sheego goorta diirada la saarayo.</value>
+    <value>On Linux, Snap Tap waxay la wareegaysaa kiiboodhka kaliya halka Sober diirada saarayo oo dib u soo celi markaad ka guurto. Sober wuxuu ku bilaabmayaa X11 halka Snap Tap uu shid si MoonBlox uu u sheego goorta diirada la saarayo.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>On macOS, u oggolow Gelitaanka gelitaanka Voidstrap. Taabadu waxay raacdaa qaabaynta kiiboodhkaaga, waxay beddeshaa furayaasha lammaane kaliya halka Roblox diiradda la saarayo, oo waxay soo celisaa gelinta caadiga ah markaad damiso ama damiso.</value>
+    <value>On macOS, u oggolow Gelitaanka gelitaanka MoonBlox. Taabadu waxay raacdaa qaabaynta kiiboodhkaaga, waxay beddeshaa furayaasha lammaane kaliya halka Roblox diiradda la saarayo, oo waxay soo celisaa gelinta caadiga ah markaad damiso ama damiso.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Bilawga iyo saxaarad</value>
@@ -3596,7 +3596,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ku rakib Goobta</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Dhaqso meesha Voidstrap lagu rakibay. Appku si toos ah ayuu dib u bilaabaa marka la sameeyo.</value>
+    <value>Dhaqso meesha MoonBlox lagu rakibay. Appku si toos ah ayuu dib u bilaabaa marka la sameeyo.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>baadh...</value>
@@ -3608,10 +3608,10 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Cusboonaysiinta tijaabada ayaa dhisma isla marka la daabaco. Kuwani way ka tijaabiyeen siidaynta caadiga ah wayna jabi karaan, markaa iska daa tan ilaa aad rabto dhismayaal hore mooyaane.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Bilaw Roblox la'aanteed Voidstrap</value>
+    <value>Bilaw Roblox la'aanteed MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ku biirista ciyaarta biraawsarkaaga waxay si toos ah u fureysaa Roblox, ka soo bilaabista Voidstrap waxay xireysaa mar uu Roblox bilowdo. Duldhigidda iyo wax kasta oo kale oo ku jira ciyaarta Voidstrap waxay joojinayaan shaqada.</value>
+    <value>Ku biirista ciyaarta biraawsarkaaga waxay si toos ah u fureysaa Roblox, ka soo bilaabista MoonBlox waxay xireysaa mar uu Roblox bilowdo. Duldhigidda iyo wax kasta oo kale oo ku jira ciyaarta MoonBlox waxay joojinayaan shaqada.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Aqoonso</value>
@@ -3638,13 +3638,13 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Dardargelinta qalabka</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Wuxuu adeegsadaa GPU si uu u bixiyo Voidstrap. Dami tan si waafaqsan ama hoos u isticmaalka xusuusta fiidyowga.</value>
+    <value>Wuxuu adeegsadaa GPU si uu u bixiyo MoonBlox. Dami tan si waafaqsan ama hoos u isticmaalka xusuusta fiidyowga.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Wuxuu soo bandhigayaa Voidstraps khilaafka RPC.</value>
+    <value>Wuxuu soo bandhigayaa MoonBloxs khilaafka RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Dib u habayn warshadeed</value>
@@ -3728,7 +3728,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Renderer dhabarka dambe</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Wuxuu doortaa garaafyada dhabarka dambe ee Voidstrap isku sawiraya. Waxay si toos ah u doorataa midka ugu dhaqsiyaha badan nidaamkaagu. Beddelka tan waxa ay dhaqan galaysaa marka xigta ee Voidstrap bilaabato.</value>
+    <value>Wuxuu doortaa garaafyada dhabarka dambe ee MoonBlox isku sawiraya. Waxay si toos ah u doorataa midka ugu dhaqsiyaha badan nidaamkaagu. Beddelka tan waxa ay dhaqan galaysaa marka xigta ee MoonBlox bilaabato.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>dulsaar</value>
@@ -3752,7 +3752,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ogeysiinta tijaabada</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Tani waa sida ogeysiisyada Voidstrap u muuqdaan.</value>
+    <value>Tani waa sida ogeysiisyada MoonBlox u muuqdaan.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Soo dir ogeysiis imtixaan</value>
@@ -3821,7 +3821,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Xawaaraha ka bax</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Madaxa Voidstrap</value>
+    <value>Madaxa MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Calaamadaha iyo xusuusinta jid-gaaban ayaa raacda Server-ka</value>
@@ -4256,7 +4256,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Raadi tabs</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Kulanka Voidstrap</value>
+    <value>Kulanka MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Saaxiibada ku jira server-kan</value>
@@ -4469,7 +4469,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ku fur tafatire kale</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Ku kaydinta halkaas waxay cusboonaysiisaa Voidstrap isla markaaba.</value>
+    <value>Ku kaydinta halkaas waxay cusboonaysiisaa MoonBlox isla markaaba.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Xulashada raadinta</value>
@@ -4553,7 +4553,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Fadhi istuudiyaha</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Codso Voidstrap FastFlags</value>
+    <value>Codso MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Wuxuu ka qoraa FastFlags tafatiraha gudaha Vinegar istuudiyaha qaabeynta.</value>
@@ -4637,7 +4637,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ku dar ciyaartan maktabadaada</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Maktabadaada waa madhan. Ku ciyaar ciyaarta Voidstrap ama ku dar mid PlaceId dhinaca dhinaca.</value>
+    <value>Maktabadaada waa madhan. Ku ciyaar ciyaarta MoonBlox ama ku dar mid PlaceId dhinaca dhinaca.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Dhacdooyinka</value>
@@ -4847,13 +4847,13 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Waxay xakamaysaa NVIDIA SILK qaabka fududaynta xoojinta.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Ka baadh oo maamul fidinta Voidstrap iyo bulshadeeda.</value>
+    <value>Ka baadh oo maamul fidinta MoonBlox iyo bulshadeeda.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Raadi kordhinta</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Hantida</value>
+    <value>MoonBlox Hantida</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Fur bogga isha</value>
@@ -5009,7 +5009,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Rojo, ku furan Extensions</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio plugin, wuxuu ku furmay Extensions</value>
+    <value>MoonBlox Studio plugin, wuxuu ku furmay Extensions</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Beddel goobta rakibida</value>
@@ -5024,7 +5024,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ka qaybqaatayaasha ugu muhiimsan</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Dadka suurtageliyay Voidstrap.</value>
+    <value>Dadka suurtageliyay MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Ku Jeclaaw Qofkasta Ujeedo Leh.</value>
@@ -5048,7 +5048,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Ogeysiisyada Dhinac saddexaad</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Xulashada topbar-ka caadiga ah waxay dib u dhistaa laba nooc oo bulshada ah. 2014 ilaa 2015 topbar iyo menu menu farshaxanka iyo dhaqanka ka yimi "2014 2015 Topbar iyo Menu (Improvised GUI)" by HockuTM. Qarinta barta sare ee casriga ah waxay isticmaashaa "NoGuiRBX, Qari TopBar!" by Einshine. Labaduba waxaa loo isticmaalaa mahadnaqa hoostooda hal-abuurkooda Hal-abuurka BY NC ND 4.0, faylalkooda si toos ah ayaa looga soo dejisan lahaa GameBanana halkii la xidhi lahaa, mana aha qoraagu xidhiidh la leh Voidstrap.</value>
+    <value>Xulashada topbar-ka caadiga ah waxay dib u dhistaa laba nooc oo bulshada ah. 2014 ilaa 2015 topbar iyo menu menu farshaxanka iyo dhaqanka ka yimi "2014 2015 Topbar iyo Menu (Improvised GUI)" by HockuTM. Qarinta barta sare ee casriga ah waxay isticmaashaa "NoGuiRBX, Qari TopBar!" by Einshine. Labaduba waxaa loo isticmaalaa mahadnaqa hoostooda hal-abuurkooda Hal-abuurka BY NC ND 4.0, faylalkooda si toos ah ayaa looga soo dejisan lahaa GameBanana halkii la xidhi lahaa, mana aha qoraagu xidhiidh la leh MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar iyo Menu by HockuTM</value>
@@ -5057,7 +5057,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Hababka Bulshada</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Hababka Bulshada ayaa taxaya soo gudbinta Roblox ee GameBanana iyo Kliko's Mods, oo uu hayo TheKliko ee moodelaha Kliko. Voidstrap kuma xirna ama taageeray midkoodna. Dhammaan moodooyinka, sawirrada iyo sharraxaadaha waxaa iska leh qorayaashu, kuwaas oo lagu tixgaliyo liis kasta. Voidstrap waxa ay akhriyaan oo kaliya xogtooda dad waynaha waligiisna waxba ma soo galin magacaaga.</value>
+    <value>Hababka Bulshada ayaa taxaya soo gudbinta Roblox ee GameBanana iyo Kliko's Mods, oo uu hayo TheKliko ee moodelaha Kliko. MoonBlox kuma xirna ama taageeray midkoodna. Dhammaan moodooyinka, sawirrada iyo sharraxaadaha waxaa iska leh qorayaashu, kuwaas oo lagu tixgaliyo liis kasta. MoonBlox waxa ay akhriyaan oo kaliya xogtooda dad waynaha waligiisna waxba ma soo galin magacaaga.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Wax war ah wali ma jiro</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Cusbooneysiinta cusub ee Voidstrap iyo ogeysiisyada ayaa halkan ka muuqan doona</value>
+    <value>Cusbooneysiinta cusub ee MoonBlox iyo ogeysiisyada ayaa halkan ka muuqan doona</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Markii hore</value>
@@ -5468,7 +5468,7 @@ Ku qor kelmada saxda ah ee hoos ku cad si aad u aqbasho xayiraadahan oo aad u si
     <value>Linux is dhexgalka desktop</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap ayaa lagu dari doonaa liiska arjiga waxaana loo diwaan gashan doonaa isku xirka Roblox. Waxa kale oo aad ku abuuri kartaa wax soo saar miiska.</value>
+    <value>MoonBlox ayaa lagu dari doonaa liiska arjiga waxaana loo diwaan gashan doonaa isku xirka Roblox. Waxa kale oo aad ku abuuri kartaa wax soo saar miiska.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Samee soosaaraha miiska</value>
@@ -5659,7 +5659,7 @@ Isku day saarista mar kale?</value>
     <value>Sugitaanka qaabka horay loo soo saaray si uu u dhammeeyo</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Sooyaalka bogga hore wuxuu u baahan yahay gelitaanka Duubista Shaashada ee macOS si loo arko shaashadda guriga ee Roblox. Oggolow Voidstrap gudaha Nidaamyada Nidaamka, Qarsoonaanta iyo Amniga, Duubista Shaashada, ka dibna dib u bilow Voidstrap. Waxa kaliya oo ay akhridaa daaqada Roblox waligeedna waxba ma diiwaangelin mana kaydsato.</value>
+    <value>Sooyaalka bogga hore wuxuu u baahan yahay gelitaanka Duubista Shaashada ee macOS si loo arko shaashadda guriga ee Roblox. Oggolow MoonBlox gudaha Nidaamyada Nidaamka, Qarsoonaanta iyo Amniga, Duubista Shaashada, ka dibna dib u bilow MoonBlox. Waxa kaliya oo ay akhridaa daaqada Roblox waligeedna waxba ma diiwaangelin mana kaydsato.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod boggaga</value>
@@ -5712,7 +5712,7 @@ Isku day saarista mar kale?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Ku guuldareystay inuu abuuro jid gaaban
 
-Voidstrap wax u qori kari waayay galka miiska.</value>
+MoonBlox wax u qori kari waayay galka miiska.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Jidka gaaban ayaa la sameeyay:
@@ -6286,7 +6286,7 @@ Voidstrap wax u qori kari waayay galka miiska.</value>
     <value>Qabashada caalamiga ah ee Linux waxay u baahan tahay akhrinta gelitaanka /dev/input/dhacdada*. Haddii furayaashu aysan is diiwaan gelin, ku dar isticmaalahaaga kooxda 'Input': sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Ka daar Voidstrap Dejinta Nidaamka, Asturnaanta iyo Amniga, La socodka Gelinta, kadibna mar kale fur Voidstrap. Ilaa markaas dahaarku wuxuu ka falceliyaa oo keliya gujinta jiirka.</value>
+    <value>Ka daar MoonBlox Dejinta Nidaamka, Asturnaanta iyo Amniga, La socodka Gelinta, kadibna mar kale fur MoonBlox. Ilaa markaas dahaarku wuxuu ka falceliyaa oo keliya gujinta jiirka.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Habka dulsaar</value>
@@ -6415,7 +6415,7 @@ Voidstrap wax u qori kari waayay galka miiska.</value>
     <value>Rosemary {0} waa la rakibay</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Weli lama rakibin, Voidstrap waxay rakibaysaa Rosemary markaad bilowdo</value>
+    <value>Weli lama rakibin, MoonBlox waxay rakibaysaa Rosemary markaad bilowdo</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} waa diyaar</value>
@@ -6505,7 +6505,7 @@ Voidstrap wax u qori kari waayay galka miiska.</value>
     <value>Ku muuji Roblox kuwa ugu cadcad maktabadda</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Wuxuu ku daraa ciyaaraha aad jeceshay Roblox maktabadaada Voidstrap</value>
+    <value>Wuxuu ku daraa ciyaaraha aad jeceshay Roblox maktabadaada MoonBlox</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Ogeysiisyada cusboonaysiinta ciyaarta ee jecel</value>
@@ -6543,7 +6543,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Soo dejinaya server-yadaada gaarka ah</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Gal Roblox gudaha Voidstrap si aad u aragto adeegayaashaada gaarka ah.</value>
+    <value>Gal Roblox gudaha MoonBlox si aad u aragto adeegayaashaada gaarka ah.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox sooma dirin seerfaradaada gaarka ah. Isku day mar kale in yar gudaheed</value>
@@ -6789,7 +6789,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Soo gal Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Gal ama samee akoon Voidstrap waxay kaydisaa isla marka aad soo gasho</value>
+    <value>Gal ama samee akoon MoonBlox waxay kaydisaa isla marka aad soo gasho</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Soo gal</value>
@@ -6939,7 +6939,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Roblox lama xidhi karo Laftaada xidh oo isku day mar kale.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Ka saar {0} Voidstrap? Koontadaada Roblox ma saameynayso</value>
+    <value>Ka saar {0} MoonBlox? Koontadaada Roblox ma saameynayso</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Laga soo saaray Roblox</value>
@@ -6957,7 +6957,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Midna</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Saxeex ama iska diiwaan geli daaqada Roblox Voidstrap waxay kaydisaa akoontada isla marka aad gasho</value>
+    <value>Saxeex ama iska diiwaan geli daaqada Roblox MoonBlox waxay kaydisaa akoontada isla marka aad gasho</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Riix furaha, Esc way tirtirtay</value>
@@ -7002,7 +7002,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Faallooyinka hadda lama rari karo</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Soo gal Roblox gudaha Voidstrap si aad u jeceshahay, dib u eegto oo u daabacdo plugins</value>
+    <value>Soo gal Roblox gudaha MoonBlox si aad u jeceshahay, dib u eegto oo u daabacdo plugins</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Dib u eegistaada waa la dhejiyay</value>
@@ -7131,7 +7131,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>App-ka AI ee taageera MCP ha akhriyo oo ha tafatiro tan wakhtiga dhabta ah</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Dooro abka AI ee aad ku xidhi lahayd Voidstrap</value>
+    <value>Dooro abka AI ee aad ku xidhi lahayd MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Ku xidhan</value>
@@ -7152,10 +7152,10 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Isku xidhka...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Ku xidhan {0}. Dib u bilow {0} si ay ugu shubto Voidstrap.</value>
+    <value>Ku xidhan {0}. Dib u bilow {0} si ay ugu shubto MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Laguma xidhi karo {0}. Faylkeeda habayntiisa ayaa laga yaabaa inuu dhaawacmo, eeg diiwaanka Voidstrap.</value>
+    <value>Laguma xidhi karo {0}. Faylkeeda habayntiisa ayaa laga yaabaa inuu dhaawacmo, eeg diiwaanka MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Koobiyeeyay habaynta Ku dheji abkaaga AI ee dejimaha MCP.</value>
@@ -7164,7 +7164,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Ma koobi kari waayay sabuuradda, isku day mar kale.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} wuxuu isticmaalayaa Voidstrap</value>
+    <value>{0} wuxuu isticmaalayaa MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Akhriska {0}</value>
@@ -7194,7 +7194,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Dib u dhigista isbeddelkeedii ugu dambeeyay</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Xaalada Voidstrap ee hadda</value>
+    <value>Xaalada MoonBlox ee hadda</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>goobaha</value>
@@ -7215,10 +7215,10 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>xisaabaadka kaydsan</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Dhibaatooyinka Voidstrap</value>
+    <value>Dhibaatooyinka MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>muuqaalka Voidstrap</value>
+    <value>muuqaalka MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>geedaha</value>
@@ -7302,17 +7302,17 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Lama keeni karo sumadda: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Daar qaabka Voidstrap "{0}"?
+    <value>Daar qaabka MoonBlox "{0}"?
 
 {1}
 
- Voidstrap mods waxay bedeli karaan sida Voidstrap u shaqeeyo oo beddelo goobaha. Daar kaliya mods aad ku kalsoon tahay.</value>
+ MoonBlox mods waxay bedeli karaan sida MoonBlox u shaqeeyo oo beddelo goobaha. Daar kaliya mods aad ku kalsoon tahay.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Hababka Voidstrap</value>
+    <value>Hababka MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Weli ma jiro Voidstrap mod furay muraayad. Ku rid mods-ka galka mods-ka oo si toos ah ayey u shubanayaan.</value>
+    <value>Weli ma jiro MoonBlox mod furay muraayad. Ku rid mods-ka galka mods-ka oo si toos ah ayey u shubanayaan.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Fur galka mods-ka</value>
@@ -7330,10 +7330,10 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Hab cusub</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Samee qaabka Voidstrap</value>
+    <value>Samee qaabka MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Dooro qaab-dhismeedka, geli magaca oo billow habaynta Voidstrap isla markaaba.</value>
+    <value>Dooro qaab-dhismeedka, geli magaca oo billow habaynta MoonBlox isla markaaba.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Qaabka bilowga</value>
@@ -7375,7 +7375,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Samee imtixaanada</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ma tirtirtaa qaabka Voidstrap "{0}" iyo dhammaan faylashiisa?</value>
+    <value>Ma tirtirtaa qaabka MoonBlox "{0}" iyo dhammaan faylashiisa?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Tafatiraha mod: {0}</value>
@@ -7432,7 +7432,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Astaamaha faylasha (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Faylkaasi ma aha summada.ico sax ah.</value>
@@ -7455,7 +7455,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Muraayad leh counter iyo badhamada hagidda degdega ah.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Waxay ku darsataa boggeeda dhinaca Voidstrap</value>
+    <value>Waxay ku darsataa boggeeda dhinaca MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Dib u midabaynta abka oo dhan oo beddesha zoom iyo boodhadh toos ah.</value>
@@ -7464,7 +7464,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
     <value>Magacaabida, qarinta oo beddesha astaanta shayada dhinaceeda</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Wax ka beddelka dejinta FastFlags iyo Voidstrap ee muraayadda.</value>
+    <value>Wax ka beddelka dejinta FastFlags iyo MoonBlox ee muraayadda.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Ka falcelisa ciyaarta Roblox oo ku biirta oo bilaaba meelo.</value>
@@ -7513,7 +7513,7 @@ U dir faylkaas cid kasta oo ku caawinaysa. Faahfaahinta gaarka ah sida magaca is
 
 {3}
 
-Voidstrap waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la rakibin, oo weydiiya ka hor inta aanad shidin qaabka.</value>
+MoonBlox waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la rakibin, oo weydiiya ka hor inta aanad shidin qaabka.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" lama rakibi karo:
@@ -7526,7 +7526,7 @@ Voidstrap waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la ra
     <value>Saxiix</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Waxaad ku dhowdahay inaad ka baxdo Voidstrap (@{0}). Ma hubtaa inaad doonayso inaad sii wadato?</value>
+    <value>Waxaad ku dhowdahay inaad ka baxdo MoonBlox (@{0}). Ma hubtaa inaad doonayso inaad sii wadato?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Ku soo gal GitHub si aad u daabacdo qaababkaaga. Ku rakibida mods uma baahna xisaab</value>
@@ -7538,7 +7538,7 @@ Voidstrap waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la ra
     <value>Ku soo gal GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Fur GitHub, geli koodkan oo ansixi Voidstrap. Voidstrap waxa ay ku waydisay gelitaanka meelahaaga dad waynaha, si ay kuugu furto codsiyada jiidashada</value>
+    <value>Fur GitHub, geli koodkan oo ansixi MoonBlox. MoonBlox waxa ay ku waydisay gelitaanka meelahaaga dad waynaha, si ay kuugu furto codsiyada jiidashada</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Koobiga koobi</value>
@@ -7553,13 +7553,13 @@ Voidstrap waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la ra
     <value>Saxiixadu ma shaqayn: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ku daabac qaabkan maktabadda mods-ka ee Voidstrap</value>
+    <value>Ku daabac qaabkan maktabadda mods-ka ee MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Daabac {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap waxay ka soo shubtaa qaabkan koontadaada GitHub @{0} oo fura codsi jiid Xireeyaha ayaa dib u eegaya ka hor inta uusan qofna ku rakibin, oo kaliya akoonkaaga ayaa dib u cusbooneysiin kara.</value>
+    <value>MoonBlox waxay ka soo shubtaa qaabkan koontadaada GitHub @{0} oo fura codsi jiid Xireeyaha ayaa dib u eegaya ka hor inta uusan qofna ku rakibin, oo kaliya akoonkaaga ayaa dib u cusbooneysiin kara.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Hubinta qaabka</value>
@@ -7619,7 +7619,7 @@ Voidstrap waxay hubisaa fayl kasta oo lid ku ah maktabadda ka hor inta aan la ra
     <value>Magaca</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Hababkan ' Voidstrap ' ayaa laga soo dejiyay maktabadda oo waa la damiyay:
+    <value>Hababkan ' MoonBlox ' ayaa laga soo dejiyay maktabadda oo waa la damiyay:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7665,7 +7665,7 @@ Si kastaba ha ahaatee?</value>
     <value>Ka saar</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Habkani wuxuu ku weydiinayaa inaad isticmaasho koontadaada Roblox. Voidstrap waxay codsiyadeeda u soo dirtaa Roblox, sidaa darteed qaabka waligiis ma arko buskudkaaga galitaanka meelna uma diri karo. Waxa kaliya oo ay akhriyi kartaa macluumaadka, ma iibsan karto, ma ganacsan karto ama ma beddeli karto goobaha. Kaliya ogow tan haddii aad ku kalsoon tahay qaabka.</value>
+    <value>Habkani wuxuu ku weydiinayaa inaad isticmaasho koontadaada Roblox. MoonBlox waxay codsiyadeeda u soo dirtaa Roblox, sidaa darteed qaabka waligiis ma arko buskudkaaga galitaanka meelna uma diri karo. Waxa kaliya oo ay akhriyi kartaa macluumaadka, ma iibsan karto, ma ganacsan karto ama ma beddeli karto goobaha. Kaliya ogow tan haddii aad ku kalsoon tahay qaabka.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Wuxuu adeegsadaa koontadaada Roblox (akhri kaliya, waligaa ma arkin soo gelidaada)</value>
@@ -7678,7 +7678,7 @@ Si kastaba ha ahaatee?</value>
 
 {0}
 
-mods-ka isku-dhafan waxay ka dhigi karaan Roblox u eg ama u dhaqmaan si aan caadi ahayn, laakiin tani ma dhici karto Voidstrap. Midkood dami haddii ay wax khaldan yihiin.</value>
+mods-ka isku-dhafan waxay ka dhigi karaan Roblox u eg ama u dhaqmaan si aan caadi ahayn, laakiin tani ma dhici karto MoonBlox. Midkood dami haddii ay wax khaldan yihiin.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Habaynta qaabka</value>
@@ -7690,13 +7690,13 @@ mods-ka isku-dhafan waxay ka dhigi karaan Roblox u eg ama u dhaqmaan si aan caad
     <value>Dhibaatooyinka nadiifi</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Koodhka mod ee Voidstrap</value>
+    <value>Koodhka mod ee MoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Koodhka mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Baadh oo tafatir koodka qaababkaaga Voidstrap</value>
+    <value>Baadh oo tafatir koodka qaababkaaga MoonBlox</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Faylka</value>
@@ -7786,9 +7786,9 @@ mods-ka isku-dhafan waxay ka dhigi karaan Roblox u eg ama u dhaqmaan si aan caad
     <value>Sawirada|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Habkani wuxuu ku weydiinayaa awood dheeraad ah. Waxay ku shaqayn kartaa koodka koodka gudaha Voidstrap, waxay ku hayn kartaa faylasha galkeeda ama fur daaqadaha shabakadda.
+    <value>Habkani wuxuu ku weydiinayaa awood dheeraad ah. Waxay ku shaqayn kartaa koodka koodka gudaha MoonBlox, waxay ku hayn kartaa faylasha galkeeda ama fur daaqadaha shabakadda.
 
- Voidstrap wuxuu xannibaa barnaamijyada, faylalka kale iyo gelitaankaaga Roblox, laakiin ma jiro ilaalin kaamil ah. Kaliya sii wad haddii aad si buuxda ugu kalsoon tahay cidda samaysay qaabkan. Mar kale ayaa lagu weydiin doonaa mar kasta oo qaabku is beddelo.
+ MoonBlox wuxuu xannibaa barnaamijyada, faylalka kale iyo gelitaankaaga Roblox, laakiin ma jiro ilaalin kaamil ah. Kaliya sii wad haddii aad si buuxda ugu kalsoon tahay cidda samaysay qaabkan. Mar kale ayaa lagu weydiin doonaa mar kasta oo qaabku is beddelo.
 
 Oggolow?</value>
   </data>
@@ -7992,7 +7992,7 @@ Oggolow?</value>
     <value>Goorma ayuu mishiinka Spotify bilaabmayaa?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Dooro goorta Voidstrap uu bilaabayo player-ka gudaha. Badhanka Bilow Spotify had iyo jeer wuu bilaabaa.</value>
+    <value>Dooro goorta MoonBlox uu bilaabayo player-ka gudaha. Badhanka Bilow Spotify had iyo jeer wuu bilaabaa.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Kaliya marka aan riixo Bilow</value>
@@ -8004,7 +8004,7 @@ Oggolow?</value>
     <value>Marka aan furo player-ka muusiga</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Marka Voidstrap bilaabmo</value>
+    <value>Marka MoonBlox bilaabmo</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Joojintu waxay xirtaa player-ka gudaha waxayna joojinaysaa muusiga Spotify ee uu ciyaarayo.</value>
@@ -8049,7 +8049,7 @@ Oggolow?</value>
     <value>Bilow Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit waa kordhin alfa ah oo loogu talagalay Voidstrap, weli waa la shaqaynayaa.</value>
+    <value>Void Edit waa kordhin alfa ah oo loogu talagalay MoonBlox, weli waa la shaqaynayaa.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Ku fur duubista Void Edit</value>
@@ -8283,7 +8283,7 @@ Oggolow?</value>
     <value>Ciyaar ciyaartan ka hor intaadan qiimeyn</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ku gal akoonkaaga Roblox ee Voidstrap si aad u codeyso</value>
+    <value>Ku gal akoonkaaga Roblox ee MoonBlox si aad u codeyso</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>U dhaqaaji xagga hoose</value>
@@ -8421,10 +8421,10 @@ Oggolow?</value>
     <value>Dooro dejinta {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Waxaa laga soo dejiyay {2} {0} dejin iyo {1} FastFlags. {3} dejin ma lahayn dejin Voidstrap oo u dhiganta.</value>
+    <value>Waxaa laga soo dejiyay {2} {0} dejin iyo {1} FastFlags. {3} dejin ma lahayn dejin MoonBlox oo u dhiganta.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Dejintan waxaa la dabaqi doonaa marka aad rakibto Voidstrap.</value>
+    <value>Dejintan waxaa la dabaqi doonaa marka aad rakibto MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Dejinta lama soo dejin karin: {0}</value>
@@ -8453,7 +8453,7 @@ Ciyaartoyda: {2}</value>
     <value>Wax badan ka baro</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Raac Voidstrap, hel caawimo oo taageer mashruuca.</value>
+    <value>Raac MoonBlox, hel caawimo oo taageer mashruuca.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Asxaabta</value>
@@ -8531,7 +8531,7 @@ Ciyaartoyda: {2}</value>
     <value>Ma jiro saaxiibo la tuso</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Gal Roblox gudaha Voidstrap si aad u aragto asxaabtaada</value>
+    <value>Gal Roblox gudaha MoonBlox si aad u aragto asxaabtaada</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox kama jawaabin, isku day mar kale in yar gudaheed</value>
@@ -8720,7 +8720,7 @@ Ciyaartoyda: {2}</value>
     <value>Isticmaal astaanta ciyaarta marka aad ku biirayso</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Ku tus daaqadda bilowga astaanta ciyaarta aad ku biirayso halkii aad ka tusi lahayd astaanta Voidstrap.</value>
+    <value>Ku tus daaqadda bilowga astaanta ciyaarta aad ku biirayso halkii aad ka tusi lahayd astaanta MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Qari baarka cinwaanka shaashadda buuxda</value>
@@ -8744,14 +8744,14 @@ Ciyaartoyda: {2}</value>
     <value>FastFlags-gaaga wuxuu ka dhigayaa Roblox inuu doorbido Vulkan, laakiin Roblox VR kaliya wuxuu la shaqeeyaa DirectX 11. Ka bilow VR si kastaba?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap waxay ku rakibtaa SteamVR iyada oo loo marayo Steam oo ku soo saarta Roblox madaxa dhegahaaga, laakiin astaamaha Voidstrap qaarkood ma gaadhi karaan SteamVR:
+    <value>MoonBlox waxay ku rakibtaa SteamVR iyada oo loo marayo Steam oo ku soo saarta Roblox madaxa dhegahaaga, laakiin astaamaha MoonBlox qaarkood ma gaadhi karaan SteamVR:
 
 • Duldhigidda sida counter-ka FPS, timaha is-goysyada, furayaasha furaha iyo macluumaadka server-ka kama muuqdaan gudaha dhegaha-dhegaha
 • RiShade iyo hadhka kale kuma khuseeyaan VR
 • Dhaqdhaqaaq laba jibaaran, Snap Tap iyo kontaroolaha farsamada lama shaqeeyaan kontaroolayaasha VR
 • Ilaalada ciwaanka, hagaajinta daaqada iyo ikhtiyaarada shaashadda oo dhan waxay saameeyaan muraayada miiska
 • Furitaanka FPS ma khuseeyo, madaxa dhegahaagu wuxuu dejiyaa heerka cabbirka
-• Dejinta SteamVR, cusbooneysiinta iyo dulsaarkeeda waxaa maamula Steam, ma aha Voidstrap
+• Dejinta SteamVR, cusbooneysiinta iyo dulsaarkeeda waxaa maamula Steam, ma aha MoonBlox
 
 Hadda rakib SteamVR?</value>
   </data>
@@ -9002,13 +9002,13 @@ Hadda rakib SteamVR?</value>
     <value>Ku qasbidda heerka tayada FRM waxay keeni kartaa dhibaatooyin muuqaal ah ciyaaraha qaarkood. Si taxaddar leh u isticmaal.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Habdhaqanka daaqadda Voidstrap</value>
+    <value>Habdhaqanka daaqadda MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Voidstrap ha furnaado ka dib marka la bilaabo Roblox</value>
+    <value>MoonBlox ha furnaado ka dib marka la bilaabo Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Dib u fur Voidstrap marka Roblox la xiro</value>
+    <value>Dib u fur MoonBlox marka Roblox la xiro</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Shatiga GNU GPL 3.0</value>
@@ -9146,7 +9146,7 @@ Hadda rakib SteamVR?</value>
     <value>Daar ra&#x27;yi celinta haptic-ga ee Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox iyo Voidstrap ayaa laga yaabaa inay dib u qoraan jawaab celinta maamulaha midba midka kale marka labadaba la furo.</value>
+    <value>Roblox iyo MoonBlox ayaa laga yaabaa inay dib u qoraan jawaab celinta maamulaha midba midka kale marka labadaba la furo.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Habee gariirada xakamaynta iyo kiciya la qabsiga.</value>
@@ -9164,7 +9164,7 @@ Hadda rakib SteamVR?</value>
     <value>Soo raristu waxay qaadan kartaa waqti dheer</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Ka dhig Voidstrap mid furan marka Roblox uu bilaabo, dib ugu fur bogga guriga marka Roblox xidho, ama labadaba samee.</value>
+    <value>Ka dhig MoonBlox mid furan marka Roblox uu bilaabo, dib ugu fur bogga guriga marka Roblox xidho, ama labadaba samee.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Guud ahaan</value>
@@ -9383,7 +9383,7 @@ Hadda rakib SteamVR?</value>
     <value>Aan xad lahayn</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap Matoorka Waxqabadka Sare (Wasaarida Tayada Eber)</value>
+    <value>MoonBlox Matoorka Waxqabadka Sare (Wasaarida Tayada Eber)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Daar mishiinka Waxqabadka Sare</value>
@@ -9410,7 +9410,7 @@ Hadda rakib SteamVR?</value>
     <value>Wuxuu adeegsadaa sanduuqa boostada saddex laab la'aan isagoon haysan xero VSync wuxuuna xaddidaa NVIDIA safka hore ee loo sameeyay 1 jir.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Kulanka Voidstrap Linux iyo Bandhigga</value>
+    <value>Kulanka MoonBlox Linux iyo Bandhigga</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Horgalayaasha amarka ikhtiyaariga ah sida mangohud ama gamemoderun oo la dhigo hore Mocktail marka la bilaabayo.</value>
@@ -9440,7 +9440,7 @@ Hadda rakib SteamVR?</value>
     <value>Isla markiiba</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap wuu dhamayn kari waayay ku rakibida goobtan.
+    <value>MoonBlox wuu dhamayn kari waayay ku rakibida goobtan.
 
 {0}
 
@@ -9531,16 +9531,16 @@ Dooro gal ka duwan oo isku day mar kale.</value>
     <value>Sober waa la saari waayay</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>U beddel Qaabka Desktop-ka si aad ugu darto Roblox iyo Voidstrap maktabadaada Steam, Steam waa inay xirtaa wax yar inta maktabadeeda la cusboonaysiinayo.</value>
+    <value>U beddel Qaabka Desktop-ka si aad ugu darto Roblox iyo MoonBlox maktabadaada Steam, Steam waa inay xirtaa wax yar inta maktabadeeda la cusboonaysiinayo.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Waxay ku daraa Roblox iyo Voidstrap maktabadaada Steam oo wata farshaxan farshaxan, si ay uga furmaan Habka Ciyaarta ee SteamOS iyo Steam Deck.</value>
+    <value>Waxay ku daraa Roblox iyo MoonBlox maktabadaada Steam oo wata farshaxan farshaxan, si ay uga furmaan Habka Ciyaarta ee SteamOS iyo Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Helitaanka gelitaanka waa diyaar. Taabo Qabo kaliya ayaa bedesha furayaasha lammaane halka Roblox diiradda la saarayo.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ka yeel Voidstrap gudaha Nidaamka Dejinta, Qarsoonaanta &amp; Amniga, Helitaanka Halkan ku soo celi oo awood Snap Tap ka dib markaad ogolaato gelitaanka</value>
+    <value>Ka yeel MoonBlox gudaha Nidaamka Dejinta, Qarsoonaanta &amp; Amniga, Helitaanka Halkan ku soo celi oo awood Snap Tap ka dib markaad ogolaato gelitaanka</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0} Sii gelitaanka hal mar si Snap Tap uu ula wareego kiiboodhka inta Roblox diiradda saarayo.</value>
@@ -9558,7 +9558,7 @@ Dooro gal ka duwan oo isku day mar kale.</value>
     <value>Lama helin kiiboodh</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap weli ma isticmaali karo kiiboodhkaaga</value>
+    <value>MoonBlox weli ma isticmaali karo kiiboodhkaaga</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Hadda ma la siiyaa gelitaanka kiiboodhka? Furahaaga sirta ah hal mar ayaa la weydiin doonaa.</value>
@@ -10000,7 +10000,7 @@ Ma la shidaa RiShade?</value>
     <value>Dooro sawirka asalka</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Dooro goob cusub oo Voidstrap lagu rakibayo</value>
+    <value>Dooro goob cusub oo MoonBlox lagu rakibayo</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Waxaa laga soo rarayo mods {0}</value>
@@ -10054,7 +10054,7 @@ Ma la shidaa RiShade?</value>
     <value>Waa la rarayaa</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Raadi galkaaga VoidstrapClient</value>
+    <value>Raadi galkaaga MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Dooro galka mashruuca Rojo</value>
@@ -10063,7 +10063,7 @@ Ma la shidaa RiShade?</value>
     <value>Roblox hadda waxay haysanaysaa textures-keeda, sababtoo ah Fast Flags way dansan yihiin ama waxay khuseeyaan Roblox Studio oo keliya.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap ayaa bilaabanayaa</value>
+    <value>MoonBlox ayaa bilaabanayaa</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Dooro cod dhimasho gaar ah</value>
@@ -10234,7 +10234,7 @@ Ma la shidaa RiShade?</value>
     <value>ReShade wuxuu ku xirmaa marxaladaha sawir-samaynta Vulkan ee Roblox oo wuxuu qaataa kaydka qoto-dheerida iyo sawirada swapchain, sidaas darteed saamaynta qoto-dheerida waxay shaqeysaa iyadoon la taaban shaders-ka Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap wuxuu soo dejiyaa xirmada rasmiga ah ee shaders-ka ReShade marka ugu horreysa ee aad shido. Ka dooro saamaynta hoose, waxay dhaqan galaan marka xigta ee Roblox bilaabmo. Ciyaarta dhexdeeda, riix Home si aad u furto menu-ga ReShade iyo Scroll Lock si aad u shido ama u damiso saameynaha.</value>
+    <value>MoonBlox wuxuu soo dejiyaa xirmada rasmiga ah ee shaders-ka ReShade marka ugu horreysa ee aad shido. Ka dooro saamaynta hoose, waxay dhaqan galaan marka xigta ee Roblox bilaabmo. Ciyaarta dhexdeeda, riix Home si aad u furto menu-ga ReShade iyo Scroll Lock si aad u shido ama u damiso saameynaha.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Qabashada qoto-dheerida</value>
@@ -10273,7 +10273,7 @@ Ma la shidaa RiShade?</value>
     <value>Dhiirigelin iyo credits</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap ma jirayaan la'aantood mashaariicda iyo dadka hoose. Waad mahadsan tihiin dhammaan.</value>
+    <value>MoonBlox ma jirayaan la'aantood mashaariicda iyo dadka hoose. Waad mahadsan tihiin dhammaan.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Waxyi</value>
@@ -10312,7 +10312,7 @@ Ma la shidaa RiShade?</value>
     <value>Waxaa qoray returnrqt, oo shatigiisa la ilaaliyo.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Marka la eego lepoco, maktabadda UI ee ka dambeysa daaqad kasta Voidstrap, oo loo isticmaalo fargeeto noo gaar ah.</value>
+    <value>Marka la eego lepoco, maktabadda UI ee ka dambeysa daaqad kasta MoonBlox, oo loo isticmaalo fargeeto noo gaar ah.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Marka la eego crosire, wakhtiga shader runtime RiShade wuu socdaa.</value>
@@ -10354,10 +10354,10 @@ Ma la shidaa RiShade?</value>
     <value>Ficilada xisaabta</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Ka saar Voidstrap</value>
+    <value>Ka saar MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tani waxay tirtiraysaa galitaanka badbaadsan ee Voidstrap. Koontadaada Roblox lama beddelin.</value>
+    <value>Tani waxay tirtiraysaa galitaanka badbaadsan ee MoonBlox. Koontadaada Roblox lama beddelin.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Wax kala iibsiga</value>
@@ -10480,7 +10480,7 @@ Ma la shidaa RiShade?</value>
     <value>Ku noqo liiska bilaabaha marka la xiro</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Xiritaanka dejinta adoo isticmaalaya Xir ama badhanka X waxay kugu celinaysaa liiska bilaabaha Voidstrap halkii aad ka bixi lahayd.</value>
+    <value>Xiritaanka dejinta adoo isticmaalaya Xir ama badhanka X waxay kugu celinaysaa liiska bilaabaha MoonBlox halkii aad ka bixi lahayd.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Ma jiro xakameeye DualSense ama Xbox ah oo la heli karo. Ku xidh mid oo xidh qalabka kale ee xakameeyaha haddii uu mashquul yahay.</value>
@@ -10543,13 +10543,13 @@ Ma la shidaa RiShade?</value>
     <value>Wax walba waa diyaar</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap waa la rakibay. Roblox waxaa la soo dejin doonaa marka ugu horreysa ee aad furto.</value>
+    <value>MoonBlox waa la rakibay. Roblox waxaa la soo dejin doonaa marka ugu horreysa ee aad furto.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox sidoo kale halkan ayaa lagu rakibaa.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap halkan ayuu ku kaydiyaa dejintiisa iyo modadka.</value>
+    <value>MoonBlox halkan ayuu ku kaydiyaa dejintiisa iyo modadka.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>in la doorto</value>
@@ -10798,7 +10798,7 @@ Ma la shidaa RiShade?</value>
     <value>Wax baa khaldamay RoReview, mar kale isku day wax yar kadib</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Ku gal akoonkaaga Roblox ee Voidstrap si aad u isticmaasho RoReview</value>
+    <value>Ku gal akoonkaaga Roblox ee MoonBlox si aad u isticmaasho RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Ma tirtiraysaa dib u eegistaada? Tan dib looma celin karo.</value>
@@ -11047,7 +11047,7 @@ Ma la shidaa RiShade?</value>
     <value>Ma jiro qof halkan lagu tuso.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Gal Roblox gudaha Voidstrap si aad u aragto saaxiibbada, calaamadaha iyo xaaladda khadka.</value>
+    <value>Gal Roblox gudaha MoonBlox si aad u aragto saaxiibbada, calaamadaha iyo xaaladda khadka.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Qaybo ka mid ah astaantan lama soo rari karin.</value>
@@ -11077,7 +11077,7 @@ Ma la shidaa RiShade?</value>
     <value>Digniinaha ku biirista waa daaran yihiin</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Hel ogeysiiska Voidstrap mar kasta oo isticmaalahani ku biiro ciyaar kasta. Tani waxay shaqaysaa inta Voidstrap ama Roblox furan yahay, oo keliya haddii isticmaaluhu kula wadaago waxa uu ciyaarayo.</value>
+    <value>Hel ogeysiiska MoonBlox mar kasta oo isticmaalahani ku biiro ciyaar kasta. Tani waxay shaqaysaa inta MoonBlox ama Roblox furan yahay, oo keliya haddii isticmaaluhu kula wadaago waxa uu ciyaarayo.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Wuxuu ku biiray {0}</value>
@@ -11092,6 +11092,6 @@ Ma la shidaa RiShade?</value>
     <value>{0} hadda kuma jiro ciyaar aad ku biiri karto.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Ogeysiisyada Voidstrap waa daminan yihiin. Ka daar Dejinta si aad u hesho digniinaha ku biirista.</value>
+    <value>Ogeysiisyada MoonBlox waa daminan yihiin. Ka daar Dejinta si aad u hesho digniinaha ku biirista.</value>
   </data>
 </root>

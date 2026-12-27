@@ -10,7 +10,7 @@ public enum BootstrapperStyle
     ProgressDialog,
     ClassicFluentDialog,
     ByfronDialog,
-    [EnumName(StaticName = "Voidstrap")]
+    [EnumName(StaticName = "MoonBlox")]
     FluentDialog,
     FluentAeroDialog,
     CustomDialog

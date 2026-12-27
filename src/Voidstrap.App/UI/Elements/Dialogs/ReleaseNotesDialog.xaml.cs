@@ -142,7 +142,7 @@ public partial class ReleaseNotesDialog : WpfControls.UserControl
     private void ShowRelease(GithubRelease release, bool isCurrent)
     {
         string tag = release.TagName ?? string.Empty;
-        ReleaseTitleText.Text = string.IsNullOrWhiteSpace(release.Name) ? "Voidstrap " + tag : release.Name.Trim();
+        ReleaseTitleText.Text = string.IsNullOrWhiteSpace(release.Name) ? "MoonBlox " + tag : release.Name.Trim();
         List<string> details = new List<string>();
         if (tag.Length > 0)
         {
@@ -168,7 +168,7 @@ public partial class ReleaseNotesDialog : WpfControls.UserControl
         if (!isCurrent)
         {
             FallbackNoticeText.Text =
-                "Voidstrap " + App.Version + " has no published release notes, so the notes for the latest release are shown instead.";
+                "MoonBlox " + App.Version + " has no published release notes, so the notes for the latest release are shown instead.";
             FallbackNotice.Visibility = Visibility.Visible;
         }
         if (UseNativeBlocks)
@@ -189,7 +189,7 @@ public partial class ReleaseNotesDialog : WpfControls.UserControl
     private void ShowUnavailable()
     {
         ReleaseTitleText.Text = "Release notes are unavailable";
-        ReleaseDetailsText.Text = "Voidstrap could not load the release notes from GitHub. Check your connection and try again.";
+        ReleaseDetailsText.Text = "MoonBlox could not load the release notes from GitHub. Check your connection and try again.";
         GitHubButton.IsEnabled = true;
     }
 

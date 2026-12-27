@@ -17,7 +17,7 @@ internal static class ManagedModImporter
             string folder = source;
             if (isZip)
             {
-                staging = Path.Combine(Path.GetTempPath(), "Voidstrap", "ModImport", Guid.NewGuid().ToString("N"));
+                staging = Path.Combine(Path.GetTempPath(), "MoonBlox", "ModImport", Guid.NewGuid().ToString("N"));
                 Directory.CreateDirectory(staging);
                 ExtractSafely(source, staging);
                 folder = staging;

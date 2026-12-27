@@ -75,7 +75,7 @@ internal static partial class ModLibraryReview
     },
     {
       "pattern": "ROBLOSECURITY|robloxcookie|RobloxCookies\\.dat|\\bdocument\\.cookie\\b|set-cookie",
-      "reason": "mods never read the Roblox login cookie: add the roblox-account permission and use $.roblox.request, Voidstrap attaches the login itself so it can never leak",
+      "reason": "mods never read the Roblox login cookie: add the roblox-account permission and use $.roblox.request, MoonBlox attaches the login itself so it can never leak",
       "level": "error"
     },
     {
@@ -111,7 +111,7 @@ internal static partial class ModLibraryReview
     },
     {
       "pattern": "\\b(child_process|require\\s*\\(|process\\.env|__dirname|XMLHttpRequest|WebSocket|importScripts)\\b",
-      "reason": "Node and browser escape hatches are not part of the Voidstrap mod API",
+      "reason": "Node and browser escape hatches are not part of the MoonBlox mod API",
       "codeOnly": true,
       "level": "error",
       "binary": false

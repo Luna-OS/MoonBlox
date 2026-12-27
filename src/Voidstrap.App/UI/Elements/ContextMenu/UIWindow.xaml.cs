@@ -140,7 +140,7 @@ namespace Voidstrap.UI.Elements.Overlay
             _activityWatcher = activityWatcher;
             Voidstrap.UI.CornerStyle.SetKeep(this, true);
             LinuxOverlaySurface.ReleaseMainWindowClaim(this);
-            Title = "Voidstrap Overlay";
+            Title = "MoonBlox Overlay";
             AllowsTransparency = true;
             Background = Brushes.Transparent;
             WindowStyle = WindowStyle.None;

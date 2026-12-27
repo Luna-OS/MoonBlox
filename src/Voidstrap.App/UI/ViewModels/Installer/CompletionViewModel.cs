@@ -87,15 +87,15 @@ public class CompletionViewModel : ObservableObject, IDisposable
             using System.Diagnostics.Process? successor = System.Diagnostics.Process.Start(startInfo);
             if (successor == null)
             {
-                throw new InvalidOperationException("The installed Voidstrap executable did not start");
+                throw new InvalidOperationException("The installed MoonBlox executable did not start");
             }
-            App.Logger.WriteLine(LOG_IDENT, "Restarting Voidstrap with " + flags);
+            App.Logger.WriteLine(LOG_IDENT, "Restarting MoonBlox with " + flags);
             App.Terminate();
             return true;
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LOG_IDENT, "Could not restart Voidstrap: " + ex.Message);
+            App.Logger.WriteLine(LOG_IDENT, "Could not restart MoonBlox: " + ex.Message);
             return false;
         }
     }

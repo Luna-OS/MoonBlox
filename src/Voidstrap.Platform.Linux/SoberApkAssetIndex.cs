@@ -26,7 +26,7 @@ public sealed record SoberApkAssetIndexPaths(
 
 		return new SoberApkAssetIndexPaths(
 			Path.Combine(home, ".var", "app", "org.vinegarhq.Sober", "data", "sober"),
-			Path.Combine(cacheHome, "voidstrap", "sober.apk.assets.json"));
+			Path.Combine(cacheHome, "moonblox", "sober.apk.assets.json"));
 	}
 
 	public static SoberApkAssetIndexPaths CreateForMocktail(bool flatpak)
@@ -41,7 +41,7 @@ public sealed record SoberApkAssetIndexPaths(
 
 		return new SoberApkAssetIndexPaths(
 			LinuxMocktailRuntimeProvider.MocktailDataRoot(flatpak),
-			Path.Combine(cacheHome, "voidstrap", flatpak ? "mocktail.flatpak.apk.assets.json" : "mocktail.native.apk.assets.json"));
+			Path.Combine(cacheHome, "moonblox", flatpak ? "mocktail.flatpak.apk.assets.json" : "mocktail.native.apk.assets.json"));
 	}
 }
 
@@ -798,7 +798,7 @@ public sealed class SoberApkAssetIndexProvider
 		if (IsSymbolicLink(new DirectoryInfo(directory)) || (File.Exists(cacheFile) && IsSymbolicLink(new FileInfo(cacheFile))))
 			throw new IOException("The Sober asset index cache path is unsafe");
 
-		string temporary = Path.Combine(directory, ".voidstrap." + Guid.NewGuid().ToString("N") + ".tmp");
+		string temporary = Path.Combine(directory, ".moonblox." + Guid.NewGuid().ToString("N") + ".tmp");
 		try
 		{
 			CacheDocument cache = new(index.PackageSha256, index.CanonicalPaths.Order(StringComparer.Ordinal).ToArray());

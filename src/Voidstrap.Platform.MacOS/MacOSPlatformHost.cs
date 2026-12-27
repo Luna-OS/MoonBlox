@@ -79,7 +79,7 @@ public sealed class MacOSPlatformHost : IPlatformHost
 		yield return Available(FeatureId.ProtocolRegistration, "Application bundle protocol registration is available");
 		yield return updater;
 		yield return notifications;
-		yield return Available(FeatureId.Tray, "Voidstrap shows its menu in the macOS menu bar while Roblox runs");
+		yield return Available(FeatureId.Tray, "MoonBlox shows its menu in the macOS menu bar while Roblox runs");
 		yield return overlay;
 		yield return input;
 		yield return audioSession;
@@ -116,7 +116,7 @@ public sealed class MacOSPlatformHost : IPlatformHost
 	{
 		return MacOSInputAccess.IsGranted
 			? new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.Available, "Snap Tap filters paired keys while Roblox is focused")
-			: new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.RequiresPermission, "Snap Tap needs Accessibility access", "Enable Voidstrap in System Settings, Privacy & Security, Accessibility");
+			: new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.RequiresPermission, "Snap Tap needs Accessibility access", "Enable MoonBlox in System Settings, Privacy & Security, Accessibility");
 	}
 
 	private static CapabilityDescriptor CreateAudioSessionCapability()
@@ -145,9 +145,9 @@ public sealed class MacOSPaths : PlatformPathsBase
 	private static PlatformStoragePaths CreateStorage()
 	{
 		string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-		string applicationSupport = Path.Combine(home, "Library", "Application Support", "Voidstrap");
-		string cache = Path.Combine(home, "Library", "Caches", "Voidstrap");
-		string logs = Path.Combine(home, "Library", "Logs", "Voidstrap");
+		string applicationSupport = Path.Combine(home, "Library", "Application Support", "MoonBlox");
+		string cache = Path.Combine(home, "Library", "Caches", "MoonBlox");
+		string logs = Path.Combine(home, "Library", "Logs", "MoonBlox");
 		string downloads = Path.Combine(home, "Downloads");
 
 		return new PlatformStoragePaths(

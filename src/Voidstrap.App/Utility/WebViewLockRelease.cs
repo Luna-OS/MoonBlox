@@ -29,7 +29,7 @@ internal static class WebViewLockRelease
                 using Process process = Process.GetProcessById(processId);
                 if (!string.Equals(process.ProcessName, WebViewProcessName, StringComparison.OrdinalIgnoreCase))
                     continue;
-                App.Logger?.WriteLine(LOG_IDENT, "Closing the leftover web view process " + processId + " that still holds Voidstrap data");
+                App.Logger?.WriteLine(LOG_IDENT, "Closing the leftover web view process " + processId + " that still holds MoonBlox data");
                 process.Kill(entireProcessTree: true);
                 process.WaitForExit(5000);
             }

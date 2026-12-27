@@ -932,7 +932,7 @@ namespace Voidstrap.Integrations.Overlays
                             if (!loggedWaitOwner)
                             {
                                 loggedWaitOwner = true;
-                                App.Logger.WriteLine("Overlays", "Another Voidstrap process is running the compositor, standing by");
+                                App.Logger.WriteLine("Overlays", "Another MoonBlox process is running the compositor, standing by");
                             }
                             if (token.WaitHandle.WaitOne(2000))
                                 break;

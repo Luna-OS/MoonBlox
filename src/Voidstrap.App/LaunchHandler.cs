@@ -385,7 +385,7 @@ public static class LaunchHandler
             bool raised = Voidstrap.Platform.Linux.LinuxWindowInterop.TryRaiseVoidstrapWindow(Strings.Menu_Title);
             App.Logger.WriteLine(
                 "LaunchHandler::LaunchSettings",
-                raised ? "Brought the open Voidstrap window to the front" : "The open Voidstrap window could not be found on this desktop"
+                raised ? "Brought the open MoonBlox window to the front" : "The open MoonBlox window could not be found on this desktop"
             );
             App.Terminate();
             return;
@@ -393,7 +393,7 @@ public static class LaunchHandler
         if (OperatingSystem.IsMacOS())
         {
             bool raised = false;
-            Process[] others = Process.GetProcessesByName("Voidstrap");
+            Process[] others = Process.GetProcessesByName("MoonBlox");
             try
             {
                 foreach (Process other in others)
@@ -409,7 +409,7 @@ public static class LaunchHandler
             }
             App.Logger.WriteLine(
                 "LaunchHandler::LaunchSettings",
-                raised ? "Brought the open Voidstrap window to the front" : "The open Voidstrap window could not be brought to the front"
+                raised ? "Brought the open MoonBlox window to the front" : "The open MoonBlox window could not be brought to the front"
             );
             App.Terminate();
             return;
@@ -454,7 +454,7 @@ public static class LaunchHandler
         {
             if (FindVisibleSettingsWindow())
             {
-                App.Logger.WriteLine(LOG_IDENT, "Another Voidstrap holds the settings window");
+                App.Logger.WriteLine(LOG_IDENT, "Another MoonBlox holds the settings window");
                 return settingsLock;
             }
             settingsLock.Dispose();
@@ -778,7 +778,7 @@ public static class LaunchHandler
         _ = LaunchPortableRuntimeAsync(launchMode);
     }
 
-    private const string LaunchKeepAliveTitle = "Voidstrap Launch";
+    private const string LaunchKeepAliveTitle = "MoonBlox Launch";
 
     private static Window? _launchKeepAliveWindow;
 
@@ -859,7 +859,7 @@ public static class LaunchHandler
                 {
                     App.Logger.WriteLine(
                         "LaunchHandler::CloseSettingsWindows",
-                        "Closing the Voidstrap window so the session runs from the tray"
+                        "Closing the MoonBlox window so the session runs from the tray"
                     );
                     settings.Close();
                     Voidstrap.UI.LinuxWindowMemory.ReleaseAfterClose(settings, compact: true);
@@ -868,7 +868,7 @@ public static class LaunchHandler
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine("LaunchHandler::CloseSettingsWindows", "The Voidstrap window could not be closed: " + ex.Message);
+            App.Logger.WriteLine("LaunchHandler::CloseSettingsWindows", "The MoonBlox window could not be closed: " + ex.Message);
         }
     }
 
@@ -999,7 +999,7 @@ public static class LaunchHandler
 
             if (await Voidstrap.Utility.LinuxSessionHandoff.WaitForHandoffAsync(TimeSpan.FromSeconds(1), cancellationToken))
             {
-                App.Logger.WriteLine("LaunchHandler::WaitForLinuxPlayerExitAsync", "Another Voidstrap launch is taking over the Roblox session");
+                App.Logger.WriteLine("LaunchHandler::WaitForLinuxPlayerExitAsync", "Another MoonBlox launch is taking over the Roblox session");
                 return true;
             }
         }
@@ -1031,7 +1031,7 @@ public static class LaunchHandler
                     waitingForRejoin = true;
                     App.Logger.WriteLine(
                         "LaunchHandler::WaitForLinuxPlayerExitAsync",
-                        runtimeName + " is restarting for a matchmaker rejoin, keeping Voidstrap resident"
+                        runtimeName + " is restarting for a matchmaker rejoin, keeping MoonBlox resident"
                     );
                 }
             }
@@ -1057,7 +1057,7 @@ public static class LaunchHandler
 
             if (await Voidstrap.Utility.LinuxSessionHandoff.WaitForHandoffAsync(TimeSpan.FromSeconds(2), cancellationToken))
             {
-                App.Logger.WriteLine("LaunchHandler::WaitForLinuxPlayerExitAsync", "Another Voidstrap launch is taking over the Roblox session");
+                App.Logger.WriteLine("LaunchHandler::WaitForLinuxPlayerExitAsync", "Another MoonBlox launch is taking over the Roblox session");
                 return true;
             }
         }
@@ -1120,7 +1120,7 @@ public static class LaunchHandler
                 Voidstrap.UI.LinuxTaskbarPresence.HideWhileSessionRuns();
             App.Logger.WriteLine(
                 "LaunchHandler::StartStudioResident",
-                "Voidstrap is staying resident so the Roblox Studio presence keeps running"
+                "MoonBlox is staying resident so the Roblox Studio presence keeps running"
             );
             return true;
         }
@@ -1128,7 +1128,7 @@ public static class LaunchHandler
         {
             App.Logger.WriteLine(
                 "LaunchHandler::StartStudioResident",
-                "Voidstrap could not stay resident for Roblox Studio: " + ex.Message
+                "MoonBlox could not stay resident for Roblox Studio: " + ex.Message
             );
             return false;
         }
@@ -1307,7 +1307,7 @@ public static class LaunchHandler
                 Voidstrap.UI.LinuxTaskbarPresence.HideWhileSessionRuns();
             App.Logger.WriteLine(
                 "LaunchHandler::StartResidentWatcher",
-                "Voidstrap is staying resident so overlays and integrations keep running"
+                "MoonBlox is staying resident so overlays and integrations keep running"
             );
             return true;
         }
@@ -1647,7 +1647,7 @@ public static class LaunchHandler
                 if (soberLaunchLease is null)
                 {
                     string runtimeLabel = mocktail ? "Mocktail" : "Sober";
-                    ShowPortableLaunchFailure("Another Voidstrap process is already starting " + runtimeLabel + ". Wait for that launch to finish.");
+                    ShowPortableLaunchFailure("Another MoonBlox process is already starting " + runtimeLabel + ". Wait for that launch to finish.");
                     return;
                 }
             }
@@ -1944,7 +1944,7 @@ public static class LaunchHandler
                     if (App.LaunchSettings.SoberRefreshFlag.Active)
                     {
                         ShowPortableLaunchFailure(
-                            "Sober's folder is unavailable in this Flatpak session. Check Sober filesystem permissions and restart Voidstrap."
+                            "Sober's folder is unavailable in this Flatpak session. Check Sober filesystem permissions and restart MoonBlox."
                         );
                         return;
                     }
@@ -1959,7 +1959,7 @@ public static class LaunchHandler
                     if (App.LaunchSettings.QuietFlag.Active)
                         resumeArguments.Add("-quiet");
                     if (!(restarting = App.RestartApplication(resumeArguments, closeRuntime: false)))
-                        ShowPortableLaunchFailure("Voidstrap could not refresh access to Sober. Close Voidstrap and launch it again.");
+                        ShowPortableLaunchFailure("MoonBlox could not refresh access to Sober. Close MoonBlox and launch it again.");
                     return;
                 }
 
@@ -2863,12 +2863,12 @@ public static class LaunchHandler
             {
                 App.Logger.WriteLine(
                     "LaunchHandler::CloseOtherInstances",
-                    "Another Voidstrap launch is already closing its peers, skipping"
+                    "Another MoonBlox launch is already closing its peers, skipping"
                 );
                 return;
             }
             int processId = Environment.ProcessId;
-            Process[] processesByName = Process.GetProcessesByName("Voidstrap");
+            Process[] processesByName = Process.GetProcessesByName("MoonBlox");
             foreach (Process process in processesByName)
             {
                 try
@@ -2880,7 +2880,7 @@ public static class LaunchHandler
                     if (preserveSettings && process.MainWindowTitle == Strings.Menu_Title)
                         continue;
 
-                    App.Logger.WriteLine("LaunchHandler::CloseOtherInstances", $"Closing other {"Voidstrap"} window (pid {process.Id})");
+                    App.Logger.WriteLine("LaunchHandler::CloseOtherInstances", $"Closing other {"MoonBlox"} window (pid {process.Id})");
                     if (!process.CloseMainWindow() || !process.WaitForExit(1500))
                     {
                         try

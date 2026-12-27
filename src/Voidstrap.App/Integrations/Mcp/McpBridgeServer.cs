@@ -26,7 +26,7 @@ public static class McpBridgeServer
             if (!Voidstrap.Utility.Platform.IsWindows)
                 return PortableSocketPath();
             using Process current = Process.GetCurrentProcess();
-            return "Voidstrap.Mcp." + current.SessionId;
+            return "MoonBlox.Mcp." + current.SessionId;
         }
     }
 
@@ -71,7 +71,7 @@ public static class McpBridgeServer
         var thread = new Thread(() => AcceptLoopAsync(pipeName, token).GetAwaiter().GetResult())
         {
             IsBackground = true,
-            Name = "Voidstrap MCP bridge",
+            Name = "MoonBlox MCP bridge",
         };
         thread.Start();
         App.Logger?.WriteLine(LOG_IDENT, "Listening for MCP tools on pipe " + pipeName);
@@ -157,7 +157,7 @@ public static class McpBridgeServer
                     }
                     catch (Exception ex)
                     {
-                        result = new McpToolResult("Voidstrap could not run the tool: " + ex.Message, true);
+                        result = new McpToolResult("MoonBlox could not run the tool: " + ex.Message, true);
                     }
                     var response = new JsonObject { ["text"] = result.Text, ["isError"] = result.IsError };
 
@@ -204,7 +204,7 @@ public static class McpBridgeServer
         var dispatcher = System.Windows.Application.Current?.Dispatcher;
 
         if (dispatcher == null || dispatcher.HasShutdownStarted)
-            return new McpToolResult("Voidstrap is shutting down.", true);
+            return new McpToolResult("MoonBlox is shutting down.", true);
 
         McpActivity.Report(client, name, args);
 
@@ -218,7 +218,7 @@ public static class McpBridgeServer
         }
         catch (OperationCanceledException) when (token.IsCancellationRequested)
         {
-            return new McpToolResult("Voidstrap is shutting down.", true);
+            return new McpToolResult("MoonBlox is shutting down.", true);
         }
         catch (Exception ex)
         {
@@ -255,7 +255,7 @@ public static class McpBridgeServer
         {
             operation.Abort();
             _ = task.ContinueWith(ObserveFault, TaskContinuationOptions.OnlyOnFaulted);
-            return new McpToolResult("Voidstrap is busy, a dialog may be waiting for the user. Try again in a moment.", true);
+            return new McpToolResult("MoonBlox is busy, a dialog may be waiting for the user. Try again in a moment.", true);
         }
 
         return await task.ConfigureAwait(false);

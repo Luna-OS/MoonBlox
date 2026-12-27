@@ -10,7 +10,7 @@ namespace Voidstrap.Integrations;
 internal sealed class RobloxWindowTitle : IDisposable
 {
     private const string LOG_IDENT = "RobloxWindowTitle";
-    private const string DefaultTitle = "Voidstrap";
+    private const string DefaultTitle = "MoonBlox";
     private static readonly TimeSpan RefreshInterval = TimeSpan.FromSeconds(5);
     private static readonly TimeSpan LocationRetry = TimeSpan.FromSeconds(60);
     private static readonly TimeSpan GameNameRetry = TimeSpan.FromSeconds(60);

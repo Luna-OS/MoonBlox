@@ -775,8 +775,8 @@ public partial class SessionChatWindow : Window
     private static string Describe(RobloxChatStatus status) =>
         status switch
         {
-            RobloxChatStatus.NotSignedIn => "Sign in to Roblox in Voidstrap to use chat",
-            RobloxChatStatus.SignInExpired => "Your Roblox sign in expired, sign in again in Voidstrap",
+            RobloxChatStatus.NotSignedIn => "Sign in to Roblox in MoonBlox to use chat",
+            RobloxChatStatus.SignInExpired => "Your Roblox sign in expired, sign in again in MoonBlox",
             RobloxChatStatus.RateLimited => "Roblox is rate limiting chat, try again in a moment",
             _ => "Roblox chat is unavailable right now",
         };

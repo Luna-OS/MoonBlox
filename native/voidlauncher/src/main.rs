@@ -134,7 +134,7 @@ fn wide(text: &OsStr) -> Vec<u16> {
 
 fn show(message: &str, flags: u32) -> i32 {
     let text = wide(OsStr::new(message));
-    let title = wide(OsStr::new("Voidstrap"));
+    let title = wide(OsStr::new("MoonBlox"));
     unsafe { MessageBoxW(null_mut(), text.as_ptr(), title.as_ptr(), flags) }
 }
 
@@ -272,7 +272,7 @@ fn prefers_net11() -> bool {
     let Some(local_app_data) = env::var_os("LOCALAPPDATA") else {
         return false;
     };
-    let preference = Path::new(&local_app_data).join("Voidstrap").join("DotNetRuntime");
+    let preference = Path::new(&local_app_data).join("MoonBlox").join("DotNetRuntime");
     let Ok(file) = fs::File::open(preference) else {
         return false;
     };
@@ -282,14 +282,14 @@ fn prefers_net11() -> bool {
 
 fn unpack(id: u16, name: &str, length: &str) -> Option<PathBuf> {
     let bytes = payload(id)?;
-    let base = Path::new(&env::var_os("LOCALAPPDATA")?).join("Voidstrap").join("Bin");
+    let base = Path::new(&env::var_os("LOCALAPPDATA")?).join("MoonBlox").join("Bin");
     let directory = base.join(name);
-    let app = directory.join("Voidstrap.exe");
+    let app = directory.join("MoonBlox.exe");
     let expected_len: u64 = length.parse().unwrap_or(0);
     let check_len = if expected_len > 0 { expected_len } else { bytes.len() as u64 };
     if !fs::metadata(&app).map(|meta| meta.len() == check_len).unwrap_or(false) {
         fs::create_dir_all(&directory).ok()?;
-        let temporary = directory.join(format!("Voidstrap.{}.tmp", std::process::id()));
+        let temporary = directory.join(format!("MoonBlox.{}.tmp", std::process::id()));
         let mut write_bytes = Vec::with_capacity(check_len as usize);
         lzma_rust2::XzReader::new(bytes, false).read_to_end(&mut write_bytes).ok()?;
         if write_bytes.len() as u64 != check_len {

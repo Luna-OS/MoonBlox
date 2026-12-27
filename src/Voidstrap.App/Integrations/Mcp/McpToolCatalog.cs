@@ -104,7 +104,7 @@ public static class McpToolCatalog
         [
             T(
                 "get_guide",
-                "Read the workflow to choose the correct tool, then the relevant guide before editing. Topics: workflow, mods (Voidstrap widgets, cursor sprites, pages, sandbox APIs and tests), bootstrapper_theme (launcher XML or HTML and window.voidstrap), keystroke_theme, app_theme, fixing, architecture (how every subsystem works), mod_api (the full $ API), app_control (live text and background control), app_code (reading and editing the app source), search (the deep search modes), library_pr (publishing to the mods library without a red X). Read mods before writing a Voidstrap mod and bootstrapper_theme before writing a launcher theme.",
+                "Read the workflow to choose the correct tool, then the relevant guide before editing. Topics: workflow, mods (MoonBlox widgets, cursor sprites, pages, sandbox APIs and tests), bootstrapper_theme (launcher XML or HTML and window.voidstrap), keystroke_theme, app_theme, fixing, architecture (how every subsystem works), mod_api (the full $ API), app_control (live text and background control), app_code (reading and editing the app source), search (the deep search modes), library_pr (publishing to the mods library without a red X). Read mods before writing a MoonBlox mod and bootstrapper_theme before writing a launcher theme.",
                 Kind.Read,
                 new JsonObject
                 {
@@ -128,13 +128,13 @@ public static class McpToolCatalog
             ),
             T(
                 "get_voidstrap_overview",
-                "Snapshot of Voidstrap: version, folders, open window and page, open editors, Roblox running state and versions, key settings, installed themes, and FastFlag counts. Call this first.",
+                "Snapshot of MoonBlox: version, folders, open window and page, open editors, Roblox running state and versions, key settings, installed themes, and FastFlag counts. Call this first.",
                 Kind.Read,
                 new JsonObject()
             ),
             T(
                 "get_settings",
-                "Read Voidstrap settings (AppSettings) and Roblox GlobalBasicSettings_13.xml values with their types and enum options.",
+                "Read MoonBlox settings (AppSettings) and Roblox GlobalBasicSettings_13.xml values with their types and enum options.",
                 Kind.Read,
                 new JsonObject
                 {
@@ -147,7 +147,7 @@ public static class McpToolCatalog
             ),
             T(
                 "set_settings",
-                "Change Voidstrap settings and/or Roblox GlobalBasicSettings, save them, and refresh the UI. Use dryRun to preview, and undo_last_change to revert.",
+                "Change MoonBlox settings and/or Roblox GlobalBasicSettings, save them, and refresh the UI. Use dryRun to preview, and undo_last_change to revert.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -162,23 +162,23 @@ public static class McpToolCatalog
             ),
             T(
                 "list_fastflags",
-                "List configured FastFlags with allowlist status, the Roblox FastFlag allowlist, tracker sources, and Voidstrap FastFlag presets.",
+                "List configured FastFlags with allowlist status, the Roblox FastFlag allowlist, tracker sources, and MoonBlox FastFlag presets.",
                 Kind.Read,
                 new JsonObject
                 {
                     ["filter"] = P("string", "Case insensitive filter for flag or preset names."),
-                    ["includePresets"] = P("boolean", "Include Voidstrap FastFlag presets (default true)."),
+                    ["includePresets"] = P("boolean", "Include MoonBlox FastFlag presets (default true)."),
                     ["includeAllowlist"] = P("boolean", "Include the Roblox allowlist and tracker sources (default true)."),
                 }
             ),
             T(
                 "set_fastflags",
-                "Set or delete FastFlags or Voidstrap presets, or apply 'Performance', 'Balanced' or 'Quality'. Saves ClientAppSettings.json. Use dryRun to preview the exact diff and undo_last_change to revert.",
+                "Set or delete FastFlags or MoonBlox presets, or apply 'Performance', 'Balanced' or 'Quality'. Saves ClientAppSettings.json. Use dryRun to preview the exact diff and undo_last_change to revert.",
                 Kind.Write,
                 new JsonObject
                 {
                     ["flags"] = Obj("Map of FastFlag names to values, or null to delete a flag."),
-                    ["presets"] = Obj("Map of Voidstrap preset keys (from list_fastflags) to values, or null to remove."),
+                    ["presets"] = Obj("Map of MoonBlox preset keys (from list_fastflags) to values, or null to remove."),
                     ["recommendedProfile"] = P("string", "'Performance', 'Balanced', or 'Quality'."),
                     ["replaceAll"] = P("boolean", "Clear every existing FastFlag before applying 'flags'."),
                     ["dryRun"] = P("boolean", "Show the diff without saving anything."),
@@ -207,7 +207,7 @@ public static class McpToolCatalog
             },
             T(
                 "list_editors",
-                "List open Voidstrap editors (Custom Bootstrapper theme editor, Keystroke theme editor, FastFlag editor) and installed themes.",
+                "List open MoonBlox editors (Custom Bootstrapper theme editor, Keystroke theme editor, FastFlag editor) and installed themes.",
                 Kind.Read,
                 new JsonObject()
             ),
@@ -327,7 +327,7 @@ public static class McpToolCatalog
             T("save_editor", "Save the editor to disk.", Kind.Write, EditorTarget(new JsonObject())),
             T(
                 "navigate_ui",
-                "Move Voidstrap's main window to a page, search for a setting on it, or bring it to the front.",
+                "Move MoonBlox's main window to a page, search for a setting on it, or bring it to the front.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -358,7 +358,7 @@ public static class McpToolCatalog
                         "string",
                         "Source file for set_custom_font (.ttf, .otf), set_custom_death_sound (.ogg, .mp3, .wav), or write_mod_file."
                     ),
-                    ["relativePath"] = P("string", "Path inside VoidstrapMods for write_mod_file or delete_mod_file."),
+                    ["relativePath"] = P("string", "Path inside MoonBloxMods for write_mod_file or delete_mod_file."),
                     ["content"] = P("string", "Text content for write_mod_file."),
                 },
                 "action"
@@ -408,7 +408,7 @@ public static class McpToolCatalog
             },
             T(
                 "manage_voidstrap_mods",
-                "Manage features inside Voidstrap with sandboxed TypeScript or JavaScript mods: widgets, cursor sprites, pages, panels, sidebar changes and automation. This differs from manage_mods, which manages Roblox content files. Read action guide, list and types first; for an existing mod read files and read_file before write_file. Use ui_map for real anchors and $.ui.attach for widgets. Cursor sprites use cursor.move events plus $.clock.every for animation. Validate, test, reload, then list to confirm loaded true and problems for runtime errors. New mods require the user's approval in Voidstrap. preflight runs every check the voidstrap mods library review bot runs and publish refuses until it passes, so always preflight before publish and fix every X item. library_search finds community mods; library_install asks before installing. publish opens a window for the user to sign in and confirm publication. Read the guide for examples, sandbox limits and the full workflow.",
+                "Manage features inside MoonBlox with sandboxed TypeScript or JavaScript mods: widgets, cursor sprites, pages, panels, sidebar changes and automation. This differs from manage_mods, which manages Roblox content files. Read action guide, list and types first; for an existing mod read files and read_file before write_file. Use ui_map for real anchors and $.ui.attach for widgets. Cursor sprites use cursor.move events plus $.clock.every for animation. Validate, test, reload, then list to confirm loaded true and problems for runtime errors. New mods require the user's approval in MoonBlox. preflight runs every check the voidstrap mods library review bot runs and publish refuses until it passes, so always preflight before publish and fix every X item. library_search finds community mods; library_install asks before installing. publish opens a window for the user to sign in and confirm publication. Read the guide for examples, sandbox limits and the full workflow.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -433,7 +433,7 @@ public static class McpToolCatalog
             },
             T(
                 "list_accounts",
-                "List the Roblox accounts saved in Voidstrap and which one is signed in. Read only, no cookies are ever returned.",
+                "List the Roblox accounts saved in MoonBlox and which one is signed in. Read only, no cookies are ever returned.",
                 Kind.Read,
                 new JsonObject()
             ) with
@@ -443,9 +443,9 @@ public static class McpToolCatalog
             },
             T(
                 "read_voidstrap_file",
-                "List folders or read text files (json, txt, log, xml, ini, html, css, js and more) inside the Voidstrap folder. Account logins are never readable.",
+                "List folders or read text files (json, txt, log, xml, ini, html, css, js and more) inside the MoonBlox folder. Account logins are never readable.",
                 Kind.Read,
-                new JsonObject { ["path"] = P("string", "Relative path inside the Voidstrap folder, empty to list the root.") }
+                new JsonObject { ["path"] = P("string", "Relative path inside the MoonBlox folder, empty to list the root.") }
             ) with
             {
                 OffUiThread = true,
@@ -453,7 +453,7 @@ public static class McpToolCatalog
             },
             T(
                 "diagnose_app",
-                "Find what is wrong with Voidstrap: recent in app errors and crashes (source, message, count, log path) plus broken state such as an invalid custom UI theme, a missing bootstrapper or keystroke theme, invalid FastFlag names, failing mods, or RiShade without a preset. Every problem comes with a fix id for fix_app_issue.",
+                "Find what is wrong with MoonBlox: recent in app errors and crashes (source, message, count, log path) plus broken state such as an invalid custom UI theme, a missing bootstrapper or keystroke theme, invalid FastFlag names, failing mods, or RiShade without a preset. Every problem comes with a fix id for fix_app_issue.",
                 Kind.Read,
                 new JsonObject { ["maxErrors"] = P("integer", "Recent errors to include (default 20, max 50).") }
             ),
@@ -470,7 +470,7 @@ public static class McpToolCatalog
             ),
             T(
                 "manage_app_theme",
-                "Create and apply Voidstrap's own UI theme live: read every color key, recolor any of them, add a linear or radial window gradient, write raw theme XAML, switch to a built in theme, and save or load theme profiles. Changes show at once in every open window and undo_last_change reverts them.",
+                "Create and apply MoonBlox's own UI theme live: read every color key, recolor any of them, add a linear or radial window gradient, write raw theme XAML, switch to a built in theme, and save or load theme profiles. Changes show at once in every open window and undo_last_change reverts them.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -486,7 +486,7 @@ public static class McpToolCatalog
                     ),
                     ["baseTheme"] = P(
                         "string",
-                        "Built in theme to start from for get or set_colors, or to switch to with use_builtin (Dark, Light, Voidstrap, Berry, Blue and so on)."
+                        "Built in theme to start from for get or set_colors, or to switch to with use_builtin (Dark, Light, Moon, Berry, Blue and so on)."
                     ),
                     ["xaml"] = P("string", "Full theme ResourceDictionary for set_xaml."),
                     ["name"] = P("string", "Profile name."),
@@ -500,7 +500,7 @@ public static class McpToolCatalog
             ),
             T(
                 "launch_roblox",
-                "Launch Roblox Player or Studio through Voidstrap, join a placeId and optional jobId, or close Roblox. Only one Roblox instance can run.",
+                "Launch Roblox Player or Studio through MoonBlox, join a placeId and optional jobId, or close Roblox. Only one Roblox instance can run.",
                 Kind.Destructive,
                 new JsonObject
                 {
@@ -511,7 +511,7 @@ public static class McpToolCatalog
             ),
             T(
                 "get_logs_and_activity",
-                "Read recent Voidstrap logs, the latest Roblox log, and server history.",
+                "Read recent MoonBlox logs, the latest Roblox log, and server history.",
                 Kind.Read,
                 new JsonObject
                 {
@@ -522,7 +522,7 @@ public static class McpToolCatalog
             ),
             T(
                 "get_docs",
-                "Read the Voidstrap documentation sheet: how every subsystem works (launch, mods, fastflags, overlays, plugins, settings, platform layer), the full mod $ API reference including $.app text and background control, and the MCP tool map. Call with no topic for the section list, then read the sections you need. Always faster and more accurate than guessing at internals.",
+                "Read the MoonBlox documentation sheet: how every subsystem works (launch, mods, fastflags, overlays, plugins, settings, platform layer), the full mod $ API reference including $.app text and background control, and the MCP tool map. Call with no topic for the section list, then read the sections you need. Always faster and more accurate than guessing at internals.",
                 Kind.Read,
                 new JsonObject
                 {
@@ -538,7 +538,7 @@ public static class McpToolCatalog
             },
             T(
                 "manage_app_control",
-                "Live control of the running Voidstrap interface: override any visible text (by original text or element name), change the whole application background (image or video) with gradient and shade opacity, and read the current state. Changes apply at once to every open window, persist across restarts, and mods see them through $.app.",
+                "Live control of the running MoonBlox interface: override any visible text (by original text or element name), change the whole application background (image or video) with gradient and shade opacity, and read the current state. Changes apply at once to every open window, persist across restarts, and mods see them through $.app.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -550,7 +550,7 @@ public static class McpToolCatalog
                     ["text"] = P("string", "For text_set: the replacement text, up to 2000 characters."),
                     ["file"] = P(
                         "string",
-                        "For background_set: full path to an image (PNG, JPG, WEBP, GIF, BMP, TIFF) or video (MP4, WEBM, MKV, MOV). The file is copied into the Voidstrap data folder."
+                        "For background_set: full path to an image (PNG, JPG, WEBP, GIF, BMP, TIFF) or video (MP4, WEBM, MKV, MOV). The file is copied into the MoonBlox data folder."
                     ),
                     ["gradientOpacity"] = P("number", "For background_set: 0 to 1, defaults to the current value."),
                     ["blackOverlayOpacity"] = P(
@@ -569,7 +569,7 @@ public static class McpToolCatalog
             },
             T(
                 "manage_app_code",
-                "Read and edit the entire Voidstrap application source inside the app: every folder and every file of the code that built Voidstrap (sources, XAML and project files). list walks the tree, read opens a file, write saves an edited copy, reset restores the original, search finds code by name or content, overrides lists edits, and export writes the whole tree with edits applied into a folder that can be rebuilt. Editing never touches the running app and cannot crash it.",
+                "Read and edit the entire MoonBlox application source inside the app: every folder and every file of the code that built MoonBlox (sources, XAML and project files). list walks the tree, read opens a file, write saves an edited copy, reset restores the original, search finds code by name or content, overrides lists edits, and export writes the whole tree with edits applied into a folder that can be rebuilt. Editing never touches the running app and cannot crash it.",
                 Kind.Write,
                 new JsonObject
                 {
@@ -590,7 +590,7 @@ public static class McpToolCatalog
             },
             T(
                 "search_everything",
-                "The deep search over everything in Voidstrap, one tool for every hunt. Modes: code searches every source file of the app itself with regex, whole word, case, glob filters, definitions only and context lines, reporting exact file, line and column. logs regex searches the Voidstrap log, the latest Roblox log and server history with an errorsOnly filter. errors hunts hidden errors at once: recorded in app notifications, mod problems, managed mod scan failures and every error line in the log. settings regex searches AppSettings names and values, every FastFlag and the Roblox global settings file. ui searches every visible element in every open window by name, type or text with exact pixel rects. at reports the full chain of elements under a pixel, deepest first. files searches file names and content across the Voidstrap data, config, mods and plugin folders. mods searches managed mods, voidstrap mods and content mod files. Start here whenever you are looking for anything.",
+                "The deep search over everything in MoonBlox, one tool for every hunt. Modes: code searches every source file of the app itself with regex, whole word, case, glob filters, definitions only and context lines, reporting exact file, line and column. logs regex searches the MoonBlox log, the latest Roblox log and server history with an errorsOnly filter. errors hunts hidden errors at once: recorded in app notifications, mod problems, managed mod scan failures and every error line in the log. settings regex searches AppSettings names and values, every FastFlag and the Roblox global settings file. ui searches every visible element in every open window by name, type or text with exact pixel rects. at reports the full chain of elements under a pixel, deepest first. files searches file names and content across the MoonBlox data, config, mods and plugin folders. mods searches managed mods, voidstrap mods and content mod files. Start here whenever you are looking for anything.",
                 Kind.Read,
                 new JsonObject
                 {

@@ -133,7 +133,7 @@ public static partial class McpTools
             {
                 if (IsBlockedSetting(kv.Key))
                 {
-                    errors.Add($"Setting '{kv.Key}' is blocked because multi instance is disabled in Voidstrap");
+                    errors.Add($"Setting '{kv.Key}' is blocked because multi instance is disabled in MoonBlox");
                     continue;
                 }
 

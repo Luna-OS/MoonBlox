@@ -21,7 +21,7 @@ internal static class VoidEditLauncher
     private static HttpClient CreateClient()
     {
         HttpClient client = new() { Timeout = TimeSpan.FromMinutes(5) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 

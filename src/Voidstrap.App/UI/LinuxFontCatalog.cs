@@ -109,7 +109,7 @@ public static class LinuxFontCatalog
 
 		try
 		{
-			string directory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share", "fonts", "voidstrap");
+			string directory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share", "fonts", "moonblox");
 			if (!Directory.Exists(directory))
 				return;
 

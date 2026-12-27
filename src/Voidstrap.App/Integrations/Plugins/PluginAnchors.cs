@@ -208,7 +208,7 @@ internal static class PluginAnchors
                 return "";
         Voidstrap.UI.Elements.Settings.MainWindow? window = MainWindow();
         if (window == null)
-            return "Voidstrap is still starting, the widget appears when the window opens";
+            return "MoonBlox is still starting, the widget appears when the window opens";
         FrameworkElement? target = Find(window, item.Anchor) ?? FindElsewhere(window, item.Anchor);
         if (target == null)
             return "no element named " + item.Anchor + ", call $.ui.anchors() for the list";

@@ -58,7 +58,7 @@ public sealed record LinuxRuntimeConfigurationPaths(
 		string configHome = LinuxFlatpakHost.GetHostXdgDirectory("XDG_CONFIG_HOME", ".config");
 		string dataHome = LinuxFlatpakHost.GetHostXdgDirectory("XDG_DATA_HOME", ".local", "share");
 		string stateHome = GetXdgDirectory("XDG_STATE_HOME", home, ".local", "state");
-		string runtimeState = Path.Combine(stateHome, "voidstrap", "runtime");
+		string runtimeState = Path.Combine(stateHome, "moonblox", "runtime");
 		string soberRoot = Path.Combine(home, ".var", "app", "org.vinegarhq.Sober");
 		string vinegarFlatpakRoot = Path.Combine(home, ".var", "app", "org.vinegarhq.Vinegar");
 
@@ -1508,7 +1508,7 @@ public sealed partial class LinuxRuntimeConfiguration
 				OperationResult parentSafety = EnsureContainedDirectorySafety(targetRoot, destinationParent);
 				if (!parentSafety.Succeeded)
 					return parentSafety;
-				string stagedFile = Path.Combine(destinationParent, ".voidstrap." + Guid.NewGuid().ToString("N") + ".tmp");
+				string stagedFile = Path.Combine(destinationParent, ".moonblox." + Guid.NewGuid().ToString("N") + ".tmp");
 				await CopyFileAsync(asset.SourcePath, stagedFile, cancellationToken).ConfigureAwait(false);
 				staged.Add(new StagedAsset(stagedFile, destination));
 			}
@@ -1572,7 +1572,7 @@ public sealed partial class LinuxRuntimeConfiguration
 	}
 
 
-	public const string VinegarBackupSuffix = ".voidstrap-original";
+	public const string VinegarBackupSuffix = ".moonblox-original";
 
 	private static async Task<OperationResult> SynchronizeVinegarDeploymentsAsync(
 		string versionsDirectory,
@@ -1626,7 +1626,7 @@ public sealed partial class LinuxRuntimeConfiguration
 				if (File.Exists(destination) && !File.Exists(backup))
 					File.Move(destination, backup);
 
-				string stagedFile = Path.Combine(parent, ".voidstrap." + Guid.NewGuid().ToString("N") + ".tmp");
+				string stagedFile = Path.Combine(parent, ".moonblox." + Guid.NewGuid().ToString("N") + ".tmp");
 				await CopyFileAsync(asset.SourcePath, stagedFile, cancellationToken).ConfigureAwait(false);
 				File.Move(stagedFile, destination, true);
 			}
@@ -2040,7 +2040,7 @@ public sealed partial class LinuxRuntimeConfiguration
 			throw new IOException("The JSON destination directory is invalid");
 		Directory.CreateDirectory(directory);
 		UnixFileMode? existingMode = !OperatingSystem.IsWindows() && File.Exists(path) ? File.GetUnixFileMode(path) : null;
-		string temporary = Path.Combine(directory, ".voidstrap." + Guid.NewGuid().ToString("N") + ".tmp");
+		string temporary = Path.Combine(directory, ".moonblox." + Guid.NewGuid().ToString("N") + ".tmp");
 		try
 		{
 			await using (FileStream stream = new(temporary, FileMode.CreateNew, FileAccess.Write, FileShare.None, 65536, FileOptions.Asynchronous | FileOptions.SequentialScan))
@@ -2067,7 +2067,7 @@ public sealed partial class LinuxRuntimeConfiguration
 			throw new IOException("The text destination directory is invalid");
 		Directory.CreateDirectory(directory);
 		UnixFileMode? existingMode = !OperatingSystem.IsWindows() && File.Exists(path) ? File.GetUnixFileMode(path) : null;
-		string temporary = Path.Combine(directory, ".voidstrap." + Guid.NewGuid().ToString("N") + ".tmp");
+		string temporary = Path.Combine(directory, ".moonblox." + Guid.NewGuid().ToString("N") + ".tmp");
 		try
 		{
 			await using (FileStream stream = new(temporary, FileMode.CreateNew, FileAccess.Write, FileShare.None, 65536, FileOptions.Asynchronous | FileOptions.SequentialScan))

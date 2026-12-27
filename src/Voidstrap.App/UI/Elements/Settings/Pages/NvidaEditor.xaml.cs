@@ -237,7 +237,7 @@ public partial class NvidiaFFlagEditorPage : UiPage
         {
             Title = Strings.Ui_ExportNvidiaProfile,
             Filter = "NVIDIA Profile (*.nip)|*.nip",
-            FileName = "Voidstrap.nip",
+            FileName = "MoonBlox.nip",
         };
         if (dialog.ShowDialog() != true)
             return;

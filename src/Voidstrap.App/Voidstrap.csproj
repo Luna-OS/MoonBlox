@@ -15,16 +15,16 @@
 		<RootNamespace>Voidstrap</RootNamespace>
 		<IncludePackageReferencesDuringMarkupCompilation>true</IncludePackageReferencesDuringMarkupCompilation>
 
-		<AssemblyName>Voidstrap</AssemblyName>
-		<AssemblyTitle>Voidstrap</AssemblyTitle>
-		<Product>Voidstrap</Product>
+		<AssemblyName>MoonBlox</AssemblyName>
+		<AssemblyTitle>MoonBlox</AssemblyTitle>
+		<Product>MoonBlox</Product>
 		<Description>An alternative launcher for Roblox that provides advanced customization, performance tweaks, custom themes, mod management, and rich presence integration.</Description>
-		<Company>Voidstrap</Company>
-		<Authors>Voidstrap Contributors</Authors>
-		<Copyright>Copyright (c) Voidstrap Contributors. Licensed under MIT.</Copyright>
-		<PackageProjectUrl>https://github.com/KloBraticc/Voidstrap</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/KloBraticc/Voidstrap</RepositoryUrl>
-		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<Company>MoonBlox</Company>
+		<Authors>Luna and the Voidstrap Contributors</Authors>
+		<Copyright>Copyright (c) Voidstrap Contributors and Luna. Licensed under GPL-3.0.</Copyright>
+		<PackageProjectUrl>https://github.com/Luna-OS/MoonBlox</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Luna-OS/MoonBlox</RepositoryUrl>
+		<PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<GenerateAssemblyInfo>true</GenerateAssemblyInfo>
 		<GenerateAssemblyTitleAttribute>true</GenerateAssemblyTitleAttribute>
@@ -111,6 +111,7 @@
 		<Resource Include="Resources\Erik.png" />
 		<Resource Include="Resources\ImportSourceCorestrap.png" />
 		<Resource Include="Resources\ImportSourceFishstrap.png" />
+		<Resource Include="Resources\ImportSourceVoidstrap.png" />
 		<Resource Include="Resources\DotNetLogo.png" />
 		<Resource Include="Resources\RobloxFace.png" />
 		<Resource Include="Resources\RobloxPlayerIcon.png" />
@@ -152,6 +153,7 @@
 		<EmbeddedResource Include="Resources\ModManifest.schema.json" />
 		<EmbeddedResource Include="Resources\WorldMap\WorldLand.txt" />
 		<EmbeddedResource Include="Resources\WorldMap\WorldBorders.txt" />
+		<EmbeddedResource Include="UI\Style\Editor-Theme-Moon.xshd" />
 		<EmbeddedResource Include="UI\Style\Editor-Theme-Berry.xshd" />
 		<EmbeddedResource Include="UI\Style\Editor-Theme-UltraGray.xshd" />
 		<EmbeddedResource Include="UI\Style\Editor-Theme-Voidstrap.xshd" />

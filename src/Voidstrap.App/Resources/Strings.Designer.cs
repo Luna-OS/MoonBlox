@@ -2884,6 +2884,11 @@ namespace Voidstrap.Resources {
         public static string Ui_About_Credits_RenoDX => ResourceManager.GetString("Ui.About.Credits.RenoDX", resourceCulture);
         public static string Ui_About_Credits_Sober => ResourceManager.GetString("Ui.About.Credits.Sober", resourceCulture);
         public static string Ui_About_Credits_Bibata => ResourceManager.GetString("Ui.About.Credits.Bibata", resourceCulture);
+        public static string Ui_About_BasedOnVoidstrap => ResourceManager.GetString("Ui.About.BasedOnVoidstrap", resourceCulture);
+        public static string Ui_About_Credits_Voidstrap => ResourceManager.GetString("Ui.About.Credits.Voidstrap", resourceCulture);
+        public static string Ui_About_LunaDescription => ResourceManager.GetString("Ui.About.LunaDescription", resourceCulture);
+        public static string Ui_Home_ClosestServerAuto => ResourceManager.GetString("Ui.Home.ClosestServerAuto", resourceCulture);
+        public static string Installer_Appearance_PageZoom_Description => ResourceManager.GetString("Installer.Appearance.PageZoom.Description", resourceCulture);
 
         public static string Ui_Misc2_CommunityModsListsRobloxSubmissionsFrom => ResourceManager.GetString("Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom", resourceCulture);
 

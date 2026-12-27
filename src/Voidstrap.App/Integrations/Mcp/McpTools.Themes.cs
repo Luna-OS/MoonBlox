@@ -228,11 +228,11 @@ public static partial class McpTools
                     string? sourcePath = McpArgs.String(args, "sourcePath")?.Trim();
 
                     if (string.IsNullOrWhiteSpace(relativePath))
-                        return new McpToolResult("Provide 'relativePath' inside VoidstrapMods.", true);
+                        return new McpToolResult("Provide 'relativePath' inside MoonBloxMods.", true);
 
                     string? destFull = McpArgs.ContainedPath(Paths.Mods, relativePath);
                     if (destFull == null)
-                        return new McpToolResult("relativePath must stay inside the VoidstrapMods directory.", true);
+                        return new McpToolResult("relativePath must stay inside the MoonBloxMods directory.", true);
 
                     Directory.CreateDirectory(Path.GetDirectoryName(destFull)!);
                     if (!string.IsNullOrWhiteSpace(sourcePath))
@@ -261,11 +261,11 @@ public static partial class McpTools
                 {
                     string? relativePath = McpArgs.String(args, "relativePath")?.Trim();
                     if (string.IsNullOrWhiteSpace(relativePath))
-                        return new McpToolResult("Provide 'relativePath' inside VoidstrapMods.", true);
+                        return new McpToolResult("Provide 'relativePath' inside MoonBloxMods.", true);
 
                     string? destFull = McpArgs.ContainedPath(Paths.Mods, relativePath);
                     if (destFull == null)
-                        return new McpToolResult("relativePath must stay inside the VoidstrapMods directory.", true);
+                        return new McpToolResult("relativePath must stay inside the MoonBloxMods directory.", true);
 
                     if (File.Exists(destFull))
                         File.Delete(destFull);

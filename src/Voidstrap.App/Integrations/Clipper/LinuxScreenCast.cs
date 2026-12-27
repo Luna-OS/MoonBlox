@@ -195,7 +195,7 @@ internal static partial class LinuxScreenCast
                 .WatchResponseAsync(value => answer.TrySetResult(value), error => answer.TrySetException(error));
     }
 
-    private static string NewToken() => "voidstrap" + Guid.NewGuid().ToString("N");
+    private static string NewToken() => "moonblox" + Guid.NewGuid().ToString("N");
 
     private static string ReadToken()
     {

@@ -60,7 +60,7 @@ public static class Deployment
             { "https://s3.amazonaws.com/setup.roblox.com", 4 },
         };
         SharedHttp = Voidstrap.Utility.VpnHttpClient.Create(TimeSpan.FromSeconds(30L));
-        SharedHttp.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "VoidstrapUpdater/2.0");
+        SharedHttp.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "MoonBloxUpdater/2.0");
         SharedHttp.DefaultRequestHeaders.TryAddWithoutValidation("Accept", "application/json");
     }
 

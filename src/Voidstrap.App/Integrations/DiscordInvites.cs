@@ -133,7 +133,7 @@ internal static class DiscordInvites
         if (OperatingSystem.IsWindows())
         {
             using RegistryKey key = Registry.CurrentUser.CreateSubKey(@"Software\Classes\" + scheme);
-            key.SetValue("", "URL:Run Voidstrap protocol");
+            key.SetValue("", "URL:Run MoonBlox protocol");
             key.SetValue("URL Protocol", "");
             using RegistryKey icon = key.CreateSubKey("DefaultIcon");
             icon.SetValue("", Paths.Application);
@@ -152,7 +152,7 @@ internal static class DiscordInvites
             string file = scheme + ".desktop";
             File.WriteAllText(
                 Path.Combine(folder, file),
-                "[Desktop Entry]\nName=Voidstrap\nExec=" + command + " %u\nType=Application\nNoDisplay=true\nCategories=Discord;Games;\nMimeType=x-scheme-handler/" + scheme + ";\n"
+                "[Desktop Entry]\nName=MoonBlox\nExec=" + command + " %u\nType=Application\nNoDisplay=true\nCategories=Discord;Games;\nMimeType=x-scheme-handler/" + scheme + ";\n"
             );
             ProcessStartInfo info = new("xdg-mime") { UseShellExecute = false, CreateNoWindow = true };
             info.ArgumentList.Add("default");

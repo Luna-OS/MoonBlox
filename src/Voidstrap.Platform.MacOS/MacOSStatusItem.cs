@@ -58,7 +58,7 @@ public static unsafe partial class MacOSStatusItem
 				if (image != 0)
 					SendObject(button, Sel("setImage:"), image);
 				else
-					SendObject(button, Sel("setTitle:"), NSString("Voidstrap"));
+					SendObject(button, Sel("setTitle:"), NSString("MoonBlox"));
 				SendObject(button, Sel("setToolTip:"), NSString(tooltip));
 			}
 			_menu = Send(Send(objc_getClass("NSMenu"), Sel("alloc")), Sel("init"));

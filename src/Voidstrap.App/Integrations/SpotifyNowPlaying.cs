@@ -520,7 +520,7 @@ public static class SpotifyNowPlaying
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LOG_IDENT, "The Voidstrap Spotify player could not take the command: " + ex.GetType().Name);
+            App.Logger.WriteLine(LOG_IDENT, "The MoonBlox Spotify player could not take the command: " + ex.GetType().Name);
             return false;
         }
     }
@@ -541,7 +541,7 @@ public static class SpotifyNowPlaying
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LOG_IDENT, "The Voidstrap Spotify player could not change its mute state: " + ex.GetType().Name);
+            App.Logger.WriteLine(LOG_IDENT, "The MoonBlox Spotify player could not change its mute state: " + ex.GetType().Name);
             return false;
         }
     }
@@ -585,7 +585,7 @@ public static class SpotifyNowPlaying
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(LOG_IDENT, "The Voidstrap Spotify player could not be read: " + ex.GetType().Name);
+            App.Logger.WriteLine(LOG_IDENT, "The MoonBlox Spotify player could not be read: " + ex.GetType().Name);
         }
         try
         {
@@ -623,7 +623,7 @@ public static class SpotifyNowPlaying
             }
         }
         if (sourceChanged)
-            App.Logger.WriteLine(LOG_IDENT, fromApp ? "Following the Voidstrap Spotify player" : "Following the Spotify desktop app");
+            App.Logger.WriteLine(LOG_IDENT, fromApp ? "Following the MoonBlox Spotify player" : "Following the Spotify desktop app");
         return chosen;
     }
 

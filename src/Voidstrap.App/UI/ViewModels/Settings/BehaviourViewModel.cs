@@ -473,7 +473,7 @@ public partial class BehaviourViewModel : NotifyPropertyChangedViewModel
             {
                 if (
                     Frontend.ShowMessageBox(
-                        "Voidstrap can't find your Roblox login yet, so the matchmaker can't sync.\n\nClick Continue to launch Roblox and log in - it will sync automatically afterwards.\nClick Cancel to leave the matchmaker turned off.",
+                        "MoonBlox can't find your Roblox login yet, so the matchmaker can't sync.\n\nClick Continue to launch Roblox and log in - it will sync automatically afterwards.\nClick Cancel to leave the matchmaker turned off.",
                         MessageBoxImage.Exclamation,
                         MessageBoxButton.OKCancel,
                         MessageBoxResult.OK
@@ -1369,11 +1369,11 @@ public partial class BehaviourViewModel : NotifyPropertyChangedViewModel
 
     public string ExcludedGamesSummary =>
         ExcludedGames.Count == 0
-            ? "Voidstrap picks a server for every game."
+            ? "MoonBlox picks a server for every game."
             : (
                 ExcludedGames.Count == 1
-                    ? "1 game joins normally, Voidstrap never picks its server."
-                    : $"{ExcludedGames.Count} games join normally, Voidstrap never picks their servers."
+                    ? "1 game joins normally, MoonBlox never picks its server."
+                    : $"{ExcludedGames.Count} games join normally, MoonBlox never picks their servers."
             );
 
     public bool HasExcludedGames => ExcludedGames.Count > 0;
@@ -2045,7 +2045,7 @@ public partial class BehaviourViewModel : NotifyPropertyChangedViewModel
             if (Voidstrap.Utility.Platform.UsesLinuxHost && Voidstrap.Core.CpuTopology.IsolatedCpus.Count > 0)
             {
                 CpuSummary =
-                    $"{text}, {physicalCoreCount} physical cores, {processorCount} logical processors. CPUs {string.Join(", ", Voidstrap.Core.CpuTopology.IsolatedCpus)} are isolated by the kernel. Automatic keeps Sober on the CPUs Voidstrap started with, a core count moves Sober onto the isolated CPUs first.";
+                    $"{text}, {physicalCoreCount} physical cores, {processorCount} logical processors. CPUs {string.Join(", ", Voidstrap.Core.CpuTopology.IsolatedCpus)} are isolated by the kernel. Automatic keeps Sober on the CPUs MoonBlox started with, a core count moves Sober onto the isolated CPUs first.";
             }
             if (!Voidstrap.Utility.Platform.UsesLinuxHost && processorCount > IntPtr.Size * 8)
             {

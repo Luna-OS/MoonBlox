@@ -288,7 +288,7 @@ public partial class ChannelPage : UiPage
         }
         if (
             Frontend.ShowMessageBox(
-                "Erase all Voidstrap settings, FastFlags, modifications, accounts, themes, caches, and saved data, then return to onboarding? This cannot be undone.",
+                "Erase all MoonBlox settings, FastFlags, modifications, accounts, themes, caches, and saved data, then return to onboarding? This cannot be undone.",
                 MessageBoxImage.Warning,
                 MessageBoxButton.YesNo,
                 MessageBoxResult.No
@@ -311,7 +311,7 @@ public partial class ChannelPage : UiPage
                         : ["-factoryreset", Environment.ProcessId.ToString(System.Globalization.CultureInfo.InvariantCulture)];
                 if (!App.RestartApplication(resetArguments, closeRuntime: false))
                 {
-                    throw new InvalidOperationException("Voidstrap could not start the factory reset");
+                    throw new InvalidOperationException("MoonBlox could not start the factory reset");
                 }
                 return;
             }
@@ -322,7 +322,7 @@ public partial class ChannelPage : UiPage
                 Arguments = "-factoryreset " + Environment.ProcessId,
             };
             using Process process =
-                Process.Start(startInfo) ?? throw new InvalidOperationException("Voidstrap could not start the factory reset");
+                Process.Start(startInfo) ?? throw new InvalidOperationException("MoonBlox could not start the factory reset");
             Application.Current.Shutdown();
         }
         catch (Exception ex)

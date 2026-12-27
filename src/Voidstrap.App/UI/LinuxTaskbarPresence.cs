@@ -53,8 +53,8 @@ internal static class LinuxTaskbarPresence
         App.Logger.WriteLine(
             "LinuxTaskbarPresence::HideWhileSessionRuns",
             changed.Count > 0
-                ? "Voidstrap is hidden from the taskbar while Roblox runs: " + string.Join(", ", changed)
-                : "Voidstrap has no taskbar windows to hide, watching for new ones while Roblox runs");
+                ? "MoonBlox is hidden from the taskbar while Roblox runs: " + string.Join(", ", changed)
+                : "MoonBlox has no taskbar windows to hide, watching for new ones while Roblox runs");
 
         _timer = new DispatcherTimer(DispatcherPriority.Background)
         {
@@ -89,7 +89,7 @@ internal static class LinuxTaskbarPresence
         HiddenNativeHelpers.Clear();
         IReadOnlyList<string> restored = Voidstrap.Platform.Linux.LinuxWindowInterop.ApplyTaskbarVisibility(helpers, string.Empty, false);
         if (restored.Count > 0)
-            App.Logger.WriteLine("LinuxTaskbarPresence::RestoreAfterSession", "Voidstrap is back on the taskbar: " + string.Join(", ", restored));
+            App.Logger.WriteLine("LinuxTaskbarPresence::RestoreAfterSession", "MoonBlox is back on the taskbar: " + string.Join(", ", restored));
     }
 
     public static void StopForShutdown()

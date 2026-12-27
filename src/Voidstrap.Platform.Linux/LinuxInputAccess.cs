@@ -6,7 +6,7 @@ public readonly record struct LinuxInputAccessResult(bool Success, bool RestartR
 
 public static class LinuxInputAccess
 {
-	public const string RulePath = "/etc/udev/rules.d/70-voidstrap-snaptap.rules";
+	public const string RulePath = "/etc/udev/rules.d/70-moonblox-snaptap.rules";
 
 	private const string Script = "set -e\n"
 		+ "printf '%s\\n' "
@@ -39,10 +39,10 @@ public static class LinuxInputAccess
 		if (sandboxed)
 		{
 			if (!LinuxFlatpakHost.TryCreateCommand(processes, ["override", "--user", "--device=all", LinuxFlatpakHost.CurrentApplicationId], out ProcessCommand overrideCommand))
-				return new LinuxInputAccessResult(false, false, "Voidstrap could not reach Flatpak to allow keyboard access");
+				return new LinuxInputAccessResult(false, false, "MoonBlox could not reach Flatpak to allow keyboard access");
 			OperationResult<ProcessExecution> overrideResult = await processes.ExecuteAsync(overrideCommand, cancellationToken).ConfigureAwait(false);
 			if (!overrideResult.Succeeded || overrideResult.Value is null || overrideResult.Value.ExitCode != 0)
-				return new LinuxInputAccessResult(false, false, "Flatpak did not allow keyboard access for Voidstrap");
+				return new LinuxInputAccessResult(false, false, "Flatpak did not allow keyboard access for MoonBlox");
 		}
 
 		ProcessCommand? privileged = CreatePrivilegedCommand(processes, sandboxed);
@@ -61,7 +61,7 @@ public static class LinuxInputAccess
 		}
 
 		if (sandboxed)
-			return new LinuxInputAccessResult(true, true, "Keyboard access is allowed. Restart Voidstrap so the Flatpak sandbox can see your keyboard");
+			return new LinuxInputAccessResult(true, true, "Keyboard access is allowed. Restart MoonBlox so the Flatpak sandbox can see your keyboard");
 
 		for (int attempt = 0; attempt < 10; attempt++)
 		{
@@ -97,7 +97,7 @@ public static class LinuxInputAccess
 		arguments.Add("/bin/sh");
 		arguments.Add("-c");
 		arguments.Add(HostSystem.IsFreeBSD ? FreeBSDScript : Script);
-		arguments.Add("voidstrap");
+		arguments.Add("moonblox");
 		return new ProcessCommand(fileName, arguments);
 	}
 }

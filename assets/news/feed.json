@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "posts": [
+    {
+      "id": "2026-12-27-hello-moonblox",
+      "date": "2026-12-27",
+      "title": "MoonBlox ist da",
+      "body": "Voidstrap 2.0 im Moon Look: Sternenhimmel, lila Akzente und ein eigenes Icon. Deine Einstellungen, FastFlags, Mods und Themes aus Voidstrap kannst du direkt übernehmen.",
+      "links": [
+        {
+          "label": "MoonBlox",
+          "url": "https://github.com/Luna-OS/MoonBlox"
+        },
+        {
+          "label": "Voidstrap",
+          "url": "https://github.com/KloBraticc/Voidstrap"
+        }
+      ]
+    }
+  ]
+}

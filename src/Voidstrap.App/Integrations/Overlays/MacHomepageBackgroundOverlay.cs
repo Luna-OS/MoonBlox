@@ -38,7 +38,7 @@ internal sealed class MacHomepageBackgroundOverlay : IDisposable
         _image = new Image { Stretch = Stretch.Fill, SnapsToDevicePixels = true };
         _window = new Window
         {
-            Title = "Voidstrap Homepage Background",
+            Title = "MoonBlox Homepage Background",
             WindowStyle = WindowStyle.None,
             AllowsTransparency = true,
             Background = Brushes.Transparent,
@@ -116,7 +116,7 @@ internal sealed class MacHomepageBackgroundOverlay : IDisposable
                         LOG_IDENT,
                         captured
                             ? $"Capturing the Roblox window at {_width}x{_height}"
-                            : "The Roblox window could not be captured, check Screen Recording permission for Voidstrap"
+                            : "The Roblox window could not be captured, check Screen Recording permission for MoonBlox"
                     );
                 }
                 int size = _width * _height * 4;

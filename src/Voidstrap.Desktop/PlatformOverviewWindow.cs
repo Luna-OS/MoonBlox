@@ -23,7 +23,7 @@ namespace Voidstrap.Desktop;
 
 public sealed class PlatformOverviewWindow : Window
 {
-	private static readonly string[] ThemeValues = ["Default", "Dark", "Light", "Voidstrap", "UltraGray", "Berry", "Blue", "Cyan", "Green", "Orange", "Pink", "Purple", "Red", "Yellow", "Custom"];
+	private static readonly string[] ThemeValues = ["Default", "Dark", "Light", "Voidstrap", "UltraGray", "Berry", "Blue", "Cyan", "Green", "Orange", "Pink", "Purple", "Red", "Yellow", "Custom", "Moon"];
 	private static readonly string[] BackdropValues = ["Mica", "Aero", "Acrylic", "Default", "MicaAlt", "None"];
 
 	private readonly IPlatformHost _host;
@@ -81,7 +81,7 @@ public sealed class PlatformOverviewWindow : Window
 		_deploymentSession = new DeploymentSessionStateMachine(
 			new RuntimeLaunchCoordinator(host.PlayerRuntime, host.StudioRuntime),
 			host.ResourceOptimization);
-		Title = "Voidstrap";
+		Title = "MoonBlox";
 		Width = 1120;
 		Height = 720;
 		MinWidth = 800;
@@ -112,7 +112,7 @@ public sealed class PlatformOverviewWindow : Window
 		};
 		sidebar.Children.Add(new TextBlock
 		{
-			Text = "Voidstrap",
+			Text = "MoonBlox",
 			FontSize = 22,
 			FontWeight = FontWeight.SemiBold,
 			Margin = new Thickness(14, 18, 14, 10)
@@ -291,7 +291,7 @@ public sealed class PlatformOverviewWindow : Window
 			try
 			{
 				result = await _host.ProtocolRegistration.RegisterAsync(
-					new ProtocolRegistrationRequest(scheme, applicationPath, "Voidstrap"),
+					new ProtocolRegistrationRequest(scheme, applicationPath, "MoonBlox"),
 					_lifetimeCancellation.Token);
 			}
 			catch (OperationCanceledException)
@@ -989,7 +989,7 @@ public sealed class PlatformOverviewWindow : Window
 	private async Task SendTestNotificationAsync()
 	{
 		OperationResult result = await _host.Notifications.ShowAsync(
-			new NotificationRequest("Voidstrap", "Native notification support is active."),
+			new NotificationRequest("MoonBlox", "Native notification support is active."),
 			_lifetimeCancellation.Token);
 		_integrationStatus = result.Succeeded
 			? "The test notification was sent."
@@ -1173,6 +1173,7 @@ public sealed class PlatformOverviewWindow : Window
 		return theme switch
 		{
 			"Light" => new ThemePalette(Color.FromRgb(243, 243, 243), Color.FromRgb(243, 243, 243)),
+			"Moon" => new ThemePalette(Color.FromRgb(42, 33, 96), Color.FromRgb(19, 15, 40)),
 			"Voidstrap" => new ThemePalette(Color.FromRgb(19, 7, 36), Color.FromRgb(30, 11, 47)),
 			"UltraGray" => new ThemePalette(Color.FromRgb(24, 24, 24), Color.FromRgb(32, 32, 32)),
 			"Berry" => new ThemePalette(Color.FromRgb(72, 20, 58), Color.FromRgb(34, 10, 28)),

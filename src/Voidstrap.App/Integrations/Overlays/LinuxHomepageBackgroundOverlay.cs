@@ -11,7 +11,7 @@ internal sealed class LinuxHomepageOverlayWindow : Window
     internal LinuxHomepageOverlayWindow(Border surface, int surfaceId)
     {
         Title =
-            "Voidstrap Homepage Background Overlay "
+            "MoonBlox Homepage Background Overlay "
             + Environment.ProcessId.ToString(CultureInfo.InvariantCulture)
             + "-"
             + surfaceId.ToString(CultureInfo.InvariantCulture);

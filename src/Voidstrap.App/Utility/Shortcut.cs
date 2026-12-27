@@ -16,7 +16,7 @@ internal static class Shortcut
 {
     private static GenericTriState _loadStatus = GenericTriState.Unknown;
 
-    public const string AppUserModelId = "KloBraticc.Voidstrap";
+    public const string AppUserModelId = "LunaOS.MoonBlox";
 
     internal static readonly Guid AppUserModelFormat = new("9F4C2855-9F79-4B39-A8D0-E1D42DE1D5F3");
 

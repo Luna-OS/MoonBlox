@@ -76,7 +76,7 @@ internal static partial class GoogleFontsService
     private static HttpClient CreateHttpClient()
     {
         HttpClient client = VpnHttpClient.Create(TimeSpan.FromSeconds(20));
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("VoidstrapApp");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 

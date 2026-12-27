@@ -537,7 +537,7 @@ public static partial class RobloxServers
                 handler.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
             }
         );
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox/1.0");
         return client;
     }
 }

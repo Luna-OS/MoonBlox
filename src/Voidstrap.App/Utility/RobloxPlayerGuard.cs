@@ -8,7 +8,7 @@ internal static partial class RobloxPlayerGuard
 {
     internal readonly record struct RunningPlayer(int ProcessId, DateTime StartedUtc);
 
-    private const string LaunchGateName = "Voidstrap-PlayerLaunch";
+    private const string LaunchGateName = "MoonBlox-PlayerLaunch";
 
     private const string PlayerWindowClass = "WINDOWSCLIENT";
 
@@ -191,7 +191,7 @@ internal static partial class RobloxPlayerGuard
                     continue;
 
                 RunningPlayer extra = lasting.MaxBy(static player => player.StartedUtc);
-                App.Logger.WriteLine(LOG_IDENT, $"Roblox process {extra.ProcessId} is a second Roblox that was started outside Voidstrap");
+                App.Logger.WriteLine(LOG_IDENT, $"Roblox process {extra.ProcessId} is a second Roblox that was started outside MoonBlox");
                 if (await CloseAsync([extra], token).ConfigureAwait(false))
                 {
                     seen.Remove(extra);

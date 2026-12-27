@@ -13,7 +13,7 @@ internal static class LegacyClientCleanup
                 removed++;
             if (Remove(Path.Combine(Paths.Data, "RobloxClients"), Paths.Data))
                 removed++;
-            if (Remove(Path.Combine(local, "Voidstrap", "RobloxClients"), Path.Combine(local, "Voidstrap")))
+            if (Remove(Path.Combine(local, "MoonBlox", "RobloxClients"), Path.Combine(local, "MoonBlox")))
                 removed++;
             if (Remove(Path.Combine(Paths.Cache, "ClientImages"), Paths.Cache))
                 removed++;

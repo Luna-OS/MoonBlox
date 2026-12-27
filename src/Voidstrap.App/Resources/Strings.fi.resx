@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap ei voinut poistaa jäljelle jäänyttä AssetWarp-reititystä Windowsin hosts-tiedostosta. Roblox ei voi ladata tekstuureja tai muita resursseja ennen kuin se poistetaan. Suorita Voidstrap järjestelmänvalvojana poistaaksesi sen.</value>
+    <value>MoonBlox ei voinut poistaa jäljelle jäänyttä AssetWarp-reititystä Windowsin hosts-tiedostosta. Roblox ei voi ladata tekstuureja tai muita resursseja ennen kuin se poistetaan. Suorita MoonBlox järjestelmänvalvojana poistaaksesi sen.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox on korjannut Fleasionin ja AssetWarpin, joten ne eivät enää toimi. Voidstrap poistaa nyt kaiken, mitä AssetWarp jätti järjestelmääsi, mukaan lukien sen asetukset, välimuistin ja suojausvarmenteen.
+    <value>Roblox on korjannut Fleasionin ja AssetWarpin, joten ne eivät enää toimi. MoonBlox poistaa nyt kaiken, mitä AssetWarp jätti järjestelmääsi, mukaan lukien sen asetukset, välimuistin ja suojausvarmenteen.
 
 Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse Yes, jotta siivous valmistuu ja Roblox toimii edelleen normaalisti.</value>
   </data>
@@ -129,19 +129,19 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Robloxin mukaan useamman kuin yhden Robloxin käyttäminen samaan aikaan rikkoo sen käyttöehtoja. Tiliäsi voidaan moderoida sen vuoksi.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Toinen Roblox käynnistettiin, joten Voidstrap sulki sen.</value>
+    <value>Toinen Roblox käynnistettiin, joten MoonBlox sulki sen.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Useampi kuin yksi Roblox on käynnissä. Sulje ylimääräinen.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap ei käynnistänyt kohdetta {0}, koska se voi avata toisen Robloxin.</value>
+    <value>MoonBlox ei käynnistänyt kohdetta {0}, koska se voi avata toisen Robloxin.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Sinun pitää asentaa Voidstrap ennen poistamista.</value>
+    <value>Sinun pitää asentaa MoonBlox ennen poistamista.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrapilla ei ole tarpeeksi levytilaa ladatakseen ja asentaakseen Robloxin. Vapauta levytilaa ja yritä uudelleen.</value>
+    <value>MoonBloxilla ei ole tarpeeksi levytilaa ladatakseen ja asentaakseen Robloxin. Vapauta levytilaa ja yritä uudelleen.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Asetetaan Roblox-muunnoksia...</value>
@@ -328,10 +328,10 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap poistettiin onnistuneesti</value>
+    <value>MoonBlox poistettiin onnistuneesti</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox on tällä hetkellä käynnissä, mutta se pitää sulkea ennen Voidstrapin poistamista. Haluatko sulkea Robloxin nyt?</value>
+    <value>Roblox on tällä hetkellä käynnissä, mutta se pitää sulkea ennen MoonBloxin poistamista. Haluatko sulkea Robloxin nyt?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox vaatii Windows Media Foundation -komponentit. Sinulla ei näytä olevan niitä, todennäköisesti koska käytät N-versiota Windowsista. Asenna ne ensin, ja sitten käynnistä Roblox.</value>
@@ -470,7 +470,7 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Palvelimeen ei voitu liittyä</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Kirjaudu sisään kohdassa Asetukset &gt; Server Matchmaker, jotta Voidstrap voi selvittää jokaisen palvelimen sijainnin</value>
+    <value>Kirjaudu sisään kohdassa Asetukset &gt; Server Matchmaker, jotta MoonBlox voi selvittää jokaisen palvelimen sijainnin</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Sijaintiasi ei löytynyt, joten palvelimia ei voi järjestää pingin mukaan</value>
@@ -539,22 +539,22 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Yhteysvirhe</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ei voi yhdistää kohteeseen {0}</value>
+    <value>MoonBlox ei voi yhdistää kohteeseen {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopioi lokin sisältö</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Ilmestyi poikkeus Voidstrapin suorittaessa</value>
+    <value>Ilmestyi poikkeus MoonBloxin suorittaessa</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Tarkista ensin [Voidstrapin Wiki]({0}) nähdäksesi, onko tämä ongelma jo korjattu.
+    <value>Tarkista ensin [MoonBloxin Wiki]({0}) nähdäksesi, onko tämä ongelma jo korjattu.
 
 Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1}) kautta ja liitä mukana kopio luodusta lokitiedostosta.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap-poikkeus</value>
+    <value>MoonBlox-poikkeus</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Mukautettu</value>
@@ -569,10 +569,10 @@ Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1
     <value>Feikki Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klassinen)</value>
+    <value>MoonBlox (Klassinen)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Lasi)</value>
+    <value>MoonBlox (Lasi)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Vanha (2008 - 2011)</value>
@@ -647,10 +647,10 @@ Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1
     <value>Vaalea</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap on päivitetty uuteen versioon</value>
+    <value>MoonBlox on päivitetty uuteen versioon</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Voidstrapin versio, jonka käynnistit, eroaa asennetusta versiosta.
+    <value>MoonBloxin versio, jonka käynnistit, eroaa asennetusta versiosta.
 Haluatko päivittää tällä hetkellä asennetun version?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -660,7 +660,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Koodi</value>
   </data>
   <data name="Menu.About.Contributors.Description" xml:space="preserve">
-    <value>Nämä ovat henkilöitä, jotka ovat tehneet huomattavia avustuksia Voidstrapiin ja auttaneet tekemään siitä sen mikä se on.</value>
+    <value>Nämä ovat henkilöitä, jotka ovat tehneet huomattavia avustuksia MoonBloxiin ja auttaneet tekemään siitä sen mikä se on.</value>
   </data>
   <data name="Menu.About.Contributors.FeatureIdeas" xml:space="preserve">
     <value>Ominaisuusideoita</value>
@@ -703,7 +703,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Huomioi, etteivät kaikki muutoksesi astu voimaan, kunnes suljet kaikki käynnissä olevat Roblox-instanssit.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap on jo käynnissä</value>
+    <value>MoonBlox on jo käynnissä</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Käynnistysohjelma</value>
@@ -724,7 +724,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Otsikko</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Määritä, miltä Voidstrapin pitäisi näyttää.</value>
+    <value>Määritä, miltä MoonBloxin pitäisi näyttää.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Yleinen teema</value>
@@ -742,13 +742,13 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Ulkonäkö</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap automaattisesti tarkistaa ja päivittää itsensä, kun Roblox avataan.</value>
+    <value>MoonBlox automaattisesti tarkistaa ja päivittää itsensä, kun Roblox avataan.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Päivitä Voidstrap automaattisesti</value>
+    <value>Päivitä MoonBlox automaattisesti</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Määritä, mitä Voidstrapin pitäisi tehdä käynnistäessään Robloxin.</value>
+    <value>Määritä, mitä MoonBloxin pitäisi tehdä käynnistäessään Robloxin.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox asennetaan uudelleen seuraavan käynnistyksen yhteydessä.</value>
@@ -827,10 +827,10 @@ Lisätietoa:
     <value>Kuvaketiedostot</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrapia ei voi asentaa tänne. Valitse toinen kansio, tai käytä oletuskansiota painamalla 'nollaa' nappia.</value>
+    <value>MoonBloxia ei voi asentaa tänne. Valitse toinen kansio, tai käytä oletuskansiota painamalla 'nollaa' nappia.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Kansio jonka valitsit asentaaksesi Voidstrapin on jo olemassa ja EI ole tyhjä. On hyvin suositeltua Voidstrapin olla asennettuna omaan kansioonsa
+    <value>Kansio jonka valitsit asentaaksesi MoonBloxin on jo olemassa ja EI ole tyhjä. On hyvin suositeltua MoonBloxin olla asennettuna omaan kansioonsa
 
 Vaihtaminen tähän kansioon on suositeltua:
 {0}
@@ -843,7 +843,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Sinun täytyy asettaa asennussijainti</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrapilla ei ole kirjoituslupaa valitsemaasi asennussijaintiin. Ole hyvä ja valitse toinen kansio.</value>
+    <value>MoonBloxilla ei ole kirjoituslupaa valitsemaasi asennussijaintiin. Ole hyvä ja valitse toinen kansio.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Aktiivisuusseuranta</value>
@@ -894,7 +894,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Älä poistu työpöytäsovellukseen</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Antaa Voidstrapin tunnistaa, missä Roblox pelissä olet. Tietyt ominaisuudet voivat vaatia tämän.</value>
+    <value>Antaa MoonBloxin tunnistaa, missä Roblox pelissä olet. Tietyt ominaisuudet voivat vaatia tämän.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Ota käyttöön toiminnan seuranta</value>
@@ -970,7 +970,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Asetukset tallennettu!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrapin asetukset</value>
+    <value>MoonBloxin asetukset</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Valitse tahdottu kieli</value>
@@ -995,7 +995,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Automaattisen käännöksen kieli</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Käännä koko Voidstrapin käyttöliittymä mille tahansa kielelle. Valmiita käännöksiä käytetään ensin, ja loput tekstistä käännetään reaaliajassa.</value>
+    <value>Käännä koko MoonBloxin käyttöliittymä mille tahansa kielelle. Valmiita käännöksiä käytetään ensin, ja loput tekstistä käännetään reaaliajassa.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + uusi käyttöliittymä)</value>
@@ -1004,7 +1004,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Renderönti ja grafiikat</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Salli Voidstrapin hallita Fast Flageja</value>
+    <value>Salli MoonBloxin hallita Fast Flageja</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Tämän käytöstä poistaminen estää minkään täällä konfiguroidun vaikuttamasta Robloxiin.</value>
@@ -1035,7 +1035,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Lokitiedostoa ei tulla kirjoittamaan tälle käynnistykselle, koska Voidstrap ei voi kirjoittaa kansioon '{0}'</value>
+    <value>Lokitiedostoa ei tulla kirjoittamaan tälle käynnistykselle, koska MoonBlox ei voi kirjoittaa kansioon '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Oletus</value>
@@ -1047,7 +1047,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Järjestelmän oletus</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrapin asennusohjelma</value>
+    <value>MoonBloxin asennusohjelma</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Tervetuloa</value>
@@ -1078,7 +1078,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Käynnistysvalikon kuvake</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Määritä Voidstrapin asetukset</value>
+    <value>Määritä MoonBloxin asetukset</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Säädä sen tarjoamia ominaisuuksia</value>
@@ -1090,10 +1090,10 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Pudottaa sinut työpöytäsovellukseen, kun kaikki on valmista</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Poista Voidstrapin asennus</value>
+    <value>Poista MoonBloxin asennus</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Voidstrapin asennuksen poistaminen poistaa sen järjestelmästäsi ja palauttaa Robloxin oletuskäynnistimen, jos se on yhä asennettuna.
+    <value>MoonBloxin asennuksen poistaminen poistaa sen järjestelmästäsi ja palauttaa Robloxin oletuskäynnistimen, jos se on yhä asennettuna.
 
 Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun ne vapautuvat.</value>
   </data>
@@ -1101,7 +1101,7 @@ Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun n
     <value>Säilytä asetukseni ja modini</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ne pidetään siellä, missä Voidstrap asennettiin ja palautetaan uudelleenasennuksen yhteydessä.</value>
+    <value>Ne pidetään siellä, missä MoonBlox asennettiin ja palautetaan uudelleenasennuksen yhteydessä.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Poista asennus</value>
@@ -1110,16 +1110,16 @@ Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun n
     <value>Käynnistä Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap ei pystynyt luomaan pikakuvakkeita työpöydälle ja aloitusvalikkoon. Yritä luoda ne myöhemmin asetuksista.</value>
+    <value>MoonBlox ei pystynyt luomaan pikakuvakkeita työpöydälle ja aloitusvalikkoon. Yritä luoda ne myöhemmin asetuksista.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tarkista [Voidstrapin wiki]({0}) ensin nähdäksesi, onko tämä ongelma jo ratkaistu korjauksella.
+    <value>Tarkista [MoonBloxin wiki]({0}) ensin nähdäksesi, onko tämä ongelma jo ratkaistu korjauksella.
 
-Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. ÄLÄ raportoi tätä Voidstrapin GitHub-issueihin, koska tämä on epävirallinen koontiversio.</value>
+Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. ÄLÄ raportoi tätä MoonBloxin GitHub-issueihin, koska tämä on epävirallinen koontiversio.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Määritä, miten Voidstrap voidaan käynnistää helposti.</value>
+    <value>Määritä, miten MoonBlox voidaan käynnistää helposti.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Yleinen</value>
@@ -1149,7 +1149,7 @@ Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. Ä
     <value>Odota, että asennuksen poisto on valmis.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Tietoja Voidstrapista</value>
+    <value>Tietoja MoonBloxista</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Lisenssit</value>
@@ -1159,7 +1159,7 @@ Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. Ä
     <value>Kääntäjät</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Käynnistämäsi Voidstrap-versio on vanhempi kuin versio, joka sinulla on tällä hetkenä asennettuna.
+    <value>Käynnistämäsi MoonBlox-versio on vanhempi kuin versio, joka sinulla on tällä hetkenä asennettuna.
 Ongelmia voi esiintyä ja asetuksesi saattavat muuttua. Uudelleenasennus on suositeltavaa.
 Oletko varma, että tahdot jatkaa?</value>
   </data>
@@ -1191,9 +1191,9 @@ Oletko varma, että tahdot jatkaa?</value>
     <value>Yritä myöhemmin uudelleen.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap on asennettu tähän sijaintiin ennen ja on edelleen läsnä, mutta asennusohjelma ei voi korvata vanhaa ohjelmaa.
+    <value>MoonBlox on asennettu tähän sijaintiin ennen ja on edelleen läsnä, mutta asennusohjelma ei voi korvata vanhaa ohjelmaa.
 
-Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnistä järjestelmäsi uudelleen ja yritä sitten asentaa uudelleen.</value>
+Ole hyvä ja poista MoonBlox.exe manuaalisesti asennussijainnista tai käynnistä järjestelmäsi uudelleen ja yritä sitten asentaa uudelleen.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ei saatavilla</value>
@@ -1208,7 +1208,7 @@ Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnist
     <value>Määritä sovellusparametreja, kuten DPI-skaalauksen käyttäytymistä ja [koko näytön tilan optimointeja]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Robloxia ei ole vielä asennettu. Käynnistä Roblox Voidstrapilla ainakin kerran ennen kuin yrität käyttää tätä asetusta.</value>
+    <value>Robloxia ei ole vielä asennettu. Käynnistä Roblox MoonBloxilla ainakin kerran ennen kuin yrität käyttää tätä asetusta.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Oletko varma, että haluat peruuttaa asennuksen?</value>
@@ -1226,10 +1226,10 @@ Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnist
     <value>Vie Roblox-kuvakkeet kansioon</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Antaa sinun käyttää Voidstrapin Roblox-ikonien valikoimaa pikakuvakkeissasi. [Katso, miten.]({0})</value>
+    <value>Antaa sinun käyttää MoonBloxin Roblox-ikonien valikoimaa pikakuvakkeissasi. [Katso, miten.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ei pysty kirjoittamaan Windowsin rekisteriin. Antivirusohjelma todennäköisesti häiritsee ja aiheuttaa ongelmia. Ole hyvä ja tarkista, ettei ole mitään, joka rajoittaisi Voidstrapin toimintaa.</value>
+    <value>MoonBlox ei pysty kirjoittamaan Windowsin rekisteriin. Antivirusohjelma todennäköisesti häiritsee ja aiheuttaa ongelmia. Ole hyvä ja tarkista, ettei ole mitään, joka rajoittaisi MoonBloxin toimintaa.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Palauta kaikki oletuksiin</value>
@@ -1283,7 +1283,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Muuta Robloxin ja Voidstrapin jakelu- ja asennusasetuksia.</value>
+    <value>Muuta Robloxin ja MoonBloxin jakelu- ja asennusasetuksia.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versio</value>
@@ -1325,7 +1325,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Viesti</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Kiitos, että käytät Bloxshadea Voidstrapin kanssa</value>
+    <value>Kiitos, että käytät Bloxshadea MoonBloxin kanssa</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade-tuki on otettu käyttöön</value>
@@ -1343,16 +1343,16 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Kopioi teksti</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Laitteistokiihdytys poistetaan käytöstä, kun Voidstrap käynnistyy seuraavan kerran.</value>
+    <value>Laitteistokiihdytys poistetaan käytöstä, kun MoonBlox käynnistyy seuraavan kerran.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Laitteistokiihdytys otetaan uudelleen käyttöön, kun Voidstrap käynnistyy seuraavan kerran.</value>
+    <value>Laitteistokiihdytys otetaan uudelleen käyttöön, kun MoonBlox käynnistyy seuraavan kerran.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Uusimmat päivitykset ja ilmoitukset</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Määritä Linux-ympäristöt, joilla Voidstrap käynnistää Robloxin. Sober suorittaa pelaajan, Vinegar suorittaa Studion. Voidstrap muuttaa vain asetuksia, jotka ohitat nimenomaisesti.</value>
+    <value>Määritä Linux-ympäristöt, joilla MoonBlox käynnistää Robloxin. Sober suorittaa pelaajan, Vinegar suorittaa Studion. MoonBlox muuttaa vain asetuksia, jotka ohitat nimenomaisesti.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Käytä Soberin oletusta</value>
@@ -1460,7 +1460,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Selkeä fontti</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Käyttää terävämpää tekstin renderöintiä Voidstrapin uudelleenkäynnistyksen jälkeen.</value>
+    <value>Käyttää terävämpää tekstin renderöintiä MoonBloxin uudelleenkäynnistyksen jälkeen.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Liukuvärin peittävyys</value>
@@ -1485,7 +1485,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
 
 Kun kirjaudut Roblox VNG:hen ensimmäistä kertaa, tilisi siirretään VNG:hen. Robloxin mukaan et voi sen jälkeen enää käyttää tiliä maailmanlaajuisessa Roblox-sovelluksessa.
 
-Pidä tätä tilin siirtoa pysyvänä. Voidstrap ei voi perua sitä. VNG:n asennuksen poistaminen tai tämän asetuksen poistaminen käytöstä ei palauta maailmanlaajuista pääsyä tiliin. VNG:n tili- ja aluerajoitukset ovat voimassa.
+Pidä tätä tilin siirtoa pysyvänä. MoonBlox ei voi perua sitä. VNG:n asennuksen poistaminen tai tämän asetuksen poistaminen käytöstä ei palauta maailmanlaajuista pääsyä tiliin. VNG:n tili- ja aluerajoitukset ovat voimassa.
 
 Pelkkä tiedostojen lataaminen ei siirrä tiliäsi. Kirjautuminen tai käynnistäminen olemassa olevalla tilillä voi altistaa tilin siirrolle.
 
@@ -1495,7 +1495,7 @@ Jatka vain, jos hyväksyt menettäväsi pääsyn maailmanlaajuiseen sovellukseen
     <value>Oletko varma?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Viimeinen varoitus: kirjautuminen Roblox VNG:hen voi siirtää tilisi pysyvästi ja poistaa pääsyn maailmanlaajuiseen Roblox-sovellukseen. Voidstrap ei voi perua tätä.
+    <value>Viimeinen varoitus: kirjautuminen Roblox VNG:hen voi siirtää tilisi pysyvästi ja poistaa pääsyn maailmanlaajuiseen Roblox-sovellukseen. MoonBlox ei voi perua tätä.
 
 Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaaksesi.</value>
   </data>
@@ -1677,7 +1677,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tähtäin on määritetty, mutta tästä prosessista ei löytynyt tähtäinikkunaa eikä aktiivista kompositorin tähtäintä.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Tilastot on määritetty, mutta tästä prosessista ei löytynyt tilastoikkunaa. Tämä ei todista luonnin epäonnistumista eikä sulje pois toista Voidstrap-prosessia.</value>
+    <value>Tilastot on määritetty, mutta tästä prosessista ei löytynyt tilastoikkunaa. Tämä ei todista luonnin epäonnistumista eikä sulje pois toista MoonBlox-prosessia.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Reunaton asiakas peittää näyttönsä</value>
@@ -1722,7 +1722,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Näyte {0:HH:mm:ss.fff zzz}, päivitetään sekunnin välein ja ikkunamuutosten yhteydessä</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Nämä lukemat kuvaavat tätä Voidstrap-prosessia. Toisen prosessin ikkunoita ei välttämättä näytetä.</value>
+    <value>Nämä lukemat kuvaavat tätä MoonBlox-prosessia. Toisen prosessin ikkunoita ei välttämättä näytetä.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Tilastojen peittokuva</value>
@@ -2138,7 +2138,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tämä yksityinen palvelin ei ole tilisi näkemässä palvelinluettelossa, joten pelaajamäärää ei voi lukea.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox jakaa yksityisten palvelimien pelaajamäärät vain kirjautuneelle tilille. Kirjaudu Robloxiin Voidstrapissa nähdäksesi sen.</value>
+    <value>Roblox jakaa yksityisten palvelimien pelaajamäärät vain kirjautuneelle tilille. Kirjaudu Robloxiin MoonBloxissa nähdäksesi sen.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ei listaa varattuja palvelimia, joita käytetään teleportteihin ja ryhmiin, joten niiden pelaajamäärää ei voi lukea.</value>
@@ -2210,7 +2210,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Profiilin nimi</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Esimerkki: VoidstrapProfile</value>
+    <value>Esimerkki: MoonBloxProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Tallenna profiili</value>
@@ -2246,10 +2246,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>"{0}" tallennettu</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Otetaanko "{0}" käyttöön? Tämä korvaa nykyiset Voidstrap-asetuksesi ja FastFlagisi ja avaa sitten Voidstrapin asetukset uudelleen.</value>
+    <value>Otetaanko "{0}" käyttöön? Tämä korvaa nykyiset MoonBlox-asetuksesi ja FastFlagisi ja avaa sitten MoonBloxin asetukset uudelleen.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profiili otettiin käyttöön. Käynnistä Voidstrap uudelleen päivittääksesi kaikki asetussivut.</value>
+    <value>Profiili otettiin käyttöön. Käynnistä MoonBlox uudelleen päivittääksesi kaikki asetussivut.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Käynnistä uudelleen nyt</value>
@@ -2342,7 +2342,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Uusimmassa SwiftTunnel-julkaisussa ei ole tarkistettua Windows-asennusohjelmaa tälle tietokoneelle</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Valitse, minne Voidstrapin tiedot tallennetaan</value>
+    <value>Valitse, minne MoonBloxin tiedot tallennetaan</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Tämä toimii vain Robloxin tummassa tilassa.</value>
@@ -2393,10 +2393,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Hylkää</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Käynnistä Voidstrap uudelleen, jotta muutos tulee voimaan.</value>
+    <value>Käynnistä MoonBlox uudelleen, jotta muutos tulee voimaan.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap tallensi asetukset ja käynnisti Robloxin!</value>
+    <value>MoonBlox tallensi asetukset ja käynnisti Robloxin!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Muutokset on tallennettu.</value>
@@ -2417,7 +2417,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Olet ajan tasalla</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Voidstrapin kaatumiset, virheet ja tärkeät päivitykset näkyvät täällä.</value>
+    <value>MoonBloxin kaatumiset, virheet ja tärkeät päivitykset näkyvät täällä.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Eteenpäin</value>
@@ -2432,7 +2432,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Avaa lokikansio</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrapin lokit</value>
+    <value>MoonBloxin lokit</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Robloxin lokit</value>
@@ -2447,7 +2447,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tue Voidstrapia</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Käynnistä Voidstrap uudelleen</value>
+    <value>Käynnistä MoonBlox uudelleen</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Perusopetusohjelma</value>
@@ -2459,7 +2459,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Kotiohjelmassa esiteltiin ja suositeltiin Roblox-pelejä. Käynnistä peli valitsemalla Pelaa pelissä.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Käytä sivupalkkia vaihtaaksesi pääasetussivujen välillä. Käyttöönotto ohjaa Robloxin käynnistymistä ja Ulkoasu muuttaa Voidstrapin ulkonäköä.</value>
+    <value>Käytä sivupalkkia vaihtaaksesi pääasetussivujen välillä. Käyttöönotto ohjaa Robloxin käynnistymistä ja Ulkoasu muuttaa MoonBloxin ulkonäköä.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Tällä painikkeella voit tiivistää sivupalkin kuvakkeiksi tai laajentaa sen näyttämään sivujen nimet.</value>
@@ -2468,7 +2468,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Kirjasto ryhmittelee tallennetut ja äskettäin pelatut Roblox-pelit. Avaa se yläpalkin Sivut-valikosta.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Modsin avulla voit selata yhteisön modeja. Palaa tänne käyttämällä yläpalkin Sivut-valikkoa.</value>
+    <value>MoonBlox Modsin avulla voit selata yhteisön modeja. Palaa tänne käyttämällä yläpalkin Sivut-valikkoa.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Valitse kohdassa ”Modit” välilehti ”Mukauta” ja avaa ”Peittokuvat”, niin voit mukauttaa näitä kohteita. Istuntopalkki, aloitussivun tausta, näytön värit ja pelinsisäiset työkalut.</value>
@@ -2573,7 +2573,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Taustakuva</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Tuo kuva, video tai GIF Voidstrapin taustaksi.</value>
+    <value>Tuo kuva, video tai GIF MoonBloxin taustaksi.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Asetetaan tuonnin yhteydessä kuvan valaistuksen mukaan. Voit muuttaa sitä myöhemmin.</value>
@@ -2585,7 +2585,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Näytä tausta kaikkialla</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Käyttää taustaa kaikkien Voidstrapin ikkunoiden takana, ei vain pääikkunan.</value>
+    <value>Käyttää taustaa kaikkien MoonBloxin ikkunoiden takana, ei vain pääikkunan.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Lumi</value>
@@ -2603,7 +2603,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ikkunoiden kulmat</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kuinka pyöristetyt Voidstrapin ikkunoiden kulmat ovat.</value>
+    <value>Kuinka pyöristetyt MoonBloxin ikkunoiden kulmat ovat.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Kulmien pyöristys</value>
@@ -2627,13 +2627,13 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ikkunoiden tausta</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Valitse materiaali Voidstrapin ikkunoiden taakse.</value>
+    <value>Valitse materiaali MoonBloxin ikkunoiden taakse.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Sovelluksen fontti</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Vaihda koko Voidstrapissa käytettävä fontti.</value>
+    <value>Vaihda koko MoonBloxissa käytettävä fontti.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Valitse fontti...</value>
@@ -2888,7 +2888,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Skyboxien hallinta</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Valitse skybox kerran. Voidstrap lataa sen ja ottaa sen turvallisesti käyttöön Robloxin käynnistyessä.</value>
+    <value>Valitse skybox kerran. MoonBlox lataa sen ja ottaa sen turvallisesti käyttöön Robloxin käynnistyessä.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Oma skybox</value>
@@ -3407,7 +3407,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>NVIDIA FFlagit ovat vain kokeneille käyttäjille</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Nämä asetukset muuttavat NVIDIA-ajurin profiilia, jolla Roblox toimii. Väärä arvo voi laskea FPS:ää, lisätä syöteviivettä, nykimistä, grafiikkavirheitä tai kaatumisia ja jopa estää Robloxia käynnistymästä. Muutokset tallennetaan NVIDIA-ajuriisi, joten ne säilyvät myös Voidstrapin sulkemisen tai poistamisen jälkeen.</value>
+    <value>Nämä asetukset muuttavat NVIDIA-ajurin profiilia, jolla Roblox toimii. Väärä arvo voi laskea FPS:ää, lisätä syöteviivettä, nykimistä, grafiikkavirheitä tai kaatumisia ja jopa estää Robloxia käynnistymästä. Muutokset tallennetaan NVIDIA-ajuriisi, joten ne säilyvät myös MoonBloxin sulkemisen tai poistamisen jälkeen.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Kumoa ne avaamalla lisäeditori ja käyttämällä Reset NIP -toimintoa, joka palauttaa jokaisen Robloxin NVIDIA-asetuksen ajurin oletukseen. Vain jos et voi palauttaa niitä täällä, päivitä tai asenna NVIDIA-ajurit uudelleen oletusten palauttamiseksi.</value>
@@ -3440,7 +3440,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Siivous</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap poistaa vanhat tiedot säästääkseen tilaa</value>
+    <value>MoonBlox poistaa vanhat tiedot säästääkseen tilaa</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Milloin tiedostot poistetaan</value>
@@ -3461,10 +3461,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Vanhat lokitiedostot poistetaan.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap-lokit</value>
+    <value>MoonBlox-lokit</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap-lokit poistetaan.</value>
+    <value>MoonBlox-lokit poistetaan.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Tyhjennä Robloxin välimuisti</value>
@@ -3491,7 +3491,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Vähennä resursseja, kun Roblox ei ole aktiivinen</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Ota käyttöön</value>
@@ -3503,7 +3503,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Mihin liitytään</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Miten Voidstrap valitsee löytämiensä palvelinten välillä</value>
+    <value>Miten MoonBlox valitsee löytämiensä palvelinten välillä</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Kysy ennen palvelimen vaihtoa</value>
@@ -3521,7 +3521,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ensisijainen datakeskus</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap kokeilee aina ensin tätä ja vaihtaa vain, kun siinä ei ole tilaa</value>
+    <value>MoonBlox kokeilee aina ensin tätä ja vaihtaa vain, kun siinä ei ole tilaa</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datakeskukset</value>
@@ -3542,7 +3542,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Kun liityt kaverin peliin, pysyt hänen palvelimellaan sen sijaan, että sinut siirretään lähemmälle</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Poista yksi käytöstä, jotta et koskaan päädy sinne. Jos Roblox sijoittaa sinut estettyyn datakeskukseen, Voidstrap siirtää sinut pois.</value>
+    <value>Poista yksi käytöstä, jotta et koskaan päädy sinne. Jos Roblox sijoittaa sinut estettyyn datakeskukseen, MoonBlox siirtää sinut pois.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Hae kaupungin, alueen tai maan mukaan</value>
@@ -3560,7 +3560,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ohitetut pelit</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Lisää ne tähän, niin Voidstrap liittyy normaalisti eikä koskaan siirrä sinua.</value>
+    <value>Lisää ne tähän, niin MoonBlox liittyy normaalisti eikä koskaan siirrä sinua.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Hae peliä nimellä tai liitä place id</value>
@@ -3569,13 +3569,13 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ohita</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Älä koskaan anna Voidstrapin valita palvelinta tälle pelille</value>
+    <value>Älä koskaan anna MoonBloxin valita palvelinta tälle pelille</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Paikka id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Anna Voidstrapin taas valita palvelimet tälle pelille</value>
+    <value>Anna MoonBloxin taas valita palvelimet tälle pelille</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Lisäasetukset</value>
@@ -3593,13 +3593,13 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Uudelleenyhdistysten raja</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap lopettaa yrittämisen näin monen uudelleenyhdistyksen jälkeen, jotta se ei koskaan jää silmukkaan.</value>
+    <value>MoonBlox lopettaa yrittämisen näin monen uudelleenyhdistyksen jälkeen, jotta se ei koskaan jää silmukkaan.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Liity APIin</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Mitä Robloxin liittymisrajapintaa Voidstrap käyttää palvelinten sijaintien selvittämiseen. Muuta vain, jos liittyminen lakkaa toimimasta.</value>
+    <value>Mitä Robloxin liittymisrajapintaa MoonBlox käyttää palvelinten sijaintien selvittämiseen. Muuta vain, jos liittyminen lakkaa toimimasta.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Koko näytön tila</value>
@@ -3743,10 +3743,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Erota ryhmät pilkuilla ja näppäimet välilyönneillä.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxissa Snap Tap ottaa näppäimistön haltuunsa vain, kun Sober on aktiivinen, ja palauttaa sen, kun vaihdat muualle. Sober käynnistyy X11:ssä Snap Tapin ollessa käytössä, jotta Voidstrap tietää, milloin se on aktiivinen.</value>
+    <value>Linuxissa Snap Tap ottaa näppäimistön haltuunsa vain, kun Sober on aktiivinen, ja palauttaa sen, kun vaihdat muualle. Sober käynnistyy X11:ssä Snap Tapin ollessa käytössä, jotta MoonBlox tietää, milloin se on aktiivinen.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Salli macOS:ssä Voidstrapille esteettömyyskäyttöoikeus. Snap Tap noudattaa näppäimistöasetteluasi, muuttaa paritettuja näppäimiä vain, kun Roblox on aktiivinen, ja palauttaa normaalin syötteen, kun vaihdat muualle tai poistat sen käytöstä.</value>
+    <value>Salli macOS:ssä MoonBloxille esteettömyyskäyttöoikeus. Snap Tap noudattaa näppäimistöasetteluasi, muuttaa paritettuja näppäimiä vain, kun Roblox on aktiivinen, ja palauttaa normaalin syötteen, kun vaihdat muualle tai poistat sen käytöstä.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Käynnistys ja ilmoitusalue</value>
@@ -3806,7 +3806,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Asennuspaikka</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Siirtää Voidstrapin asennuspaikan. Sovellus käynnistyy lopuksi automaattisesti uudelleen.</value>
+    <value>Siirtää MoonBloxin asennuspaikan. Sovellus käynnistyy lopuksi automaattisesti uudelleen.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Selaa...</value>
@@ -3818,10 +3818,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Päivittää testiversioihin heti niiden julkaisun jälkeen. Niitä on testattu tavallisia julkaisuja vähemmän ja ne voivat rikkoutua, joten pidä tämä pois päältä, ellet halua varhaisia versioita.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Käynnistä Roblox ilman Voidstrapia</value>
+    <value>Käynnistä Roblox ilman MoonBloxia</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Peliin liittyminen selaimesta avaa Robloxin suoraan, ja Voidstrapista käynnistettäessä se sulkeutuu heti, kun Roblox käynnistyy. Peittokuvat ja kaikki muut Voidstrapin pelinsisäiset toiminnot lakkaavat toimimasta.</value>
+    <value>Peliin liittyminen selaimesta avaa Robloxin suoraan, ja MoonBloxista käynnistettäessä se sulkeutuu heti, kun Roblox käynnistyy. Peittokuvat ja kaikki muut MoonBloxin pelinsisäiset toiminnot lakkaavat toimimasta.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tunnista</value>
@@ -3848,13 +3848,13 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Laitteistokiihdytys</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Käyttää näytönohjainta Voidstrapin piirtämiseen. Poista käytöstä yhteensopivuuden tai pienemmän videomuistin käytön vuoksi.</value>
+    <value>Käyttää näytönohjainta MoonBloxin piirtämiseen. Poista käytöstä yhteensopivuuden tai pienemmän videomuistin käytön vuoksi.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Näyttää Voidstrapin Discord RPC:n.</value>
+    <value>Näyttää MoonBloxin Discord RPC:n.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Palauta tehdasasetukset</value>
@@ -3938,7 +3938,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Piirtotausta</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Valitsee grafiikkataustan, jolla Voidstrap piirtää itsensä. Automaattinen valitsee nopeimman järjestelmäsi tukeman. Muutos tulee voimaan, kun Voidstrap käynnistetään seuraavan kerran.</value>
+    <value>Valitsee grafiikkataustan, jolla MoonBlox piirtää itsensä. Automaattinen valitsee nopeimman järjestelmäsi tukeman. Muutos tulee voimaan, kun MoonBlox käynnistetään seuraavan kerran.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Peittokuva</value>
@@ -3962,7 +3962,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Testi-ilmoitus</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Tältä Voidstrap-ilmoitukset näyttävät.</value>
+    <value>Tältä MoonBlox-ilmoitukset näyttävät.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Lähetä testi-ilmoitus</value>
@@ -4031,7 +4031,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Poistumisen nopeus</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap-otsikko</value>
+    <value>MoonBlox-otsikko</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Merkit ja pikanäppäinmuistutus noudattavat Palvelin-valintaa</value>
@@ -4466,7 +4466,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Hae välilehdistä</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap-istunto</value>
+    <value>MoonBlox-istunto</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Kaverit tällä palvelimella</value>
@@ -4628,7 +4628,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Avaa toisessa editorissa</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Siellä tallentaminen päivittää Voidstrapin heti.</value>
+    <value>Siellä tallentaminen päivittää MoonBloxin heti.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Hakuasetukset</value>
@@ -4712,7 +4712,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Studio-istunto</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Käytä Voidstrapin FastFlageja</value>
+    <value>Käytä MoonBloxin FastFlageja</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Kirjoittaa editorin FastFlagit Vinegarin Studio-määritykseen.</value>
@@ -4796,7 +4796,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Lisää tämä peli kirjastoosi</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Kirjastosi on tyhjä. Pelaa peliä Voidstrapin kautta tai lisää peli PlaceId:llä sivupalkista.</value>
+    <value>Kirjastosi on tyhjä. Pelaa peliä MoonBloxin kautta tai lisää peli PlaceId:llä sivupalkista.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Tapahtumat</value>
@@ -5006,13 +5006,13 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Säätää NVIDIA SILK -kuvien pehmennyksen voimakkuutta.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Selaa ja hallitse Voidstrapin ja sen yhteisön laajennuksia.</value>
+    <value>Selaa ja hallitse MoonBloxin ja sen yhteisön laajennuksia.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Hae laajennuksia</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap-resurssit</value>
+    <value>MoonBlox-resurssit</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Avaa lähdesivu</value>
@@ -5168,7 +5168,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Rojo, avaa laajennuksissa</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrapin Studio-liitännäinen, avaa laajennuksissa</value>
+    <value>MoonBloxin Studio-liitännäinen, avaa laajennuksissa</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Vaihda asennuspaikkaa</value>
@@ -5183,7 +5183,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tärkeimmät tekijät</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ihmiset, jotka tekivät Voidstrapista mahdollisen.</value>
+    <value>Ihmiset, jotka tekivät MoonBloxista mahdollisen.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Rakasta kaikkia tarkoituksella.</value>
@@ -5207,7 +5207,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Kolmansien osapuolten ilmoitukset</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Klassisen yläpalkin asetus rakentaa uudelleen kaksi yhteisön modia. Vuosien 2014 ja 2015 yläpalkin ja pelivalikon ulkoasu ja toiminta tulevat modista "2014 2015 Topbar and Menu (Improvised GUI)", tekijä HockuTM. Modernin yläpalkin piilotus käyttää modia "NoGuiRBX, Hide TopBar!", tekijä Einshine. Molempia käytetään kiitollisina niiden Creative Commons BY NC ND 4.0 -ehtojen mukaisesti, tiedostot ladataan suoraan GameBananasta eikä niitä toimiteta mukana, eikä kumpikaan tekijä liity Voidstrapiin.</value>
+    <value>Klassisen yläpalkin asetus rakentaa uudelleen kaksi yhteisön modia. Vuosien 2014 ja 2015 yläpalkin ja pelivalikon ulkoasu ja toiminta tulevat modista "2014 2015 Topbar and Menu (Improvised GUI)", tekijä HockuTM. Modernin yläpalkin piilotus käyttää modia "NoGuiRBX, Hide TopBar!", tekijä Einshine. Molempia käytetään kiitollisina niiden Creative Commons BY NC ND 4.0 -ehtojen mukaisesti, tiedostot ladataan suoraan GameBananasta eikä niitä toimiteta mukana, eikä kumpikaan tekijä liity MoonBloxiin.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Vuosien 2014 2015 yläpalkki ja valikko, tekijä HockuTM</value>
@@ -5216,7 +5216,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Yhteisön modit</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Yhteisön modit listaa Roblox-julkaisuja GameBananasta ja Kliko's Modsista, jota TheKliko ylläpitää Klikon modilataajalle. Voidstrap ei liity kumpaankaan eikä kumpikaan tue sitä. Kaikki modit, kuvat ja kuvaukset kuuluvat tekijöilleen, jotka mainitaan jokaisessa kohteessa. Voidstrap vain lukee niiden julkiset tiedot eikä koskaan lataa mitään puolestasi.</value>
+    <value>Yhteisön modit listaa Roblox-julkaisuja GameBananasta ja Kliko's Modsista, jota TheKliko ylläpitää Klikon modilataajalle. MoonBlox ei liity kumpaankaan eikä kumpikaan tue sitä. Kaikki modit, kuvat ja kuvaukset kuuluvat tekijöilleen, jotka mainitaan jokaisessa kohteessa. MoonBlox vain lukee niiden julkiset tiedot eikä koskaan lataa mitään puolestasi.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5405,7 +5405,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Ei vielä uutisia</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Uudet Voidstrap-päivitykset ja tiedotteet näkyvät täällä</value>
+    <value>Uudet MoonBlox-päivitykset ja tiedotteet näkyvät täällä</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Aiemmin</value>
@@ -5627,7 +5627,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Linux-työpöytäintegraatio</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap lisätään sovellusvalikkoon ja rekisteröidään Roblox-linkeille. Voit myös luoda käynnistimen työpöydälle.</value>
+    <value>MoonBlox lisätään sovellusvalikkoon ja rekisteröidään Roblox-linkeille. Voit myös luoda käynnistimen työpöydälle.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Luo käynnistin työpöydälle</value>
@@ -5818,7 +5818,7 @@ Yritetäänkö poistoa uudelleen?</value>
     <value>Odotetaan jo luotavan modin valmistumista</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Aloitussivun tausta tarvitsee macOS:ssä näytön tallennuksen käyttöoikeuden nähdäkseen Robloxin aloitusnäytön. Salli Voidstrap kohdassa Järjestelmäasetukset, Tietosuoja ja turvallisuus, Näytön tallennus, ja käynnistä Voidstrap sitten uudelleen. Se vain lukee Roblox ikkunaa eikä koskaan tallenna mitään.</value>
+    <value>Aloitussivun tausta tarvitsee macOS:ssä näytön tallennuksen käyttöoikeuden nähdäkseen Robloxin aloitusnäytön. Salli MoonBlox kohdassa Järjestelmäasetukset, Tietosuoja ja turvallisuus, Näytön tallennus, ja käynnistä MoonBlox sitten uudelleen. Se vain lukee Roblox ikkunaa eikä koskaan tallenna mitään.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Modisivut</value>
@@ -5875,7 +5875,7 @@ Virhe: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Pikakuvakkeen luonti epäonnistui.
 
-Voidstrap ei voinut kirjoittaa työpöytäkansioon.</value>
+MoonBlox ei voinut kirjoittaa työpöytäkansioon.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Pikakuvake luotu:
@@ -6472,7 +6472,7 @@ Virhe: {0}</value>
     <value>UltraGray</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>
@@ -6598,7 +6598,7 @@ Virhe: {0}</value>
     <value>Yleinen syötteen sieppaus Linuxissa vaatii lukuoikeuden polkuun /dev/input/event*. Jos näppäimet eivät rekisteröidy, lisää käyttäjäsi 'input'-ryhmään: sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Ota Voidstrap käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Syötteiden valvonta ja avaa Voidstrap sitten uudelleen. Siihen asti peittokuva reagoi vain hiiren napsautuksiin.</value>
+    <value>Ota MoonBlox käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Syötteiden valvonta ja avaa MoonBlox sitten uudelleen. Siihen asti peittokuva reagoi vain hiiren napsautuksiin.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Päällystystyyli</value>
@@ -6727,7 +6727,7 @@ Virhe: {0}</value>
     <value>Rosemary {0} on asennettu</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Ei vielä asennettu, Voidstrap asentaa Rosemaryn käynnistettäessä</value>
+    <value>Ei vielä asennettu, MoonBlox asentaa Rosemaryn käynnistettäessä</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Robloxin macOS-versio {0} on valmis</value>
@@ -6817,7 +6817,7 @@ Virhe: {0}</value>
     <value>Näytä Roblox suosikit kirjastossa</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Lisää Robloxissa suosikiksi merkitsemäsi pelit Voidstrap kirjastoosi.</value>
+    <value>Lisää Robloxissa suosikiksi merkitsemäsi pelit MoonBlox kirjastoosi.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Suosikkipelien päivitysilmoitukset</value>
@@ -6855,7 +6855,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Ladataan yksityisiä palvelimiasi</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Kirjaudu Robloxiin Voidstrapissa nähdäksesi yksityiset palvelimesi.</value>
+    <value>Kirjaudu Robloxiin MoonBloxissa nähdäksesi yksityiset palvelimesi.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ei lähettänyt yksityisiä palvelimiasi. Yritä hetken päästä uudelleen.</value>
@@ -7101,7 +7101,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Kirjaudu Robloxiin</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Kirjaudu sisään tai luo tili. Voidstrap tallentaa sen heti, kun olet kirjautunut.</value>
+    <value>Kirjaudu sisään tai luo tili. MoonBlox tallentaa sen heti, kun olet kirjautunut.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Kirjaudu</value>
@@ -7251,7 +7251,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Robloxia ei voitu sulkea. Sulje se itse ja yritä uudelleen.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Poistetaanko {0} Voidstrapista? Roblox-tiliisi tämä ei vaikuta.</value>
+    <value>Poistetaanko {0} MoonBloxista? Roblox-tiliisi tämä ei vaikuta.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Kirjauduttu ulos Robloxista</value>
@@ -7269,7 +7269,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Ei mitään</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Kirjaudu sisään tai rekisteröidy Roblox-ikkunassa. Voidstrap tallentaa tilin heti, kun olet kirjautunut.</value>
+    <value>Kirjaudu sisään tai rekisteröidy Roblox-ikkunassa. MoonBlox tallentaa tilin heti, kun olet kirjautunut.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Paina näppäintä, Esc peruuttaa</value>
@@ -7314,7 +7314,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Arvosteluja ei voitu ladata juuri nyt.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Kirjaudu Robloxiin Voidstrapissa, niin voit tykätä, arvostella ja julkaista lisäosia.</value>
+    <value>Kirjaudu Robloxiin MoonBloxissa, niin voit tykätä, arvostella ja julkaista lisäosia.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Arvostelusi julkaistiin.</value>
@@ -7443,7 +7443,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Anna minkä tahansa MCP-tukea käyttävän tekoälysovelluksen lukea ja muokata tätä reaaliajassa</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Valitse tekoälysovellus, jonka yhdistät Voidstrapiin</value>
+    <value>Valitse tekoälysovellus, jonka yhdistät MoonBloxiin</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Yhdistetty</value>
@@ -7464,10 +7464,10 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Yhdistetään...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Yhdistetty sovellukseen {0}. Käynnistä {0} uudelleen, jotta se lataa Voidstrapin.</value>
+    <value>Yhdistetty sovellukseen {0}. Käynnistä {0} uudelleen, jotta se lataa MoonBloxin.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Yhdistäminen sovellukseen {0} epäonnistui. Sen asetustiedosto voi olla vioittunut, katso Voidstrapin loki.</value>
+    <value>Yhdistäminen sovellukseen {0} epäonnistui. Sen asetustiedosto voi olla vioittunut, katso MoonBloxin loki.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Asetukset kopioitu. Liitä ne tekoälysovelluksesi MCP-asetuksiin.</value>
@@ -7476,7 +7476,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Leikepöydälle kopiointi epäonnistui, yritä uudelleen.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} käyttää Voidstrapia</value>
+    <value>{0} käyttää MoonBloxia</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Lukee: {0}</value>
@@ -7506,7 +7506,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Peruu viimeisimmän muutoksensa</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrapin nykyinen tila</value>
+    <value>MoonBloxin nykyinen tila</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>asetukset</value>
@@ -7527,10 +7527,10 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>tallennetut tilit</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrapin ongelmat</value>
+    <value>MoonBloxin ongelmat</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrapin ulkoasu</value>
+    <value>MoonBloxin ulkoasu</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>lokit</value>
@@ -7614,17 +7614,17 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Kuvakkeen tuonti epäonnistui: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Otetaanko Voidstrap-modi "{0}" käyttöön?
+    <value>Otetaanko MoonBlox-modi "{0}" käyttöön?
 
 {1}
 
-Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyttöön vain modeja, joihin luotat.</value>
+MoonBlox-modit voivat muuttaa MoonBloxin toimintaa ja sen asetuksia. Ota käyttöön vain modeja, joihin luotat.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap-modit</value>
+    <value>MoonBlox-modit</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Mikään Voidstrap-modi ei ole vielä avannut paneelia. Laita modit modikansioon, niin ne latautuvat automaattisesti.</value>
+    <value>Mikään MoonBlox-modi ei ole vielä avannut paneelia. Laita modit modikansioon, niin ne latautuvat automaattisesti.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Avaa modikansio</value>
@@ -7642,10 +7642,10 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
     <value>Uusi modi</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Luo Voidstrap modi</value>
+    <value>Luo MoonBlox modi</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Valitse malli, anna nimi ja aloita Voidstrapin mukauttaminen heti.</value>
+    <value>Valitse malli, anna nimi ja aloita MoonBloxin mukauttaminen heti.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Aloitusmalli</value>
@@ -7687,7 +7687,7 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
     <value>Suorita testit</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Poistetaanko Voidstrap modi &quot;{0}&quot; ja kaikki sen tiedostot?</value>
+    <value>Poistetaanko MoonBlox modi &quot;{0}&quot; ja kaikki sen tiedostot?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Modieditori: {0}</value>
@@ -7744,7 +7744,7 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
     <value>Kuvaketiedostot (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap-modit (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox-modit (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Tiedosto ei ole kelvollinen .ico-kuvake.</value>
@@ -7767,7 +7767,7 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
     <value>Paneeli, jossa on laskuri ja pikasiirtymäpainikkeet.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Lisää oman sivun Voidstrapin sivupalkkiin.</value>
+    <value>Lisää oman sivun MoonBloxin sivupalkkiin.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Värittää koko sovelluksen uudelleen ja muuttaa zoomia ja bannereita reaaliajassa.</value>
@@ -7776,7 +7776,7 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
     <value>Nimeää uudelleen, piilottaa ja vaihtaa sivupalkin kohteiden kuvakkeita.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Muokkaa FastFlags- ja Voidstrap-asetuksia paneelista.</value>
+    <value>Muokkaa FastFlags- ja MoonBlox-asetuksia paneelista.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagoi Roblox-peleihin liittymiseen ja käynnistää paikkoja.</value>
@@ -7825,7 +7825,7 @@ Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyt
 
 {3}
 
-Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy ennen kuin modi otetaan käyttöön.</value>
+MoonBlox tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy ennen kuin modi otetaan käyttöön.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Kohdetta &quot;{0}&quot; ei voitu asentaa:
@@ -7838,7 +7838,7 @@ Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy
     <value>Kirjaudu ulos</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Olet kirjautumassa ulos Voidstrapista (@{0}). Haluatko varmasti jatkaa?</value>
+    <value>Olet kirjautumassa ulos MoonBloxista (@{0}). Haluatko varmasti jatkaa?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Kirjaudu GitHubilla julkaistaksesi omia modeja. Modien asentaminen ei vaadi tiliä.</value>
@@ -7850,7 +7850,7 @@ Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy
     <value>Kirjaudu GitHubilla</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Avaa GitHub, syötä tämä koodi ja hyväksy Voidstrap. Voidstrap pyytää pääsyä vain julkisiin repositorioihisi, jotta se voi avata pull requesteja puolestasi.</value>
+    <value>Avaa GitHub, syötä tämä koodi ja hyväksy MoonBlox. MoonBlox pyytää pääsyä vain julkisiin repositorioihisi, jotta se voi avata pull requesteja puolestasi.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopioi koodi</value>
@@ -7865,13 +7865,13 @@ Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy
     <value>Kirjautuminen ei onnistunut: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Julkaise tämä modi Voidstrapin modikirjastoon</value>
+    <value>Julkaise tämä modi MoonBloxin modikirjastoon</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Julkaise {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap lataa tämän modin GitHub-tililtäsi @{0} ja avaa pull requestin. Ylläpitäjä tarkistaa sen ennen kuin kukaan voi asentaa sen, ja vain tilisi voi päivittää sitä myöhemmin.</value>
+    <value>MoonBlox lataa tämän modin GitHub-tililtäsi @{0} ja avaa pull requestin. Ylläpitäjä tarkistaa sen ennen kuin kukaan voi asentaa sen, ja vain tilisi voi päivittää sitä myöhemmin.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Tarkistetaan modia</value>
@@ -7931,7 +7931,7 @@ Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy
     <value>Nimi</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Nämä Voidstrap-modit poistettiin kirjastosta ja ne on poistettu käytöstä:
+    <value>Nämä MoonBlox-modit poistettiin kirjastosta ja ne on poistettu käytöstä:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7977,7 +7977,7 @@ Asennetaanko silti?</value>
     <value>Poista asennus</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Tämä modi pyytää lupaa käyttää Roblox-tiliäsi. Voidstrap lähettää sen pyynnöt Robloxiin sen puolesta, joten modi ei koskaan näe kirjautumisevästettäsi eikä voi lähettää sitä minnekään. Se voi vain lukea tietoja, ei ostaa, vaihtaa tai muuttaa asetuksia. Salli tämä vain, jos luotat modiin.</value>
+    <value>Tämä modi pyytää lupaa käyttää Roblox-tiliäsi. MoonBlox lähettää sen pyynnöt Robloxiin sen puolesta, joten modi ei koskaan näe kirjautumisevästettäsi eikä voi lähettää sitä minnekään. Se voi vain lukea tietoja, ei ostaa, vaihtaa tai muuttaa asetuksia. Salli tämä vain, jos luotat modiin.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Käyttää Roblox-tiliäsi (vain luku, ei koskaan näe kirjautumistasi)</value>
@@ -7990,7 +7990,7 @@ Asennetaanko silti?</value>
 
 {0}
 
-Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta tama ei voi kaataa Voidstrapia. Ota toinen niista pois kaytosta, jos jokin nayttaa vialliselta.</value>
+Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta tama ei voi kaataa MoonBloxia. Ota toinen niista pois kaytosta, jos jokin nayttaa vialliselta.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Modin asetukset</value>
@@ -8002,13 +8002,13 @@ Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta t
     <value>Tyhjennä ongelmat</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap-modien koodi</value>
+    <value>MoonBlox-modien koodi</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Modien koodi</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Selaa ja muokkaa Voidstrap-modiesi koodia</value>
+    <value>Selaa ja muokkaa MoonBlox-modiesi koodia</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Tiedosto</value>
@@ -8098,9 +8098,9 @@ Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta t
     <value>Kuvat|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Tämä modi pyytää lisäoikeuksia. Se voi suorittaa omaa koodiaan Voidstrapissa, säilyttää tiedostoja omassa kansiossaan tai avata verkkoikkunoita.
+    <value>Tämä modi pyytää lisäoikeuksia. Se voi suorittaa omaa koodiaan MoonBloxissa, säilyttää tiedostoja omassa kansiossaan tai avata verkkoikkunoita.
 
-Voidstrap estää ohjelmat, muut kansiot ja Roblox-kirjautumisesi, mutta mikään suojaus ei ole täydellinen. Jatka vain, jos luotat täysin modin tekijään. Sinulta kysytään uudelleen aina, kun modi muuttuu.
+MoonBlox estää ohjelmat, muut kansiot ja Roblox-kirjautumisesi, mutta mikään suojaus ei ole täydellinen. Jatka vain, jos luotat täysin modin tekijään. Sinulta kysytään uudelleen aina, kun modi muuttuu.
 
 Sallitaanko?</value>
   </data>
@@ -8303,7 +8303,7 @@ Sallitaanko?</value>
     <value>Milloin Spotify-moottorin pitäisi käynnistyä?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Valitse, milloin Voidstrap käynnistää sisäänrakennetun soittimen. Käynnistä-painike käynnistää sen aina.</value>
+    <value>Valitse, milloin MoonBlox käynnistää sisäänrakennetun soittimen. Käynnistä-painike käynnistää sen aina.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Vain kun painan Käynnistä-painiketta</value>
@@ -8315,7 +8315,7 @@ Sallitaanko?</value>
     <value>Kun avaan musiikkisoittimen</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Kun Voidstrap käynnistyy</value>
+    <value>Kun MoonBlox käynnistyy</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Pysäytä sulkee sisäänrakennetun soittimen ja pysäyttää kaiken sen soittaman Spotify-musiikin.</value>
@@ -8360,7 +8360,7 @@ Sallitaanko?</value>
     <value>Käynnistä Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit on Voidstrapin alfavaiheen laajennus, ja sen parissa työskennellään yhä.</value>
+    <value>Void Edit on MoonBloxin alfavaiheen laajennus, ja sen parissa työskennellään yhä.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Avaa tallenteet Void Editissä</value>
@@ -8624,7 +8624,7 @@ Sallitaanko?</value>
     <value>En tykkää</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Kirjaudu Roblox-tilillesi Voidstrapissa äänestääksesi</value>
+    <value>Kirjaudu Roblox-tilillesi MoonBloxissa äänestääksesi</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Pelaa tätä peliä ennen kuin arvioit sen</value>
@@ -8732,10 +8732,10 @@ Sallitaanko?</value>
     <value>Valitse sovelluksen {0} asetukset</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Tuotiin {0} asetusta ja {1} FastFlags sovelluksesta {2}. {3} asetuksella ei ollut vastaavaa Voidstrap asetusta.</value>
+    <value>Tuotiin {0} asetusta ja {1} FastFlags sovelluksesta {2}. {3} asetuksella ei ollut vastaavaa MoonBlox asetusta.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Nämä asetukset otetaan käyttöön, kun asennat Voidstrapin.</value>
+    <value>Nämä asetukset otetaan käyttöön, kun asennat MoonBloxin.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Asetuksia ei voitu tuoda: {0}</value>
@@ -8764,7 +8764,7 @@ Pelaajat: {2}</value>
     <value>Lue lisää</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Seuraa Voidstrapia, saa apua ja tue projektia.</value>
+    <value>Seuraa MoonBloxia, saa apua ja tue projektia.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ystävät</value>
@@ -8842,7 +8842,7 @@ Pelaajat: {2}</value>
     <value>Ei ystäviä näytettävänä</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Kirjaudu sisään Roblox sisään Voidstrap nähdäksesi ystäväsi</value>
+    <value>Kirjaudu sisään Roblox sisään MoonBlox nähdäksesi ystäväsi</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ei vastannut, yritä hetken kuluttua uudelleen</value>
@@ -9031,7 +9031,7 @@ Pelaajat: {2}</value>
     <value>Käytä pelin kuvaketta liittyessä</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Näytä käynnistysikkunassa sen pelin kuvake, johon liityt, Voidstrapin kuvakkeen sijaan.</value>
+    <value>Näytä käynnistysikkunassa sen pelin kuvake, johon liityt, MoonBloxin kuvakkeen sijaan.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Piilota koko näytön otsikkopalkki</value>
@@ -9055,14 +9055,14 @@ Pelaajat: {2}</value>
     <value>FastFlags tekee Roblox:sta suosivan Vulkan:ta, mutta Roblox VR toimii vain DirectX 11:n kanssa. Käynnistetäänkö VR:ssä kuitenkin?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap asentaa SteamVR:n Steam:hen ja käynnistää Roblox:n kuulokemikrofonissasi, mutta jotkin Voidstrap:n ominaisuudet eivät voi saavuttaa SteamVR:ta:
+    <value>MoonBlox asentaa SteamVR:n Steam:hen ja käynnistää Roblox:n kuulokemikrofonissasi, mutta jotkin MoonBlox:n ominaisuudet eivät voi saavuttaa SteamVR:ta:
 
 • Peittokuvat, kuten FPS-laskuri, hiusristikko, näppäinpainallukset ja palvelintiedot, eivät näy kuulokkeiden sisällä
 • RiShade ja muut varjostimet eivät toimi VR:ssä
 • Kaksoisliike, Snap Tap ja virtuaaliohjain eivät toimi VR-ohjaimien kanssa
 • Otsikkopalkin suojaus, ikkunan säädöt ja koko näytön asetukset vaikuttavat vain työpöydän peiliin
 • FPS-lukituksen avaus ei ole käytössä, kuulokemikrofoni määrittää kuvanopeuden
-• SteamVR:n asetuksia, päivityksiä ja omia peittokuvia hallitsee Steam, ei Voidstrap
+• SteamVR:n asetuksia, päivityksiä ja omia peittokuvia hallitsee Steam, ei MoonBlox
 
 Asennetaan SteamVR nyt?</value>
   </data>
@@ -9313,13 +9313,13 @@ Asennetaan SteamVR nyt?</value>
     <value>FRM laatutason pakottaminen voi aiheuttaa visuaalisia ongelmia joissakin peleissä. Käytä sitä varoen.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrapin ikkunan toiminta</value>
+    <value>MoonBloxin ikkunan toiminta</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Pidä Voidstrap auki Robloxin käynnistyttyä</value>
+    <value>Pidä MoonBlox auki Robloxin käynnistyttyä</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Avaa Voidstrap uudelleen, kun Roblox suljetaan</value>
+    <value>Avaa MoonBlox uudelleen, kun Roblox suljetaan</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU-GPL-lisenssi 3.0</value>
@@ -9457,7 +9457,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Ota Roblox-haptinen palaute käyttöön</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox ja Voidstrap voivat ylikirjoittaa toistensa ohjainpalautteen, kun molemmat ovat käytössä.</value>
+    <value>Roblox ja MoonBlox voivat ylikirjoittaa toistensa ohjainpalautteen, kun molemmat ovat käytössä.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Määritä ohjaimen tärinä ja mukautuvat liipaisimet.</value>
@@ -9475,7 +9475,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Lataaminen voi kestää pitkään</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Pidä Voidstrap auki, kun Roblox käynnistyy, avaa se uudelleen kotisivulla, kun Roblox sulkeutuu, tai tee molemmat.</value>
+    <value>Pidä MoonBlox auki, kun Roblox käynnistyy, avaa se uudelleen kotisivulla, kun Roblox sulkeutuu, tai tee molemmat.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Kenraali</value>
@@ -9694,7 +9694,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Rajoittamaton</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap High Performance Engine (nolla laatuhäviö)</value>
+    <value>MoonBlox High Performance Engine (nolla laatuhäviö)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Ota High Performance Engine käyttöön</value>
@@ -9721,7 +9721,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Käyttää postilaatikon kolminkertaista puskurointia ilman VSync-juoksua ja rajoittaa NVIDIA:n esihahmonnetun kehyksen jonotuksen yhteen kehykseen.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux istunto ja näyttö</value>
+    <value>MoonBlox Linux istunto ja näyttö</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Valinnainen komennon etuliite, kuten mangohud tai gamemoderun, sijoitetaan Mocktail:n eteen käynnistettäessä.</value>
@@ -9751,7 +9751,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Välitön</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ei voinut viimeistellä asennusta tähän paikkaan.{0}
+    <value>MoonBlox ei voinut viimeistellä asennusta tähän paikkaan.{0}
 
 Valitse toinen kansio ja yritä uudelleen.</value>
   </data>
@@ -9840,16 +9840,16 @@ Valitse toinen kansio ja yritä uudelleen.</value>
     <value>Sober:ää ei voitu poistaa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Vaihda työpöytätilaan lisätäksesi Roblox:n ja Voidstrap:n Steam-kirjastoosi. Steam:n on suljettava hetkeksi, kun sen kirjasto päivitetään.</value>
+    <value>Vaihda työpöytätilaan lisätäksesi Roblox:n ja MoonBlox:n Steam-kirjastoosi. Steam:n on suljettava hetkeksi, kun sen kirjasto päivitetään.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Lisää Roblox:n ja Voidstrap:n Steam-kirjastoosi kuvituksen avulla, joten ne avautuvat pelitilasta SteamOS:ssä ja Steam Deck:ssä.</value>
+    <value>Lisää Roblox:n ja MoonBlox:n Steam-kirjastoosi kuvituksen avulla, joten ne avautuvat pelitilasta SteamOS:ssä ja Steam Deck:ssä.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Esteettömyys on valmis. Snap Tap muuttaa vain näppäimiä, kun Roblox on tarkennettu.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ota Voidstrap käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Helppokäyttöisyys. Palaa tähän ja ota Snap Tap käyttöön käyttöoikeuden myöntämisen jälkeen.</value>
+    <value>Ota MoonBlox käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Helppokäyttöisyys. Palaa tähän ja ota Snap Tap käyttöön käyttöoikeuden myöntämisen jälkeen.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Myönnä käyttöoikeus kerran, jotta Snap Tap voi ottaa näppäimistön hallintaansa Roblox:n ollessa tarkentunut.</value>
@@ -9867,7 +9867,7 @@ Valitse toinen kansio ja yritä uudelleen.</value>
     <value>Näppäimistöä ei löytynyt</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap ei voi vielä käyttää näppäimistöäsi</value>
+    <value>MoonBlox ei voi vielä käyttää näppäimistöäsi</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Myönnetäänkö näppäimistön käyttöoikeus nyt? Salasanaasi kysytään kerran.</value>
@@ -10309,7 +10309,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Valitse taustakuva</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Valitse uusi Voidstrapin asennussijainti</value>
+    <value>Valitse uusi MoonBloxin asennussijainti</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ladataan modeja sijainnista {0}</value>
@@ -10363,7 +10363,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Siirretään</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Etsi VoidstrapClient-kansiosi</value>
+    <value>Etsi MoonBloxClient-kansiosi</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Valitse Rojo-projektin kansio</value>
@@ -10372,7 +10372,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Roblox käyttää toistaiseksi omia tekstuurejaan, koska Fast Flagit ovat pois päältä tai koskevat vain Roblox Studiota.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Käynnistetään Voidstrap</value>
+    <value>Käynnistetään MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Valitse mukautettu kuolinääni</value>
@@ -10543,7 +10543,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>ReShade kytkeytyy Robloxin Vulkan-renderöintivaiheisiin ja ottaa syvyyspuskurin swapchain-kuvien rinnalla, joten syvyystehosteet toimivat koskematta Robloxin varjostimiin.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap lataa virallisen ReShade-varjostinpaketin, kun otat sen ensimmäisen kerran käyttöön. Valitse tehosteet alta, ne tulevat käyttöön Robloxin seuraavalla käynnistyksellä. Paina pelissä Home avataksesi ReShade-valikon ja Scroll Lock kytkeäksesi efektit päälle tai pois.</value>
+    <value>MoonBlox lataa virallisen ReShade-varjostinpaketin, kun otat sen ensimmäisen kerran käyttöön. Valitse tehosteet alta, ne tulevat käyttöön Robloxin seuraavalla käynnistyksellä. Paina pelissä Home avataksesi ReShade-valikon ja Scroll Lock kytkeäksesi efektit päälle tai pois.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Syvyyden kaappaus</value>
@@ -10582,7 +10582,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Inspiraatiota ja krediittejä</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap ei olisi olemassa ilman alla olevia projekteja ja ihmisiä. Kiitos kaikille.</value>
+    <value>MoonBlox ei olisi olemassa ilman alla olevia projekteja ja ihmisiä. Kiitos kaikille.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Inspiraatiota</value>
@@ -10621,7 +10621,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Tekijä returnrqt, jonka lisenssi on säilytetty.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Tekijänä lepoco jokaisen Voidstrap ikkunan takana oleva käyttöliittymäkirjasto, jota käytetään oman haaramme kautta.</value>
+    <value>Tekijänä lepoco jokaisen MoonBlox ikkunan takana oleva käyttöliittymäkirjasto, jota käytetään oman haaramme kautta.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>crosire mennessä varjostimen suoritusaika RiShade suoritetaan.</value>
@@ -10663,10 +10663,10 @@ Otetaanko RiShade käyttöön?</value>
     <value>Tilitoiminnot</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Poista Voidstrapista</value>
+    <value>Poista MoonBloxista</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tämä poistaa tallennetun kirjautumisen Voidstrapista. Roblox-tilisi ei ole muuttunut.</value>
+    <value>Tämä poistaa tallennetun kirjautumisen MoonBloxista. Roblox-tilisi ei ole muuttunut.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Tapahtumat</value>
@@ -10789,7 +10789,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Palaa käynnistysvalikkoon suljettaessa</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Kun suljet asetukset Sulje- tai X-painikkeella, palaat Voidstrapin käynnistysvalikkoon sen sijaan, että ohjelma sulkeutuisi.</value>
+    <value>Kun suljet asetukset Sulje- tai X-painikkeella, palaat MoonBloxin käynnistysvalikkoon sen sijaan, että ohjelma sulkeutuisi.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>DualSense tai Xbox ohjainta ei ole saatavilla. Liitä yksi ja sulje muut ohjaintyökalut, jos se on varattu.</value>
@@ -10852,13 +10852,13 @@ Otetaanko RiShade käyttöön?</value>
     <value>Kaikki on valmista</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap on asennettu. Roblox ladataan, kun käynnistät sen ensimmäisen kerran.</value>
+    <value>MoonBlox on asennettu. Roblox ladataan, kun käynnistät sen ensimmäisen kerran.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Myös Roblox asennetaan tänne.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap säilyttää asetuksensa ja modinsa täällä.</value>
+    <value>MoonBlox säilyttää asetuksensa ja modinsa täällä.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>valitaksesi</value>
@@ -11107,7 +11107,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>RoReview kohtasi ongelman, yritä hetken päästä uudelleen</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Kirjaudu Roblox-tilillesi Voidstrapissa käyttääksesi RoReview'ta</value>
+    <value>Kirjaudu Roblox-tilillesi MoonBloxissa käyttääksesi RoReview'ta</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Poistetaanko arvostelusi? Tätä ei voi perua.</value>
@@ -11356,7 +11356,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Täällä ei ole ketään näytettävänä.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Kirjaudu Robloxiin Voidstrapissa nähdäksesi kaverit, merkit ja verkkotilan.</value>
+    <value>Kirjaudu Robloxiin MoonBloxissa nähdäksesi kaverit, merkit ja verkkotilan.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Joitakin tämän profiilin osia ei voitu ladata.</value>
@@ -11386,7 +11386,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Liittymisilmoitukset päällä</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Saat Voidstrap-ilmoituksen aina, kun tämä käyttäjä liittyy mihin tahansa peliin. Tämä toimii, kun Voidstrap tai Roblox on auki, ja vain jos käyttäjä jakaa kanssasi, mitä hän pelaa.</value>
+    <value>Saat MoonBlox-ilmoituksen aina, kun tämä käyttäjä liittyy mihin tahansa peliin. Tämä toimii, kun MoonBlox tai Roblox on auki, ja vain jos käyttäjä jakaa kanssasi, mitä hän pelaa.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Liittyi peliin {0}</value>
@@ -11401,6 +11401,6 @@ Otetaanko RiShade käyttöön?</value>
     <value>{0} ei ole nyt pelissä, johon voit liittyä.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Voidstrapin ilmoitukset ovat pois päältä. Ota ne käyttöön asetuksissa, jotta saat liittymisilmoitukset.</value>
+    <value>MoonBloxin ilmoitukset ovat pois päältä. Ota ne käyttöön asetuksissa, jotta saat liittymisilmoitukset.</value>
   </data>
 </root>

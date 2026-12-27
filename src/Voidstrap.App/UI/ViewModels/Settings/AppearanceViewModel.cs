@@ -251,7 +251,7 @@ public class AppearanceViewModel : NotifyPropertyChangedViewModel, Voidstrap.UI.
     public IEnumerable<Theme> BindableThemes => Voidstrap.Extensions.ThemeEx.Selections;
 
     public string PageZoomDescription =>
-        "Zooms the settings pages like a browser. " + (Voidstrap.Utility.Platform.IsMacOS ? "⌘ Scroll" : "Ctrl+Scroll") + " for hotkey";
+        string.Format(Strings.Installer_Appearance_PageZoom_Description, Voidstrap.Utility.Platform.IsMacOS ? "⌘ Scroll" : "Ctrl+Scroll");
 
     public IEnumerable<BackdropType> BackdropOptions { get; } =
         Voidstrap.Utility.Platform.IsMacOS

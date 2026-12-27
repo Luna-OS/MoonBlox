@@ -44,7 +44,7 @@ public static partial class LinuxWindowInterop
 			_activeWindowAtom = XInternAtom(display, "_NET_ACTIVE_WINDOW", false);
 			_ = XSelectInput(display, XDefaultRootWindow(display), PropertyChangeEventMask);
 			_ = XFlush(display);
-			new Thread(Run) { IsBackground = true, Name = "Voidstrap window watch" }.Start();
+			new Thread(Run) { IsBackground = true, Name = "MoonBlox window watch" }.Start();
 		}
 
 		public void Follow(nint window)

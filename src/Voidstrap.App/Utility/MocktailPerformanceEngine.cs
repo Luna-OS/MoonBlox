@@ -298,7 +298,7 @@ internal static class MocktailPerformanceEngine
             string? state = Environment.GetEnvironmentVariable("XDG_STATE_HOME");
             if (string.IsNullOrEmpty(state))
                 state = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "state");
-            return Path.Combine(state, "voidstrap", "power-profile");
+            return Path.Combine(state, "moonblox", "power-profile");
         }
     }
 

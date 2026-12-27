@@ -79,7 +79,7 @@ internal static class TextFontInstaller
             if (Platform.UsesLinuxHost)
             {
                 string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-                string fontDirectory = Path.Combine(home, ".local", "share", "fonts", "voidstrap");
+                string fontDirectory = Path.Combine(home, ".local", "share", "fonts", "moonblox");
                 string refreshMarker = Path.Combine(fontDirectory, "cache-refresh-pending");
                 bool wroteFonts = ExtractFonts(fontDirectory);
                 bool wroteConfig = WriteAliasConfig(home);
@@ -109,7 +109,7 @@ internal static class TextFontInstaller
             if (Platform.UsesLinuxHost)
             {
                 string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-                string fontDirectory = Path.Combine(home, ".local", "share", "fonts", "voidstrap");
+                string fontDirectory = Path.Combine(home, ".local", "share", "fonts", "moonblox");
                 if (!File.Exists(Path.Combine(fontDirectory, "Inter_18pt-Regular.ttf"))
                     || !File.Exists(Path.Combine(fontDirectory, "selawk.ttf")))
                 {
@@ -238,24 +238,24 @@ internal static class TextFontInstaller
         string user = Environment.UserName;
         System.Collections.Generic.List<(string Name, string Target)> candidates =
         [
-            ("voidstrap-host", "/run/host/fonts"),
-            ("voidstrap-host-user", "/run/host/user-fonts"),
-            ("voidstrap-nix-system-x11", "/run/current-system/sw/share/X11/fonts"),
-            ("voidstrap-nix-system", "/run/current-system/sw/share/fonts"),
-            ("voidstrap-guix-system", "/run/current-system/profile/share/fonts")
+            ("moonblox-host", "/run/host/fonts"),
+            ("moonblox-host-user", "/run/host/user-fonts"),
+            ("moonblox-nix-system-x11", "/run/current-system/sw/share/X11/fonts"),
+            ("moonblox-nix-system", "/run/current-system/sw/share/fonts"),
+            ("moonblox-guix-system", "/run/current-system/profile/share/fonts")
         ];
         if (!string.IsNullOrWhiteSpace(user))
         {
-            candidates.Add(("voidstrap-nix-etc-x11", Path.Combine("/etc/profiles/per-user", user, "share", "X11", "fonts")));
-            candidates.Add(("voidstrap-nix-etc", Path.Combine("/etc/profiles/per-user", user, "share", "fonts")));
+            candidates.Add(("moonblox-nix-etc-x11", Path.Combine("/etc/profiles/per-user", user, "share", "X11", "fonts")));
+            candidates.Add(("moonblox-nix-etc", Path.Combine("/etc/profiles/per-user", user, "share", "fonts")));
         }
         if (!string.IsNullOrWhiteSpace(home))
         {
-            candidates.Add(("voidstrap-nix-user-x11", Path.Combine(home, ".nix-profile", "share", "X11", "fonts")));
-            candidates.Add(("voidstrap-nix-user", Path.Combine(home, ".nix-profile", "share", "fonts")));
-            candidates.Add(("voidstrap-nix-state-x11", Path.Combine(home, ".local", "state", "nix", "profile", "share", "X11", "fonts")));
-            candidates.Add(("voidstrap-nix-state", Path.Combine(home, ".local", "state", "nix", "profile", "share", "fonts")));
-            candidates.Add(("voidstrap-guix-user", Path.Combine(home, ".guix-profile", "share", "fonts")));
+            candidates.Add(("moonblox-nix-user-x11", Path.Combine(home, ".nix-profile", "share", "X11", "fonts")));
+            candidates.Add(("moonblox-nix-user", Path.Combine(home, ".nix-profile", "share", "fonts")));
+            candidates.Add(("moonblox-nix-state-x11", Path.Combine(home, ".local", "state", "nix", "profile", "share", "X11", "fonts")));
+            candidates.Add(("moonblox-nix-state", Path.Combine(home, ".local", "state", "nix", "profile", "share", "fonts")));
+            candidates.Add(("moonblox-guix-user", Path.Combine(home, ".guix-profile", "share", "fonts")));
         }
 
         string? xdgDataDirs = Environment.GetEnvironmentVariable("XDG_DATA_DIRS");
@@ -266,8 +266,8 @@ internal static class TextFontInstaller
             {
                 if (!Path.IsPathRooted(entry))
                     continue;
-                candidates.Add(($"voidstrap-xdg-{xdgIndex}-fonts", Path.Combine(entry, "fonts")));
-                candidates.Add(($"voidstrap-xdg-{xdgIndex}-x11", Path.Combine(entry, "X11", "fonts")));
+                candidates.Add(($"moonblox-xdg-{xdgIndex}-fonts", Path.Combine(entry, "fonts")));
+                candidates.Add(($"moonblox-xdg-{xdgIndex}-x11", Path.Combine(entry, "X11", "fonts")));
                 xdgIndex++;
             }
         }
@@ -315,7 +315,7 @@ internal static class TextFontInstaller
 
         try
         {
-            foreach (string entry in Directory.EnumerateFileSystemEntries(fontsRoot, "voidstrap-*"))
+            foreach (string entry in Directory.EnumerateFileSystemEntries(fontsRoot, "moonblox-*"))
             {
                 string name = Path.GetFileName(entry);
                 if (!activeLinks.Contains(name) && !Directory.Exists(entry))
@@ -354,7 +354,7 @@ internal static class TextFontInstaller
         {
             string configDirectory = Path.Combine(home, ".config", "fontconfig", "conf.d");
             Directory.CreateDirectory(configDirectory);
-            string configPath = Path.Combine(configDirectory, "60-voidstrap-segoe.conf");
+            string configPath = Path.Combine(configDirectory, "60-moonblox-segoe.conf");
             if (File.Exists(configPath) && File.ReadAllText(configPath) == AliasConfig)
             {
                 return false;

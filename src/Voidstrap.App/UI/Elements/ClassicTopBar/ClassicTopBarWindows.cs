@@ -99,7 +99,7 @@ internal sealed class ClassicTopBarWindow : Window
 
     public ClassicTopBarWindow()
     {
-        Title = "Voidstrap Classic TopBar";
+        Title = "MoonBlox Classic TopBar";
         LinuxOverlaySurface.ReleaseMainWindowClaim(this);
         WindowStyle = WindowStyle.None;
         AllowsTransparency = true;
@@ -310,7 +310,7 @@ internal sealed class ClassicMenuWindow : Window
 
     public ClassicMenuWindow()
     {
-        Title = "Voidstrap Classic Menu";
+        Title = "MoonBlox Classic Menu";
         LinuxOverlaySurface.ReleaseMainWindowClaim(this);
         WindowStyle = WindowStyle.None;
         AllowsTransparency = true;

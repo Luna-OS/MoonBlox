@@ -32,7 +32,7 @@ internal static class MacDockPresence
         _dockVisible = wanted;
         App.Logger?.WriteLine(
             "MacDockPresence",
-            wanted ? "A window is open, Voidstrap is in the Dock" : "No window is open, Voidstrap left the Dock and stays in the menu bar"
+            wanted ? "A window is open, MoonBlox is in the Dock" : "No window is open, MoonBlox left the Dock and stays in the menu bar"
         );
         if (wanted)
             Voidstrap.Utility.Branding.ApplyDockIcon();

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap натавонист масири боқимондаи AssetWarp-ро аз файли ҳостҳои Windows хориҷ кунад. Roblox қодир нест, то он даме, ки он хориҷ карда нашавад, матнҳо ё дигар дороиҳоро бор кунад. Барои тоза кардани онVoidstrap -ро ҳамчун администратор иҷро кунед.</value>
+    <value>MoonBlox натавонист масири боқимондаи AssetWarp-ро аз файли ҳостҳои Windows хориҷ кунад. Roblox қодир нест, то он даме, ки он хориҷ карда нашавад, матнҳо ё дигар дороиҳоро бор кунад. Барои тоза кардани онMoonBlox -ро ҳамчун администратор иҷро кунед.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox Fleasion ва AssetWarp-ро часпондааст, бинобар ин онҳо дигар кор намекунанд. Voidstrap ҳоло ҳама чизи AssetWarp-ро дар системаи шумо, аз ҷумла конфигуратсияҳо, кэш ва сертификати бехатарии он хориҷ мекунад.
+    <value>Roblox Fleasion ва AssetWarp-ро часпондааст, бинобар ин онҳо дигар кор намекунанд. MoonBlox ҳоло ҳама чизи AssetWarp-ро дар системаи шумо, аз ҷумла конфигуратсияҳо, кэш ва сертификати бехатарии он хориҷ мекунад.
 
 Windows аз шумо хоҳиш мекунад, ки тозакунии сертификатро дар оянда тасдиқ кунед. Барои анҷом додани тозакунӣ Ҳа клик кунед, тоRoblox ба таври муқаррарӣ кор кунад.</value>
   </data>
@@ -129,22 +129,22 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ба гуфтаи Roblox, ҳамзамон кор кардани зиёда аз як Roblox Шартҳои истифодаи онро вайрон мекунад. Барои ин нисбат ба ҳисоби шумо чора дидан мумкин аст.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Roblox-и дуюм оғоз шуд, бинобар ин Voidstrap онро баст.</value>
+    <value>Roblox-и дуюм оғоз шуд, бинобар ин MoonBlox онро баст.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Зиёда аз як Roblox кор мекунад. Барзиёдашро пӯшед.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap {0}-ро оғоз накард, зеро он метавонад Roblox-и дуюмро кушояд.</value>
+    <value>MoonBlox {0}-ро оғоз накард, зеро он метавонад Roblox-и дуюмро кушояд.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Пеш аз насб кардан, шумо бояд аввал Voidstrap-ро насб кунед.</value>
+    <value>Пеш аз насб кардан, шумо бояд аввал MoonBlox-ро насб кунед.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap барои зеркашӣ ва насби Robloxфазои кофӣ надорад. Лутфан, каме фазои дискро холӣ кунед ва дубора кӯшиш кунед.</value>
+    <value>MoonBlox барои зеркашӣ ва насби Robloxфазои кофӣ надорад. Лутфан, каме фазои дискро холӣ кунед ва дубора кӯшиш кунед.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Татбиқи тағиротҳои Voidstrap ...</value>
+    <value>Татбиқи тағиротҳои MoonBlox ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Танзимоти {product}...</value>
@@ -337,10 +337,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap бомуваффақият нест карда шуд</value>
+    <value>MoonBlox бомуваффақият нест карда шуд</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox дар айни замон кор мекунад, аммо пеш аз нест кардани Voidstrapбояд баста шавад. Оё шумо мехоҳед, ки ҳолоRoblox -ро пӯшед?</value>
+    <value>Roblox дар айни замон кор мекунад, аммо пеш аз нест кардани MoonBloxбояд баста шавад. Оё шумо мехоҳед, ки ҳолоRoblox -ро пӯшед?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox истифодаи ҷузъҳои Windows Media Foundation талаб мекунад. Чунин ба назар мерасад, ки шумо онҳоро гум карда истодаед, эҳтимол аз он ки шумо нашри N-и Windows-ро истифода мебаред. Лутфан аввал онҳоро насб кунед ва сипасRoblox -ро оғоз кунед.</value>
@@ -488,7 +488,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ба он сервер пайваст шуда натавонист</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Тавассути Танзимотҳо &gt; Сервер Matchmaker ворид шавед, то Voidstrap дар куҷо будани ҳар як серверро пайдо кунад</value>
+    <value>Тавассути Танзимотҳо &gt; Сервер Matchmaker ворид шавед, то MoonBlox дар куҷо будани ҳар як серверро пайдо кунад</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Ҷойгоҳи шумо ёфт нашуд, бинобар ин серверҳоро аз рӯи ping гурӯҳбандӣ кардан мумкин нест</value>
@@ -557,7 +557,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Хатогии пайвастшавӣ</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ба {0}пайваст шуда наметавонад</value>
+    <value>MoonBlox ба {0}пайваст шуда наметавонад</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ҳангоми кор кардани Corestrap/Voidstrapистисно рӯй дод</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Аввалан [Voidstrap Wiki]({0}) -ро санҷед, то бубинед, ки оё ин мушкилот аллакай бо ислоҳ ҳал шудааст.
+    <value>Аввалан [MoonBlox Wiki]({0}) -ро санҷед, то бубинед, ки оё ин мушкилот аллакай бо ислоҳ ҳал шудааст.
 
 Агар не, пас лутфан ин истисноро тавассути [GitHub масъала]({1}) ҳамроҳ бо нусхаи файли сабти эҷодшуда гузориш диҳед.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>ИстисноиVoidstrap</value>
+    <value>ИстисноиMoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Фармоишгар</value>
@@ -587,10 +587,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Байфрон қалбакӣ (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Классикӣ)</value>
+    <value>MoonBlox (Классикӣ)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (шиша)</value>
+    <value>MoonBlox (шиша)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Мерос (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Кабуд</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap ба версияи нав такмил дода шуд</value>
+    <value>MoonBlox ба версияи нав такмил дода шуд</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Версияи Voidstrap , ки шумо оғоз кардаед, аз версияи насбкардаи шумо фарқ мекунад.
+    <value>Версияи MoonBlox , ки шумо оғоз кардаед, аз версияи насбкардаи шумо фарқ мекунад.
 Оё шумо мехоҳед версияи ҳозираи насбшударо навсозӣ кунед?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Лутфан қайд кунед, ки на ҳама тағиротҳои шумо фавран татбиқ карда мешаванд, то он даме, ки шумо ҳама намунаҳои кушодашудаи Roblox-ро маҳкам кунед.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap аллакай кор мекунад</value>
+    <value>MoonBlox аллакай кор мекунад</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Унвон</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Танзим кунед, ки Voidstrap чӣ гуна бояд назар кунад.</value>
+    <value>Танзим кунед, ки MoonBlox чӣ гуна бояд назар кунад.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Мавзӯи глобалӣ</value>
@@ -808,13 +808,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Намуди зоҳирӣ</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap ҳангоми оғоз кардани Robloxхудкор худро тафтиш ва навсозӣ мекунад.</value>
+    <value>MoonBlox ҳангоми оғоз кардани Robloxхудкор худро тафтиш ва навсозӣ мекунад.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrap-ро ба таври худкор навсозӣ кунед</value>
+    <value>MoonBlox-ро ба таври худкор навсозӣ кунед</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Танзим кунед, ки Voidstrap ҳангоми оғоз кардани Robloxчӣ кор кунад.</value>
+    <value>Танзим кунед, ки MoonBlox ҳангоми оғоз кардани Robloxчӣ кор кунад.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox дар оғози оянда нав насб карда мешавад.</value>
@@ -893,10 +893,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Файлҳои нишона</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap дар ин ҷо насб карда намешавад. Лутфан макони дигарро интихоб кунед, ё бо пахш кардани тугмаи аз нав танзимкунӣ ба истифодаи макони пешфарз муроҷиат кунед.</value>
+    <value>MoonBlox дар ин ҷо насб карда намешавад. Лутфан макони дигарро интихоб кунед, ё бо пахш кардани тугмаи аз нав танзимкунӣ ба истифодаи макони пешфарз муроҷиат кунед.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Папкае, ки шумо барои насб кардани Voidstrap интихоб кардаед, аллакай вуҷуд дорад ва холӣ НЕСТ. Барои Voidstrap тавсия дода мешавад, ки ба ҷузвдони мустақили худ насб карда шавад.
+    <value>Папкае, ки шумо барои насб кардани MoonBlox интихоб кардаед, аллакай вуҷуд дорад ва холӣ НЕСТ. Барои MoonBlox тавсия дода мешавад, ки ба ҷузвдони мустақили худ насб карда шавад.
 
 Тағйир додани макони зерин тавсия дода мешавад:
 {0}
@@ -909,7 +909,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шумо бояд макони насбро таъин кунед</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap дастрасии навиштан ба макони насби интихобкардаи шумо надорад. Лутфан макони дигарро интихоб кунед.</value>
+    <value>MoonBlox дастрасии навиштан ба макони насби интихобкардаи шумо надорад. Лутфан макони дигарро интихоб кунед.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Пайгирии фаъолият</value>
@@ -960,7 +960,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Аз барномаи мизи корӣ берун нашавед</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ба Voidstrap имкон медиҳад, ки кадом бозии Roblox-ро, ки шумо бозӣ мекунед, муайян кунад. Баъзе хусусиятҳо метавонанд инро талаб кунанд.</value>
+    <value>Ба MoonBlox имкон медиҳад, ки кадом бозии Roblox-ро, ки шумо бозӣ мекунед, муайян кунад. Баъзе хусусиятҳо метавонанд инро талаб кунанд.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Пайгирии фаъолиятро фаъол созед</value>
@@ -1033,10 +1033,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Тағйирот ҳангоми оғози Robloxэътибор пайдо мекунанд.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>ТанзимотиVoidstrap захира карда шуданд!</value>
+    <value>ТанзимотиMoonBlox захира карда шуданд!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>ТанзимотиVoidstrap</value>
+    <value>ТанзимотиMoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Забони дилхоҳро интихоб кунед</value>
@@ -1061,7 +1061,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Забони тарҷумаи худкор</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Тамоми интерфейси Voidstrap-ро ба дилхоҳ забон тарҷума кунед. Аввал тарҷумаҳои ватанӣ истифода мешаванд ва матни боқимонда мустақиман тарҷума мешавад.</value>
+    <value>Тамоми интерфейси MoonBlox-ро ба дилхоҳ забон тарҷума кунед. Аввал тарҷумаҳои ватанӣ истифода мешаванд ва матни боқимонда мустақиман тарҷума мешавад.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI нав)</value>
@@ -1070,7 +1070,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Рендеринг ва Графика</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ба Voidstrap иҷозат диҳед, ки Fast Flags-ро идора кунад</value>
+    <value>Ба MoonBlox иҷозат диҳед, ки Fast Flags-ро идора кунад</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Хомӯш кардани ин ҳама чизеро, ки дар ин ҷо танзим карда шудааст, ба Robloxтатбиқ намекунад.</value>
@@ -1101,7 +1101,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Барои ин оғоз ягон файли гузориш навишта намешавад, зеро Voidstrap наметавонад ба ҷузвдони '{0}' нависад</value>
+    <value>Барои ин оғоз ягон файли гузориш навишта намешавад, зеро MoonBlox наметавонад ба ҷузвдони '{0}' нависад</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Пешфарз</value>
@@ -1113,7 +1113,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Системаи пешфарз</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>НасбкунандаиVoidstrap</value>
+    <value>НасбкунандаиMoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Хуш омадед</value>
@@ -1144,7 +1144,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Нишонаи менюи оғоз</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Танзимоти Voidstrap-ро танзим кунед</value>
+    <value>Танзимоти MoonBlox-ро танзим кунед</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Бо тамоми хусусиятҳое, ки он пешниҳод мекунад, тағир диҳед</value>
@@ -1156,10 +1156,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Пас аз анҷоми ҳама чиз шуморо ба барномаи мизи корӣ мепартояд</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrap-ро нест кунед</value>
+    <value>MoonBlox-ро нест кунед</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Хориҷ кардани Voidstrap онро аз системаи шумо хориҷ мекунад ва оғозкунандаи пешфарзи Roblox-ро барқарор мекунад, агар он ҳанӯз насб шуда бошад. 
+    <value>Хориҷ кардани MoonBlox онро аз системаи шумо хориҷ мекунад ва оғозкунандаи пешфарзи Roblox-ро барқарор мекунад, агар он ҳанӯз насб шуда бошад. 
  
 Ҳар чизе, ки қуфл аст ё дар истифода аст, пас аз баровардани он ба таври худкор тоза карда мешавад.</value>
   </data>
@@ -1167,7 +1167,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Танзимотҳо ва модулҳои маро нигоҳ доред</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Онҳо дар ҷое, ки Voidstrap насб шуда буд, нигоҳ дошта мешаванд ва ҳангоми аз нав насбкунӣ ба таври худкор барқарор карда мешаванд.</value>
+    <value>Онҳо дар ҷое, ки MoonBlox насб шуда буд, нигоҳ дошта мешаванд ва ҳангоми аз нав насбкунӣ ба таври худкор барқарор карда мешаванд.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Uninstall</value>
@@ -1176,16 +1176,16 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Roblox-ро оғоз кунед</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap натавонист миёнабурҳоро барои менюи Мизи корӣ ва Оғоз созад. Кӯшиш кунед, ки онҳоро баъдтар тавассути танзимот эҷод кунед.</value>
+    <value>MoonBlox натавонист миёнабурҳоро барои менюи Мизи корӣ ва Оғоз созад. Кӯшиш кунед, ки онҳоро баъдтар тавассути танзимот эҷод кунед.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Аввалан [Voidstrap Wiki]({0}) -ро санҷед, то бубинед, ки оё ин мушкилот аллакай бо ислоҳ ҳал шудааст.
+    <value>Аввалан [MoonBlox Wiki]({0}) -ро санҷед, то бубинед, ки оё ин мушкилот аллакай бо ислоҳ ҳал шудааст.
 
-Агар не, лутфан ин истисноро ба нигоҳдорони ин форк гузориш диҳед. Дар ин бора ба масъалаҳои GitHub -иVoidstrap хабар надиҳед, зеро ин сохти ғайрирасмӣ аст.</value>
+Агар не, лутфан ин истисноро ба нигоҳдорони ин форк гузориш диҳед. Дар ин бора ба масъалаҳои GitHub -иMoonBlox хабар надиҳед, зеро ин сохти ғайрирасмӣ аст.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Танзим кунед, ки чӣ тавр Voidstrap-ро ба осонӣ оғоз кардан мумкин аст.</value>
+    <value>Танзим кунед, ки чӣ тавр MoonBlox-ро ба осонӣ оғоз кардан мумкин аст.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Генерал</value>
@@ -1215,7 +1215,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Лутфан ба анҷом расидани насбкунӣ интизор шавед.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Дар бораи Voidstrap</value>
+    <value>Дар бораи MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Иҷозатномаҳо</value>
@@ -1225,7 +1225,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Тарҷумонҳо</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Версияи Voidstrap , ки шумо оғоз кардед, аз версияи насбкардаи шумо кӯҳнатар аст.
+    <value>Версияи MoonBlox , ки шумо оғоз кардед, аз версияи насбкардаи шумо кӯҳнатар аст.
 Мушкилот пайдо шуда метавонанд ва танзимоти шумо тағир дода шаванд. Аз нав насб кардан тавсия дода мешавад.
 Шумо мутмаин ҳастед, ки мехоҳед идома диҳед?</value>
   </data>
@@ -1257,9 +1257,9 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Лутфан баъдтар бори дигар кӯшиш кунед.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap қаблан дар ин макон насб шуда буд ва ҳоло ҳам мавҷуд аст, аммо насбкунанда наметавонад файли иҷрошавандаи кӯҳнаро аз нав нависад. 
+    <value>MoonBlox қаблан дар ин макон насб шуда буд ва ҳоло ҳам мавҷуд аст, аммо насбкунанда наметавонад файли иҷрошавандаи кӯҳнаро аз нав нависад. 
  
-Лутфан, Voidstrap.exe -ро аз макони насб дастӣ нест кунед ё кӯшиш кунед, ки системаи худро бозоғоз намоед ва баъд аз нав насб кунед.</value>
+Лутфан, MoonBlox.exe -ро аз макони насб дастӣ нест кунед ё кӯшиш кунед, ки системаи худро бозоғоз намоед ва баъд аз нав насб кунед.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Дастрас нест</value>
@@ -1274,7 +1274,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Параметрҳои барномаро ба монанди рафтори миқёси DPI ва [беҳсозии пурраи экран]({0}) танзим кунед.</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox ҳанӯз насб нашудааст. Лутфан, ҳадди аққал як маротиба пеш аз кӯшиши истифодаи ин хосиятRoblox -ро бо истифода аз Voidstrap оғоз кунед.</value>
+    <value>Roblox ҳанӯз насб нашудааст. Лутфан, ҳадди аққал як маротиба пеш аз кӯшиши истифодаи ин хосиятRoblox -ро бо истифода аз MoonBlox оғоз кунед.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Шумо мутмаин ҳастед, ки мехоҳед насбро бекор кунед?</value>
@@ -1292,10 +1292,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Нишонаҳои Roblox-ро ба ҷузвдон хориҷ кунед</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ба шумо имкон медиҳад, ки истифода баред Voidstrapдоираи Roblox нишонаҳо барои миёнабурҳои шумо. [Бубинед, ки чӣ тавр.]({0})</value>
+    <value>Ба шумо имкон медиҳад, ки истифода баред MoonBloxдоираи Roblox нишонаҳо барои миёнабурҳои шумо. [Бубинед, ки чӣ тавр.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap наметавонад ба Феҳристи Windows нависад. Антивирус эҳтимол халалдор мекунад ва боиси мушкилот мегардад. Лутфан санҷед, то боварӣ ҳосил кунед, ки ҳеҷ чиз кориVoidstrap -ро маҳдуд намекунад.</value>
+    <value>MoonBlox наметавонад ба Феҳристи Windows нависад. Антивирус эҳтимол халалдор мекунад ва боиси мушкилот мегардад. Лутфан санҷед, то боварӣ ҳосил кунед, ки ҳеҷ чиз кориMoonBlox -ро маҳдуд намекунад.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Ҳама чизро ба пешфарзҳо барқарор кунед</value>
@@ -1355,7 +1355,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Танзимоти ҷойгиркунӣ ва насбро барои Roblox &amp; Voidstrapтағир диҳед.</value>
+    <value>Танзимоти ҷойгиркунӣ ва насбро барои Roblox &amp; MoonBloxтағир диҳед.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Версия</value>
@@ -1406,7 +1406,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Паём</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Ташаккур ба шумо барои истифодаи Bloxshade бо Voidstrap</value>
+    <value>Ташаккур ба шумо барои истифодаи Bloxshade бо MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Дастгирии Bloxshade фаъол карда шуд</value>
@@ -1424,10 +1424,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Матнро нусхабардорӣ кунед</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Дафъаи навбатии Voidstrap оғоз шудани суръатбахшии сахтафзор ғайрифаъол мешавад.</value>
+    <value>Дафъаи навбатии MoonBlox оғоз шудани суръатбахшии сахтафзор ғайрифаъол мешавад.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Шитоби сахтафзор ҳангоми оғози Voidstrap аз нав фаъол карда мешавад.</value>
+    <value>Шитоби сахтафзор ҳангоми оғози MoonBlox аз нав фаъол карда мешавад.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Навсозиҳои охирин ва эълонҳо</value>
@@ -1436,7 +1436,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Вақтҳои кории Linux-ро танзим кунед Voidstrap Roblox-ро бо. Sober плеерро идора мекунад, Vinegar Studio -ро идора мекунад. Voidstrap танҳо вариантҳоеро, ки шумо ба таври возеҳ бекор мекунед, тағир медиҳад.</value>
+    <value>Вақтҳои кории Linux-ро танзим кунед MoonBlox Roblox-ро бо. Sober плеерро идора мекунад, Vinegar Studio -ро идора мекунад. MoonBlox танҳо вариантҳоеро, ки шумо ба таври возеҳ бекор мекунед, тағир медиҳад.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Истифодаи пешфарз Sober</value>
@@ -1544,7 +1544,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шрифтро тоза кунед</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Пас аз бозоғозкунии Voidstrap намоиши матни тезтарро истифода мебарад.</value>
+    <value>Пас аз бозоғозкунии MoonBlox намоиши матни тезтарро истифода мебарад.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Шаффофияти градиент</value>
@@ -1569,7 +1569,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
 
 ХОНЕД Ворид шудан ба Roblox VNG бори аввал ҳисоби шуморо ба VNG интиқол медиҳад. Roblox мегӯяд, ки шумо дигар наметавонед ин ҳисобро дар барномаи глобалии Roblox истифода баред.
 
-Ин муҳоҷирати ҳисобро доимӣ ҳисоб кунед. Voidstrap онро баргардонида наметавонад. Хориҷ кардани VNG ё ғайрифаъол кардани ин хосият дастрасии ҷаҳонии ҳисобро барқарор намекунад. Ҳисоби VNG ва маҳдудиятҳои минтақавӣ татбиқ карда мешаванд.
+Ин муҳоҷирати ҳисобро доимӣ ҳисоб кунед. MoonBlox онро баргардонида наметавонад. Хориҷ кардани VNG ё ғайрифаъол кардани ин хосият дастрасии ҷаҳонии ҳисобро барқарор намекунад. Ҳисоби VNG ва маҳдудиятҳои минтақавӣ татбиқ карда мешаванд.
 
 Зеркашии файлҳо танҳо ҳисоби шуморо интиқол намедиҳад. Ворид шудан ё оғоз кардани ҳисоби мавҷуда метавонад ин ҳисобро ба муҳоҷират дучор кунад.
 
@@ -1579,7 +1579,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шумо мутмаъин ҳастед?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Огоҳии ниҳоӣ: ворид шудан ба Roblox VNG метавонад ҳисоби шуморо ба таври доимӣ интиқол диҳад ва дастрасӣ ба барномаи глобалии Roblox-ро нест кунад. Voidstrap наметавонад инро баргардонад.
+    <value>Огоҳии ниҳоӣ: ворид шудан ба Roblox VNG метавонад ҳисоби шуморо ба таври доимӣ интиқол диҳад ва дастрасӣ ба барномаи глобалии Roblox-ро нест кунад. MoonBlox наметавонад инро баргардонад.
 
 Ибораи дақиқи дар зер нишон додашударо ворид кунед, то ин маҳдудиятҳоро қабул кунед ва идома диҳед.</value>
   </data>
@@ -1767,7 +1767,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Crosshair танзим карда шудааст, аммо дар ин раванд на равзанаи кроссхайр ва на кроссшери фаъоли композитор ёфт нашуд.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Омор танзим карда шудааст, аммо дар ин раванд равзанаи омор ёфт нашуд. Ин нокомии эҷодро муқаррар намекунад ё раванди дигари Voidstrap-ро истисно намекунад.</value>
+    <value>Омор танзим карда шудааст, аммо дар ин раванд равзанаи омор ёфт нашуд. Ин нокомии эҷодро муқаррар намекунад ё раванди дигари MoonBlox-ро истисно намекунад.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Мизоҷи бидуни сарҳад мониторашро фаро мегирад</value>
@@ -1812,7 +1812,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Намунаи {0:HH:mm:ss.fff zzz}, ҳар сония ва дар тағирёбии тиреза нав карда мешавад</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ин хонишҳо ин раванди Voidstrap-ро тавсиф мекунанд. Windows , ки ба раванди дигар тааллуқ дорад, метавонад рӯйхат карда нашавад.</value>
+    <value>Ин хонишҳо ин раванди MoonBlox-ро тавсиф мекунанд. Windows , ки ба раванди дигар тааллуқ дорад, метавонад рӯйхат карда нашавад.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Сатҳи оморӣ</value>
@@ -2054,7 +2054,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ин сервери хусусӣ дар рӯйхати серверҳое нест, ки ҳисоби шумо дида метавонад, бинобар ин шумораи бозигари онро хондан мумкин нест.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox танҳо ҳисобҳои плеери сервери хусусиро бо ҳисоби воридшуда мубодила мекунад. Барои дидани он баRoblox дар Voidstrap ворид шавед.</value>
+    <value>Roblox танҳо ҳисобҳои плеери сервери хусусиро бо ҳисоби воридшуда мубодила мекунад. Барои дидани он баRoblox дар MoonBlox ворид шавед.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox серверҳои ҳифзшударо номбар намекунад, ки барои телепортҳо ва шабнишиниҳо истифода мешаванд, аз ин рӯ шумораи бозигари онҳоро хондан мумкин нест.</value>
@@ -2087,7 +2087,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Серверҳои хусусӣ</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Профилҳои танзимот</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Номи профил</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Мисол: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Мисол: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Профилро захира кунед</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Профилҳои захирашуда</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Профилро татбиқ кунед</value></data>
@@ -2099,8 +2099,8 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Профилро татбиқ кардан ва танзимоти қаблиро барқарор кардан ғайриимкон аст.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Профили захирашудаи "{0}"-ро бо танзимоти ҷории худ иваз кунед?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Захирашуда "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" муроҷиат кунед? Ин танзимоти кунунии Voidstrap ва FastFlags-ро иваз мекунад ва сипас танзимоти Voidstrap-ро боз мекунад.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Профил татбиқ карда шуд. Voidstrap-ро аз нав оғоз кунед, то ҳамаи саҳифаҳои танзимотро навсозӣ кунед.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" муроҷиат кунед? Ин танзимоти кунунии MoonBlox ва FastFlags-ро иваз мекунад ва сипас танзимоти MoonBlox-ро боз мекунад.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Профил татбиқ карда шуд. MoonBlox-ро аз нав оғоз кунед, то ҳамаи саҳифаҳои танзимотро навсозӣ кунед.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Ҳоло аз нав оғоз кунед</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Профили захирашудаи "{0}" нест карда шавад? Танзимоти ҷории шумо ҳамон тавре боқӣ мемонад.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>"{0}" нест карда шуд.</value></data>
@@ -2132,7 +2132,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel ба қайд гирифта шудааст, аммо файлҳои барномавии он нест. Барои таъмири он онро нест кунед ва аз нав насб кунед</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Нашри охирини SwiftTunnel барои ин компютер насбкунандаи тасдиқшудаи Windows надорад</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Интихоб кунед, ки дар куҷо нигоҳ доштани маълумоти Voidstrap</value>
+    <value>Интихоб кунед, ки дар куҷо нигоҳ доштани маълумоти MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Ин танҳо дар реҷаи торики Roblox кор мекунад.</value>
@@ -2183,10 +2183,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Рад кардан</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Барои татбиқи ин тағирот Voidstrap-ро аз нав оғоз кунед.</value>
+    <value>Барои татбиқи ин тағирот MoonBlox-ро аз нав оғоз кунед.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap захира ва ба кор андохта шуд Roblox!</value>
+    <value>MoonBlox захира ва ба кор андохта шуд Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Тағйирот захира карда шуданд.</value>
@@ -2207,7 +2207,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шумо ҳама ба даст афтодед</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Дар ин ҷо садамаҳо, хатогиҳо ва навсозиҳои муҳим аз Voidstrap пайдо мешаванд.</value>
+    <value>Дар ин ҷо садамаҳо, хатогиҳо ва навсозиҳои муҳим аз MoonBlox пайдо мешаванд.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Ба пеш</value>
@@ -2222,7 +2222,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Папкаи гузоришҳоро кушоед</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>ГузоришҳоиVoidstrap</value>
+    <value>ГузоришҳоиMoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>ГузоришҳоиRoblox</value>
@@ -2237,7 +2237,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Дастгирии Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrap-ро аз нав оғоз кунед</value>
+    <value>MoonBlox-ро аз нав оғоз кунед</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Дарси асосӣ</value>
@@ -2249,7 +2249,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Дар хона бозиҳои пешниҳодшуда ва тавсияшудаи Roblox намоиш дода мешаванд. Барои оғоз кардани он бозӣ дар бозӣ интихоб кунед.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Барои гузаштан байни саҳифаҳои танзимоти асосӣ панели паҳлӯро истифода баред. Ҷойгиркунӣ назорат мекунад, ки чӣ гуна Roblox оғоз мешавад ва намуди зоҳирӣ намуди Voidstrap-ро тағир медиҳад.</value>
+    <value>Барои гузаштан байни саҳифаҳои танзимоти асосӣ панели паҳлӯро истифода баред. Ҷойгиркунӣ назорат мекунад, ки чӣ гуна Roblox оғоз мешавад ва намуди зоҳирӣ намуди MoonBlox-ро тағир медиҳад.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Ин тугмаро барои пӯшидани панели паҳлӯ ба нишонаҳо истифода баред ё онро барои нишон додани номҳои саҳифа васеъ кунед.</value>
@@ -2258,7 +2258,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Китобхона бозиҳои захирашудаи Roblox-ро гурӯҳбандӣ мекунад. Онро аз менюи Саҳифаҳо дар сатри боло кушоед.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods ба шумо имкон медиҳад, ки модулҳои ҷомеаро паймоиш кунед. Барои баргаштан ба ин ҷо, менюи Саҳифаҳоро дар сатри боло истифода баред.</value>
+    <value>MoonBlox Mods ба шумо имкон медиҳад, ки модулҳои ҷомеаро паймоиш кунед. Барои баргаштан ба ин ҷо, менюи Саҳифаҳоро дар сатри боло истифода баред.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Дар бахши «Модҳо» «Мутобиқсозӣ»-ро интихоб кунед, сипас барои танзими ин унсурҳо «Қабатҳо»-ро кушоед. Док сессия, заминаи саҳифаи хонагӣ, ранги экран ва асбобҳои бозӣ.</value>
@@ -2363,7 +2363,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Тасвири замина</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Тасвир, видео ё GIF-ро ҳамчун заминаи Voidstrap ворид кунед.</value>
+    <value>Тасвир, видео ё GIF-ро ҳамчун заминаи MoonBlox ворид кунед.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Аз равшании тасвир ҳангоми воридот насб кунед. Шумо метавонед онро баъд аз он иваз кунед.</value>
@@ -2375,7 +2375,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Дар ҳама ҷо замина нишон диҳед</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Заминаи паси ҳар як тирезаи Voidstrap-ро истифода мебарад, на танҳо тирезаи асосӣ.</value>
+    <value>Заминаи паси ҳар як тирезаи MoonBlox-ро истифода мебарад, на танҳо тирезаи асосӣ.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Барф</value>
@@ -2393,7 +2393,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Гӯшаҳои тиреза</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Гӯшаҳои ҳар як тирезаи Voidstrap то чӣ андоза мудавваранд.</value>
+    <value>Гӯшаҳои ҳар як тирезаи MoonBlox то чӣ андоза мудавваранд.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Давраи кунҷӣ</value>
@@ -2417,13 +2417,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Фонди Тиреза</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Маводи паси тирезаҳои Voidstrap-ро интихоб кунед.</value>
+    <value>Маводи паси тирезаҳои MoonBlox-ро интихоб кунед.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Шрифти барнома</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Ҳарферо, ки дар тамоми Voidstrapистифода мешавад, тағир диҳед.</value>
+    <value>Ҳарферо, ки дар тамоми MoonBloxистифода мешавад, тағир диҳед.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Шрифтро интихоб кунед...</value>
@@ -2678,7 +2678,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Менеҷери Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Як бор қуттии осмониро интихоб кунед. Voidstrap ҳангоми оғози Roblox онро бехатар зеркашӣ мекунад ва татбиқ мекунад.</value>
+    <value>Як бор қуттии осмониро интихоб кунед. MoonBlox ҳангоми оғози Roblox онро бехатар зеркашӣ мекунад ва татбиқ мекунад.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Қуттии осмонии фармоишӣ</value>
@@ -3197,7 +3197,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>NVIDIA FFlags танҳо барои корбарони пешрафта мебошанд</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ин танзимот профили ронандаи NVIDIA -ро тағир медиҳанд, Roblox бо кор мекунад. Қимати нодуруст метавонад FPS-и шуморо паст кунад, таъхири вурудро илова кунад, ба кадуҳо, хатогиҳои визуалӣ ё садамаҳо оварда расонад ва ҳатто метавонад Roblox-ро аз оғози кор боздорад. Тағирот дар драйвери NVIDIA -и шумо захира карда мешаванд, аз ин рӯ онҳо пас аз пӯшидан ё нест кардани Voidstrapбоқӣ мемонанд.</value>
+    <value>Ин танзимот профили ронандаи NVIDIA -ро тағир медиҳанд, Roblox бо кор мекунад. Қимати нодуруст метавонад FPS-и шуморо паст кунад, таъхири вурудро илова кунад, ба кадуҳо, хатогиҳои визуалӣ ё садамаҳо оварда расонад ва ҳатто метавонад Roblox-ро аз оғози кор боздорад. Тағирот дар драйвери NVIDIA -и шумо захира карда мешаванд, аз ин рӯ онҳо пас аз пӯшидан ё нест кардани MoonBloxбоқӣ мемонанд.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Барои бекор кардани онҳо, Муҳаррири пешрафтаро кушоед ва Reset NIP-ро истифода баред, ки ҳар як танзимоти NVIDIA -ро барои Roblox ба ҳолати пешфарз драйвер бармегардонад. Танҳо агар шумо онҳоро дар ин ҷо аз нав барқарор карда натавонед, драйверҳои NVIDIA -и худро барои барқарор кардани пешфарзҳо навсозӣ ё аз нав насб кунед.</value>
@@ -3230,7 +3230,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Тозакунанда</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap маълумоти кӯҳнаро барои сарфа кардани фазо нест мекунад</value>
+    <value>MoonBlox маълумоти кӯҳнаро барои сарфа кардани фазо нест мекунад</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Файлҳо кай бояд нест карда шаванд</value>
@@ -3251,10 +3251,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Файлҳои сабти кӯҳна нест карда мешаванд.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>СабтҳоиVoidstrap</value>
+    <value>СабтҳоиMoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>ГузоришҳоиVoidstrap нест карда мешаванд.</value>
+    <value>ГузоришҳоиMoonBlox нест карда мешаванд.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Кэши Roblox-ро тоза кунед</value>
@@ -3281,7 +3281,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Вақте ки Roblox мутамарказ нест, захираҳоро кам кунед</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Фаъол кардан</value>
@@ -3293,7 +3293,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Чӣ бояд ҳамроҳ шавад</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Чӣ тавр Voidstrap байни серверҳои пайдокардааш интихоб мекунад</value>
+    <value>Чӣ тавр MoonBlox байни серверҳои пайдокардааш интихоб мекунад</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Пеш аз интиқол додани серверҳо пурсед</value>
@@ -3311,7 +3311,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Маркази додаҳои афзалиятнок</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap ҳамеша инро аввал месанҷад ва танҳо вақте ки ҷой надошта бошад, бармегардад</value>
+    <value>MoonBlox ҳамеша инро аввал месанҷад ва танҳо вақте ки ҷой надошта бошад, бармегардад</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Марказҳои додаҳо</value>
@@ -3332,7 +3332,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ҳангоми ҳамроҳ шудан ба дӯст шуморо ба сервери наздиктар нагузаронда, дар сервери ӯ нигоҳ медорад</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Якеро хомӯш кунед, то ҳеҷ гоҳ дар он ҷо ҷойгир нашавед. Агар Roblox шуморо дар маркази додаҳои басташуда ҷойгир кунад, Voidstrap шуморо берун мекунад.</value>
+    <value>Якеро хомӯш кунед, то ҳеҷ гоҳ дар он ҷо ҷойгир нашавед. Агар Roblox шуморо дар маркази додаҳои басташуда ҷойгир кунад, MoonBlox шуморо берун мекунад.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Аз рӯи шаҳр, минтақа ё кишвар ҷустуҷӯ кунед</value>
@@ -3350,7 +3350,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Бозиҳои гузаронидашуда</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Онҳоро дар ин ҷо илова кунед ва Voidstrap ба таври муқаррарӣ ҳамроҳ мешавад ва ҳеҷ гоҳ шуморо ҳаракат намекунад.</value>
+    <value>Онҳоро дар ин ҷо илова кунед ва MoonBlox ба таври муқаррарӣ ҳамроҳ мешавад ва ҳеҷ гоҳ шуморо ҳаракат намекунад.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Аз рӯи ном бозӣ ҷустуҷӯ кунед ё ID-и ҷойро часбонед</value>
@@ -3359,13 +3359,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Гузаштан</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Ҳеҷ гоҳ нагузоред, ки Voidstrap барои ин бозӣ сервер интихоб кунад</value>
+    <value>Ҳеҷ гоҳ нагузоред, ки MoonBlox барои ин бозӣ сервер интихоб кунад</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Ҷойгир ID</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Бигзор Voidstrap боз серверҳоро барои ин бозӣ интихоб кунад</value>
+    <value>Бигзор MoonBlox боз серверҳоро барои ин бозӣ интихоб кунад</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Мукаммал</value>
@@ -3383,13 +3383,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Лимити дубора пайваст шудан</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap пас аз ин пайвастшавии бисёр кӯшишро қатъ мекунад, то он ҳеҷ гоҳ давр зада наметавонад.</value>
+    <value>MoonBlox пас аз ин пайвастшавии бисёр кӯшишро қатъ мекунад, то он ҳеҷ гоҳ давр зада наметавонад.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Ба APIҳамроҳ шавед</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Кадом Roblox ба нуқтаи ниҳоии Voidstrap ҳамроҳ мешавад, макони серверро мепурсад. Тағйир диҳед, агар пайвастшавӣ корашро қатъ кунад.</value>
+    <value>Кадом Roblox ба нуқтаи ниҳоии MoonBlox ҳамроҳ мешавад, макони серверро мепурсад. Тағйир диҳед, агар пайвастшавӣ корашро қатъ кунад.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Ҳолати пурра экран</value>
@@ -3533,10 +3533,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Гурӯҳҳоро бо вергул ва калидҳоро бо фосила ҷудо кунед.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Дар Linux, Snap Tap клавиатураро танҳо ҳангоми тамаркузи Sober мегирад ва ҳангоми гузаштан онро бозмегардонад. Sober дар X11 оғоз меёбад, дар ҳоле ки Snap Tap фаъол аст, то Voidstrap тавонад бигӯяд, ки он кай равона шудааст.</value>
+    <value>Дар Linux, Snap Tap клавиатураро танҳо ҳангоми тамаркузи Sober мегирад ва ҳангоми гузаштан онро бозмегардонад. Sober дар X11 оғоз меёбад, дар ҳоле ки Snap Tap фаъол аст, то MoonBlox тавонад бигӯяд, ки он кай равона шудааст.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Дар macOSдастрасии дастрасиро барои Voidstrapиҷозат диҳед. Snap Tap тарҳбандии клавиатураи шуморо пайгирӣ мекунад, калидҳои ҷуфтшударо танҳо ҳангоми тамаркузи Roblox иваз мекунад ва ҳангоми гузаштан ё хомӯш кардани он вуруди муқаррариро барқарор мекунад.</value>
+    <value>Дар macOSдастрасии дастрасиро барои MoonBloxиҷозат диҳед. Snap Tap тарҳбандии клавиатураи шуморо пайгирӣ мекунад, калидҳои ҷуфтшударо танҳо ҳангоми тамаркузи Roblox иваз мекунад ва ҳангоми гузаштан ё хомӯш кардани он вуруди муқаррариро барқарор мекунад.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Оғоз ва табақ</value>
@@ -3596,7 +3596,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ҷойгиршавӣ</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Ба ҷое, ки Voidstrap насб шудааст, ҳаракат кунед. Вақте ки анҷом дода мешавад, барнома ба таври худкор бозоғоз мешавад.</value>
+    <value>Ба ҷое, ки MoonBlox насб шудааст, ҳаракат кунед. Вақте ки анҷом дода мешавад, барнома ба таври худкор бозоғоз мешавад.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Мурури...</value>
@@ -3608,10 +3608,10 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Навсозиҳо барои санҷиши сохтмонҳо пас аз интишори онҳо. Инҳо нисбат ба релизҳои муқаррарӣ камтар санҷида шудаанд ва метавонанд шикаста шаванд, аз ин рӯ, агар шумо нахоҳед, ки барвақт сохтани онҳо нахоҳед, онро хомӯш кунед.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Roblox-ро бидуни Voidstrapоғоз кунед</value>
+    <value>Roblox-ро бидуни MoonBloxоғоз кунед</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ҳамроҳ шудан ба бозӣ аз браузери шумо мустақиман Roblox-ро мекушояд ва оғоз аз Voidstrap пас аз оғози Roblox онро мепӯшонад. Овораҳо ва ҳама хусусиятҳои дигари бозии Voidstrap кор намекунанд.</value>
+    <value>Ҳамроҳ шудан ба бозӣ аз браузери шумо мустақиман Roblox-ро мекушояд ва оғоз аз MoonBlox пас аз оғози Roblox онро мепӯшонад. Овораҳо ва ҳама хусусиятҳои дигари бозии MoonBlox кор намекунанд.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Муайян кардан</value>
@@ -3638,13 +3638,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шитоби сахтафзор</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Барои намоиш додани Voidstrap GPU -ро истифода мебарад. Инро барои мувофиқат ё истифодаи ками хотираи видео хомӯш кунед.</value>
+    <value>Барои намоиш додани MoonBlox GPU -ро истифода мебарад. Инро барои мувофиқат ё истифодаи ками хотираи видео хомӯш кунед.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Voidstraps discord RPC-ро нишон медиҳад.</value>
+    <value>MoonBloxs discord RPC-ро нишон медиҳад.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Баркароркунии завод</value>
@@ -3728,7 +3728,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Бозгашти рендерер</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Графикаи пуштибонии Voidstrap худро бо худ ҷалб мекунад, интихоб мекунад. Автомат зудтартаринеро, ки системаи шумо дастгирӣ мекунад, интихоб мекунад. Тағйир додани ин пас аз оғози Voidstrap эътибор пайдо мекунад.</value>
+    <value>Графикаи пуштибонии MoonBlox худро бо худ ҷалб мекунад, интихоб мекунад. Автомат зудтартаринеро, ки системаи шумо дастгирӣ мекунад, интихоб мекунад. Тағйир додани ин пас аз оғози MoonBlox эътибор пайдо мекунад.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Овора</value>
@@ -3752,7 +3752,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Огоҳиномаи санҷиш</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Чунин аст огоҳиҳои Voidstrap .</value>
+    <value>Чунин аст огоҳиҳои MoonBlox .</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Огоҳиномаи санҷиш фиристед</value>
@@ -3821,7 +3821,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Суръати баромадан</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>СарлавҳаиVoidstrap</value>
+    <value>СарлавҳаиMoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Нишонҳо ва ёдраскуниҳои миёнабур аз сервер пайравӣ мекунанд</value>
@@ -4256,7 +4256,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ҷадвалҳои ҷустуҷӯ</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>СессияиVoidstrap</value>
+    <value>СессияиMoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Дӯстон дар ин сервер</value>
@@ -4469,7 +4469,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Дар муҳаррири дигар кушоед</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Дар он ҷо захира кардан Voidstrap-ро фавран навсозӣ мекунад.</value>
+    <value>Дар он ҷо захира кардан MoonBlox-ро фавран навсозӣ мекунад.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Имконоти ҷустуҷӯ</value>
@@ -4553,7 +4553,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Сеанси студия</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlags-ро татбиқ кунед</value>
+    <value>MoonBlox FastFlags-ро татбиқ кунед</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>FastFlags -ро аз муҳаррир ба конфигуратсияи Vinegar Studio менависад.</value>
@@ -4637,7 +4637,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ин бозӣ ба китобхонаи худ илова кунед</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Китобхонаи шумо холист. Тавассути Voidstrap бозӣ бозӣ кунед ё аз панели паҳлӯ ба воситаи PlaceId як бозӣ илова кунед.</value>
+    <value>Китобхонаи шумо холист. Тавассути MoonBlox бозӣ бозӣ кунед ё аз панели паҳлӯ ба воситаи PlaceId як бозӣ илова кунед.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Ҳодисаҳо</value>
@@ -4847,13 +4847,13 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Шиддати ҳамворкунии чаҳорчӯбаи NVIDIA SILK -ро назорат мекунад.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Васеъкуниҳо барои Voidstrap ва ҷомеаи онро паймоиш ва идора кунед.</value>
+    <value>Васеъкуниҳо барои MoonBlox ва ҷомеаи онро паймоиш ва идора кунед.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Ҷустуҷӯи васеъшавӣ</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>ДороиҳоиVoidstrap</value>
+    <value>ДороиҳоиMoonBlox</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Саҳифаи сарчашмаро кушоед</value>
@@ -5009,7 +5009,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Rojo, дар васеъшавӣ кушода</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>ВаслкунакиVoidstrap Studio, дар Extensions кушоед</value>
+    <value>ВаслкунакиMoonBlox Studio, дар Extensions кушоед</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Ҷойгиркунии насбро тағир диҳед</value>
@@ -5024,7 +5024,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Саҳмгузорони асосӣ</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Одамоне, ки Voidstrap-ро имконпазир кардаанд.</value>
+    <value>Одамоне, ки MoonBlox-ро имконпазир кардаанд.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Ҳамаро бо як ҳадаф дӯст доред.</value>
@@ -5048,7 +5048,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Огоҳиҳои тарафи сеюм</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Варианти классикии topbar ду модули ҷомеаро барқарор мекунад. Дар соли 2014 то 2015 болобар ва менюи бозӣ санъат ва рафтори аз "2014 2015 Topbar ва меню (GUI импровизатсия)" аз тарафи HockuTM меояд. Пинҳон кардани панели муосири боло истифода мешавад "NoGuiRBX, Пинҳон кардани TopBar!" аз ҷониби Einshine. Ҳардуи онҳо бо ташаккур дар зери шартҳои Creative Commons BY NC ND 4.0 истифода мешаванд, файлҳои онҳо мустақиман аз GameBanana зеркашӣ карда мешаванд, на басташуда ва ҳеҷ як муаллиф бо Voidstrapалоқаманд нест.</value>
+    <value>Варианти классикии topbar ду модули ҷомеаро барқарор мекунад. Дар соли 2014 то 2015 болобар ва менюи бозӣ санъат ва рафтори аз "2014 2015 Topbar ва меню (GUI импровизатсия)" аз тарафи HockuTM меояд. Пинҳон кардани панели муосири боло истифода мешавад "NoGuiRBX, Пинҳон кардани TopBar!" аз ҷониби Einshine. Ҳардуи онҳо бо ташаккур дар зери шартҳои Creative Commons BY NC ND 4.0 истифода мешаванд, файлҳои онҳо мустақиман аз GameBanana зеркашӣ карда мешаванд, на басташуда ва ҳеҷ як муаллиф бо MoonBloxалоқаманд нест.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar ва Меню аз тарафи HockuTM</value>
@@ -5057,7 +5057,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Модҳои ҷомеа</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mods Community Roblox-ро аз Mods GameBanana ва Kliko номбар мекунад, ки аз ҷониби TheKliko барои modloader Kliko нигоҳ дошта мешавад. Voidstrap бо ҳам алоқаманд нест ё аз ҷониби онҳо тасдиқ карда нашудааст. Ҳама модулҳо, тасвирҳо ва тавсифҳо ба муаллифони онҳо тааллуқ доранд, ки дар ҳар як рӯйхат ҳисоб карда мешаванд. Voidstrap танҳо маълумоти ҷамъиятии онҳоро мехонад ва ҳеҷ гоҳ аз номи шумо чизе бор намекунад.</value>
+    <value>Mods Community Roblox-ро аз Mods GameBanana ва Kliko номбар мекунад, ки аз ҷониби TheKliko барои modloader Kliko нигоҳ дошта мешавад. MoonBlox бо ҳам алоқаманд нест ё аз ҷониби онҳо тасдиқ карда нашудааст. Ҳама модулҳо, тасвирҳо ва тавсифҳо ба муаллифони онҳо тааллуқ доранд, ки дар ҳар як рӯйхат ҳисоб карда мешаванд. MoonBlox танҳо маълумоти ҷамъиятии онҳоро мехонад ва ҳеҷ гоҳ аз номи шумо чизе бор намекунад.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Ҳанӯз хабар нест</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Навсозиҳо ва эълонҳои нави Voidstrap дар ин ҷо нишон дода мешаванд</value>
+    <value>Навсозиҳо ва эълонҳои нави MoonBlox дар ин ҷо нишон дода мешаванд</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Пештар</value>
@@ -5468,7 +5468,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Интегратсияи мизи корииLinux</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap ба менюи барнома илова карда мешавад ва барои истинодҳои Roblox ба қайд гирифта мешавад. Шумо инчунин метавонед дар мизи корӣ оғозкунанда эҷод кунед.</value>
+    <value>MoonBlox ба менюи барнома илова карда мешавад ва барои истинодҳои Roblox ба қайд гирифта мешавад. Шумо инчунин метавонед дар мизи корӣ оғозкунанда эҷод кунед.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Оғозкунандаи мизи корӣ эҷод кунед</value>
@@ -5659,7 +5659,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
     <value>Мунтазири анҷом ёфтани модуле, ки аллакай тавлид мешавад</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Барои дидани экрани асосии Roblox , заминаи саҳифаи асосӣ дастрасии Сабти экранро дар macOS талаб мекунад. Ба Voidstrap дар Танзимоти система, Махфият ва Амният, Сабти экран иҷозат диҳед, пас Voidstrap-ро аз нав оғоз кунед. Он танҳо тирезаи Roblox-ро мехонад ва ҳеҷ гоҳ чизеро сабт намекунад ё захира намекунад.</value>
+    <value>Барои дидани экрани асосии Roblox , заминаи саҳифаи асосӣ дастрасии Сабти экранро дар macOS талаб мекунад. Ба MoonBlox дар Танзимоти система, Махфият ва Амният, Сабти экран иҷозат диҳед, пас MoonBlox-ро аз нав оғоз кунед. Он танҳо тирезаи Roblox-ро мехонад ва ҳеҷ гоҳ чизеро сабт намекунад ё захира намекунад.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Саҳифаҳои моддӣ</value>
@@ -5716,7 +5716,7 @@ Windows аз шумо хоҳиш мекунад, ки тозакунии сер�
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Эҷоди миёнабур ноком шуд.
 
-Voidstrap ба ҷузвдони мизи корӣ навишта натавонист.</value>
+MoonBlox ба ҷузвдони мизи корӣ навишта натавонист.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Миёнабур сохта шудааст:
@@ -6292,7 +6292,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Сабти глобалии вуруд дар Linux дастрасии хондан ба /dev/input/event* талаб мекунад. Агар калидҳо ба қайд нагиранд, корбари худро ба гурӯҳи 'input' илова кунед: sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Voidstrap-ро дар Танзимоти система, Махфият ва амният, Назорати вуруд фаъол созед ва сипас Voidstrap-ро аз нав кушоед. То он вақт қабати болоӣ танҳо ба кликҳои муш ҷавоб медиҳад.</value>
+    <value>MoonBlox-ро дар Танзимоти система, Махфият ва амният, Назорати вуруд фаъол созед ва сипас MoonBlox-ро аз нав кушоед. То он вақт қабати болоӣ танҳо ба кликҳои муш ҷавоб медиҳад.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Услуби қабати болоӣ</value>
@@ -6421,7 +6421,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Rosemary {0} насб карда шудааст</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Ҳанӯз насб нашудааст, Voidstrap ҳангоми оғоз кардани шумо Rosemary -ро насб мекунад</value>
+    <value>Ҳанӯз насб нашудааст, MoonBlox ҳангоми оғоз кардани шумо Rosemary -ро насб мекунад</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} омода аст</value>
@@ -6511,7 +6511,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Дар Китобхона мунтахабҳои Roblox-ро нишон диҳед</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Бозиҳои дар Roblox дӯстдоштаи шумо ба китобхонаи Voidstrap илова мекунад.</value>
+    <value>Бозиҳои дар Roblox дӯстдоштаи шумо ба китобхонаи MoonBlox илова мекунад.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Огоҳиҳои навсозии бозии дӯстдошта</value>
@@ -6549,7 +6549,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Серверҳои хусусии шумо бор карда мешавад</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Барои дидани серверҳои хусусии худ ба Roblox дар Voidstrap ворид шавед.</value>
+    <value>Барои дидани серверҳои хусусии худ ба Roblox дар MoonBlox ворид шавед.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox серверҳои хусусии шуморо нафиристод. Пас аз як лаҳза бори дигар кӯшиш кунед.</value>
@@ -6795,7 +6795,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Ба Robloxворид шавед</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Ворид шавед ё ҳисоб эҷод кунед. Voidstrap пас аз ворид шудан шумо онро захира мекунад.</value>
+    <value>Ворид шавед ё ҳисоб эҷод кунед. MoonBlox пас аз ворид шудан шумо онро захира мекунад.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Даромадан</value>
@@ -6945,7 +6945,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Roblox баста нашуд. Онро худатон пӯшед ва бори дигар кӯшиш кунед.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>{0} -ро аз Voidstrapхориҷ кунед? Ҳисоби Roblox-и шумо таъсир намерасонад.</value>
+    <value>{0} -ро аз MoonBloxхориҷ кунед? Ҳисоби Roblox-и шумо таъсир намерасонад.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Аз Robloxхориҷ шуд</value>
@@ -6963,7 +6963,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Ҳеҷ</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Дар равзанаи Roblox ворид шавед ё сабти ном кунед. Voidstrap пас аз ворид шудан шумо ҳисобро захира мекунад.</value>
+    <value>Дар равзанаи Roblox ворид шавед ё сабти ном кунед. MoonBlox пас аз ворид шудан шумо ҳисобро захира мекунад.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Тугмаро пахш кунед, Esc бекор мекунад</value>
@@ -7008,7 +7008,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Баррасиҳоро ҳоло бор кардан мумкин нест.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Ба Roblox дар Voidstrap ворид шавед, то плагинҳоро писанд ояд, баррасӣ кунед ва нашр кунед.</value>
+    <value>Ба Roblox дар MoonBlox ворид шавед, то плагинҳоро писанд ояд, баррасӣ кунед ва нашр кунед.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Баррасии шумо интишор карда шуд.</value>
@@ -7137,7 +7137,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Бигзор ягон барномаи AI, ки MCP-ро дастгирӣ мекунад, онро дар вақти воқеӣ хонед ва таҳрир кунад</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Кадом барномаи AI-ро интихоб кунед, ки ба Voidstrapпайваст шавад</value>
+    <value>Кадом барномаи AI-ро интихоб кунед, ки ба MoonBloxпайваст шавад</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>пайваст</value>
@@ -7158,10 +7158,10 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Пайвастшавӣ...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Ба {0}пайваст шудааст. {0}-ро аз нав оғоз кунед, то он Voidstrap-ро бор кунад.</value>
+    <value>Ба {0}пайваст шудааст. {0}-ро аз нав оғоз кунед, то он MoonBlox-ро бор кунад.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Ба {0}пайваст шуда натавонист. Файли конфигуратсияи он метавонад осеб дида бошад, ба гузориши Voidstrap нигаред.</value>
+    <value>Ба {0}пайваст шуда натавонист. Файли конфигуратсияи он метавонад осеб дида бошад, ба гузориши MoonBlox нигаред.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Танзимро нусхабардорӣ кард. Онро ба танзимоти MCP-и барномаи AI-и худ часбонед.</value>
@@ -7170,7 +7170,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Ба буфер нусхабардорӣ карда нашуд, дубора кӯшиш кунед.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} Voidstrap-ро истифода мебарад</value>
+    <value>{0} MoonBlox-ро истифода мебарад</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Хондан {0}</value>
@@ -7200,7 +7200,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Тағйироти охирини худро бекор кунед</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Ҳолати кунунииVoidstrap</value>
+    <value>Ҳолати кунунииMoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>танзимот</value>
@@ -7221,10 +7221,10 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>ҳисобҳои захирашуда</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>МушкилотиVoidstrap</value>
+    <value>МушкилотиMoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>намуди Voidstrap</value>
+    <value>намуди MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>журналхо</value>
@@ -7308,17 +7308,17 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Нишона ворид карда нашуд: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Моди Voidstrap "{0}"-ро даргиронед? Модҳои
+    <value>Моди MoonBlox "{0}"-ро даргиронед? Модҳои
 
 {1}
 
- Voidstrap метавонанд тарзи кори Voidstrap-ро тағир диҳанд ва танзимоти онро тағир диҳанд. Танҳо модулҳоеро, ки ба шумо боварӣ доранд, фаъол созед.</value>
+ MoonBlox метавонанд тарзи кори MoonBlox-ро тағир диҳанд ва танзимоти онро тағир диҳанд. Танҳо модулҳоеро, ки ба шумо боварӣ доранд, фаъол созед.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>МодҳоиVoidstrap</value>
+    <value>МодҳоиMoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>То хол ягон мод Voidstrap панел накушод. Модҳоро дар папкаи mods ҷойгир кунед ва онҳо ба таври худкор бор мекунанд.</value>
+    <value>То хол ягон мод MoonBlox панел накушод. Модҳоро дар папкаи mods ҷойгир кунед ва онҳо ба таври худкор бор мекунанд.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Папкаи mods -ро кушоед</value>
@@ -7336,10 +7336,10 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Моди нав</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Модели Voidstrap эҷод кунед</value>
+    <value>Модели MoonBlox эҷод кунед</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Шаблонро интихоб кунед, ном ворид кунед ва фавран танзими Voidstrap-ро оғоз кунед.</value>
+    <value>Шаблонро интихоб кунед, ном ворид кунед ва фавран танзими MoonBlox-ро оғоз кунед.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Шаблони ибтидоӣ</value>
@@ -7381,7 +7381,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Санҷишҳоро иҷро кунед</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Моди Voidstrap "{0}" ва ҳамаи файлҳои онро нест кунед?</value>
+    <value>Моди MoonBlox "{0}" ва ҳамаи файлҳои онро нест кунед?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Муҳаррири мод: {0}</value>
@@ -7438,7 +7438,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Файлҳои нишона (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>МодҳоиVoidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>МодҳоиMoonBlox (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Ин файл нишонаи дурусти .ico нест.</value>
@@ -7461,7 +7461,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Панел бо ҳисобкунак ва тугмаҳои паймоиши зуд.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Саҳифаи худро ба панели паҳлӯии Voidstrap илова мекунад.</value>
+    <value>Саҳифаи худро ба панели паҳлӯии MoonBlox илова мекунад.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Тамоми барномаро ранг мекунад ва масштаб ва баннерҳои зиндаро тағир медиҳад.</value>
@@ -7470,7 +7470,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
     <value>Нишонаҳои ҷузъҳои панели паҳлӯиро тағир медиҳад, пинҳон мекунад ва тағир медиҳад.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Танзимоти FastFlags ва Voidstrap-ро аз панел таҳрир мекунад.</value>
+    <value>Танзимоти FastFlags ва MoonBlox-ро аз панел таҳрир мекунад.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Вокуниш ба бозии Roblox ҳамроҳ мешавад ва ҷойҳоро оғоз мекунад.</value>
@@ -7519,7 +7519,7 @@ Voidstrap ба ҷузвдони мизи корӣ навишта натавон�
 
 {3}
 
-Voidstrap пеш аз насб кардани он ҳар як файлро бо китобхона тафтиш мекунад ва пеш аз фурӯзон кардани модул мепурсад.</value>
+MoonBlox пеш аз насб кардани он ҳар як файлро бо китобхона тафтиш мекунад ва пеш аз фурӯзон кардани модул мепурсад.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" насб карда нашуд:
@@ -7532,7 +7532,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>баромадан</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Шумо аз Voidstrap баромадан мехоҳед (@{0}). Шумо мутмаин ҳастед, ки мехоҳед идома диҳед?</value>
+    <value>Шумо аз MoonBlox баромадан мехоҳед (@{0}). Шумо мутмаин ҳастед, ки мехоҳед идома диҳед?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Бо GitHub ворид шавед, то модулҳои шахсии худро нашр кунед. Насб кардани модулҳо ба ҳисоб ниёз надорад.</value>
@@ -7544,7 +7544,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Бо GitHubворид шавед</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>GitHub-ро кушоед, ин рамзро ворид кунед ва Voidstrap-ро тасдиқ кунед. Voidstrapтанҳо барои дастрасӣ ба анборҳои ҷамъиятии шумо дархост мекунад, то он метавонад дархостҳои ҷалбро барои шумо кушояд.</value>
+    <value>GitHub-ро кушоед, ин рамзро ворид кунед ва MoonBlox-ро тасдиқ кунед. MoonBloxтанҳо барои дастрасӣ ба анборҳои ҷамъиятии шумо дархост мекунад, то он метавонад дархостҳои ҷалбро барои шумо кушояд.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Рамзи нусхабардорӣ</value>
@@ -7559,13 +7559,13 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Воридшавӣ кор накард: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ин модулро дар китобхонаи mods Voidstrap нашр кунед</value>
+    <value>Ин модулро дар китобхонаи mods MoonBlox нашр кунед</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}нашр кунед</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap ин модулро аз ҳисоби GitHub -и шумо @{0} бор мекунад ва дархости кашиданро мекушояд. Нигоҳдор пеш аз он ки касе онро насб кунад, онро баррасӣ мекунад ва танҳо ҳисоби шумо метавонад онро дертар навсозӣ кунад.</value>
+    <value>MoonBlox ин модулро аз ҳисоби GitHub -и шумо @{0} бор мекунад ва дархости кашиданро мекушояд. Нигоҳдор пеш аз он ки касе онро насб кунад, онро баррасӣ мекунад ва танҳо ҳисоби шумо метавонад онро дертар навсозӣ кунад.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Санҷиши модул</value>
@@ -7625,7 +7625,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Ном</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ин модулҳои Voidstrap аз китобхона гирифта шуданд ва хомӯш карда шуданд:
+    <value>Ин модулҳои MoonBlox аз китобхона гирифта шуданд ва хомӯш карда шуданд:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Uninstall</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ин модул хоҳиш мекунад, ки ҳисоби Roblox-и шуморо истифода баред. Voidstrap дархостҳои худро ба Roblox барои он мефиристад, аз ин рӯ, мод ҳеҷ гоҳ кукии логини шуморо намебинад ва наметавонад онро ба ягон ҷо ирсол кунад. Он метавонад танҳо маълумотро хонад, на харид, тиҷорат ё тағир додани танзимот. Ба ин танҳо агар шумо ба модул бовар кунед, иҷозат диҳед.</value>
+    <value>Ин модул хоҳиш мекунад, ки ҳисоби Roblox-и шуморо истифода баред. MoonBlox дархостҳои худро ба Roblox барои он мефиристад, аз ин рӯ, мод ҳеҷ гоҳ кукии логини шуморо намебинад ва наметавонад онро ба ягон ҷо ирсол кунад. Он метавонад танҳо маълумотро хонад, на харид, тиҷорат ё тағир додани танзимот. Ба ин танҳо агар шумо ба модул бовар кунед, иҷозат диҳед.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Ҳисоби Roblox-и шуморо истифода мебарад (танҳо барои хондан, ҳеҷ гоҳ воридшавии шуморо намебинад)</value>
@@ -7684,7 +7684,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
 
 {0}
 
-Модулҳои такрорӣ метавонанд Roblox-ро ба назар аҷиб кунанд ё рафтор кунанд, аммо ин Voidstrap-ро вайрон карда наметавонад. Агар чизе нодуруст ба назар расад, яке аз онҳоро хомӯш кунед.</value>
+Модулҳои такрорӣ метавонанд Roblox-ро ба назар аҷиб кунанд ё рафтор кунанд, аммо ин MoonBlox-ро вайрон карда наметавонад. Агар чизе нодуруст ба назар расад, яке аз онҳоро хомӯш кунед.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Танзимоти мод</value>
@@ -7696,13 +7696,13 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Мушкилоти равшан</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Кодекси модулиVoidstrap</value>
+    <value>Кодекси модулиMoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Кодекси мод</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Рамзи модулҳои Voidstrap-и худро паймоиш ва таҳрир кунед</value>
+    <value>Рамзи модулҳои MoonBlox-и худро паймоиш ва таҳрир кунед</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Файл</value>
@@ -7792,9 +7792,9 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Тасвирҳо|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ин модул қувваи иловагӣ талаб мекунад. Он метавонад рамзи худро дар дохили Voidstrapиҷро кунад, файлҳоро дар ҷузвдони худ нигоҳ дорад ё тирезаҳои вебро кушояд.
+    <value>Ин модул қувваи иловагӣ талаб мекунад. Он метавонад рамзи худро дар дохили MoonBloxиҷро кунад, файлҳоро дар ҷузвдони худ нигоҳ дорад ё тирезаҳои вебро кушояд.
 
- Voidstrapбарномаҳо, ҷузвдонҳои дигар ва вуруди Roblox-и шуморо блок мекунад, аммо ҳеҷ гуна муҳофизат комил нест. Танҳо агар шумо боварӣ дошта бошед, ки ин модулро кӣ сохтааст, идома диҳед. Ҳар вақте ки модул тағир меёбад, аз шумо боз пурсида мешавад.
+ MoonBloxбарномаҳо, ҷузвдонҳои дигар ва вуруди Roblox-и шуморо блок мекунад, аммо ҳеҷ гуна муҳофизат комил нест. Танҳо агар шумо боварӣ дошта бошед, ки ин модулро кӣ сохтааст, идома диҳед. Ҳар вақте ки модул тағир меёбад, аз шумо боз пурсида мешавад.
 
 иҷозат диҳед?</value>
   </data>
@@ -7997,7 +7997,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Муҳаррики Spotify кай бояд оғоз шавад?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Интихоб кунед, ки Voidstrap плеери дохилиро кай оғоз мекунад. Тугмаи Оғоз ҳамеша онро оғоз мекунад.</value>
+    <value>Интихоб кунед, ки MoonBlox плеери дохилиро кай оғоз мекунад. Тугмаи Оғоз ҳамеша онро оғоз мекунад.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Танҳо вақте ки ман тугмаи Оғозро пахш мекунам</value>
@@ -8009,7 +8009,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Вақте ки ман плеери мусиқиро мекушоям</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Вақте ки Voidstrap оғоз мешавад</value>
+    <value>Вақте ки MoonBlox оғоз мешавад</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Ист плеери дохилиро мепӯшад ва ҳар гуна мусиқии Spotify-ро, ки он навозанд, қатъ мекунад.</value>
@@ -8054,7 +8054,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Spotify-ро оғоз кунед</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit васеъкунандаи алфа барои Voidstrap аст ва кор дар он ҳоло идома дорад.</value>
+    <value>Void Edit васеъкунандаи алфа барои MoonBlox аст ва кор дар он ҳоло идома дорад.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Кушодани сабтҳо дар Void Edit</value>
@@ -8288,7 +8288,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Пеш аз баҳо додан ин бозиро бозӣ кунед</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Барои овоз додан ба ҳисоби Roblox-и худ дар Voidstrap ворид шавед</value>
+    <value>Барои овоз додан ба ҳисоби Roblox-и худ дар MoonBlox ворид шавед</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Ба поён гузаронед</value>
@@ -8426,10 +8426,10 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Танзимоти {0} ро интихоб кунед</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Аз {2} {0} танзимот ва {1} FastFlags ворид шуд. {3} танзимот дар Voidstrap танзими мувофиқ надоштанд.</value>
+    <value>Аз {2} {0} танзимот ва {1} FastFlags ворид шуд. {3} танзимот дар MoonBlox танзими мувофиқ надоштанд.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ин танзимот ҳангоми насби Voidstrap татбиқ мешаванд.</value>
+    <value>Ин танзимот ҳангоми насби MoonBlox татбиқ мешаванд.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Танзимотро ворид кардан ғайриимкон шуд: {0}</value>
@@ -8458,7 +8458,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Маълумоти бештар</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Voidstrap-ро пайгирӣ кунед, кӯмак гиред ва лоиҳаро дастгирӣ намоед.</value>
+    <value>MoonBlox-ро пайгирӣ кунед, кӯмак гиред ва лоиҳаро дастгирӣ намоед.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>дустон</value>
@@ -8536,7 +8536,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Дӯстон барои нишон додан нест</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Барои дидани дӯстони худ ба Roblox дар Voidstrap ворид шавед</value>
+    <value>Барои дидани дӯстони худ ба Roblox дар MoonBlox ворид шавед</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ҷавоб надод, пас аз лаҳзаи дигар кӯшиш кунед</value>
@@ -8725,7 +8725,7 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>Ҳангоми пайвастшавӣ нишонаи бозиро истифода баред</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Дар равзанаи оғоз ба ҷои нишонаи Voidstrap нишонаи бозиеро, ки ба он пайваст мешавед, нишон диҳед.</value>
+    <value>Дар равзанаи оғоз ба ҷои нишонаи MoonBlox нишонаи бозиеро, ки ба он пайваст мешавед, нишон диҳед.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Пинҳон кардани навори сарлавҳа дар экрани пурра</value>
@@ -8749,14 +8749,14 @@ Voidstrap пеш аз насб кардани он ҳар як файлро бо
     <value>FastFlags-и шумо Roblox-ро Vulkan бартарӣ медиҳад, аммо Roblox VR танҳо бо DirectX 11 кор мекунад. Ба ҳар ҳол дар VR оғоз кунед?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap SteamVR-ро тавассути Steam насб мекунад ва Roblox-ро дар гӯшмонаки шумо оғоз мекунад, аммо баъзе хусусиятҳои Voidstrap наметавонанд ба SteamVR дастрас шаванд:
+    <value>MoonBlox SteamVR-ро тавассути Steam насб мекунад ва Roblox-ро дар гӯшмонаки шумо оғоз мекунад, аммо баъзе хусусиятҳои MoonBlox наметавонанд ба SteamVR дастрас шаванд:
 
 • Дар дохили гӯшмонак қабатҳо ба монанди ҳисобкунаки FPS, кроссшер, зарбаҳои клавиатура ва маълумоти сервер нишон дода намешаванд.
 • RiShade ва дигар шейдерҳо дар VR татбиқ намешаванд
 • Ҳаракати дукарата, Snap Tap ва контролери виртуалӣ бо контроллерҳои VR кор намекунанд
 • Муҳофизати сатри унвон, танзими тиреза ва имконоти пурраи экран танҳо ба оинаи мизи корӣ таъсир мерасонад
 • Қулфи FPS татбиқ намешавад, гӯшмонаки шумо суръати чаҳорчӯбаро муқаррар мекунад
-• Танзимоти SteamVR, навсозиҳо ва қабатҳои худ аз ҷониби Steam идора карда мешаванд, на Voidstrap
+• Танзимоти SteamVR, навсозиҳо ва қабатҳои худ аз ҷониби Steam идора карда мешаванд, на MoonBlox
 
 SteamVR-ро ҳозир насб кунед?</value>
   </data>
@@ -9007,13 +9007,13 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Маҷбуран гузоштани сатҳи сифати FRM метавонад дар баъзе бозиҳо мушкилоти визуалӣ ба вуҷуд орад. Онро бо эҳтиёт истифода баред.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Рафтори равзанаи Voidstrap</value>
+    <value>Рафтори равзанаи MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Пас аз оғоз кардани Roblox равзанаи Voidstrap кушода монад</value>
+    <value>Пас аз оғоз кардани Roblox равзанаи MoonBlox кушода монад</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Пас аз пӯшидани Roblox Voidstrap-ро дубора кушодан</value>
+    <value>Пас аз пӯшидани Roblox MoonBlox-ро дубора кушодан</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Литсензияи GNU GPL 3.0</value>
@@ -9151,7 +9151,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Роблокс-ро фаъол созед</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox ва Voidstrap метавонанд ҳангоми фаъол кардани ҳарду фикру мулоҳизаҳои контроллерии якдигарро аз нав нависанд.</value>
+    <value>Roblox ва MoonBlox метавонанд ҳангоми фаъол кардани ҳарду фикру мулоҳизаҳои контроллерии якдигарро аз нав нависанд.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Вибрацияи контроллер ва триггерҳои мутобиқшавандаро танзим кунед.</value>
@@ -9169,7 +9169,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Боргирӣ метавонад вақти зиёд гирад</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Вақте ки Roblox оғоз мешавад, Voidstrap-ро кушода нигоҳ доред, ҳангоми пӯшидани Roblox онро дар саҳифаи асосӣ боз кунед ё ҳардуро иҷро кунед.</value>
+    <value>Вақте ки Roblox оғоз мешавад, MoonBlox-ро кушода нигоҳ доред, ҳангоми пӯшидани Roblox онро дар саҳифаи асосӣ боз кунед ё ҳардуро иҷро кунед.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Генерал</value>
@@ -9388,7 +9388,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Бемаҳдуд</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Муҳаррики баландсифати Voidstrap (талафоти сифр)</value>
+    <value>Муҳаррики баландсифати MoonBlox (талафоти сифр)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Муҳаррики баландсифатро фаъол созед</value>
@@ -9415,7 +9415,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Буферкунии сегонаи паёмдони почтаро бидуни таваққуфгоҳи VSync истифода мебарад ва навбатдории чаҳорчӯбаи қаблан пешниҳодшудаи NVIDIA-ро то 1 кадр маҳдуд мекунад.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux сессия ва намоиш</value>
+    <value>MoonBlox Linux сессия ва намоиш</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Префикси фармони ихтиёрӣ ба монанди mangohud ё gamemoderun ҳангоми оғозёбӣ дар пеши Mocktail ҷойгир карда мешавад.</value>
@@ -9445,7 +9445,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Фавран</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ба ин макон насб карда натавонист.
+    <value>MoonBlox ба ин макон насб карда натавонист.
 
 {0}
 
@@ -9536,16 +9536,16 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Sober хориҷ карда нашуд</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Барои илова кардани Roblox ва Voidstrap ба китобхонаи Steam-и худ ба Реҷаи Мизи корӣ гузаред, Steam ҳангоми навсозӣ кардани китобхонаи он бояд як лаҳза баста шавад.</value>
+    <value>Барои илова кардани Roblox ва MoonBlox ба китобхонаи Steam-и худ ба Реҷаи Мизи корӣ гузаред, Steam ҳангоми навсозӣ кардани китобхонаи он бояд як лаҳза баста шавад.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Roblox ва Voidstrap-ро ба китобхонаи Steam-и худ бо асарҳои санъат илова мекунад, то онҳо аз Ҳолати бозӣ дар SteamOS ва Steam Deck кушода шаванд.</value>
+    <value>Roblox ва MoonBlox-ро ба китобхонаи Steam-и худ бо асарҳои санъат илова мекунад, то онҳо аз Ҳолати бозӣ дар SteamOS ва Steam Deck кушода шаванд.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Дастрасии дастрасӣ омода аст. Snap Tap танҳо калидҳои ҷуфтшударо ҳангоми тамаркузи Roblox тағир медиҳад.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Voidstrap-ро дар Танзимоти система, Махфият ва Амният, Дастрасӣ фаъол созед. Ба ин ҷо баргардед ва пас аз додани дастрасӣ Snap Tap -ро фаъол созед.</value>
+    <value>MoonBlox-ро дар Танзимоти система, Махфият ва Амният, Дастрасӣ фаъол созед. Ба ин ҷо баргардед ва пас аз додани дастрасӣ Snap Tap -ро фаъол созед.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Дастрасиро як маротиба диҳед, то Snap Tap тавонад клавиатураро дар ҳоле, ки Roblox тамаркуз мекунад, ба даст орад.</value>
@@ -9563,7 +9563,7 @@ SteamVR-ро ҳозир насб кунед?</value>
     <value>Клавиатура ёфт нашуд</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap ҳанӯз клавиатураи шуморо истифода бурда наметавонад</value>
+    <value>MoonBlox ҳанӯз клавиатураи шуморо истифода бурда наметавонад</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Ҳозир ба клавиатура дастрасӣ диҳед? Паролатон як бор пурсида мешавад.</value>
@@ -10005,7 +10005,7 @@ RiShade фаъол карда шавад?</value>
     <value>Тасвири заминаро интихоб кунед</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Ҷойи нави насби Voidstrap-ро интихоб кунед</value>
+    <value>Ҷойи нави насби MoonBlox-ро интихоб кунед</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Бор кардани модҳо аз {0}</value>
@@ -10059,7 +10059,7 @@ RiShade фаъол карда шавад?</value>
     <value>Кӯчонида мешавад</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Ҷузвдони VoidstrapClient-и худро ёбед</value>
+    <value>Ҷузвдони MoonBloxClient-и худро ёбед</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Ҷузвдони лоиҳаи Rojo-ро интихоб кунед</value>
@@ -10068,7 +10068,7 @@ RiShade фаъол карда шавад?</value>
     <value>Roblox ҳоло текстураҳои худро нигоҳ медорад, зеро Fast Flags хомӯш аст ё танҳо ба Roblox Studio дахл дорад.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap оғоз мешавад</value>
+    <value>MoonBlox оғоз мешавад</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Садои махсуси маргро интихоб кунед</value>
@@ -10239,7 +10239,7 @@ RiShade фаъол карда шавад?</value>
     <value>ReShade ба гузаришҳои рендери Vulkan-и Roblox пайваст шуда, буфери амиқиро бо тасвирҳои swapchain мегирад, бинобар ин эффектҳои амиқӣ бе дахл ба шейдерҳои Roblox кор мекунанд.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap бори аввал фаъол кардан бастаи расмии шейдерҳои ReShade-ро зеркашӣ мекунад. Эффектҳоро дар поён интихоб кунед, онҳо дар оғози навбатии Roblox татбиқ мешаванд. Дар бозӣ барои кушодани менюи ReShade Home ва барои фаъол ё хомӯш кардани эффектҳо Scroll Lock-ро пахш кунед.</value>
+    <value>MoonBlox бори аввал фаъол кардан бастаи расмии шейдерҳои ReShade-ро зеркашӣ мекунад. Эффектҳоро дар поён интихоб кунед, онҳо дар оғози навбатии Roblox татбиқ мешаванд. Дар бозӣ барои кушодани менюи ReShade Home ва барои фаъол ё хомӯш кардани эффектҳо Scroll Lock-ро пахш кунед.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Гирифтани амиқӣ</value>
@@ -10278,7 +10278,7 @@ RiShade фаъол карда шавад?</value>
     <value>Илҳом ва кредитҳо</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap бе лоиҳаҳо ва одамони дар зер мавҷудбуда вуҷуд надошт. Ташаккур ба ҳама.</value>
+    <value>MoonBlox бе лоиҳаҳо ва одамони дар зер мавҷудбуда вуҷуд надошт. Ташаккур ба ҳама.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Илҳом</value>
@@ -10317,7 +10317,7 @@ RiShade фаъол карда шавад?</value>
     <value>Аз ҷониби returnrqt, ки иҷозатномааш ҳифз шудааст.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Аз ҷониби lepoco, китобхонаи UI дар паси ҳар як тирезаи Voidstrap, ки тавассути штангаи шахсии мо истифода мешавад.</value>
+    <value>Аз ҷониби lepoco, китобхонаи UI дар паси ҳар як тирезаи MoonBlox, ки тавассути штангаи шахсии мо истифода мешавад.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>То crosire, вақти иҷрошавии шейдер RiShade иҷро мешавад.</value>
@@ -10359,10 +10359,10 @@ RiShade фаъол карда шавад?</value>
     <value>Амалҳои ҳисоб</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Аз Voidstrap хориҷ кунед</value>
+    <value>Аз MoonBlox хориҷ кунед</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ин вуруди захирашударо аз Voidstrap нест мекунад. Ҳисоби Roblox-и шумо тағир наёфтааст.</value>
+    <value>Ин вуруди захирашударо аз MoonBlox нест мекунад. Ҳисоби Roblox-и шумо тағир наёфтааст.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Муомилот</value>
@@ -10485,7 +10485,7 @@ RiShade фаъол карда шавад?</value>
     <value>Ҳангоми пӯшидан ба менюи оғозкунанда баргаштан</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Пӯшидани танзимот бо тугмаи Пӯшидан ё X шуморо ба ҷои баромадан ба менюи оғозкунандаи Voidstrap бармегардонад.</value>
+    <value>Пӯшидани танзимот бо тугмаи Пӯшидан ё X шуморо ба ҷои баромадан ба менюи оғозкунандаи MoonBlox бармегардонад.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Ягон контроллери DualSense ё Xbox дастрас нест. Якеро пайваст кунед ва агар банд бошад, дигар асбобҳои контроллерро пӯшед.</value>
@@ -10548,13 +10548,13 @@ RiShade фаъол карда шавад?</value>
     <value>Ҳама чиз омода аст</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap насб шуд. Roblox бори аввал, ки онро оғоз мекунед, бор карда мешавад.</value>
+    <value>MoonBlox насб шуд. Roblox бори аввал, ки онро оғоз мекунед, бор карда мешавад.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox низ дар ҳамин ҷо насб мешавад.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap танзимот ва модҳои худро дар ин ҷо нигоҳ медорад.</value>
+    <value>MoonBlox танзимот ва модҳои худро дар ин ҷо нигоҳ медорад.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>интихоб кардан</value>
@@ -10803,7 +10803,7 @@ RiShade фаъол карда шавад?</value>
     <value>Дар RoReview хатое рух дод, баъд аз лаҳзае боз кӯшиш кунед</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Барои истифодаи RoReview ба ҳисоби Roblox-и худ дар Voidstrap ворид шавед</value>
+    <value>Барои истифодаи RoReview ба ҳисоби Roblox-и худ дар MoonBlox ворид шавед</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Шарҳи худро нест мекунед? Ин амалро бекор кардан мумкин нест.</value>
@@ -11052,7 +11052,7 @@ RiShade фаъол карда шавад?</value>
     <value>Дар ин ҷо касе барои нишон додан нест.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Барои дидани дӯстон, нишонҳо ва ҳолати онлайн ба Roblox дар Voidstrap ворид шавед.</value>
+    <value>Барои дидани дӯстон, нишонҳо ва ҳолати онлайн ба Roblox дар MoonBlox ворид шавед.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Баъзе қисмҳои ин профил бор карда нашуданд.</value>
@@ -11082,7 +11082,7 @@ RiShade фаъол карда шавад?</value>
     <value>Огоҳиҳои ҳамроҳшавӣ фаъоланд</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Ҳар боре ки ин корбар ба ягон бозӣ ҳамроҳ мешавад, огоҳиномаи Voidstrap гиред. Ин ҳангоми кушода будани Voidstrap ё Roblox кор мекунад ва танҳо агар корбар бо шумо мубодила кунад, ки чӣ бозӣ мекунад.</value>
+    <value>Ҳар боре ки ин корбар ба ягон бозӣ ҳамроҳ мешавад, огоҳиномаи MoonBlox гиред. Ин ҳангоми кушода будани MoonBlox ё Roblox кор мекунад ва танҳо агар корбар бо шумо мубодила кунад, ки чӣ бозӣ мекунад.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Ба {0} ҳамроҳ шуд</value>
@@ -11097,6 +11097,6 @@ RiShade фаъол карда шавад?</value>
     <value>{0} ҳоло дар бозие нест, ки шумо ба он ҳамроҳ шуда тавонед.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Огоҳиномаҳои Voidstrap хомӯшанд. Барои гирифтани огоҳиҳои ҳамроҳшавӣ онҳоро дар Танзимотҳо фаъол кунед.</value>
+    <value>Огоҳиномаҳои MoonBlox хомӯшанд. Барои гирифтани огоҳиҳои ҳамроҳшавӣ онҳоро дар Танзимотҳо фаъол кунед.</value>
   </data>
 </root>

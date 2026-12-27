@@ -519,7 +519,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
     }
 
     private const string LaunchWithoutVoidstrapWarning =
-        "Roblox will open straight from your browser, without Voidstrap starting first. Launching from Voidstrap still updates Roblox and applies your mods, then Voidstrap closes as soon as Roblox starts.\n\n"
+        "Roblox will open straight from your browser, without MoonBlox starting first. Launching from MoonBlox still updates Roblox and applies your mods, then MoonBlox closes as soon as Roblox starts.\n\n"
         + "These stop working:\n"
         + "•  Overlays, including the FPS counter, crosshair, classic topbar and homepage background\n"
         + "•  RiShade shaders, anti aliasing, frame generation and fake fullscreen\n"
@@ -527,13 +527,13 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         + "•  Game history, server location and Smart Join\n"
         + "•  Custom window title, game icon and borderless window\n"
         + "•  Process priority and the other performance boosts\n"
-        + "•  Double movement, and Snap Tap while Voidstrap is closed\n"
+        + "•  Double movement, and Snap Tap while MoonBlox is closed\n"
         + "•  Custom integrations that open or close apps with Roblox\n"
         + "•  Multiple Roblox instances\n"
-        + "•  Roblox updates, so launch through Voidstrap now and then to update it\n"
+        + "•  Roblox updates, so launch through MoonBlox now and then to update it\n"
         + "•  Relaunching after a startup crash, and install compression\n"
-        + "•  The Voidstrap launch screen\n\n"
-        + "Your FastFlags and mods keep working as they were at your last launch through Voidstrap. New changes to them only apply after you launch through Voidstrap again.\n\n"
+        + "•  The MoonBlox launch screen\n\n"
+        + "Your FastFlags and mods keep working as they were at your last launch through MoonBlox. New changes to them only apply after you launch through MoonBlox again.\n\n"
         + "Turn this on?";
 
     public bool LaunchWithoutVoidstrap
@@ -576,7 +576,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
             App.Logger.WriteLine(
                 "ChannelViewModel::LaunchWithoutVoidstrap",
                 result.Succeeded
-                    ? (enabled ? "Game links now open Roblox directly" : "Game links open through Voidstrap again")
+                    ? (enabled ? "Game links now open Roblox directly" : "Game links open through MoonBlox again")
                     : "The game link handler could not be changed: " + result.Failure?.Message
             );
             if (
@@ -587,7 +587,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
                 )
             )
                 Frontend.ShowMessageBox(
-                    "Roblox is not installed yet. Launch it once through Voidstrap, after that it opens without Voidstrap.",
+                    "Roblox is not installed yet. Launch it once through MoonBlox, after that it opens without MoonBlox.",
                     MessageBoxImage.Information
                 );
             return;
@@ -595,7 +595,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         WindowsRegistry.RegisterPlayer();
         if (enabled && WindowsRegistry.DirectPlayerExecutable() == null)
             Frontend.ShowMessageBox(
-                "Roblox is not installed yet. Launch it once through Voidstrap, after that it opens without Voidstrap.",
+                "Roblox is not installed yet. Launch it once through MoonBlox, after that it opens without MoonBlox.",
                 MessageBoxImage.Information
             );
     }
@@ -1097,7 +1097,7 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         OpenFolderDialog openFolderDialog = new OpenFolderDialog { Title = Strings.Ui_ChooseInstallLocation, Multiselect = false };
         if (openFolderDialog.ShowDialog() == true && !string.IsNullOrWhiteSpace(openFolderDialog.FolderName))
         {
-            InstallLocationText = MaskUserName(Path.Combine(openFolderDialog.FolderName, "Voidstrap"));
+            InstallLocationText = MaskUserName(Path.Combine(openFolderDialog.FolderName, "MoonBlox"));
         }
     }
 
@@ -1108,11 +1108,11 @@ public partial class ChannelViewModel : INotifyPropertyChanged, IDisposable
         {
             if (string.Equals(text.TrimEnd('\\'), Paths.Base.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase))
             {
-                Frontend.ShowMessageBox("Voidstrap is already installed at that location.", MessageBoxImage.Asterisk);
+                Frontend.ShowMessageBox("MoonBlox is already installed at that location.", MessageBoxImage.Asterisk);
             }
             else if (
                 Frontend.ShowMessageBox(
-                    "Voidstrap will be moved to:\n"
+                    "MoonBlox will be moved to:\n"
                         + text
                         + "\n\nIt will restart automatically when done. Close Roblox first if it is running.\n\nContinue?",
                     MessageBoxImage.Question,

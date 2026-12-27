@@ -90,7 +90,7 @@ public partial class ActivityWatcher : IDisposable
     [GeneratedRegex("Server Prefix: \\S*?_(\\d{8}T\\d{6})Z_RCC_", RegexOptions.CultureInvariant)]
     private static partial Regex ServerPrefixPattern { get; }
 
-    [GeneratedRegex("\\[(?:Bloxstrap|Corestrap|Voidstrap)RPC\\] (.*)", RegexOptions.CultureInvariant)]
+    [GeneratedRegex("\\[(?:Bloxstrap|Corestrap|MoonBlox)RPC\\] (.*)", RegexOptions.CultureInvariant)]
     private static partial Regex RpcPayloadPattern { get; }
 
     [GeneratedRegex("(added|removed): (.*) ([0-9]+)\\s*$", RegexOptions.CultureInvariant)]

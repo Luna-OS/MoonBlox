@@ -138,14 +138,14 @@ internal static class LinuxFlatpakScope
                 moved += group.Count;
                 App.Logger.WriteLine(
                     LogIdent,
-                    $"The app that opened Voidstrap (pid {root}) was placed in the Voidstrap scope by Flatpak, moved {group.Count} of its processes to {unit} so system monitors stop counting it as Voidstrap"
+                    $"The app that opened MoonBlox (pid {root}) was placed in the MoonBlox scope by Flatpak, moved {group.Count} of its processes to {unit} so system monitors stop counting it as MoonBlox"
                 );
             }
             else
             {
                 App.Logger.WriteLine(
                     LogIdent,
-                    $"The app that opened Voidstrap (pid {root}) shares the Voidstrap scope and could not be moved out: "
+                    $"The app that opened MoonBlox (pid {root}) shares the MoonBlox scope and could not be moved out: "
                         + (result?.StandardError.Trim() ?? "busctl is unavailable")
                 );
             }

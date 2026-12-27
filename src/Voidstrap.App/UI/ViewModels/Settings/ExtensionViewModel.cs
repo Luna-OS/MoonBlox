@@ -25,7 +25,7 @@ namespace Voidstrap.UI.Elements.Settings.Pages
         private static HttpClient CreateClient()
         {
             var http = Voidstrap.Utility.VpnHttpClient.Create(TimeSpan.FromMinutes(10));
-            http.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+            http.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
             return http;
         }
 
@@ -286,7 +286,7 @@ namespace Voidstrap.UI.Elements.Settings.Pages
         private bool StudioPluginVisible =>
             ShowType(TypeStudio)
             && MatchesSearch(
-                "Voidstrap Studio plugin panel Discord rich presence rpc place script mode selection Roblox Studio Extensions"
+                "MoonBlox Studio plugin panel Discord rich presence rpc place script mode selection Roblox Studio Extensions"
             );
 
         private bool AnyCardVisible =>

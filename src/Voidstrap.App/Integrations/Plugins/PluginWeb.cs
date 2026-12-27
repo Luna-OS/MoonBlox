@@ -232,7 +232,7 @@ internal static partial class PluginWeb
             _hostXid = _host == null ? 0 : (uint)Voidstrap.Platform.Linux.LinuxWindowInterop.FindOwnWindowByTitle(_host.Title ?? "");
             if (_host == null || _hostXid == 0)
             {
-                App.Logger.WriteLine(LOG_IDENT, _mod + ": the Voidstrap window could not be found for the docked page");
+                App.Logger.WriteLine(LOG_IDENT, _mod + ": the MoonBlox window could not be found for the docked page");
                 _failed();
                 return;
             }
@@ -267,7 +267,7 @@ internal static partial class PluginWeb
             _childXid = surface == IntPtr.Zero ? 0 : Voidstrap.UI.LinuxWebKitInterop.gdk_x11_window_get_xid(surface);
             if (_childXid == 0 || Voidstrap.UI.LinuxWebPanel.Display == IntPtr.Zero)
             {
-                App.Logger.WriteLine(LOG_IDENT, _mod + ": the docked page could not be placed in the Voidstrap window");
+                App.Logger.WriteLine(LOG_IDENT, _mod + ": the docked page could not be placed in the MoonBlox window");
                 Dispatcher.BeginInvoke(_failed);
                 return;
             }
@@ -447,7 +447,7 @@ internal static partial class PluginWeb
             return OpenDocked(new PluginWebDock.Request(request.Mod, request.Title, request.Width, failed => new LinuxDockSurface(request.Mod, request.Hosts, request.Url, request.Scripts, failed)));
         Track(request.Mod);
         Voidstrap.UI.LinuxWebPanel.Post(() => OpenLinux(request));
-        App.Logger.WriteLine("VoidstrapMods", request.Mod + ": opened a web window");
+        App.Logger.WriteLine("MoonBloxMods", request.Mod + ": opened a web window");
         return Opened(docked: false);
     }
 
@@ -542,7 +542,7 @@ internal static partial class PluginWeb
         }
         if (allowed)
             return false;
-        App.Logger.WriteLine("VoidstrapMods", mod + ": blocked a web window navigation, popup or download");
+        App.Logger.WriteLine("MoonBloxMods", mod + ": blocked a web window navigation, popup or download");
         Voidstrap.UI.LinuxWebKitInterop.webkit_policy_decision_ignore(decision);
         return true;
     }
@@ -672,7 +672,7 @@ internal static partial class PluginWeb
             {
                 e.Cancel = true;
                 if (_blockedLogs++ < 5)
-                    App.Logger.WriteLine("VoidstrapMods", _mod + ": blocked a web window navigation to a host outside its list");
+                    App.Logger.WriteLine("MoonBloxMods", _mod + ": blocked a web window navigation to a host outside its list");
             }
         }
 
@@ -704,7 +704,7 @@ internal static partial class PluginWeb
         private void OnDownload(object? sender, CoreWebView2DownloadStartingEventArgs e)
         {
             e.Cancel = true;
-            App.Logger.WriteLine("VoidstrapMods", _mod + ": blocked a download in a web window");
+            App.Logger.WriteLine("MoonBloxMods", _mod + ": blocked a download in a web window");
         }
 
         private void OnPermission(object? sender, CoreWebView2PermissionRequestedEventArgs e) => e.State = CoreWebView2PermissionState.Deny;
@@ -929,7 +929,7 @@ internal static partial class PluginWeb
                 window.Show();
             })
         );
-        App.Logger.WriteLine("VoidstrapMods", mod + ": opened a web window");
+        App.Logger.WriteLine("MoonBloxMods", mod + ": opened a web window");
         return Opened(docked: false);
     }
 

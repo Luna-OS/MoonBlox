@@ -43,7 +43,7 @@ public static unsafe partial class LinuxPcmPlayback
                 MinimumRequest = uint.MaxValue,
                 FragmentSize = uint.MaxValue
             };
-            stream = Open(0, "Voidstrap", Playback, 0, streamName, in format, 0, in buffer, out _);
+            stream = Open(0, "MoonBlox", Playback, 0, streamName, in format, 0, in buffer, out _);
             if (stream == 0)
                 return false;
 

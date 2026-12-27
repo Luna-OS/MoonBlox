@@ -2,7 +2,7 @@ namespace Voidstrap.Utility;
 
 public static class SkyboxImageConverter
 {
-    public const string CustomPackName = "Voidstrap Custom";
+    public const string CustomPackName = "MoonBlox Custom";
 
     private static readonly Dictionary<string, string> FaceNames = new(StringComparer.OrdinalIgnoreCase)
     {

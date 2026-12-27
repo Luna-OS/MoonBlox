@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Το Voidstrap δεν μπόρεσε να αφαιρέσει την εναπομείνασα δρομολόγηση AssetWarp από το αρχείο κεντρικών υπολογιστών Windows. Το Roblox δεν θα μπορεί να φορτώσει υφές ή άλλα στοιχεία μέχρι να καταργηθεί. Εκτελέστε το Voidstrap ως διαχειριστής για να το διαγράψετε.</value>
+    <value>Το MoonBlox δεν μπόρεσε να αφαιρέσει την εναπομείνασα δρομολόγηση AssetWarp από το αρχείο κεντρικών υπολογιστών Windows. Το Roblox δεν θα μπορεί να φορτώσει υφές ή άλλα στοιχεία μέχρι να καταργηθεί. Εκτελέστε το MoonBlox ως διαχειριστής για να το διαγράψετε.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Το Roblox έχει επιδιορθώσει το Fleasion και το AssetWarp, επομένως δεν λειτουργούν πλέον. Το Voidstrap καταργεί τώρα ό,τι έχει απομείνει από το AssetWarp στο σύστημά σας, συμπεριλαμβανομένων των ρυθμίσεων, της προσωρινής μνήμης και του πιστοποιητικού ασφαλείας. Το
+    <value>Το Roblox έχει επιδιορθώσει το Fleasion και το AssetWarp, επομένως δεν λειτουργούν πλέον. Το MoonBlox καταργεί τώρα ό,τι έχει απομείνει από το AssetWarp στο σύστημά σας, συμπεριλαμβανομένων των ρυθμίσεων, της προσωρινής μνήμης και του πιστοποιητικού ασφαλείας. Το
 
 ΤοWindows θα σας ζητήσει να επιβεβαιώσετε τη διαγραφή του πιστοποιητικού στη συνέχεια. Κάντε κλικ στο Ναι για να ολοκληρώσετε την εκκαθάριση, ώστε το Roblox να συνεχίσει να λειτουργεί κανονικά.</value>
   </data>
@@ -129,22 +129,22 @@
     <value>Σύμφωνα με τη Roblox, η εκτέλεση περισσότερων από ενός Roblox ταυτόχρονα παραβιάζει τους Όρους Χρήσης της. Ο λογαριασμός σας μπορεί να υποστεί κυρώσεις για αυτό.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Ξεκίνησε ένα δεύτερο Roblox, οπότε το Voidstrap το έκλεισε.</value>
+    <value>Ξεκίνησε ένα δεύτερο Roblox, οπότε το MoonBlox το έκλεισε.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Εκτελούνται περισσότερα από ένα Roblox. Κλείστε το επιπλέον.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Το Voidstrap δεν ξεκίνησε το {0} επειδή μπορεί να ανοίξει ένα δεύτερο Roblox.</value>
+    <value>Το MoonBlox δεν ξεκίνησε το {0} επειδή μπορεί να ανοίξει ένα δεύτερο Roblox.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Πρέπει πρώτα να εγκαταστήσετε το Voidstrap πριν απεγκαταστήσετε.</value>
+    <value>Πρέπει πρώτα να εγκαταστήσετε το MoonBlox πριν απεγκαταστήσετε.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Το Voidstrap δεν έχει αρκετό χώρο στο δίσκο για λήψη και εγκατάσταση του Roblox. Απελευθερώστε λίγο χώρο στο δίσκο και δοκιμάστε ξανά.</value>
+    <value>Το MoonBlox δεν έχει αρκετό χώρο στο δίσκο για λήψη και εγκατάσταση του Roblox. Απελευθερώστε λίγο χώρο στο δίσκο και δοκιμάστε ξανά.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Εφαρμογή τροποποιήσεων Voidstrap...</value>
+    <value>Εφαρμογή τροποποιήσεων MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Διαμόρφωση {product}...</value>
@@ -337,10 +337,10 @@
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Το Voidstrap απεγκαταστάθηκε με επιτυχία</value>
+    <value>Το MoonBlox απεγκαταστάθηκε με επιτυχία</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Το Roblox εκτελείται αυτήν τη στιγμή, αλλά πρέπει να κλείσει πριν απεγκαταστήσετε το Voidstrap. Θέλετε να κλείσετε το Roblox τώρα;</value>
+    <value>Το Roblox εκτελείται αυτήν τη στιγμή, αλλά πρέπει να κλείσει πριν απεγκαταστήσετε το MoonBlox. Θέλετε να κλείσετε το Roblox τώρα;</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Το Roblox απαιτεί τη χρήση στοιχείων Windows Media Foundation. Φαίνεται ότι σας λείπουν, πιθανότατα επειδή χρησιμοποιείτε μια N έκδοση του Windows. Εγκαταστήστε τα πρώτα και μετά εκκινήστε το Roblox.</value>
@@ -488,7 +488,7 @@
     <value>Δεν ήταν δυνατή η συμμετοχή σε αυτόν τον διακομιστή</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Συνδεθείτε μέσω Ρυθμίσεις &gt; Αντιστοιχία διακομιστή, ώστε το Voidstrap να μπορεί να βρει πού βρίσκεται κάθε διακομιστής</value>
+    <value>Συνδεθείτε μέσω Ρυθμίσεις &gt; Αντιστοιχία διακομιστή, ώστε το MoonBlox να μπορεί να βρει πού βρίσκεται κάθε διακομιστής</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Δεν ήταν δυνατή η εύρεση της τοποθεσίας σας, επομένως οι διακομιστές δεν μπορούν να ταξινομηθούν με ping</value>
@@ -557,7 +557,7 @@
     <value>Σφάλμα συνδεσιμότητας</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Το Voidstrap δεν μπορεί να συνδεθεί στο {0}</value>
+    <value>Το MoonBlox δεν μπορεί να συνδεθεί στο {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@
     <value>Παρουσιάστηκε μια εξαίρεση κατά την εκτέλεση του Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Ελέγξτε πρώτα το [Voidstrap Wiki]({0}) για να δείτε εάν αυτό το πρόβλημα έχει ήδη αντιμετωπιστεί με μια επιδιόρθωση.
+    <value>Ελέγξτε πρώτα το [MoonBlox Wiki]({0}) για να δείτε εάν αυτό το πρόβλημα έχει ήδη αντιμετωπιστεί με μια επιδιόρθωση.
 
 Εάν όχι, τότε αναφέρετε αυτήν την εξαίρεση μέσω ενός [ θέματοςGitHub ]({1}) μαζί με ένα αντίγραφο του αρχείου καταγραφής που δημιουργήθηκε.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Εξαίρεση Voidstrap</value>
+    <value>Εξαίρεση MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Εθιμο</value>
@@ -587,10 +587,10 @@
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Κλασικό)</value>
+    <value>MoonBlox (Κλασικό)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Γυαλί)</value>
+    <value>MoonBlox (Γυαλί)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Legacy (2008 - 2011)</value>
@@ -710,13 +710,13 @@
     <value>Μπλε</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Το Voidstrap έχει αναβαθμιστεί σε νέα έκδοση</value>
+    <value>Το MoonBlox έχει αναβαθμιστεί σε νέα έκδοση</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Η έκδοση του Voidstrap που έχετε κυκλοφορήσει είναι διαφορετική από την έκδοση που έχετε εγκαταστήσει αυτήν τη στιγμή.
+    <value>Η έκδοση του MoonBlox που έχετε κυκλοφορήσει είναι διαφορετική από την έκδοση που έχετε εγκαταστήσει αυτήν τη στιγμή.
 Θα θέλατε να αναβαθμίσετε την τρέχουσα εγκατεστημένη έκδοση;</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@
     <value>Λάβετε υπόψη ότι δεν θα εφαρμοστούν αμέσως όλες οι αλλαγές σας μέχρι να κλείσετε όλες τις ανοιχτές παρουσίες Roblox.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Το Voidstrap εκτελείται ήδη</value>
+    <value>Το MoonBlox εκτελείται ήδη</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@
     <value>Τίτλος</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Διαμορφώστε πώς πρέπει να φαίνεται το Voidstrap.</value>
+    <value>Διαμορφώστε πώς πρέπει να φαίνεται το MoonBlox.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Παγκόσμιο θέμα</value>
@@ -808,13 +808,13 @@
     <value>Εμφάνιση</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Το Voidstrap θα ελέγχει και θα ενημερώνεται αυτόματα κατά την εκκίνηση του Roblox.</value>
+    <value>Το MoonBlox θα ελέγχει και θα ενημερώνεται αυτόματα κατά την εκκίνηση του Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Αυτόματη ενημέρωση Voidstrap</value>
+    <value>Αυτόματη ενημέρωση MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Διαμορφώστε τι πρέπει να κάνει το Voidstrap κατά την εκκίνηση του Roblox.</value>
+    <value>Διαμορφώστε τι πρέπει να κάνει το MoonBlox κατά την εκκίνηση του Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Το Roblox θα εγκατασταθεί νέο στην επόμενη κυκλοφορία.</value>
@@ -893,10 +893,10 @@
     <value>Αρχεία εικονιδίων</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Το Voidstrap δεν μπορεί να εγκατασταθεί εδώ. Επιλέξτε διαφορετική τοποθεσία ή χρησιμοποιήστε την προεπιλεγμένη τοποθεσία κάνοντας κλικ στο κουμπί επαναφοράς.</value>
+    <value>Το MoonBlox δεν μπορεί να εγκατασταθεί εδώ. Επιλέξτε διαφορετική τοποθεσία ή χρησιμοποιήστε την προεπιλεγμένη τοποθεσία κάνοντας κλικ στο κουμπί επαναφοράς.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Ο φάκελος στον οποίο επιλέξατε να εγκαταστήσετε το Voidstrap υπάρχει ήδη και ΔΕΝ είναι κενός. Συνιστάται ανεπιφύλακτα η εγκατάσταση του Voidstrap στον δικό του ανεξάρτητο φάκελο.
+    <value>Ο φάκελος στον οποίο επιλέξατε να εγκαταστήσετε το MoonBlox υπάρχει ήδη και ΔΕΝ είναι κενός. Συνιστάται ανεπιφύλακτα η εγκατάσταση του MoonBlox στον δικό του ανεξάρτητο φάκελο.
 
 Προτείνεται η αλλαγή στην ακόλουθη τοποθεσία:
 {0}
@@ -909,7 +909,7 @@
     <value>Πρέπει να ορίσετε μια τοποθεσία εγκατάστασης</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Το Voidstrap δεν έχει πρόσβαση εγγραφής στη θέση εγκατάστασης που έχετε επιλέξει. Επιλέξτε άλλη τοποθεσία.</value>
+    <value>Το MoonBlox δεν έχει πρόσβαση εγγραφής στη θέση εγκατάστασης που έχετε επιλέξει. Επιλέξτε άλλη τοποθεσία.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Παρακολούθηση δραστηριότητας</value>
@@ -960,7 +960,7 @@
     <value>Μην πραγματοποιείτε έξοδο στην εφαρμογή επιφάνειας εργασίας</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Επιτρέπει στο Voidstrap να εντοπίσει ποιο παιχνίδι Roblox παίζετε. Ορισμένες λειτουργίες μπορεί να το απαιτούν.</value>
+    <value>Επιτρέπει στο MoonBlox να εντοπίσει ποιο παιχνίδι Roblox παίζετε. Ορισμένες λειτουργίες μπορεί να το απαιτούν.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Ενεργοποίηση παρακολούθησης δραστηριότητας</value>
@@ -1033,10 +1033,10 @@
     <value>Οι αλλαγές θα τεθούν σε ισχύ την επόμενη φορά που θα εκκινήσετε το Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Οι ρυθμίσεις Voidstrap αποθηκεύτηκαν!</value>
+    <value>Οι ρυθμίσεις MoonBlox αποθηκεύτηκαν!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Ρυθμίσεις Voidstrap</value>
+    <value>Ρυθμίσεις MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Επιλέξτε προτιμώμενη γλώσσα</value>
@@ -1061,7 +1061,7 @@
     <value>Γλώσσα αυτόματης μετάφρασης</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Μεταφράστε ολόκληρη τη διεπαφή Voidstrap σε οποιαδήποτε γλώσσα. Πρώτα χρησιμοποιούνται οι εγγενείς μεταφράσεις και το υπόλοιπο κείμενο μεταφράζεται ζωντανά.</value>
+    <value>Μεταφράστε ολόκληρη τη διεπαφή MoonBlox σε οποιαδήποτε γλώσσα. Πρώτα χρησιμοποιούνται οι εγγενείς μεταφράσεις και το υπόλοιπο κείμενο μεταφράζεται ζωντανά.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Νέα διεπαφή χρήστη)</value>
@@ -1070,7 +1070,7 @@
     <value>Rendering και Graphics</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Επιτρέψτε στο Voidstrap να διαχειρίζεται το Fast Flags</value>
+    <value>Επιτρέψτε στο MoonBlox να διαχειρίζεται το Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Η απενεργοποίηση αυτού θα αποτρέψει οτιδήποτε έχει ρυθμιστεί εδώ να εφαρμοστεί στο Roblox.</value>
@@ -1101,7 +1101,7 @@
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Δεν θα γραφτεί κανένα αρχείο καταγραφής για αυτήν την εκκίνηση επειδή το Voidstrap δεν μπορεί να γράψει στο φάκελο στο '{0}'</value>
+    <value>Δεν θα γραφτεί κανένα αρχείο καταγραφής για αυτήν την εκκίνηση επειδή το MoonBlox δεν μπορεί να γράψει στο φάκελο στο '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Αθέτηση</value>
@@ -1113,7 +1113,7 @@
     <value>Προεπιλογή συστήματος</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Πρόγραμμα εγκατάστασης Voidstrap</value>
+    <value>Πρόγραμμα εγκατάστασης MoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Καλωσόρισμα</value>
@@ -1144,7 +1144,7 @@
     <value>Εικονίδιο μενού Έναρξη</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Διαμορφώστε τις ρυθμίσεις του Voidstrap</value>
+    <value>Διαμορφώστε τις ρυθμίσεις του MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Προσαρμόστε όλα τα χαρακτηριστικά που έχει να προσφέρει</value>
@@ -1156,10 +1156,10 @@
     <value>Θα σας πέσει στην εφαρμογή επιφάνειας εργασίας μόλις ολοκληρωθούν όλα</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Απεγκαταστήστε το Voidstrap</value>
+    <value>Απεγκαταστήστε το MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Η απεγκατάσταση του Voidstrap θα το αφαιρέσει από το σύστημά σας και θα επαναφέρει την προεπιλεγμένη εφαρμογή εκκίνησης Roblox, εάν είναι ακόμα εγκατεστημένη. 
+    <value>Η απεγκατάσταση του MoonBlox θα το αφαιρέσει από το σύστημά σας και θα επαναφέρει την προεπιλεγμένη εφαρμογή εκκίνησης Roblox, εάν είναι ακόμα εγκατεστημένη. 
  
 Οτιδήποτε είναι κλειδωμένο ή χρησιμοποιείται θα καθαρίζεται αυτόματα μόλις απελευθερωθεί.</value>
   </data>
@@ -1167,7 +1167,7 @@
     <value>Διατηρήστε τις ρυθμίσεις και τα mod μου</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Θα διατηρηθούν εκεί όπου εγκαταστάθηκε το Voidstrap και θα αποκατασταθούν αυτόματα κατά την επανεγκατάσταση.</value>
+    <value>Θα διατηρηθούν εκεί όπου εγκαταστάθηκε το MoonBlox και θα αποκατασταθούν αυτόματα κατά την επανεγκατάσταση.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Απεγκατάσταση</value>
@@ -1176,16 +1176,16 @@
     <value>Εκκινήστε το Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Το Voidstrap δεν μπόρεσε να δημιουργήσει συντομεύσεις για το Desktop και το μενού Έναρξη. Δοκιμάστε να τα δημιουργήσετε αργότερα μέσω των ρυθμίσεων.</value>
+    <value>Το MoonBlox δεν μπόρεσε να δημιουργήσει συντομεύσεις για το Desktop και το μενού Έναρξη. Δοκιμάστε να τα δημιουργήσετε αργότερα μέσω των ρυθμίσεων.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Ελέγξτε πρώτα το [Voidstrap Wiki]({0}) για να δείτε εάν αυτό το πρόβλημα έχει ήδη αντιμετωπιστεί με μια επιδιόρθωση.
+    <value>Ελέγξτε πρώτα το [MoonBlox Wiki]({0}) για να δείτε εάν αυτό το πρόβλημα έχει ήδη αντιμετωπιστεί με μια επιδιόρθωση.
 
-Εάν όχι, τότε αναφέρετε αυτήν την εξαίρεση στους συντηρητές αυτού του πιρουνιού. ΜΗΝ το αναφέρετε στα ζητήματα GitHub του Voidstrap, καθώς πρόκειται για μια ανεπίσημη κατασκευή.</value>
+Εάν όχι, τότε αναφέρετε αυτήν την εξαίρεση στους συντηρητές αυτού του πιρουνιού. ΜΗΝ το αναφέρετε στα ζητήματα GitHub του MoonBlox, καθώς πρόκειται για μια ανεπίσημη κατασκευή.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Διαμορφώστε τον τρόπο με τον οποίο το Voidstrap μπορεί να ξεκινήσει εύκολα.</value>
+    <value>Διαμορφώστε τον τρόπο με τον οποίο το MoonBlox μπορεί να ξεκινήσει εύκολα.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Γενικός</value>
@@ -1215,7 +1215,7 @@
     <value>Περιμένετε να ολοκληρωθεί η απεγκατάσταση.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Σχετικά με το Voidstrap</value>
+    <value>Σχετικά με το MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Άδειες</value>
@@ -1225,7 +1225,7 @@
     <value>Μεταφραστές</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Η έκδοση του Voidstrap που έχετε κυκλοφορήσει είναι παλαιότερη από την έκδοση που έχετε εγκαταστήσει αυτήν τη στιγμή. Ενδέχεται να προκύψουν προβλήματα με το
+    <value>Η έκδοση του MoonBlox που έχετε κυκλοφορήσει είναι παλαιότερη από την έκδοση που έχετε εγκαταστήσει αυτήν τη στιγμή. Ενδέχεται να προκύψουν προβλήματα με το
 και οι ρυθμίσεις σας ενδέχεται να τροποποιηθούν. Συνιστάται επανεγκατάσταση.
 Είστε βέβαιοι ότι θέλετε να συνεχίσετε;</value>
   </data>
@@ -1257,9 +1257,9 @@
     <value>Δοκιμάστε ξανά αργότερα.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Το Voidstrap έχει εγκατασταθεί σε αυτήν τη θέση στο παρελθόν και εξακολουθεί να υπάρχει, ωστόσο το πρόγραμμα εγκατάστασης δεν μπορεί να αντικαταστήσει το παλιό εκτελέσιμο αρχείο. 
+    <value>Το MoonBlox έχει εγκατασταθεί σε αυτήν τη θέση στο παρελθόν και εξακολουθεί να υπάρχει, ωστόσο το πρόγραμμα εγκατάστασης δεν μπορεί να αντικαταστήσει το παλιό εκτελέσιμο αρχείο. 
  
-Διαγράψτε χειροκίνητα το Voidstrap.exe από τη θέση εγκατάστασης ή δοκιμάστε να επανεκκινήσετε το σύστημά σας και, στη συνέχεια, δοκιμάστε ξανά την εγκατάσταση.</value>
+Διαγράψτε χειροκίνητα το MoonBlox.exe από τη θέση εγκατάστασης ή δοκιμάστε να επανεκκινήσετε το σύστημά σας και, στη συνέχεια, δοκιμάστε ξανά την εγκατάσταση.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Μη διαθέσιμο</value>
@@ -1274,7 +1274,7 @@
     <value>Διαμορφώστε τις παραμέτρους της εφαρμογής, όπως η συμπεριφορά κλιμάκωσης DPI και [βελτιστοποιήσεις πλήρους οθόνης] ({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Το Roblox δεν έχει εγκατασταθεί ακόμη. Εκκινήστε το Roblox χρησιμοποιώντας το Voidstrap τουλάχιστον μία φορά πριν προσπαθήσετε να χρησιμοποιήσετε αυτήν την επιλογή.</value>
+    <value>Το Roblox δεν έχει εγκατασταθεί ακόμη. Εκκινήστε το Roblox χρησιμοποιώντας το MoonBlox τουλάχιστον μία φορά πριν προσπαθήσετε να χρησιμοποιήσετε αυτήν την επιλογή.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Είστε βέβαιοι ότι θέλετε να ακυρώσετε την εγκατάσταση;</value>
@@ -1292,10 +1292,10 @@
     <value>Εξαγωγή εικονιδίων Roblox σε φάκελο</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Σας επιτρέπει να χρησιμοποιείτε τη σειρά εικονιδίων Roblox του Voidstrap για τις συντομεύσεις σας. [Δείτε πώς.]({0})</value>
+    <value>Σας επιτρέπει να χρησιμοποιείτε τη σειρά εικονιδίων Roblox του MoonBlox για τις συντομεύσεις σας. [Δείτε πώς.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Το Voidstrap δεν μπορεί να γράψει στο μητρώο Windows. Ένα πρόγραμμα προστασίας από ιούς είναι πιθανό να παρεμβαίνει και να προκαλεί προβλήματα. Ελέγξτε για να βεβαιωθείτε ότι δεν υπάρχει κάτι που θα περιόριζε τη λειτουργία του Voidstrap.</value>
+    <value>Το MoonBlox δεν μπορεί να γράψει στο μητρώο Windows. Ένα πρόγραμμα προστασίας από ιούς είναι πιθανό να παρεμβαίνει και να προκαλεί προβλήματα. Ελέγξτε για να βεβαιωθείτε ότι δεν υπάρχει κάτι που θα περιόριζε τη λειτουργία του MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Επαναφέρετε τα πάντα στις προεπιλογές</value>
@@ -1355,7 +1355,7 @@
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Αλλάξτε τις ρυθμίσεις ανάπτυξης και εγκατάστασης για Roblox &amp; Voidstrap.</value>
+    <value>Αλλάξτε τις ρυθμίσεις ανάπτυξης και εγκατάστασης για Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Εκδοχή</value>
@@ -1406,7 +1406,7 @@
     <value>Μήνυμα</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Σας ευχαριστούμε που χρησιμοποιείτε το Bloxshade με το Voidstrap</value>
+    <value>Σας ευχαριστούμε που χρησιμοποιείτε το Bloxshade με το MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Η υποστήριξη Bloxshade έχει ενεργοποιηθεί</value>
@@ -1424,10 +1424,10 @@
     <value>Αντιγραφή κειμένου</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Η επιτάχυνση υλικού θα απενεργοποιηθεί την επόμενη φορά που θα ξεκινήσει το Voidstrap.</value>
+    <value>Η επιτάχυνση υλικού θα απενεργοποιηθεί την επόμενη φορά που θα ξεκινήσει το MoonBlox.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Η επιτάχυνση υλικού θα ενεργοποιηθεί ξανά την επόμενη φορά που θα ξεκινήσει το Voidstrap.</value>
+    <value>Η επιτάχυνση υλικού θα ενεργοποιηθεί ξανά την επόμενη φορά που θα ξεκινήσει το MoonBlox.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Τελευταίες ενημερώσεις και ανακοινώσεις</value>
@@ -1436,7 +1436,7 @@
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Διαμορφώστε τους χρόνους εκτέλεσης Linux Το Voidstrap εκκινεί το Roblox με. Το Sober εκτελεί τη συσκευή αναπαραγωγής, το Vinegar εκτελεί το Studio. Το Voidstrap αλλάζει μόνο τις επιλογές που παρακάμπτετε ρητά.</value>
+    <value>Διαμορφώστε τους χρόνους εκτέλεσης Linux Το MoonBlox εκκινεί το Roblox με. Το Sober εκτελεί τη συσκευή αναπαραγωγής, το Vinegar εκτελεί το Studio. Το MoonBlox αλλάζει μόνο τις επιλογές που παρακάμπτετε ρητά.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Χρησιμοποιήστε προεπιλογή Sober</value>
@@ -1544,7 +1544,7 @@
     <value>Καθαρή γραμματοσειρά</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Χρησιμοποιεί πιο ευκρινή απόδοση κειμένου μετά την επανεκκίνηση του Voidstrap.</value>
+    <value>Χρησιμοποιεί πιο ευκρινή απόδοση κειμένου μετά την επανεκκίνηση του MoonBlox.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Αδιαφάνεια κλίσης</value>
@@ -1569,7 +1569,7 @@
 
 Σύνδεση Roblox VNG για πρώτη φορά μετεγκατάσταση του λογαριασμού σας σε VNG. Roblox δηλώνει ότι δεν θα μπορείτε πλέον να χρησιμοποιείτε αυτόν τον λογαριασμό στο παγκόσμιο Roblox εφαρμογή.
 
-Αντιμετωπίστε αυτήν τη μετεγκατάσταση λογαριασμού ως μόνιμη. Voidstrap δεν μπορεί να το αναστρέψει. Απεγκατάσταση VNG ή η απενεργοποίηση αυτής της επιλογής δεν αποκαθιστά την καθολική πρόσβαση στον λογαριασμό. VNG λογαριασμοί και περιφερειακοί περιορισμοί.
+Αντιμετωπίστε αυτήν τη μετεγκατάσταση λογαριασμού ως μόνιμη. MoonBlox δεν μπορεί να το αναστρέψει. Απεγκατάσταση VNG ή η απενεργοποίηση αυτής της επιλογής δεν αποκαθιστά την καθολική πρόσβαση στον λογαριασμό. VNG λογαριασμοί και περιφερειακοί περιορισμοί.
 
 Η λήψη των αρχείων από μόνη της δεν μεταφέρει τον λογαριασμό σας. Η σύνδεση ή η εκκίνηση με έναν υπάρχοντα λογαριασμό μπορεί να εκθέσει αυτόν τον λογαριασμό σε μετεγκατάσταση.
 
@@ -1579,7 +1579,7 @@
     <value>Είσαι σίγουρος;</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Τελική προειδοποίηση: η σύνδεση στο Roblox VNG μπορεί να μετεγκαταστήσει οριστικά τον λογαριασμό σας και να καταργήσει την πρόσβαση στην παγκόσμια εφαρμογή Roblox. Το Voidstrap δεν μπορεί να το αντιστρέψει.
+    <value>Τελική προειδοποίηση: η σύνδεση στο Roblox VNG μπορεί να μετεγκαταστήσει οριστικά τον λογαριασμό σας και να καταργήσει την πρόσβαση στην παγκόσμια εφαρμογή Roblox. Το MoonBlox δεν μπορεί να το αντιστρέψει.
 
 Πληκτρολογήστε την ακριβή φράση που εμφανίζεται παρακάτω για να αποδεχτείτε αυτούς τους περιορισμούς και να συνεχίσετε.</value>
   </data>
@@ -1767,7 +1767,7 @@
     <value>Το crosshair έχει διαμορφωθεί, αλλά δεν βρέθηκε ούτε παράθυρο σταυρόνης ούτε ενεργό σταυρόνημα σύνθεσης σε αυτήν τη διαδικασία.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Τα στατιστικά έχουν ρυθμιστεί, αλλά δεν βρέθηκε παράθυρο στατιστικών στοιχείων σε αυτήν τη διαδικασία. Αυτό δεν αποδεικνύει αποτυχία δημιουργίας ούτε αποκλείει άλλη διαδικασία Voidstrap.</value>
+    <value>Τα στατιστικά έχουν ρυθμιστεί, αλλά δεν βρέθηκε παράθυρο στατιστικών στοιχείων σε αυτήν τη διαδικασία. Αυτό δεν αποδεικνύει αποτυχία δημιουργίας ούτε αποκλείει άλλη διαδικασία MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Ο πελάτης χωρίς σύνορα καλύπτει την οθόνη του</value>
@@ -1812,7 +1812,7 @@
     <value>Έγινε δειγματοληψία {0:HH:mm:ss.fff zzz}, ανανεώνεται κάθε δευτερόλεπτο και αλλάζει στο παράθυρο</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Αυτές οι μετρήσεις περιγράφουν αυτή τη διαδικασία Voidstrap. Το Windows που ανήκει σε άλλη διεργασία ενδέχεται να μην παρατίθεται στη λίστα.</value>
+    <value>Αυτές οι μετρήσεις περιγράφουν αυτή τη διαδικασία MoonBlox. Το Windows που ανήκει σε άλλη διεργασία ενδέχεται να μην παρατίθεται στη λίστα.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Επικάλυψη στατιστικών</value>
@@ -2054,7 +2054,7 @@
     <value>Αυτός ο ιδιωτικός διακομιστής δεν βρίσκεται στη λίστα διακομιστών που μπορεί να δει ο λογαριασμός σας, επομένως δεν είναι δυνατή η ανάγνωση του αριθμού των παικτών του.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Το Roblox μοιράζεται μόνο πλήθος προγραμμάτων αναπαραγωγής ιδιωτικών διακομιστών με συνδεδεμένο λογαριασμό. Συνδεθείτε στο Roblox στο Voidstrap για να το δείτε.</value>
+    <value>Το Roblox μοιράζεται μόνο πλήθος προγραμμάτων αναπαραγωγής ιδιωτικών διακομιστών με συνδεδεμένο λογαριασμό. Συνδεθείτε στο Roblox στο MoonBlox για να το δείτε.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Το Roblox δεν περιλαμβάνει δεσμευμένους διακομιστές που χρησιμοποιούνται για τηλεμεταφορές και πάρτι, επομένως ο αριθμός των παικτών τους δεν μπορεί να διαβαστεί.</value>
@@ -2087,7 +2087,7 @@
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Ιδιωτικοί Διακομιστές</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Ρυθμίσεις προφίλ</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Όνομα προφίλ</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Παράδειγμα: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Παράδειγμα: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Αποθήκευση προφίλ</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Αποθηκευμένα προφίλ</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Εφαρμογή προφίλ</value></data>
@@ -2099,8 +2099,8 @@
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η εφαρμογή του προφίλ και δεν ήταν δυνατή η επαναφορά των προηγούμενων ρυθμίσεων.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Αντικατάσταση του αποθηκευμένου προφίλ "{0}" με τις τρέχουσες ρυθμίσεις σας;</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Αποθηκεύτηκε "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Εφαρμογή "{0}"; Αυτό αντικαθιστά τις τρέχουσες ρυθμίσεις Voidstrap και FastFlagsκαι μετά ανοίγει ξανά τις ρυθμίσεις Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Το προφίλ εφαρμόστηκε. Επανεκκινήστε το Voidstrap για να ανανεώσετε όλες τις σελίδες ρυθμίσεων.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Εφαρμογή "{0}"; Αυτό αντικαθιστά τις τρέχουσες ρυθμίσεις MoonBlox και FastFlagsκαι μετά ανοίγει ξανά τις ρυθμίσεις MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Το προφίλ εφαρμόστηκε. Επανεκκινήστε το MoonBlox για να ανανεώσετε όλες τις σελίδες ρυθμίσεων.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Κάντε επανεκκίνηση τώρα</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Διαγραφή του αποθηκευμένου προφίλ "{0}"; Οι τρέχουσες ρυθμίσεις σας θα παραμείνουν ως έχουν.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Διαγράφηκε το "{0}".</value></data>
@@ -2132,7 +2132,7 @@
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>ΤοSwiftTunnel είναι εγγεγραμμένο αλλά λείπουν τα αρχεία εφαρμογών του. Απεγκαταστήστε το και εγκαταστήστε το ξανά για να το επιδιορθώσετε</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Η τελευταία έκδοση SwiftTunnel δεν έχει επαληθευμένο πρόγραμμα εγκατάστασης Windows για αυτόν τον υπολογιστή</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Επιλέξτε πού θα αποθηκεύονται τα δεδομένα Voidstrap</value>
+    <value>Επιλέξτε πού θα αποθηκεύονται τα δεδομένα MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Αυτό λειτουργεί μόνο στη σκοτεινή λειτουργία του Roblox.</value>
@@ -2183,10 +2183,10 @@
     <value>Απολύω</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Επανεκκινήστε το Voidstrap για να εφαρμόσετε αυτήν την αλλαγή.</value>
+    <value>Επανεκκινήστε το MoonBlox για να εφαρμόσετε αυτήν την αλλαγή.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Το Voidstrap αποθηκεύτηκε και κυκλοφόρησε το Roblox!</value>
+    <value>Το MoonBlox αποθηκεύτηκε και κυκλοφόρησε το Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Οι αλλαγές έχουν αποθηκευτεί.</value>
@@ -2207,7 +2207,7 @@
     <value>Είστε όλοι πιασμένοι</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Τα σφάλματα, τα σφάλματα και οι σημαντικές ενημερώσεις από το Voidstrap εμφανίζονται εδώ.</value>
+    <value>Τα σφάλματα, τα σφάλματα και οι σημαντικές ενημερώσεις από το MoonBlox εμφανίζονται εδώ.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Προς τα εμπρός</value>
@@ -2222,7 +2222,7 @@
     <value>Άνοιγμα φακέλου αρχείων καταγραφής</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap αρχεία καταγραφής</value>
+    <value>MoonBlox αρχεία καταγραφής</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox αρχεία καταγραφής</value>
@@ -2237,7 +2237,7 @@
     <value>Υποστήριξη Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Επανεκκινήστε το Voidstrap</value>
+    <value>Επανεκκινήστε το MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Βασικό φροντιστήριο</value>
@@ -2249,7 +2249,7 @@
     <value>Το Home εμφανίζει επιλεγμένα και προτεινόμενα παιχνίδια Roblox. Επιλέξτε Παίξτε σε ένα παιχνίδι για να το εκκινήσετε.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Χρησιμοποιήστε την πλαϊνή γραμμή για εναλλαγή μεταξύ των κύριων σελίδων ρυθμίσεων. Το Deployment ελέγχει τον τρόπο εκκίνησης του Roblox και το Appearance αλλάζει την εμφάνιση του Voidstrap.</value>
+    <value>Χρησιμοποιήστε την πλαϊνή γραμμή για εναλλαγή μεταξύ των κύριων σελίδων ρυθμίσεων. Το Deployment ελέγχει τον τρόπο εκκίνησης του Roblox και το Appearance αλλάζει την εμφάνιση του MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Χρησιμοποιήστε αυτό το κουμπί για να συμπτύξετε την πλαϊνή γραμμή σε εικονίδια ή να την επεκτείνετε για να εμφανιστούν τα ονόματα σελίδων.</value>
@@ -2258,7 +2258,7 @@
     <value>Η βιβλιοθήκη ομαδοποιεί τα παιχνίδια Roblox που έχετε αποθηκεύσει και παίξατε πρόσφατα. Ανοίξτε το από το μενού Σελίδες στην επάνω γραμμή.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Το Voidstrap Mods σάς επιτρέπει να περιηγηθείτε στα mods της κοινότητας. Χρησιμοποιήστε το μενού Σελίδες στην επάνω γραμμή για να επιστρέψετε εδώ.</value>
+    <value>Το MoonBlox Mods σάς επιτρέπει να περιηγηθείτε στα mods της κοινότητας. Χρησιμοποιήστε το μενού Σελίδες στην επάνω γραμμή για να επιστρέψετε εδώ.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Στην ενότητα «Mods», επιλέξτε «Προσαρμογή» και ανοίξτε το «Επικαλύψεις» για να προσαρμόσετε αυτά τα στοιχεία. Αποβάθρα συνεδρίας, φόντο αρχικής σελίδας, χρώμα οθόνης και εργαλεία παιχνιδιού.</value>
@@ -2363,7 +2363,7 @@
     <value>Εικόνα φόντου</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Εισαγάγετε μια εικόνα, ένα βίντεο ή ένα GIF ως φόντο Voidstrap.</value>
+    <value>Εισαγάγετε μια εικόνα, ένα βίντεο ή ένα GIF ως φόντο MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Σετ από τον φωτισμό εικόνας κατά την εισαγωγή. Μπορείτε να το αλλάξετε μετά.</value>
@@ -2375,7 +2375,7 @@
     <value>Εμφάνιση φόντου παντού</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Χρησιμοποιεί το φόντο πίσω από κάθε παράθυρο Voidstrap, όχι μόνο το κύριο.</value>
+    <value>Χρησιμοποιεί το φόντο πίσω από κάθε παράθυρο MoonBlox, όχι μόνο το κύριο.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Χιόνι</value>
@@ -2393,7 +2393,7 @@
     <value>Γωνίες παραθύρων</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Πόσο στρογγυλές είναι οι γωνίες κάθε παραθύρου Voidstrap.</value>
+    <value>Πόσο στρογγυλές είναι οι γωνίες κάθε παραθύρου MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Στρογγυλότητα γωνίας</value>
@@ -2417,13 +2417,13 @@
     <value>Φόντο παραθύρου</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Επιλέξτε το υλικό πίσω από τα παράθυρα Voidstrap.</value>
+    <value>Επιλέξτε το υλικό πίσω από τα παράθυρα MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Γραμματοσειρά εφαρμογής</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Αλλάξτε τη γραμματοσειρά που χρησιμοποιείται σε όλο το Voidstrap.</value>
+    <value>Αλλάξτε τη γραμματοσειρά που χρησιμοποιείται σε όλο το MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Επιλέξτε γραμματοσειρά...</value>
@@ -2678,7 +2678,7 @@
     <value>Διαχειριστής Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Επιλέξτε ένα skybox μία φορά. Το Voidstrap κατεβάζει και το εφαρμόζει με ασφάλεια κατά την εκκίνηση του Roblox.</value>
+    <value>Επιλέξτε ένα skybox μία φορά. Το MoonBlox κατεβάζει και το εφαρμόζει με ασφάλεια κατά την εκκίνηση του Roblox.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Προσαρμοσμένο skybox</value>
@@ -3197,7 +3197,7 @@
     <value>ΤαNVIDIA FFlags είναι μόνο για προχωρημένους χρήστες</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Αυτές οι ρυθμίσεις αλλάζουν το προφίλ προγράμματος οδήγησης NVIDIA με το οποίο εκτελείται το Roblox. Μια λανθασμένη τιμή μπορεί να μειώσει το FPSσας, να προσθέσει καθυστέρηση εισαγωγής, να προκαλέσει τραύλισμα, οπτικές δυσλειτουργίες ή σφάλματα και ακόμη και να σταματήσει την εκκίνηση του Roblox. Οι αλλαγές αποθηκεύονται στο πρόγραμμα οδήγησης NVIDIA, επομένως παραμένουν μετά το κλείσιμο ή την απεγκατάσταση του Voidstrap.</value>
+    <value>Αυτές οι ρυθμίσεις αλλάζουν το προφίλ προγράμματος οδήγησης NVIDIA με το οποίο εκτελείται το Roblox. Μια λανθασμένη τιμή μπορεί να μειώσει το FPSσας, να προσθέσει καθυστέρηση εισαγωγής, να προκαλέσει τραύλισμα, οπτικές δυσλειτουργίες ή σφάλματα και ακόμη και να σταματήσει την εκκίνηση του Roblox. Οι αλλαγές αποθηκεύονται στο πρόγραμμα οδήγησης NVIDIA, επομένως παραμένουν μετά το κλείσιμο ή την απεγκατάσταση του MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Για να τα αναιρέσετε, ανοίξτε το Advanced Editor και χρησιμοποιήστε το Reset NIP, το οποίο επαναφέρει κάθε ρύθμιση NVIDIA για το Roblox στην προεπιλογή του προγράμματος οδήγησης. Μόνο εάν δεν μπορείτε να τα επαναφέρετε εδώ, ενημερώστε ή επανεγκαταστήστε τα προγράμματα οδήγησης NVIDIA για να επαναφέρετε τις προεπιλογές.</value>
@@ -3230,7 +3230,7 @@
     <value>Καθαριστής</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Το Voidstrap θα αφαιρέσει παλιά δεδομένα για εξοικονόμηση χώρου</value>
+    <value>Το MoonBlox θα αφαιρέσει παλιά δεδομένα για εξοικονόμηση χώρου</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Πότε πρέπει να διαγραφούν τα αρχεία</value>
@@ -3251,10 +3251,10 @@
     <value>Τα παλιά αρχεία καταγραφής θα διαγραφούν.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap αρχεία καταγραφής</value>
+    <value>MoonBlox αρχεία καταγραφής</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Τα αρχεία καταγραφής Voidstrap θα διαγραφούν.</value>
+    <value>Τα αρχεία καταγραφής MoonBlox θα διαγραφούν.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Καθαρίστε την προσωρινή μνήμη Roblox</value>
@@ -3281,7 +3281,7 @@
     <value>Μειώστε τους πόρους όταν το Roblox δεν είναι εστιασμένο</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Καθιστώ ικανό</value>
@@ -3293,7 +3293,7 @@
     <value>Τι να συμμετάσχετε</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Πώς το Voidstrap επιλέγει μεταξύ των διακομιστών που βρίσκει</value>
+    <value>Πώς το MoonBlox επιλέγει μεταξύ των διακομιστών που βρίσκει</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Ρωτήστε πριν μετακινήσετε διακομιστές</value>
@@ -3311,7 +3311,7 @@
     <value>Προτιμώμενο κέντρο δεδομένων</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Το Voidstrap θα το δοκιμάζει πάντα πρώτα και θα επιστρέψει μόνο όταν δεν έχει χώρο</value>
+    <value>Το MoonBlox θα το δοκιμάζει πάντα πρώτα και θα επιστρέψει μόνο όταν δεν έχει χώρο</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Κέντρα δεδομένων</value>
@@ -3332,7 +3332,7 @@
     <value>Όταν συνδέεστε με φίλο, διατηρείται ο διακομιστής του αντί να μεταφερθείτε σε πιο κοντινό</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Απενεργοποιήστε ένα για να μην το τοποθετήσετε ποτέ εκεί. Εάν το Roblox σας τοποθετεί σε ένα αποκλεισμένο κέντρο δεδομένων, το Voidstrap σας απομακρύνει.</value>
+    <value>Απενεργοποιήστε ένα για να μην το τοποθετήσετε ποτέ εκεί. Εάν το Roblox σας τοποθετεί σε ένα αποκλεισμένο κέντρο δεδομένων, το MoonBlox σας απομακρύνει.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Αναζήτηση ανά πόλη, περιοχή ή χώρα</value>
@@ -3350,7 +3350,7 @@
     <value>Παράλειψη παιχνιδιών</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Προσθέστε τα εδώ και το Voidstrap ενώνεται κανονικά και δεν σας συγκινεί ποτέ.</value>
+    <value>Προσθέστε τα εδώ και το MoonBlox ενώνεται κανονικά και δεν σας συγκινεί ποτέ.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Αναζητήστε ένα παιχνίδι με το όνομα ή επικολλήστε ένα αναγνωριστικό θέσης</value>
@@ -3359,13 +3359,13 @@
     <value>Παραλείπω</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Μην αφήσετε ποτέ το Voidstrap να επιλέξει διακομιστή για αυτό το παιχνίδι</value>
+    <value>Μην αφήσετε ποτέ το MoonBlox να επιλέξει διακομιστή για αυτό το παιχνίδι</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Αναγνωριστικό θέσης</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Αφήστε το Voidstrap να επιλέξει ξανά διακομιστές για αυτό το παιχνίδι</value>
+    <value>Αφήστε το MoonBlox να επιλέξει ξανά διακομιστές για αυτό το παιχνίδι</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Προχωρημένος</value>
@@ -3383,13 +3383,13 @@
     <value>Όριο επανασύνδεσης</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Το Voidstrap σταματά να προσπαθεί μετά από τόσες πολλές επανασυνδέσεις, ώστε να μην μπορεί ποτέ να κάνει βρόχο.</value>
+    <value>Το MoonBlox σταματά να προσπαθεί μετά από τόσες πολλές επανασυνδέσεις, ώστε να μην μπορεί ποτέ να κάνει βρόχο.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Εγγραφείτε στο API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Ποια σύνδεση Roblox στο τελικό σημείο Voidstrap ζητά θέσεις διακομιστή. Αλλάξτε μόνο εάν οι συνδέσεις σταματήσουν να λειτουργούν.</value>
+    <value>Ποια σύνδεση Roblox στο τελικό σημείο MoonBlox ζητά θέσεις διακομιστή. Αλλάξτε μόνο εάν οι συνδέσεις σταματήσουν να λειτουργούν.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Λειτουργία πλήρους οθόνης</value>
@@ -3533,10 +3533,10 @@
     <value>Διαχωρίστε τις ομάδες με κόμματα και πλήκτρα με κενά.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Στο Linux, το Snap Tap καταλαμβάνει το πληκτρολόγιο μόνο όταν το Sober είναι εστιασμένο και το δίνει πίσω όταν απομακρυνθείτε. Το Sober ξεκινά στο X11 ενώ το Snap Tap είναι ενεργοποιημένο, ώστε το Voidstrap να μπορεί να πει πότε είναι εστιασμένο.</value>
+    <value>Στο Linux, το Snap Tap καταλαμβάνει το πληκτρολόγιο μόνο όταν το Sober είναι εστιασμένο και το δίνει πίσω όταν απομακρυνθείτε. Το Sober ξεκινά στο X11 ενώ το Snap Tap είναι ενεργοποιημένο, ώστε το MoonBlox να μπορεί να πει πότε είναι εστιασμένο.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Στο macOS, επιτρέψτε την πρόσβαση Προσβασιμότητας για το Voidstrap. Το Snap Tap ακολουθεί τη διάταξη του πληκτρολογίου σας, αλλάζει τα ζευγαρωμένα πλήκτρα μόνο όταν το Roblox είναι εστιασμένο και επαναφέρει την κανονική είσοδο όταν το απενεργοποιείτε ή το απενεργοποιείτε.</value>
+    <value>Στο macOS, επιτρέψτε την πρόσβαση Προσβασιμότητας για το MoonBlox. Το Snap Tap ακολουθεί τη διάταξη του πληκτρολογίου σας, αλλάζει τα ζευγαρωμένα πλήκτρα μόνο όταν το Roblox είναι εστιασμένο και επαναφέρει την κανονική είσοδο όταν το απενεργοποιείτε ή το απενεργοποιείτε.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Εκκίνηση και δίσκος</value>
@@ -3596,7 +3596,7 @@
     <value>Τοποθεσία εγκατάστασης</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Μετακίνηση όπου είναι εγκατεστημένο το Voidstrap. Η εφαρμογή επανεκκινείται αυτόματα όταν τελειώσει.</value>
+    <value>Μετακίνηση όπου είναι εγκατεστημένο το MoonBlox. Η εφαρμογή επανεκκινείται αυτόματα όταν τελειώσει.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Ξεφυλλίζω...</value>
@@ -3608,10 +3608,10 @@
     <value>Ενημερώσεις για δοκιμαστικές εκδόσεις μόλις δημοσιευτούν. Αυτά είναι λιγότερο ελεγμένα από τις κανονικές εκδόσεις και μπορεί να σπάσουν, επομένως αφήστε το εκτός εάν θέλετε πρώιμες εκδόσεις.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Εκκινήστε το Roblox χωρίς το Voidstrap</value>
+    <value>Εκκινήστε το Roblox χωρίς το MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Η συμμετοχή σε ένα παιχνίδι από το πρόγραμμα περιήγησής σας ανοίγει απευθείας το Roblox και η εκκίνηση από το Voidstrap το κλείνει μόλις ξεκινήσει το Roblox. Οι επικαλύψεις και κάθε άλλη δυνατότητα στο παιχνίδι Voidstrap σταματά να λειτουργεί.</value>
+    <value>Η συμμετοχή σε ένα παιχνίδι από το πρόγραμμα περιήγησής σας ανοίγει απευθείας το Roblox και η εκκίνηση από το MoonBlox το κλείνει μόλις ξεκινήσει το Roblox. Οι επικαλύψεις και κάθε άλλη δυνατότητα στο παιχνίδι MoonBlox σταματά να λειτουργεί.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Αναγνωρίζω</value>
@@ -3638,13 +3638,13 @@
     <value>Επιτάχυνση υλικού</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Χρησιμοποιεί το GPU για απόδοση του Voidstrap. Απενεργοποιήστε τη για συμβατότητα ή χαμηλότερη χρήση μνήμης βίντεο.</value>
+    <value>Χρησιμοποιεί το GPU για απόδοση του MoonBlox. Απενεργοποιήστε τη για συμβατότητα ή χαμηλότερη χρήση μνήμης βίντεο.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Εμφανίζει Voidstraps discord RPC.</value>
+    <value>Εμφανίζει MoonBloxs discord RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Επαναφορά εργοστασιακών ρυθμίσεων</value>
@@ -3728,7 +3728,7 @@
     <value>Backend του Renderer</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Επιλέγει το backend γραφικών με το οποίο σχεδιάζει το Voidstrap. Αυτόματα επιλέγει το πιο γρήγορο που υποστηρίζει το σύστημά σας. Η αλλαγή αυτού τίθεται σε ισχύ την επόμενη φορά που ξεκινά το Voidstrap.</value>
+    <value>Επιλέγει το backend γραφικών με το οποίο σχεδιάζει το MoonBlox. Αυτόματα επιλέγει το πιο γρήγορο που υποστηρίζει το σύστημά σας. Η αλλαγή αυτού τίθεται σε ισχύ την επόμενη φορά που ξεκινά το MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Επικάλυμμα</value>
@@ -3752,7 +3752,7 @@
     <value>Ειδοποίηση δοκιμής</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Έτσι φαίνονται οι ειδοποιήσεις Voidstrap.</value>
+    <value>Έτσι φαίνονται οι ειδοποιήσεις MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Στείλτε μια ειδοποίηση δοκιμής</value>
@@ -3821,7 +3821,7 @@
     <value>Ταχύτητα εξόδου</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Κεφαλίδα Voidstrap</value>
+    <value>Κεφαλίδα MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Τα σήματα και η υπενθύμιση συντόμευσης ακολουθούν τον διακομιστή</value>
@@ -4256,7 +4256,7 @@
     <value>καρτέλες αναζήτησης</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Συνεδρία Voidstrap</value>
+    <value>Συνεδρία MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Φίλοι σε αυτόν τον διακομιστή</value>
@@ -4469,7 +4469,7 @@
     <value>Άνοιγμα σε άλλο πρόγραμμα επεξεργασίας</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Η αποθήκευση εκεί ενημερώνει το Voidstrap αμέσως.</value>
+    <value>Η αποθήκευση εκεί ενημερώνει το MoonBlox αμέσως.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Επιλογές αναζήτησης</value>
@@ -4553,7 +4553,7 @@
     <value>Συνεδρία στούντιο</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Εφαρμόστε το Voidstrap FastFlags</value>
+    <value>Εφαρμόστε το MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Εγγράφει το FastFlags από το πρόγραμμα επεξεργασίας στη διαμόρφωση του Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@
     <value>Προσθέστε αυτό το παιχνίδι στη βιβλιοθήκη σας</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Η βιβλιοθήκη σας είναι άδεια. Παίξτε ένα παιχνίδι μέσω του Voidstrap ή προσθέστε ένα με PlaceId από την πλαϊνή γραμμή.</value>
+    <value>Η βιβλιοθήκη σας είναι άδεια. Παίξτε ένα παιχνίδι μέσω του MoonBlox ή προσθέστε ένα με PlaceId από την πλαϊνή γραμμή.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Εκδηλώσεις</value>
@@ -4847,13 +4847,13 @@
     <value>Ελέγχει την ένταση εξομάλυνσης του πλαισίου NVIDIA SILK.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Περιηγηθείτε και διαχειριστείτε επεκτάσεις για το Voidstrap και την κοινότητά του.</value>
+    <value>Περιηγηθείτε και διαχειριστείτε επεκτάσεις για το MoonBlox και την κοινότητά του.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Επεκτάσεις αναζήτησης</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Στοιχεία Voidstrap</value>
+    <value>Στοιχεία MoonBlox</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Ανοίξτε τη σελίδα πηγής</value>
@@ -5009,7 +5009,7 @@
     <value>Rojo, ανοιχτό στις Επεκτάσεις</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Πρόσθετο Voidstrap Studio, ανοιχτό στις Επεκτάσεις</value>
+    <value>Πρόσθετο MoonBlox Studio, ανοιχτό στις Επεκτάσεις</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Αλλαγή τοποθεσίας εγκατάστασης</value>
@@ -5024,7 +5024,7 @@
     <value>Κύριοι Συντελεστές</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Οι άνθρωποι που έκαναν το Voidstrap δυνατό.</value>
+    <value>Οι άνθρωποι που έκαναν το MoonBlox δυνατό.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Αγαπήστε τον καθένα με έναν σκοπό.</value>
@@ -5048,7 +5048,7 @@
     <value>Ειδοποιήσεις τρίτων</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Η κλασική επιλογή topbar αναδομεί δύο κοινότητες. Το γραφικό και η συμπεριφορά του επάνω μπαρ και του μενού παιχνιδιών 2014 έως 2015 προέρχονται από το "2014 2015 Topbar and Menu (Improvised GUI)" της HockuTM. Η απόκρυψη της σύγχρονης επάνω γραμμής χρησιμοποιεί το "NoGuiRBX, Hide TopBar!" από τον Einshine. Και τα δύο χρησιμοποιούνται με ευχαριστίες υπό τους όρους Creative Commons BY NC ND 4.0, τα αρχεία τους κατεβαίνουν απευθείας από το GameBanana και όχι ομαδοποιημένα και κανένας από τους δημιουργούς δεν συνδέεται με το Voidstrap.</value>
+    <value>Η κλασική επιλογή topbar αναδομεί δύο κοινότητες. Το γραφικό και η συμπεριφορά του επάνω μπαρ και του μενού παιχνιδιών 2014 έως 2015 προέρχονται από το "2014 2015 Topbar and Menu (Improvised GUI)" της HockuTM. Η απόκρυψη της σύγχρονης επάνω γραμμής χρησιμοποιεί το "NoGuiRBX, Hide TopBar!" από τον Einshine. Και τα δύο χρησιμοποιούνται με ευχαριστίες υπό τους όρους Creative Commons BY NC ND 4.0, τα αρχεία τους κατεβαίνουν απευθείας από το GameBanana και όχι ομαδοποιημένα και κανένας από τους δημιουργούς δεν συνδέεται με το MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Γραμμή κορυφής και μενού 2014 2015 από HockuTM</value>
@@ -5057,7 +5057,7 @@
     <value>Mods κοινότητας</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Το Community Mods παραθέτει υποβολές Roblox από το GameBanana και το Click's Mods, που διατηρούνται από το TheKliko για το modloader της Kliko. Το Voidstrap δεν συνδέεται ούτε υποστηρίζεται από κανένα. Όλα τα mod, οι εικόνες και οι περιγραφές ανήκουν στους δημιουργούς τους, οι οποίοι πιστώνονται σε κάθε καταχώριση. Το Voidstrap διαβάζει μόνο τα δημόσια δεδομένα του και ποτέ δεν ανεβάζει τίποτα για λογαριασμό σας.</value>
+    <value>Το Community Mods παραθέτει υποβολές Roblox από το GameBanana και το Click's Mods, που διατηρούνται από το TheKliko για το modloader της Kliko. Το MoonBlox δεν συνδέεται ούτε υποστηρίζεται από κανένα. Όλα τα mod, οι εικόνες και οι περιγραφές ανήκουν στους δημιουργούς τους, οι οποίοι πιστώνονται σε κάθε καταχώριση. Το MoonBlox διαβάζει μόνο τα δημόσια δεδομένα του και ποτέ δεν ανεβάζει τίποτα για λογαριασμό σας.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@
     <value>Δεν υπάρχουν νέα ακόμα</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Οι νέες ενημερώσεις και ανακοινώσεις Voidstrap θα εμφανίζονται εδώ</value>
+    <value>Οι νέες ενημερώσεις και ανακοινώσεις MoonBlox θα εμφανίζονται εδώ</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Πρωτύτερα</value>
@@ -5468,7 +5468,7 @@
     <value>Ενσωμάτωση επιτραπέζιου υπολογιστήLinux</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Το Voidstrap θα προστεθεί στο μενού της εφαρμογής και θα εγγραφεί για συνδέσμους Roblox. Μπορείτε επίσης να δημιουργήσετε ένα πρόγραμμα εκκίνησης στην επιφάνεια εργασίας.</value>
+    <value>Το MoonBlox θα προστεθεί στο μενού της εφαρμογής και θα εγγραφεί για συνδέσμους Roblox. Μπορείτε επίσης να δημιουργήσετε ένα πρόγραμμα εκκίνησης στην επιφάνεια εργασίας.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Δημιουργήστε ένα πρόγραμμα εκκίνησης επιφάνειας εργασίας</value>
@@ -5659,7 +5659,7 @@
     <value>Αναμονή για την ολοκλήρωση του mod που δημιουργείται ήδη</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Το φόντο της αρχικής σελίδας χρειάζεται πρόσβαση στην Εγγραφή οθόνης στο macOS για να δείτε την αρχική οθόνη του Roblox. Επιτρέψτε το Voidstrap στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Εγγραφή οθόνης και, στη συνέχεια, επανεκκινήστε το Voidstrap. Διαβάζει μόνο το παράθυρο Roblox και ποτέ δεν καταγράφει ή αποθηκεύει τίποτα.</value>
+    <value>Το φόντο της αρχικής σελίδας χρειάζεται πρόσβαση στην Εγγραφή οθόνης στο macOS για να δείτε την αρχική οθόνη του Roblox. Επιτρέψτε το MoonBlox στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Εγγραφή οθόνης και, στη συνέχεια, επανεκκινήστε το MoonBlox. Διαβάζει μόνο το παράθυρο Roblox και ποτέ δεν καταγράφει ή αποθηκεύει τίποτα.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod σελίδες</value>
@@ -5716,7 +5716,7 @@
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Αποτυχία δημιουργίας συντόμευσης.
 
-Το Voidstrap δεν μπόρεσε να γράψει στον φάκελο της επιφάνειας εργασίας.</value>
+Το MoonBlox δεν μπόρεσε να γράψει στον φάκελο της επιφάνειας εργασίας.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Δημιουργήθηκε συντόμευση:
@@ -6292,7 +6292,7 @@
     <value>Η καθολική λήψη εισόδου στο Linux απαιτεί πρόσβαση ανάγνωσης στο /dev/input/event*. Εάν τα κλειδιά δεν εγγραφούν, προσθέστε τον χρήστη σας στην ομάδα 'εισαγωγής': sudo usermod -aG είσοδος $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Ενεργοποιήστε το Voidstrap στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Παρακολούθηση εισόδου και μετά ανοίξτε ξανά το Voidstrap. Μέχρι τότε η επικάλυψη αντιδρά μόνο στα κλικ του ποντικιού.</value>
+    <value>Ενεργοποιήστε το MoonBlox στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Παρακολούθηση εισόδου και μετά ανοίξτε ξανά το MoonBlox. Μέχρι τότε η επικάλυψη αντιδρά μόνο στα κλικ του ποντικιού.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Στυλ επικάλυψης</value>
@@ -6421,7 +6421,7 @@
     <value>ΤοRosemary {0} είναι εγκατεστημένο</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Δεν έχει εγκατασταθεί ακόμα, το Voidstrap εγκαθιστά το Rosemary κατά την εκκίνηση</value>
+    <value>Δεν έχει εγκατασταθεί ακόμα, το MoonBlox εγκαθιστά το Rosemary κατά την εκκίνηση</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} είναι έτοιμο</value>
@@ -6511,7 +6511,7 @@
     <value>Εμφάνιση αγαπημένων Roblox στη Βιβλιοθήκη</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Προσθέτει τα παιχνίδια που αγαπήσατε στο Roblox στη βιβλιοθήκη σας Voidstrap.</value>
+    <value>Προσθέτει τα παιχνίδια που αγαπήσατε στο Roblox στη βιβλιοθήκη σας MoonBlox.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Ειδοποιήσεις ενημέρωσης αγαπημένου παιχνιδιού</value>
@@ -6549,7 +6549,7 @@
     <value>Φόρτωση των ιδιωτικών διακομιστών σας</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Συνδεθείτε στο Roblox στο Voidstrap για να δείτε τους ιδιωτικούς σας διακομιστές.</value>
+    <value>Συνδεθείτε στο Roblox στο MoonBlox για να δείτε τους ιδιωτικούς σας διακομιστές.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Το Roblox δεν έστειλε τους ιδιωτικούς σας διακομιστές. Δοκιμάστε ξανά σε λίγο.</value>
@@ -6795,7 +6795,7 @@
     <value>Συνδεθείτε στο Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Συνδεθείτε ή δημιουργήστε λογαριασμό. Το Voidstrap το αποθηκεύει αμέσως μόλις συνδεθείτε.</value>
+    <value>Συνδεθείτε ή δημιουργήστε λογαριασμό. Το MoonBlox το αποθηκεύει αμέσως μόλις συνδεθείτε.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Συνδεθείτε</value>
@@ -6945,7 +6945,7 @@
     <value>Το Roblox δεν μπορούσε να κλείσει. Κλείστε το μόνοι σας και δοκιμάστε ξανά.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Κατάργηση {0} από Voidstrap; Ο λογαριασμός σας Roblox δεν επηρεάζεται.</value>
+    <value>Κατάργηση {0} από MoonBlox; Ο λογαριασμός σας Roblox δεν επηρεάζεται.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Αποσυνδεθήκατε από το Roblox</value>
@@ -6963,7 +6963,7 @@
     <value>Κανένας</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Συνδεθείτε ή εγγραφείτε στο παράθυρο Roblox. Το Voidstrap αποθηκεύει τον λογαριασμό αμέσως μόλις συνδεθείτε.</value>
+    <value>Συνδεθείτε ή εγγραφείτε στο παράθυρο Roblox. Το MoonBlox αποθηκεύει τον λογαριασμό αμέσως μόλις συνδεθείτε.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Πατήστε ένα πλήκτρο, το Esc ακυρώνει</value>
@@ -7008,7 +7008,7 @@
     <value>Δεν ήταν δυνατή η φόρτωση των κριτικών αυτήν τη στιγμή.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Συνδεθείτε στο Roblox στο Voidstrap για να σας αρέσουν, να ελέγξετε και να δημοσιεύσετε προσθήκες.</value>
+    <value>Συνδεθείτε στο Roblox στο MoonBlox για να σας αρέσουν, να ελέγξετε και να δημοσιεύσετε προσθήκες.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Η κριτική σας δημοσιεύτηκε.</value>
@@ -7137,7 +7137,7 @@
     <value>Αφήστε οποιαδήποτε εφαρμογή AI που υποστηρίζει MCP να διαβάσει και να το επεξεργαστεί σε πραγματικό χρόνο</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Επιλέξτε ποια εφαρμογή AI θα συνδεθείτε στο Voidstrap</value>
+    <value>Επιλέξτε ποια εφαρμογή AI θα συνδεθείτε στο MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Συνδεδεμένος</value>
@@ -7158,10 +7158,10 @@
     <value>Συνδετικός...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Συνδεδεμένο στο {0}. Επανεκκινήστε το {0} ώστε να φορτώσει το Voidstrap.</value>
+    <value>Συνδεδεμένο στο {0}. Επανεκκινήστε το {0} ώστε να φορτώσει το MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Δεν ήταν δυνατή η σύνδεση στο {0}. Το αρχείο ρυθμίσεών του μπορεί να είναι κατεστραμμένο, δείτε το αρχείο καταγραφής Voidstrap.</value>
+    <value>Δεν ήταν δυνατή η σύνδεση στο {0}. Το αρχείο ρυθμίσεών του μπορεί να είναι κατεστραμμένο, δείτε το αρχείο καταγραφής MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Αντίγραψε τη ρύθμιση. Επικολλήστε το στις ρυθμίσεις MCP της εφαρμογής AI σας.</value>
@@ -7170,7 +7170,7 @@
     <value>Δεν ήταν δυνατή η αντιγραφή στο πρόχειρο, δοκιμάστε ξανά.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>Το {0} χρησιμοποιεί το Voidstrap</value>
+    <value>Το {0} χρησιμοποιεί το MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Διαβάζοντας το {0}</value>
@@ -7200,7 +7200,7 @@
     <value>Αναίρεση της τελευταίας αλλαγής του</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Η τρέχουσα κατάσταση του Voidstrap</value>
+    <value>Η τρέχουσα κατάσταση του MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>ρυθμίσεις</value>
@@ -7221,10 +7221,10 @@
     <value>αποθηκευμένους λογαριασμούς</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Προβλήματα Voidstrap</value>
+    <value>Προβλήματα MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>την εμφάνιση Voidstrap</value>
+    <value>την εμφάνιση MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>τα κούτσουρα</value>
@@ -7308,17 +7308,17 @@
     <value>Δεν ήταν δυνατή η εισαγωγή του εικονιδίου: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Ενεργοποίηση του Voidstrap mod "{0}";
+    <value>Ενεργοποίηση του MoonBlox mod "{0}";
 
 {1}
 
- Voidstrap mods μπορούν να αλλάξουν τον τρόπο λειτουργίας του Voidstrap και να αλλάξουν τις ρυθμίσεις του. Ενεργοποιήστε μόνο τα mod που εμπιστεύεστε.</value>
+ MoonBlox mods μπορούν να αλλάξουν τον τρόπο λειτουργίας του MoonBlox και να αλλάξουν τις ρυθμίσεις του. Ενεργοποιήστε μόνο τα mod που εμπιστεύεστε.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap mods</value>
+    <value>MoonBlox mods</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Κανένα mod Voidstrap δεν έχει ανοίξει ακόμη παράθυρο. Βάλτε mods στο φάκελο mods και φορτώνονται αυτόματα.</value>
+    <value>Κανένα mod MoonBlox δεν έχει ανοίξει ακόμη παράθυρο. Βάλτε mods στο φάκελο mods και φορτώνονται αυτόματα.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Ανοίξτε το φάκελο mods</value>
@@ -7336,10 +7336,10 @@
     <value>Νέο mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Δημιουργήστε ένα Voidstrap mod</value>
+    <value>Δημιουργήστε ένα MoonBlox mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Επιλέξτε ένα πρότυπο, πληκτρολογήστε ένα όνομα και ξεκινήστε αμέσως την προσαρμογή του Voidstrap.</value>
+    <value>Επιλέξτε ένα πρότυπο, πληκτρολογήστε ένα όνομα και ξεκινήστε αμέσως την προσαρμογή του MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Πρότυπο εκκίνησης</value>
@@ -7381,7 +7381,7 @@
     <value>Εκτελέστε δοκιμές</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Διαγραφή του Voidstrap mod "{0}" και όλων των αρχείων του;</value>
+    <value>Διαγραφή του MoonBlox mod "{0}" και όλων των αρχείων του;</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Επεξεργαστής mod: {0}</value>
@@ -7438,7 +7438,7 @@
     <value>Αρχεία εικονιδίων (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Αυτό το αρχείο δεν είναι έγκυρο εικονίδιο.ico.</value>
@@ -7461,7 +7461,7 @@
     <value>Ένα παράθυρο με μετρητή και κουμπιά γρήγορης πλοήγησης.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Προσθέτει τη δική του σελίδα στην πλαϊνή γραμμή Voidstrap.</value>
+    <value>Προσθέτει τη δική του σελίδα στην πλαϊνή γραμμή MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Χρωματίζει ξανά ολόκληρη την εφαρμογή και αλλάζει το ζουμ και τα banner ζωντανά.</value>
@@ -7470,7 +7470,7 @@
     <value>Μετονομάζει, αποκρύπτει και αλλάζει εικονίδια στοιχείων πλευρικής γραμμής.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Επεξεργάζεται τις ρυθμίσεις FastFlags και Voidstrap από ένα παράθυρο.</value>
+    <value>Επεξεργάζεται τις ρυθμίσεις FastFlags και MoonBlox από ένα παράθυρο.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Αντιδρά στις ενώσεις του παιχνιδιού Roblox και στην κυκλοφορία θέσεων.</value>
@@ -7519,7 +7519,7 @@
 
 {3}
 
-Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβλιοθήκη πριν το εγκαταστήσει και ρωτά πριν ενεργοποιήσει το mod.</value>
+MoonBlox ελέγχει κάθε αρχείο σε σχέση με τη βιβλιοθήκη πριν το εγκαταστήσει και ρωτά πριν ενεργοποιήσει το mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Δεν ήταν δυνατή η εγκατάσταση του "{0}":
@@ -7532,7 +7532,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Αποσυνδεθείτε</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Πρόκειται να αποσυνδεθείτε από το Voidstrap (@{0}). Είστε βέβαιοι ότι θέλετε να συνεχίσετε;</value>
+    <value>Πρόκειται να αποσυνδεθείτε από το MoonBlox (@{0}). Είστε βέβαιοι ότι θέλετε να συνεχίσετε;</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Συνδεθείτε με το GitHub για να δημοσιεύσετε τα δικά σας mods. Η εγκατάσταση mods δεν χρειάζεται λογαριασμό.</value>
@@ -7544,7 +7544,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Συνδεθείτε με το GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Ανοίξτε το GitHub, εισαγάγετε αυτόν τον κωδικό και εγκρίνετε το Voidstrap. Το Voidstrap ζητά πρόσβαση μόνο στα δημόσια αποθετήρια σας, ώστε να μπορεί να ανοίγει αιτήματα έλξης για εσάς.</value>
+    <value>Ανοίξτε το GitHub, εισαγάγετε αυτόν τον κωδικό και εγκρίνετε το MoonBlox. Το MoonBlox ζητά πρόσβαση μόνο στα δημόσια αποθετήρια σας, ώστε να μπορεί να ανοίγει αιτήματα έλξης για εσάς.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Αντιγραφή κωδικού</value>
@@ -7559,13 +7559,13 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Η είσοδος δεν λειτούργησε: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Δημοσιεύστε αυτό το mod στη βιβλιοθήκη mods Voidstrap</value>
+    <value>Δημοσιεύστε αυτό το mod στη βιβλιοθήκη mods MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Δημοσιεύστε το {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Το Voidstrap ανεβάζει αυτό το mod από τον λογαριασμό σας GitHub @{0} και ανοίγει ένα αίτημα έλξης. Ο συντηρητής το ελέγχει πριν το εγκαταστήσει κάποιος και μόνο ο λογαριασμός σας μπορεί να το ενημερώσει αργότερα.</value>
+    <value>Το MoonBlox ανεβάζει αυτό το mod από τον λογαριασμό σας GitHub @{0} και ανοίγει ένα αίτημα έλξης. Ο συντηρητής το ελέγχει πριν το εγκαταστήσει κάποιος και μόνο ο λογαριασμός σας μπορεί να το ενημερώσει αργότερα.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Έλεγχος του mod</value>
@@ -7625,7 +7625,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ονομα</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Αυτά τα Voidstrap mods αφαιρέθηκαν από τη βιβλιοθήκη και έχουν απενεργοποιηθεί:
+    <value>Αυτά τα MoonBlox mods αφαιρέθηκαν από τη βιβλιοθήκη και έχουν απενεργοποιηθεί:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Απεγκατάσταση</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Αυτό το mod ζητά να χρησιμοποιηθεί ο λογαριασμός σας Roblox. Το Voidstrap στέλνει τα αιτήματά του στο Roblox γι' αυτό, έτσι ο mod δεν βλέπει ποτέ το cookie σύνδεσής σας και δεν μπορεί να το στείλει πουθενά. Μπορεί να διαβάσει μόνο πληροφορίες, όχι να αγοράσει, να ανταλλάξει ή να αλλάξει ρυθμίσεις. Επιτρέψτε αυτό μόνο εάν εμπιστεύεστε το mod.</value>
+    <value>Αυτό το mod ζητά να χρησιμοποιηθεί ο λογαριασμός σας Roblox. Το MoonBlox στέλνει τα αιτήματά του στο Roblox γι' αυτό, έτσι ο mod δεν βλέπει ποτέ το cookie σύνδεσής σας και δεν μπορεί να το στείλει πουθενά. Μπορεί να διαβάσει μόνο πληροφορίες, όχι να αγοράσει, να ανταλλάξει ή να αλλάξει ρυθμίσεις. Επιτρέψτε αυτό μόνο εάν εμπιστεύεστε το mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Χρησιμοποιεί τον λογαριασμό σας Roblox (μόνο για ανάγνωση, δεν βλέπει ποτέ τη σύνδεσή σας)</value>
@@ -7684,7 +7684,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
 
 {0}
 
-Τα επικαλυπτόμενα mod μπορεί να κάνουν το Roblox να φαίνεται ή να συμπεριφέρεται περίεργα, αλλά αυτό δεν μπορεί να διακόψει το Voidstrap. Απενεργοποιήστε ένα από αυτά εάν κάτι δεν φαίνεται καλά.</value>
+Τα επικαλυπτόμενα mod μπορεί να κάνουν το Roblox να φαίνεται ή να συμπεριφέρεται περίεργα, αλλά αυτό δεν μπορεί να διακόψει το MoonBlox. Απενεργοποιήστε ένα από αυτά εάν κάτι δεν φαίνεται καλά.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Ρυθμίσεις Mod</value>
@@ -7696,13 +7696,13 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ξεκαθαρίστε τα προβλήματα</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Κωδικός Mod Voidstrap</value>
+    <value>Κωδικός Mod MoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Κώδικας mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Περιηγηθείτε και επεξεργαστείτε τον κώδικα των Voidstrap mods σας</value>
+    <value>Περιηγηθείτε και επεξεργαστείτε τον κώδικα των MoonBlox mods σας</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Αρχείο</value>
@@ -7792,9 +7792,9 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Εικόνες|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Αυτό το mod ζητά επιπλέον ισχύ. Μπορεί να εκτελέσει τον δικό του κώδικα μέσα στο Voidstrap, να διατηρεί αρχεία στον δικό του φάκελο ή να ανοίγει παράθυρα ιστού. Το
+    <value>Αυτό το mod ζητά επιπλέον ισχύ. Μπορεί να εκτελέσει τον δικό του κώδικα μέσα στο MoonBlox, να διατηρεί αρχεία στον δικό του φάκελο ή να ανοίγει παράθυρα ιστού. Το
 
-Το Voidstrap αποκλείει προγράμματα, άλλους φακέλους και τη σύνδεσή σας στο Roblox, αλλά καμία προστασία δεν είναι τέλεια. Συνεχίστε μόνο εάν εμπιστεύεστε πλήρως ποιος δημιούργησε αυτό το mod. Θα ερωτηθείτε ξανά όποτε αλλάζει το mod.
+Το MoonBlox αποκλείει προγράμματα, άλλους φακέλους και τη σύνδεσή σας στο Roblox, αλλά καμία προστασία δεν είναι τέλεια. Συνεχίστε μόνο εάν εμπιστεύεστε πλήρως ποιος δημιούργησε αυτό το mod. Θα ερωτηθείτε ξανά όποτε αλλάζει το mod.
 
 Επιτρέπεται;</value>
   </data>
@@ -7997,7 +7997,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Πότε πρέπει να ξεκινά ο κινητήρας Spotify;</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Επιλέξτε πότε το Voidstrap ξεκινά το ενσωματωμένο πρόγραμμα αναπαραγωγής. Το κουμπί Έναρξη Spotify το ξεκινά πάντα.</value>
+    <value>Επιλέξτε πότε το MoonBlox ξεκινά το ενσωματωμένο πρόγραμμα αναπαραγωγής. Το κουμπί Έναρξη Spotify το ξεκινά πάντα.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Μόνο όταν πατήσω Έναρξη</value>
@@ -8009,7 +8009,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Όταν ανοίγω ένα πρόγραμμα αναπαραγωγής μουσικής</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Όταν ξεκινά το Voidstrap</value>
+    <value>Όταν ξεκινά το MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Η διακοπή κλείνει το ενσωματωμένο πρόγραμμα αναπαραγωγής και σταματά οποιαδήποτε μουσική Spotify αναπαράγει.</value>
@@ -8054,7 +8054,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Έναρξη Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Το Void Edit είναι μια επέκταση άλφα για το Voidstrap και βρίσκεται ακόμη υπό ανάπτυξη.</value>
+    <value>Το Void Edit είναι μια επέκταση άλφα για το MoonBlox και βρίσκεται ακόμη υπό ανάπτυξη.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Άνοιγμα εγγραφών στο Void Edit</value>
@@ -8288,7 +8288,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Παίξτε αυτό το παιχνίδι πριν το βαθμολογήσετε</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Συνδεθείτε στον λογαριασμό σας Roblox στο Voidstrap για να ψηφίσετε</value>
+    <value>Συνδεθείτε στον λογαριασμό σας Roblox στο MoonBlox για να ψηφίσετε</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Μετακίνηση στο τέλος</value>
@@ -8426,10 +8426,10 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Επιλέξτε τις ρυθμίσεις του {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Εισήχθησαν {0} ρυθμίσεις και {1} FastFlags από το {2}. {3} ρυθμίσεις δεν είχαν αντίστοιχη ρύθμιση στο Voidstrap.</value>
+    <value>Εισήχθησαν {0} ρυθμίσεις και {1} FastFlags από το {2}. {3} ρυθμίσεις δεν είχαν αντίστοιχη ρύθμιση στο MoonBlox.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Αυτές οι ρυθμίσεις θα εφαρμοστούν όταν εγκαταστήσετε το Voidstrap.</value>
+    <value>Αυτές οι ρυθμίσεις θα εφαρμοστούν όταν εγκαταστήσετε το MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Δεν ήταν δυνατή η εισαγωγή των ρυθμίσεων: {0}</value>
@@ -8458,7 +8458,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Μάθε περισσότερα</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Ακολούθησε το Voidstrap, βρες βοήθεια και υποστήριξε το έργο.</value>
+    <value>Ακολούθησε το MoonBlox, βρες βοήθεια και υποστήριξε το έργο.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Φίλοι</value>
@@ -8536,7 +8536,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Δεν υπάρχουν φίλοι για εμφάνιση</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Συνδεθείτε στο Roblox στο Voidstrap για να δείτε τους φίλους σας</value>
+    <value>Συνδεθείτε στο Roblox στο MoonBlox για να δείτε τους φίλους σας</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Ο Roblox δεν απάντησε, δοκιμάστε ξανά σε λίγο</value>
@@ -8725,7 +8725,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Χρήση του εικονιδίου του παιχνιδιού κατά τη συμμετοχή</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Εμφάνιση του εικονιδίου του παιχνιδιού στο οποίο συμμετέχετε στο παράθυρο εκκίνησης αντί για το εικονίδιο του Voidstrap.</value>
+    <value>Εμφάνιση του εικονιδίου του παιχνιδιού στο οποίο συμμετέχετε στο παράθυρο εκκίνησης αντί για το εικονίδιο του MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Απόκρυψη γραμμής τίτλου πλήρους οθόνης</value>
@@ -8749,14 +8749,14 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Το FastFlags σας κάνει το Roblox να προτιμά το Vulkan, αλλά το Roblox VR λειτουργεί μόνο με το DirectX 11. Κυκλοφορεί σε VR ούτως ή άλλως;</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Το Voidstrap εγκαθιστά το SteamVR έως το Steam και εκκινεί το Roblox στα ακουστικά σας, αλλά ορισμένες λειτουργίες του Voidstrap δεν μπορούν να φτάσουν το SteamVR:
+    <value>Το MoonBlox εγκαθιστά το SteamVR έως το Steam και εκκινεί το Roblox στα ακουστικά σας, αλλά ορισμένες λειτουργίες του MoonBlox δεν μπορούν να φτάσουν το SteamVR:
 
 • Επικαλύψεις όπως ο μετρητής FPS, το σταυρόνημα, οι πληκτρολογήσεις και οι πληροφορίες διακομιστή δεν εμφανίζονται μέσα στα ακουστικά
 • Το RiShade και άλλα shader δεν ισχύουν στο VR
 • Η διπλή κίνηση, το Snap Tap και ο εικονικός ελεγκτής δεν λειτουργούν με ελεγκτές VR
 • Το προστατευτικό της γραμμής τίτλου, οι τροποποιήσεις παραθύρων και οι επιλογές πλήρους οθόνης επηρεάζουν μόνο τον καθρέφτη της επιφάνειας εργασίας
 • Το ξεκλείδωμα FPS δεν ισχύει, το ακουστικό σας ορίζει τον ρυθμό καρέ
-• Η διαχείριση των ρυθμίσεων, των ενημερώσεων και των δικών του επικαλύψεων του SteamVR γίνεται από το Steam και όχι από το Voidstrap
+• Η διαχείριση των ρυθμίσεων, των ενημερώσεων και των δικών του επικαλύψεων του SteamVR γίνεται από το Steam και όχι από το MoonBlox
 
 Εγκατάσταση του SteamVR τώρα;</value>
   </data>
@@ -9007,13 +9007,13 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ο εξαναγκασμός του επιπέδου ποιότητας FRM μπορεί να προκαλέσει οπτικά προβλήματα σε ορισμένα παιχνίδια. Χρησιμοποιήστε το με προσοχή.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Συμπεριφορά παραθύρου του Voidstrap</value>
+    <value>Συμπεριφορά παραθύρου του MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Διατήρηση του Voidstrap ανοιχτού μετά την εκκίνηση του Roblox</value>
+    <value>Διατήρηση του MoonBlox ανοιχτού μετά την εκκίνηση του Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Επανάνοιγμα του Voidstrap μετά το κλείσιμο του Roblox</value>
+    <value>Επανάνοιγμα του MoonBlox μετά το κλείσιμο του Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Άδεια χρήσης GNU GPL 3.0</value>
@@ -9151,7 +9151,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ενεργοποιήστε την απτική ανάδραση Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Το Roblox και το Voidstrap ενδέχεται να αντικαταστήσουν το ένα τα σχόλια του ελεγκτή του άλλου όταν είναι ενεργοποιημένα και τα δύο.</value>
+    <value>Το Roblox και το MoonBlox ενδέχεται να αντικαταστήσουν το ένα τα σχόλια του ελεγκτή του άλλου όταν είναι ενεργοποιημένα και τα δύο.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Διαμορφώστε τη δόνηση του ελεγκτή και τις προσαρμοστικές σκανδάλες.</value>
@@ -9169,7 +9169,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Η φόρτωση μπορεί να διαρκέσει αρκετή ώρα</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Διατηρήστε το Voidstrap ανοιχτό όταν κυκλοφορεί το Roblox, ανοίξτε το ξανά στην Αρχική σελίδα όταν το Roblox κλείσει ή κάντε και τα δύο.</value>
+    <value>Διατηρήστε το MoonBlox ανοιχτό όταν κυκλοφορεί το Roblox, ανοίξτε το ξανά στην Αρχική σελίδα όταν το Roblox κλείσει ή κάντε και τα δύο.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Γενικός</value>
@@ -9388,7 +9388,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Απεριόριστος</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Μηχανή υψηλής απόδοσης Voidstrap (μηδενική απώλεια ποιότητας)</value>
+    <value>Μηχανή υψηλής απόδοσης MoonBlox (μηδενική απώλεια ποιότητας)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Ενεργοποίηση μηχανής υψηλής απόδοσης</value>
@@ -9415,7 +9415,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Χρησιμοποιεί την τριπλή προσωρινή αποθήκευση γραμματοκιβωτίου χωρίς αναστολή VSync και περιορίζει την ουρά των NVIDIA που έχουν προαποδοθεί καρέ σε 1 καρέ.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Συνεδρία και οθόνη Voidstrap Linux</value>
+    <value>Συνεδρία και οθόνη MoonBlox Linux</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Προαιρετικό πρόθεμα εντολής όπως mangohud ή gamemoderun τοποθετημένο μπροστά από το Mocktail κατά την εκκίνηση.</value>
@@ -9445,7 +9445,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Αμεσος</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Το Voidstrap δεν μπόρεσε να ολοκληρώσει την εγκατάσταση σε αυτήν την τοποθεσία.{0}
+    <value>Το MoonBlox δεν μπόρεσε να ολοκληρώσει την εγκατάσταση σε αυτήν την τοποθεσία.{0}
 
 Επιλέξτε διαφορετικό φάκελο και δοκιμάστε ξανά.</value>
   </data>
@@ -9534,16 +9534,16 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Δεν ήταν δυνατή η αφαίρεση του Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Μεταβείτε στη Λειτουργία επιφάνειας εργασίας για να προσθέσετε Roblox και Voidstrap στη βιβλιοθήκη Steam, το Steam πρέπει να κλείσει για λίγο όσο ενημερώνεται η βιβλιοθήκη του.</value>
+    <value>Μεταβείτε στη Λειτουργία επιφάνειας εργασίας για να προσθέσετε Roblox και MoonBlox στη βιβλιοθήκη Steam, το Steam πρέπει να κλείσει για λίγο όσο ενημερώνεται η βιβλιοθήκη του.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Προσθέτει Roblox και Voidstrap στη βιβλιοθήκη Steam σας με έργα τέχνης, ώστε να ανοίγουν από τη λειτουργία παιχνιδιού στο SteamOS και στο Steam Deck.</value>
+    <value>Προσθέτει Roblox και MoonBlox στη βιβλιοθήκη Steam σας με έργα τέχνης, ώστε να ανοίγουν από τη λειτουργία παιχνιδιού στο SteamOS και στο Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Η πρόσβαση προσβασιμότητας είναι έτοιμη. Το Snap Tap αλλάζει μόνο τα ζευγαρωμένα πλήκτρα ενώ το Roblox είναι εστιασμένο.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ενεργοποιήστε το Voidstrap στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Προσβασιμότητα. Επιστρέψτε εδώ και ενεργοποιήστε το Snap Tap αφού παραχωρήσετε πρόσβαση.</value>
+    <value>Ενεργοποιήστε το MoonBlox στις Ρυθμίσεις συστήματος, Απόρρητο και ασφάλεια, Προσβασιμότητα. Επιστρέψτε εδώ και ενεργοποιήστε το Snap Tap αφού παραχωρήσετε πρόσβαση.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Παραχωρήστε πρόσβαση μία φορά, ώστε το Snap Tap να μπορεί να καταλάβει το πληκτρολόγιο ενώ το Roblox είναι εστιασμένο.</value>
@@ -9561,7 +9561,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Δεν βρέθηκε πληκτρολόγιο</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Το Voidstrap δεν μπορεί ακόμη να χρησιμοποιήσει το πληκτρολόγιό σας</value>
+    <value>Το MoonBlox δεν μπορεί ακόμη να χρησιμοποιήσει το πληκτρολόγιό σας</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Να παραχωρηθεί πρόσβαση στο πληκτρολόγιο τώρα; Ο κωδικός σας θα ζητηθεί μία φορά.</value>
@@ -10003,7 +10003,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Επιλέξτε εικόνα φόντου</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Επιλέξτε νέα θέση εγκατάστασης του Voidstrap</value>
+    <value>Επιλέξτε νέα θέση εγκατάστασης του MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Φόρτωση mods από {0}</value>
@@ -10057,7 +10057,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Γίνεται μετακίνηση</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Εντοπίστε τον φάκελο VoidstrapClient</value>
+    <value>Εντοπίστε τον φάκελο MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Επιλέξτε φάκελο έργου Rojo</value>
@@ -10066,7 +10066,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Το Roblox διατηρεί προς το παρόν τις δικές του υφές, επειδή τα Fast Flags είναι απενεργοποιημένα ή ισχύουν μόνο για το Roblox Studio.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Γίνεται εκκίνηση του Voidstrap</value>
+    <value>Γίνεται εκκίνηση του MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Επιλέξτε προσαρμοσμένο ήχο θανάτου</value>
@@ -10237,7 +10237,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Το ReShade συνδέεται στα περάσματα απόδοσης Vulkan του Roblox και παίρνει το buffer βάθους μαζί με τις εικόνες του swapchain, ώστε τα εφέ βάθους να λειτουργούν χωρίς αλλαγή στους σκιαστές του Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Το Voidstrap κατεβάζει το επίσημο πακέτο σκιαστών ReShade την πρώτη φορά που το ενεργοποιείτε. Επιλέξτε εφέ παρακάτω, εφαρμόζονται στην επόμενη εκκίνηση του Roblox. Στο παιχνίδι πατήστε Home για να ανοίξετε το μενού του ReShade και Scroll Lock για να ενεργοποιήσετε ή να απενεργοποιήσετε τα εφέ.</value>
+    <value>Το MoonBlox κατεβάζει το επίσημο πακέτο σκιαστών ReShade την πρώτη φορά που το ενεργοποιείτε. Επιλέξτε εφέ παρακάτω, εφαρμόζονται στην επόμενη εκκίνηση του Roblox. Στο παιχνίδι πατήστε Home για να ανοίξετε το μενού του ReShade και Scroll Lock για να ενεργοποιήσετε ή να απενεργοποιήσετε τα εφέ.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Λήψη βάθους</value>
@@ -10276,7 +10276,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Έμπνευση και πιστώσεις</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap δεν θα υπήρχε χωρίς τα έργα και τους ανθρώπους παρακάτω. Σας ευχαριστώ όλους.</value>
+    <value>MoonBlox δεν θα υπήρχε χωρίς τα έργα και τους ανθρώπους παρακάτω. Σας ευχαριστώ όλους.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Εμπνευση</value>
@@ -10315,7 +10315,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Από τον returnrqt, του οποίου η άδεια διατηρείται.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Μέχρι το lepoco, η βιβλιοθήκη διεπαφής χρήστη πίσω από κάθε Voidstrap παράθυρο, που χρησιμοποιείται μέσω της δικής μας διχάλας.</value>
+    <value>Μέχρι το lepoco, η βιβλιοθήκη διεπαφής χρήστη πίσω από κάθε MoonBlox παράθυρο, που χρησιμοποιείται μέσω της δικής μας διχάλας.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Μέχρι το crosire, εκτελείται ο χρόνος εκτέλεσης του shader RiShade.</value>
@@ -10357,10 +10357,10 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ενέργειες λογαριασμού</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Κατάργηση από το Voidstrap</value>
+    <value>Κατάργηση από το MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Αυτό διαγράφει την αποθηκευμένη σύνδεση από το Voidstrap. Ο λογαριασμός σας Roblox δεν έχει αλλάξει.</value>
+    <value>Αυτό διαγράφει την αποθηκευμένη σύνδεση από το MoonBlox. Ο λογαριασμός σας Roblox δεν έχει αλλάξει.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Συναλλαγές</value>
@@ -10483,7 +10483,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Επιστροφή στο μενού εκκίνησης κατά το κλείσιμο</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Το κλείσιμο των ρυθμίσεων με το Κλείσιμο ή το κουμπί X σε επιστρέφει στο μενού εκκίνησης του Voidstrap αντί για έξοδο.</value>
+    <value>Το κλείσιμο των ρυθμίσεων με το Κλείσιμο ή το κουμπί X σε επιστρέφει στο μενού εκκίνησης του MoonBlox αντί για έξοδο.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Δεν υπάρχει διαθέσιμο χειριστήριο DualSense ή Xbox. Συνδέστε ένα και κλείστε άλλα εργαλεία χειριστηρίου εάν είναι απασχολημένο.</value>
@@ -10546,13 +10546,13 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Όλα είναι έτοιμα</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Το Voidstrap εγκαταστάθηκε. Η λήψη του Roblox θα γίνει την πρώτη φορά που θα το εκκινήσετε.</value>
+    <value>Το MoonBlox εγκαταστάθηκε. Η λήψη του Roblox θα γίνει την πρώτη φορά που θα το εκκινήσετε.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Το Roblox εγκαθίσταται επίσης εδώ.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Το Voidstrap αποθηκεύει εδώ τις ρυθμίσεις και τα mods του.</value>
+    <value>Το MoonBlox αποθηκεύει εδώ τις ρυθμίσεις και τα mods του.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>για επιλογή</value>
@@ -10801,7 +10801,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Κάτι πήγε στραβά με το RoReview, δοκιμάστε ξανά σε λίγο</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Συνδεθείτε στον λογαριασμό σας Roblox στο Voidstrap για να χρησιμοποιήσετε το RoReview</value>
+    <value>Συνδεθείτε στον λογαριασμό σας Roblox στο MoonBlox για να χρησιμοποιήσετε το RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Διαγραφή της κριτικής σας; Αυτή η ενέργεια δεν αναιρείται.</value>
@@ -11050,7 +11050,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Δεν υπάρχει κανείς για εμφάνιση εδώ.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Συνδεθείτε στο Roblox στο Voidstrap για να δείτε φίλους, σήματα και την κατάσταση σύνδεσης.</value>
+    <value>Συνδεθείτε στο Roblox στο MoonBlox για να δείτε φίλους, σήματα και την κατάσταση σύνδεσης.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Δεν ήταν δυνατή η φόρτωση ορισμένων τμημάτων αυτού του προφίλ.</value>
@@ -11080,7 +11080,7 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ειδοποιήσεις εισόδου ενεργές</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Λάβετε ειδοποίηση του Voidstrap κάθε φορά που αυτός ο χρήστης μπαίνει σε οποιοδήποτε παιχνίδι. Λειτουργεί όσο το Voidstrap ή το Roblox είναι ανοιχτό και μόνο αν ο χρήστης μοιράζεται μαζί σας τι παίζει.</value>
+    <value>Λάβετε ειδοποίηση του MoonBlox κάθε φορά που αυτός ο χρήστης μπαίνει σε οποιοδήποτε παιχνίδι. Λειτουργεί όσο το MoonBlox ή το Roblox είναι ανοιχτό και μόνο αν ο χρήστης μοιράζεται μαζί σας τι παίζει.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Μπήκε στο {0}</value>
@@ -11095,6 +11095,6 @@ Voidstrap ελέγχει κάθε αρχείο σε σχέση με τη βιβ�
     <value>Ο χρήστης {0} δεν βρίσκεται τώρα σε παιχνίδι στο οποίο μπορείτε να μπείτε.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Οι ειδοποιήσεις του Voidstrap είναι απενεργοποιημένες. Ενεργοποιήστε τις στις Ρυθμίσεις για να λαμβάνετε ειδοποιήσεις εισόδου.</value>
+    <value>Οι ειδοποιήσεις του MoonBlox είναι απενεργοποιημένες. Ενεργοποιήστε τις στις Ρυθμίσεις για να λαμβάνετε ειδοποιήσεις εισόδου.</value>
   </data>
 </root>

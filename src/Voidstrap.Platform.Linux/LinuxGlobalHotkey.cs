@@ -180,7 +180,7 @@ public sealed partial class LinuxGlobalHotkey : IDisposable
                     return;
                 _running = true;
             }
-            new Thread(Run) { IsBackground = true, Name = "Voidstrap native shortcuts" }.Start();
+            new Thread(Run) { IsBackground = true, Name = "MoonBlox native shortcuts" }.Start();
         }
 
         public static void Remove(LinuxGlobalHotkey hotkey)

@@ -95,7 +95,7 @@ public class ExtractIconsTask : BoolBaseTask
 
     private static byte[]? ReadPackedIcon(string fileName)
     {
-        string assembly = typeof(ExtractIconsTask).Assembly.GetName().Name ?? "Voidstrap";
+        string assembly = typeof(ExtractIconsTask).Assembly.GetName().Name ?? "MoonBlox";
         foreach (string candidate in new[]
         {
             "pack://application:,,,/" + assembly + ";component/Resources/" + fileName,

@@ -30,12 +30,12 @@ public static partial class ModFiles
 
     public static readonly IReadOnlyList<Template> Templates =
     [
-        new("blank", "my-mod", "A minimal Voidstrap mod with one pane"),
-        new("dashboard", "control-center", "Interactive Voidstrap control center pane"),
-        new("sidebar-page", "custom-sidebar-page", "Adds a custom page directly to the Voidstrap navigation sidebar"),
-        new("theme-customizer", "theme-studio", "Customizes Voidstrap theme brushes, zoom and banners live"),
-        new("sidebar-manager", "sidebar-controller", "Renames, hides and changes icons on Voidstrap sidebar items"),
-        new("fastflags", "fastflag-profiles", "Quick FastFlag and Voidstrap settings controller"),
+        new("blank", "my-mod", "A minimal MoonBlox mod with one pane"),
+        new("dashboard", "control-center", "Interactive MoonBlox control center pane"),
+        new("sidebar-page", "custom-sidebar-page", "Adds a custom page directly to the MoonBlox navigation sidebar"),
+        new("theme-customizer", "theme-studio", "Customizes MoonBlox theme brushes, zoom and banners live"),
+        new("sidebar-manager", "sidebar-controller", "Renames, hides and changes icons on MoonBlox sidebar items"),
+        new("fastflags", "fastflag-profiles", "Quick FastFlag and MoonBlox settings controller"),
         new("game-hooks", "session-tracker", "Tracks Roblox game joins and launches places"),
     ];
 
@@ -191,7 +191,7 @@ public static partial class ModFiles
                     modFolder = children[0];
             }
             PluginManifest manifest =
-                PluginManifest.Read(modFolder) ?? throw new InvalidDataException("the file is not a Voidstrap mod, plugin.json is missing");
+                PluginManifest.Read(modFolder) ?? throw new InvalidDataException("the file is not a MoonBlox mod, plugin.json is missing");
             return new Package(manifest, modFolder, staging);
         }
         catch
@@ -307,7 +307,7 @@ public static partial class ModFiles
 					    const count = read($, visits);
 					    return (
 					      <Box gap={10}>
-					        <InfoBar severity="info" title="{{title}}" message="This custom page was added directly to the Voidstrap sidebar by your mod." />
+					        <InfoBar severity="info" title="{{title}}" message="This custom page was added directly to the MoonBlox sidebar by your mod." />
 					        <Grid columns={2} gap={10}>
 					          <Card title="Page Controls" subtitle="Interact with state and navigation">
 					            <Box direction="row" gap={6}>
@@ -448,7 +448,7 @@ public static partial class ModFiles
 					    return (
 					      <Box gap={10}>
 					        <Grid columns={2} gap={10}>
-					          <Card title="Rename & Change Icon" subtitle="Customize any Voidstrap sidebar item">
+					          <Card title="Rename & Change Icon" subtitle="Customize any MoonBlox sidebar item">
 					            <Select key="item-select" options={options} selected={currentKey} onChange={val => $.state.set('selectedKey', val)} />
 					            <TextInput key="label-input" value={read($, customLabel)} placeholder="New sidebar label..." onChange={val => $.state.set('customLabel', val)} />
 					            <Select key="icon-select" options={['Home24', 'Sparkle24', 'Rocket24', 'Star24', 'Heart24', 'Flash24', 'Shield24', 'Code24', 'Games24']} selected={read($, customIcon)} onChange={val => $.state.set('customIcon', val)} />
@@ -524,7 +524,7 @@ public static partial class ModFiles
 					              <Button key="del-flag" label="Remove Flag" icon="Delete24" onPress={() => { $.fastFlags.remove(read($, flagName)); $.ui.refresh(); }} />
 					            </Box>
 					          </Card>
-					          <Card title="Quick App Settings" subtitle="Toggle live Voidstrap preferences">
+					          <Card title="Quick App Settings" subtitle="Toggle live MoonBlox preferences">
 					            <Toggle key="rpc-toggle" label="Discord Rich Presence" checked={Boolean($.settings.get('UseDiscordRichPresence'))} onChange={v => { $.settings.set('UseDiscordRichPresence', v); $.ui.refresh(); }} />
 					            <Toggle key="server-details" label="Show Server Details" checked={Boolean($.settings.get('ShowServerDetails'))} onChange={v => { $.settings.set('ShowServerDetails', v); $.ui.refresh(); }} />
 					          </Card>
@@ -585,7 +585,7 @@ public static partial class ModFiles
 					            </Box>
 					            <Text text={'Last Place ID: ' + (read($, lastPlace) || 'None')} dim={true} />
 					          </Card>
-					          <Card title="Quick Place Launcher" subtitle="Launch any Roblox place directly through Voidstrap">
+					          <Card title="Quick Place Launcher" subtitle="Launch any Roblox place directly through MoonBlox">
 					            <TextInput key="place-input" value={read($, launchPlace)} placeholder="Enter Place ID..." onChange={v => $.state.set('launchPlace', v)} />
 					            <Button key="launch-btn" label="Launch Place" variant="primary" icon="Play24" onPress={() => $.roblox.launch({ mode: 'player', placeId: Number(read($, launchPlace)) || 0 })} />
 					          </Card>
@@ -660,7 +660,7 @@ public static partial class ModFiles
 					          <Card title="Interactive Counter" subtitle="State updates redraw automatically">
 					            <Box direction="row" gap={8}>
 					              <Badge text={'Count: ' + value} variant="primary" />
-					              <Badge text={'Voidstrap ' + $.app.version} variant="neutral" />
+					              <Badge text={'MoonBlox ' + $.app.version} variant="neutral" />
 					            </Box>
 					            <Box direction="row" gap={6}>
 					              <Button key="add" label="Increment" variant="primary" icon="Add24" onPress={() => update($, count, n => n + 1)} />

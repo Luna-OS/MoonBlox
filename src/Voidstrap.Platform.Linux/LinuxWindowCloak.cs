@@ -135,7 +135,7 @@ public static partial class LinuxWindowInterop
 			_display = display;
 			_ = XSelectInput(display, XDefaultRootWindow(display), SubstructureNotifyMask);
 			_ = XFlush(display);
-			_thread = new Thread(Run) { IsBackground = true, Name = "Voidstrap Sober cloak" };
+			_thread = new Thread(Run) { IsBackground = true, Name = "MoonBlox Sober cloak" };
 			_thread.Start();
 		}
 

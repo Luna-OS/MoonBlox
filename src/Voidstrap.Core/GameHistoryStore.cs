@@ -79,7 +79,7 @@ public sealed class GameHistoryStore
 			return legacy;
 		}
 
-		string library = Path.Combine(documents, "Voidstrap", "Library", "ServerHistory.json");
+		string library = Path.Combine(documents, "MoonBlox", "Library", "ServerHistory.json");
 		return File.Exists(library) || !File.Exists(legacy) ? library : legacy;
 	}
 

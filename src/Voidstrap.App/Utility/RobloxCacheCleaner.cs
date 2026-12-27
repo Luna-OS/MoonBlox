@@ -8,7 +8,7 @@ internal readonly record struct RobloxCacheCleanResult(int Files, long Bytes, in
 
 internal static class RobloxCacheCleaner
 {
-    private const string TrashPrefix = "voidstrap-trash-";
+    private const string TrashPrefix = "moonblox-trash-";
 
     private const int DatabaseAttempts = 4;
 

@@ -13,6 +13,8 @@ internal static partial class SystemAccent
 
     private static readonly Color Fallback = Color.FromRgb(0x6B, 0x4E, 0xE6);
 
+    private static readonly Color MoonAccent = Color.FromRgb(0x8E, 0x7C, 0xFF);
+
     private static readonly Color TextLight = Color.FromRgb(0xFF, 0xFF, 0xFF);
 
     private static readonly Color TextDark = Color.FromRgb(0x00, 0x00, 0x00);
@@ -49,10 +51,14 @@ internal static partial class SystemAccent
     [LibraryImport("dwmapi.dll", EntryPoint = "DwmGetColorizationColor")]
     private static partial int DwmGetColorizationColor(out uint colorizationColor, [MarshalAs(UnmanagedType.Bool)] out bool opaqueBlend);
 
+    private static bool UsesMoonAccent => App.Settings?.Prop.Theme2 == Enums.Theme.Moon;
+
     public static Color GetGlassColor()
     {
         if (TryGetCustomColor(out Color custom))
             return custom;
+        if (UsesMoonAccent)
+            return MoonAccent;
         if (Platform.IsWindows)
         {
             try
@@ -70,6 +76,8 @@ internal static partial class SystemAccent
     {
         if (TryGetCustomColor(out Color custom))
             return custom;
+        if (UsesMoonAccent)
+            return MoonAccent;
         if (_cached.HasValue)
         {
             return _cached.Value;
@@ -439,7 +447,7 @@ internal static partial class SystemAccent
         }
         if (Voidstrap.Platform.Linux.LinuxFlatpakHost.IsSandboxed)
         {
-            App.Logger?.WriteLine(LogIdent, "The desktop portal has no accent color, using the Voidstrap accent");
+            App.Logger?.WriteLine(LogIdent, "The desktop portal has no accent color, using the MoonBlox accent");
             return null;
         }
         string accent = ShellQuery.Run("gsettings", "get org.gnome.desktop.interface accent-color").Trim().Trim('\'', '"');

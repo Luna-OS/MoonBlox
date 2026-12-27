@@ -259,7 +259,7 @@ public partial class ExtensionPage : UiPage
         DetailReleases.ItemsSource = null;
         if (asset.GitHubRepo.Length == 0)
         {
-            DetailVersionsNote.Text = asset.Name + " is bundled with Voidstrap and updates together with it.";
+            DetailVersionsNote.Text = asset.Name + " is bundled with MoonBlox and updates together with it.";
             DetailReleases.ItemsSource = new List<ReleaseRow> { new ReleaseRow(asset.Name, "No version for this content", "") };
             return;
         }

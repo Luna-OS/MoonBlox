@@ -138,7 +138,7 @@ public static class RobloxAuthedClient
         {
             using HttpRequestMessage request = new(method, uri);
             request.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
-            request.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            request.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             request.Headers.TryAddWithoutValidation("Accept", "application/json");
             string site = uri.Host == "games.roblox.com" ? "https://www.roblox.com" : "https://create.roblox.com";
             request.Headers.TryAddWithoutValidation("Origin", site);

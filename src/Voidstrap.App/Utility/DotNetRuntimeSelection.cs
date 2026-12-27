@@ -6,7 +6,7 @@ internal static partial class DotNetRuntimeSelection
 {
     private static readonly bool WindowsLauncherSupportsSelection = Environment.GetEnvironmentVariable("VOIDSTRAP_RUNTIME_CHOOSER") == "1";
     private static readonly string? Executable = Environment.ProcessPath;
-    private static readonly string? Companion = Executable == null ? null : Path.Combine(Path.GetDirectoryName(Executable)!, "Voidstrap.net11");
+    private static readonly string? Companion = Executable == null ? null : Path.Combine(Path.GetDirectoryName(Executable)!, "MoonBlox.net11");
 
     public static bool IsAvailable => OperatingSystem.IsWindows()
         ? Paths.StartedByLauncher && WindowsLauncherSupportsSelection
@@ -16,7 +16,7 @@ internal static partial class DotNetRuntimeSelection
 
     private static string PreferencePath => Path.Combine(
         OperatingSystem.IsWindows() ? Environment.GetEnvironmentVariable("LOCALAPPDATA") ?? Paths.LocalAppData : Paths.LocalAppData,
-        "Voidstrap",
+        "MoonBlox",
         "DotNetRuntime");
 
     public static int Preferred
@@ -60,8 +60,8 @@ internal static partial class DotNetRuntimeSelection
             if (OperatingSystem.IsWindows() || Companion == null || Executable != Companion)
                 return null;
             string directory = Path.GetDirectoryName(Companion)!;
-            string primary = Path.Combine(directory, "Voidstrap");
-            return File.Exists(primary) ? primary : Path.Combine(directory, "voidstrap");
+            string primary = Path.Combine(directory, "MoonBlox");
+            return File.Exists(primary) ? primary : Path.Combine(directory, "moonblox");
         }
     }
 

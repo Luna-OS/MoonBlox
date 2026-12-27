@@ -121,7 +121,7 @@ internal sealed partial class LinuxX11Clipboard
 		_ = XSelectInput(display, _window, PropertyChangeMask);
 		_ = XFlush(display);
 		_ = Pipe(_wake, UnixSystem.OpenCloseOnExec | UnixSystem.OpenNonBlocking);
-		new Thread(Run) { IsBackground = true, Name = "Voidstrap clipboard" }.Start();
+		new Thread(Run) { IsBackground = true, Name = "MoonBlox clipboard" }.Start();
 	}
 
 	// Only the thread of the clipboard talks to the X server, so a program that never answers cannot hold up a window for good

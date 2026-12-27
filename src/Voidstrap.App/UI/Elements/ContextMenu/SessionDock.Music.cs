@@ -270,7 +270,7 @@ public sealed partial class SessionDock
         }
         _musicWindow = new Window
         {
-            Title = "Voidstrap dock music",
+            Title = "MoonBlox dock music",
             WindowStyle = WindowStyle.None,
             AllowsTransparency = true,
             Background = Brushes.Transparent,

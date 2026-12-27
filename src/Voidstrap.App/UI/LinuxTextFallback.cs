@@ -208,18 +208,18 @@ internal static class LinuxTextFallback
     private static string EmojiCacheDirectory()
     {
         if (Voidstrap.Utility.Platform.IsMacOS)
-            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "Caches", "Voidstrap", "Fonts");
+            return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "Caches", "MoonBlox", "Fonts");
 
         string? cache = Environment.GetEnvironmentVariable("XDG_CACHE_HOME");
         if (string.IsNullOrWhiteSpace(cache) || !Path.IsPathRooted(cache))
         {
             string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
             if (string.IsNullOrWhiteSpace(home) || !Path.IsPathRooted(home))
-                return Path.Combine(Path.GetTempPath(), "Voidstrap", "Fonts");
+                return Path.Combine(Path.GetTempPath(), "MoonBlox", "Fonts");
             cache = Path.Combine(home, ".cache");
         }
 
-        return Path.Combine(cache, "voidstrap", "fonts");
+        return Path.Combine(cache, "moonblox", "fonts");
     }
 
     private static EmojiTables? Emoji()

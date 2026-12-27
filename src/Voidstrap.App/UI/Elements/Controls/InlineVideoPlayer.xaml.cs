@@ -277,7 +277,7 @@ public partial class InlineVideoPlayer : UserControl, IDisposable
             App.Logger?.WriteLine(LogIdent, "Could not read the player data path: " + ex.Message);
         }
         if (string.IsNullOrWhiteSpace(folder))
-            folder = Path.Combine(Path.GetTempPath(), "Voidstrap", "WebView2");
+            folder = Path.Combine(Path.GetTempPath(), "MoonBlox", "WebView2");
         try
         {
             Directory.CreateDirectory(folder);

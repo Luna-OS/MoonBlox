@@ -25,7 +25,7 @@ namespace Voidstrap.Integrations.RiShade
                     "library_path": "./libvoidstrap_rishade.so",
                     "api_version": "1.4.0",
                     "implementation_version": "1",
-                    "description": "Voidstrap RiShade Vulkan shader and sky layer",
+                    "description": "MoonBlox RiShade Vulkan shader and sky layer",
                     "functions": {
                         "vkNegotiateLoaderLayerInterfaceVersion": "voidstrap_rishade_NegotiateLoaderLayerInterfaceVersion",
                         "vkGetInstanceProcAddr": "voidstrap_rishade_GetInstanceProcAddr",
@@ -70,7 +70,7 @@ namespace Voidstrap.Integrations.RiShade
         ];
 
         public static string LiveConfigPath => Path.Combine(
-            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "voidstrap", "runtime", "rishade-live.ini");
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "moonblox", "runtime", "rishade-live.ini");
 
         public static void WriteLiveSettings()
         {
@@ -281,7 +281,7 @@ namespace Voidstrap.Integrations.RiShade
                 string stamp = Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant()[..16];
                 string dir = Path.Combine(
                     Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                    "voidstrap",
+                    "moonblox",
                     "elixir",
                     "layer",
                     stamp

@@ -45,7 +45,7 @@ public static class LinuxAppImageHost
 				return true;
 			}
 
-			foreach (string name in new[] { "voidstrap", "Voidstrap", Path.GetFileName(fullPath) })
+			foreach (string name in new[] { "moonblox", "MoonBlox", Path.GetFileName(fullPath) })
 			{
 				if (string.IsNullOrWhiteSpace(name))
 				{

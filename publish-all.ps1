@@ -193,7 +193,7 @@ function Stop-ProcessesUsingPath {
                 $proc.Kill()
                 $null = $proc.WaitForExit(5000)
                 if ($env:LOCALAPPDATA) {
-                    $marker = [System.IO.Path]::Combine($env:LOCALAPPDATA, 'Voidstrap', 'Logs', '.sessions', "$($proc.Id).running")
+                    $marker = [System.IO.Path]::Combine($env:LOCALAPPDATA, 'MoonBlox', 'Logs', '.sessions', "$($proc.Id).running")
                     Remove-Item -LiteralPath $marker -Force -ErrorAction SilentlyContinue
                 }
             }
@@ -1266,7 +1266,7 @@ function Invoke-WindowsLauncherBuild {
     $payloadDir = Join-Path $launcherRoot 'payload'
     $targetDir = Join-Path $launcherRoot 'target'
     [System.IO.Directory]::CreateDirectory($payloadDir) | Out-Null
-    $payload = Join-Path $payloadDir 'Voidstrap.exe'
+    $payload = Join-Path $payloadDir 'MoonBlox.exe'
     Move-Item -LiteralPath $Job.Expected -Destination $payload -Force
 
     $env:VOIDSTRAP_LAUNCHER_PAYLOAD = $payload
@@ -1281,7 +1281,7 @@ function Invoke-WindowsLauncherBuild {
         Remove-Item Env:VOIDSTRAP_VERSION -ErrorAction SilentlyContinue
     }
 
-    $built = Join-Path $targetDir 'x86_64-pc-windows-msvc/release/Voidstrap.exe'
+    $built = Join-Path $targetDir 'x86_64-pc-windows-msvc/release/MoonBlox.exe'
     if (-not (Test-Path -LiteralPath $built -PathType Leaf)) { throw 'cargo did not produce the launcher' }
     Copy-Item -LiteralPath $built -Destination $Job.Expected -Force
     Get-ChildItem -LiteralPath $Job.Target.OutDir -Filter '*.lib' -File -ErrorAction SilentlyContinue | Remove-Item -Force
@@ -1519,13 +1519,13 @@ function Invoke-SignPathWindows {
 
         $downloadedFiles = @(Get-ChildItem -LiteralPath $downloadDir -File -Force)
         $downloadedDirectories = @(Get-ChildItem -LiteralPath $downloadDir -Directory -Force)
-        if ($downloadedDirectories.Count -ne 0 -or $downloadedFiles.Count -ne 1 -or $downloadedFiles[0].Name -cne 'Voidstrap.exe') {
-            throw 'The signing run did not return exactly one Voidstrap.exe file.'
+        if ($downloadedDirectories.Count -ne 0 -or $downloadedFiles.Count -ne 1 -or $downloadedFiles[0].Name -cne 'MoonBlox.exe') {
+            throw 'The signing run did not return exactly one MoonBlox.exe file.'
         }
 
         $signedExe = $downloadedFiles[0].FullName
         $info = [System.Diagnostics.FileVersionInfo]::GetVersionInfo($signedExe)
-        if ($info.ProductName -ne 'Voidstrap' -or $info.ProductVersion -ne $Version -or $info.CompanyName -ne 'Voidstrap' -or $info.OriginalFilename -ne 'Voidstrap.dll' -or $info.FileVersion -ne $Version) {
+        if ($info.ProductName -ne 'MoonBlox' -or $info.ProductVersion -ne $Version -or $info.CompanyName -ne 'MoonBlox' -or $info.OriginalFilename -ne 'MoonBlox.dll' -or $info.FileVersion -ne $Version) {
             throw "Unexpected signed Voidstrap metadata: ProductName='$($info.ProductName)', CompanyName='$($info.CompanyName)', OriginalFilename='$($info.OriginalFilename)', ProductVersion='$($info.ProductVersion)', FileVersion='$($info.FileVersion)'."
         }
         $signature = Get-AuthenticodeSignature -LiteralPath $signedExe
@@ -1542,7 +1542,7 @@ function Invoke-SignPathWindows {
         if ((Get-FileHash -LiteralPath $OutputPath -Algorithm SHA256).Hash -ne $signedHash) {
             throw 'The signed executable changed while being copied into the publish output.'
         }
-        Write-Host '  Voidstrap.exe: signed by the trusted GitHub Actions build.' -ForegroundColor Green
+        Write-Host '  MoonBlox.exe: signed by the trusted GitHub Actions build.' -ForegroundColor Green
     }
     finally {
         Remove-BuildDirectory -Path $downloadDir
@@ -2028,14 +2028,14 @@ $PubOpts = @(
 )
 
 $AllTargets = @(
-    [pscustomobject]@{ Name='Windows-x64';       Key='windows';          Kind='windows'; Rid='win-x64';          OutDir=(Join-Path $Out 'Windows');          Executable='Voidstrap.exe' }
-    [pscustomobject]@{ Name='Linux-x64';         Key='linux-x64';        Kind='cross';   Rid='linux-x64';        OutDir=(Join-Path $Staging 'Linux-x64');    Executable='Voidstrap' }
-    [pscustomobject]@{ Name='Linux-arm64';       Key='linux-arm64';      Kind='cross';   Rid='linux-arm64';      OutDir=(Join-Path $Staging 'Linux-arm64');  Executable='Voidstrap' }
-    [pscustomobject]@{ Name='Linux-musl-x64';    Key='linux-musl-x64';   Kind='cross';   Rid='linux-musl-x64';   OutDir=(Join-Path $Staging 'Linux-musl-x64'); Executable='Voidstrap' }
-    [pscustomobject]@{ Name='Linux-musl-arm64';  Key='linux-musl-arm64'; Kind='cross';   Rid='linux-musl-arm64'; OutDir=(Join-Path $Staging 'Linux-musl-arm64'); Executable='Voidstrap' }
-    [pscustomobject]@{ Name='macOS-x64';         Key='osx-x64';          Kind='cross';   Rid='osx-x64';          OutDir=(Join-Path $Staging 'macOS-x64');    Executable='Voidstrap' }
-    [pscustomobject]@{ Name='macOS-arm64';       Key='osx-arm64';        Kind='cross';   Rid='osx-arm64';        OutDir=(Join-Path $Staging 'macOS-arm64');  Executable='Voidstrap' }
-    [pscustomobject]@{ Name='FreeBSD-x64';       Key='freebsd-x64';      Kind='cross';   Rid='freebsd-x64';      OutDir=(Join-Path $Staging 'FreeBSD-x64');  Executable='Voidstrap' }
+    [pscustomobject]@{ Name='Windows-x64';       Key='windows';          Kind='windows'; Rid='win-x64';          OutDir=(Join-Path $Out 'Windows');          Executable='MoonBlox.exe' }
+    [pscustomobject]@{ Name='Linux-x64';         Key='linux-x64';        Kind='cross';   Rid='linux-x64';        OutDir=(Join-Path $Staging 'Linux-x64');    Executable='MoonBlox' }
+    [pscustomobject]@{ Name='Linux-arm64';       Key='linux-arm64';      Kind='cross';   Rid='linux-arm64';      OutDir=(Join-Path $Staging 'Linux-arm64');  Executable='MoonBlox' }
+    [pscustomobject]@{ Name='Linux-musl-x64';    Key='linux-musl-x64';   Kind='cross';   Rid='linux-musl-x64';   OutDir=(Join-Path $Staging 'Linux-musl-x64'); Executable='MoonBlox' }
+    [pscustomobject]@{ Name='Linux-musl-arm64';  Key='linux-musl-arm64'; Kind='cross';   Rid='linux-musl-arm64'; OutDir=(Join-Path $Staging 'Linux-musl-arm64'); Executable='MoonBlox' }
+    [pscustomobject]@{ Name='macOS-x64';         Key='osx-x64';          Kind='cross';   Rid='osx-x64';          OutDir=(Join-Path $Staging 'macOS-x64');    Executable='MoonBlox' }
+    [pscustomobject]@{ Name='macOS-arm64';       Key='osx-arm64';        Kind='cross';   Rid='osx-arm64';        OutDir=(Join-Path $Staging 'macOS-arm64');  Executable='MoonBlox' }
+    [pscustomobject]@{ Name='FreeBSD-x64';       Key='freebsd-x64';      Kind='cross';   Rid='freebsd-x64';      OutDir=(Join-Path $Staging 'FreeBSD-x64');  Executable='MoonBlox' }
 )
 
 $RequestedAll = $Only -contains 'all'
@@ -2218,7 +2218,7 @@ if ($UseParallel) {
     Write-Host "Building $($buildNames -join ', ')" -ForegroundColor Cyan
 }
 $plannedPackages = [System.Collections.Generic.List[string]]::new()
-if (@($Targets | Where-Object { $_.Kind -eq 'windows' }).Count -gt 0) { $plannedPackages.Add('Windows: Voidstrap.exe') }
+if (@($Targets | Where-Object { $_.Kind -eq 'windows' }).Count -gt 0) { $plannedPackages.Add('Windows: MoonBlox.exe') }
 if ($selectedLinuxTargets.Count -gt 0) {
     if ($wantLinuxPackages) {
         $plannedFormats = @('tar.gz')
@@ -2601,7 +2601,7 @@ if ($packageFailure) {
 }
 
 if ($SignPathContext) {
-    Invoke-SignPathWindows -Context $SignPathContext -OutputPath (Join-Path $Out 'Windows/Voidstrap.exe')
+    Invoke-SignPathWindows -Context $SignPathContext -OutputPath (Join-Path $Out 'Windows/MoonBlox.exe')
 }
 
 

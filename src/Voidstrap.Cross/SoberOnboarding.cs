@@ -191,7 +191,7 @@ internal static class SoberOnboarding
         string accepted = page.TermsHeading + "\n" + page.TermsText;
         if (string.Equals(App.Settings.Prop.SoberTermsAccepted, accepted, StringComparison.Ordinal))
         {
-            App.Logger.WriteLine(Tag, "These Sober terms were already accepted in Voidstrap, continuing");
+            App.Logger.WriteLine(Tag, "These Sober terms were already accepted in MoonBlox, continuing");
             return TermsDecision.Agree;
         }
 
@@ -200,7 +200,7 @@ internal static class SoberOnboarding
 
         string link = page.TermsLink.StartsWith("https://", StringComparison.OrdinalIgnoreCase) ? page.TermsLink : FallbackTermsLink;
         string heading = string.IsNullOrWhiteSpace(page.TermsHeading) ? "Sober license and terms" : page.TermsHeading;
-        string message = "**Let Voidstrap finish setting up Sober?**\n\n" + "[Read Sober's license and terms](" + link + ")";
+        string message = "**Let MoonBlox finish setting up Sober?**\n\n" + "[Read Sober's license and terms](" + link + ")";
 
         MessageBoxResult result = Voidstrap.UI.Frontend.ShowMessageBox(
             message,
@@ -213,7 +213,7 @@ internal static class SoberOnboarding
         {
             App.Settings.Prop.SoberTermsAccepted = accepted;
             App.Settings.SaveDeferred();
-            App.Logger.WriteLine(Tag, "Sober's terms were accepted in Voidstrap: " + heading);
+            App.Logger.WriteLine(Tag, "Sober's terms were accepted in MoonBlox: " + heading);
             return TermsDecision.Agree;
         }
         return result == MessageBoxResult.No ? TermsDecision.Review : TermsDecision.Cancel;

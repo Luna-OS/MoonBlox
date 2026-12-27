@@ -37,7 +37,7 @@ public static class McpConnectInfo
             return Paths.LaunchExecutable;
         if (!string.IsNullOrWhiteSpace(Paths.Process))
             return Paths.Process;
-        return Environment.ProcessPath ?? Path.Combine(AppContext.BaseDirectory, Voidstrap.Utility.Platform.IsWindows ? "Voidstrap.exe" : "Voidstrap");
+        return Environment.ProcessPath ?? Path.Combine(AppContext.BaseDirectory, Voidstrap.Utility.Platform.IsWindows ? "MoonBlox.exe" : "MoonBlox");
     }
 
     public static (string Command, string[] Args) LaunchCommand()
@@ -309,7 +309,7 @@ public static class McpConnectInfo
                 }
                 if (!owned)
                 {
-                    App.Logger?.WriteLine("McpConnectInfo", "Another Voidstrap is still writing MCP configs, try again in a moment");
+                    App.Logger?.WriteLine("McpConnectInfo", "Another MoonBlox is still writing MCP configs, try again in a moment");
                     return false;
                 }
                 return action();

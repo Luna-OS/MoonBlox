@@ -70,7 +70,7 @@ internal static class WindowAudit
 					Height = 120,
 					Left = -4000,
 					Top = -4000,
-					Title = "Voidstrap render keeper",
+					Title = "MoonBlox render keeper",
 					ShowInTaskbar = false,
 					ShowActivated = false,
 					WindowStyle = WindowStyle.None,
@@ -254,7 +254,7 @@ internal static class WindowAudit
                 for (int f = 0; f < frames.Length && shown < 6; f++)
                 {
                     string frame = frames[f].Trim();
-                    if (frame.Contains("Voidstrap", StringComparison.Ordinal))
+                    if (frame.Contains("MoonBlox", StringComparison.Ordinal))
                     {
                         Emit($"        {frame}");
                         shown++;
@@ -288,7 +288,7 @@ internal static class WindowAudit
     {
         string folder =
             Environment.GetEnvironmentVariable("VOIDSTRAP_AUDIT_CAPTURE_DIR")
-            ?? System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "captures");
+            ?? System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "captures");
         System.IO.Directory.CreateDirectory(folder);
         Voidstrap.UI.Elements.Settings.MainWindow window = new Voidstrap.UI.Elements.Settings.MainWindow(false)
         {
@@ -589,7 +589,7 @@ internal static class WindowAudit
             root.Children.Add(titleBar);
             probe = new Wpf.Ui.Controls.UiWindow
             {
-                Title = "Voidstrap window mode audit " + Guid.NewGuid().ToString("N"),
+                Title = "MoonBlox window mode audit " + Guid.NewGuid().ToString("N"),
                 Width = 720,
                 Height = 480,
                 Left = 80,
@@ -650,7 +650,7 @@ internal static class WindowAudit
         if (refreshRate < 24d || refreshRate > 360d)
             throw new InvalidOperationException("The Linux homepage renderer resolved an invalid monitor refresh rate");
 
-        string portableImagePath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "homepage-background-audit.png");
+        string portableImagePath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "homepage-background-audit.png");
         Voidstrap.Integrations.Overlays.HomepageBackgroundMedia? portableMedia = null;
         try
         {
@@ -923,7 +923,7 @@ internal static class WindowAudit
                     Emit($"  VM FAIL {type.Name}: {root.GetType().Name} {root.Message.Split('\n')[0]}");
                     foreach (string line in (root.StackTrace ?? "").Split('\n'))
                     {
-                        if (line.Contains("Voidstrap", StringComparison.Ordinal))
+                        if (line.Contains("MoonBlox", StringComparison.Ordinal))
                         {
                             Emit($"           {line.Trim()}");
                             break;
@@ -948,7 +948,7 @@ internal static class WindowAudit
             };
             window = new Window
             {
-                Title = "Voidstrap progress marquee audit",
+                Title = "MoonBlox progress marquee audit",
                 Width = 360,
                 Height = 120,
                 WindowStyle = WindowStyle.None,
@@ -1180,8 +1180,8 @@ internal static class WindowAudit
             App.Settings.Prop.BrandName = "Customstrap";
             App.Settings.Prop.AutoTranslate = false;
             System.Windows.Controls.TextBlock text = new();
-            text.Inlines.Add(new System.Windows.Documents.Run("Voidstrap "));
-            text.Inlines.Add(new System.Windows.Documents.Span(new System.Windows.Documents.Run("Voidstrap")));
+            text.Inlines.Add(new System.Windows.Documents.Run("MoonBlox "));
+            text.Inlines.Add(new System.Windows.Documents.Span(new System.Windows.Documents.Run("MoonBlox")));
             typeof(UI.LiveLanguageRefresher)
                 .GetMethod("TranslateInlines", BindingFlags.NonPublic | BindingFlags.Static)!
                 .Invoke(null, [text.Inlines, true, ""]);
@@ -2948,7 +2948,7 @@ internal static class WindowAudit
             {
                 Width = 240,
                 Height = 160,
-                Title = "Voidstrap icon identity probe",
+                Title = "MoonBlox icon identity probe",
                 ShowInTaskbar = true,
             };
             probe.Show();
@@ -3093,7 +3093,7 @@ internal static class WindowAudit
 
             Voidstrap.UI.Elements.Bootstrapper.CustomDialog dialog = new(true);
             dialog.ApplyCustomTheme(name);
-            dialog.Title = "Voidstrap HTML probe";
+            dialog.Title = "MoonBlox HTML probe";
             dialog.Show();
             Pump(1200);
 
@@ -4806,7 +4806,7 @@ internal static class WindowAudit
             string measured = "no tooltip window";
             bool Beside()
             {
-                nint tip = Voidstrap.Platform.Linux.LinuxWindowInterop.FindOwnWindowByTitle("Voidstrap tooltip");
+                nint tip = Voidstrap.Platform.Linux.LinuxWindowInterop.FindOwnWindowByTitle("MoonBlox tooltip");
                 if (tip == 0
                     || !Voidstrap.Platform.Linux.LinuxWindowInterop.TryGetWindowGeometry(tip, out int left, out int top, out int width, out int height)
                     || !Voidstrap.Platform.Linux.LinuxWindowInterop.TryGetWindowGeometry(dockHandle, out int dockLeft, out int dockTop, out _, out _))
@@ -4888,7 +4888,7 @@ internal static class WindowAudit
             System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic
         );
         bool previousOverlayInGame = overlayInGameField?.GetValue(null) is true;
-        string crosshairImagePath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "crosshair-overlay-audit.png");
+        string crosshairImagePath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "crosshair-overlay-audit.png");
         const int surface = (int)Voidstrap.UI.Elements.Crosshair.CrosshairWindow.CanvasSize;
         const int middle = surface / 2;
         try
@@ -5202,9 +5202,9 @@ internal static class WindowAudit
                 HorizontalAlignment = HorizontalAlignment.Left,
                 VerticalAlignment = VerticalAlignment.Top,
             };
-            System.Windows.Documents.Hyperlink link = new(new System.Windows.Documents.Run("open the Voidstrap repository"))
+            System.Windows.Documents.Hyperlink link = new(new System.Windows.Documents.Run("open the MoonBlox repository"))
             {
-                NavigateUri = new Uri("https://github.com/KloBraticc/Voidstrap", UriKind.Absolute),
+                NavigateUri = new Uri("https://github.com/Luna-OS/MoonBlox", UriKind.Absolute),
             };
             int clicks = 0;
             RoutedEventHandler counter = (_, _) => clicks++;
@@ -6027,7 +6027,7 @@ internal static class WindowAudit
                 && plainHasNoMaterial;
             Emit(
                 passed
-                    ? "Linux glass bootstrapper audit: PASS, the launcher style defaults to Voidstrap and the glass material renders "
+                    ? "Linux glass bootstrapper audit: PASS, the launcher style defaults to MoonBlox and the glass material renders "
                         + blurLayers
                         + " blurred layer(s), "
                         + tintLayers
@@ -8055,9 +8055,9 @@ internal static class WindowAudit
             using System.IO.MemoryStream bytesOutput = new();
             bytesStream?.CopyTo(bytesOutput);
             byte[] bytes = bytesOutput.ToArray();
-            string localPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "image-audit.png");
-            string webpPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "image-audit.webp");
-            string gifPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "image-audit.gif");
+            string localPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "image-audit.png");
+            string webpPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "image-audit.webp");
+            string gifPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "image-audit.gif");
             System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(localPath)!);
             System.IO.File.WriteAllBytes(localPath, bytes);
             try
@@ -8181,7 +8181,7 @@ internal static class WindowAudit
             System.Windows.Controls.Image control = new() { Source = image, Stretch = System.Windows.Media.Stretch.UniformToFill };
             probe = new Window
             {
-                Title = "Voidstrap image pixel audit",
+                Title = "MoonBlox image pixel audit",
                 Width = 128,
                 Height = 128,
                 WindowStyle = WindowStyle.None,
@@ -8277,7 +8277,7 @@ internal static class WindowAudit
         string frame = "";
         foreach (string line in (root.StackTrace ?? "").Split('\n'))
         {
-            if (line.Contains("Voidstrap", StringComparison.Ordinal))
+            if (line.Contains("MoonBlox", StringComparison.Ordinal))
             {
                 frame = " at " + line.Trim();
                 break;
@@ -8381,7 +8381,7 @@ internal static class WindowAudit
         root.RowDefinitions.Add(new System.Windows.Controls.RowDefinition { Height = new GridLength(1.0, GridUnitType.Star) });
         Wpf.Ui.Controls.TitleBar titleBar = new Wpf.Ui.Controls.TitleBar
         {
-            Title = "Voidstrap Installer",
+            Title = "MoonBlox Installer",
             ShowMaximize = false,
             ShowMinimize = false,
         };
@@ -8412,7 +8412,7 @@ internal static class WindowAudit
         };
         System.Windows.Controls.TextBlock longToken = new System.Windows.Controls.TextBlock
         {
-            Text = "https://github.com/KloBraticc/Voidstrap/really-long-path-without-natural-breaking-points",
+            Text = "https://github.com/Luna-OS/MoonBlox/really-long-path-without-natural-breaking-points",
             TextWrapping = TextWrapping.Wrap,
             Margin = new Thickness(0, 8, 0, 0),
         };
@@ -8469,7 +8469,7 @@ internal static class WindowAudit
             if (
                 !string.Equals(
                     Voidstrap.UI.LinuxTextGuard.GetSourceText(longToken),
-                    "https://github.com/KloBraticc/Voidstrap/really-long-path-without-natural-breaking-points",
+                    "https://github.com/Luna-OS/MoonBlox/really-long-path-without-natural-breaking-points",
                     StringComparison.Ordinal
                 )
                 || !string.Equals(
@@ -9000,7 +9000,7 @@ internal static class WindowAudit
             Voidstrap.UI.RestartNotificationService.Require(
                 auditKey,
                 "Hardware acceleration changed",
-                "Hardware acceleration will be disabled the next time Voidstrap starts.",
+                "Hardware acceleration will be disabled the next time MoonBlox starts.",
                 "Restart now",
                 Voidstrap.UI.RestartTarget.Application
             );
@@ -9393,7 +9393,7 @@ internal static class WindowAudit
                         continue;
                     }
                     if (
-                        frame.Contains("Voidstrap", StringComparison.Ordinal)
+                        frame.Contains("MoonBlox", StringComparison.Ordinal)
                         || frame.Contains("Baml", StringComparison.Ordinal)
                         || frame.Contains("MediaElement", StringComparison.Ordinal)
                         || frame.Contains("Wpf.Ui", StringComparison.Ordinal)
@@ -9455,7 +9455,7 @@ internal static class WindowAudit
             double percent = total > 0 ? (nonBlack * 100.0 / total) : 0.0;
             Emit($"  RENDER {label}: {w}x{h} nonBlack={percent:F1}% colorRuns={distinct}");
 
-            string outPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "Voidstrap", "render-" + label + ".png");
+            string outPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "MoonBlox", "render-" + label + ".png");
             System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(outPath)!);
             System.Windows.Media.Imaging.PngBitmapEncoder encoder = new System.Windows.Media.Imaging.PngBitmapEncoder();
             encoder.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(target));
@@ -10012,7 +10012,7 @@ internal static class WindowAudit
                 Content = page,
                 ShowInTaskbar = false,
                 ShowActivated = false,
-                Title = "Voidstrap licenses audit",
+                Title = "MoonBlox licenses audit",
             };
             host.Show();
             System.Windows.Controls.ItemsControl? rows = page.FindName("Rows") as System.Windows.Controls.ItemsControl;

@@ -33,7 +33,7 @@ namespace Voidstrap;
 
 public partial class App : Application
 {
-    public const string ProjectName = "Voidstrap";
+    public const string ProjectName = "MoonBlox";
 
 
     public const string SteamVrLaunchClientCode = "steamvr";
@@ -56,12 +56,12 @@ public partial class App : Application
 
     public const int MacVirtualDisplayMaxRefreshRate = 480;
 
-    public const string ProjectOwner = "Voidstrap";
+    public const string ProjectOwner = "MoonBlox";
 
-    public const string ProjectRepository = "/KloBraticc/Voidstrap/";
+    public const string ProjectRepository = "/Luna-OS/MoonBlox/";
 
-    public const string ProjectDownloadLink = "https://github.com/KloBraticc/Voidstrap/releases";
-    public const string ProjectFallbackRepository = "https://github.com/KloBraticc/Voidstrap";
+    public const string ProjectDownloadLink = "https://github.com/Luna-OS/MoonBlox/releases";
+    public const string ProjectFallbackRepository = "https://github.com/Luna-OS/MoonBlox";
     public const string ProjectFallbackDownloadLink = ProjectFallbackRepository + "/releases";
 
     private static string ReleaseFeed(string path)
@@ -69,7 +69,7 @@ public partial class App : Application
         string? repository = Environment.GetEnvironmentVariable("VOIDSTRAP_UPDATE_REPOSITORY");
         if (
             string.IsNullOrWhiteSpace(repository)
-            || !System.Text.RegularExpressions.Regex.IsMatch(repository, "^KloBraticc/[A-Za-z0-9._-]+$")
+            || !System.Text.RegularExpressions.Regex.IsMatch(repository, "^Luna-OS/[A-Za-z0-9._-]+$")
         )
             repository = DefaultUpdateRepository;
         return "https://api.github.com/repos/" + repository + "/" + path;
@@ -82,7 +82,7 @@ public partial class App : Application
 
     public static readonly string ProjectFallbackReleaseListApi = ReleaseFeed("releases?per_page=20");
 
-    public const string ProjectHelpLink = "https://github.com/KloBraticc/Voidstrap";
+    public const string ProjectHelpLink = "https://github.com/Luna-OS/MoonBlox";
 
     public const string ProjectWebsite = "https://voidstrapp.pages.dev";
 
@@ -90,24 +90,24 @@ public partial class App : Application
 
     public const string ProjectDonateLink = "https://github.com/sponsors/KloBraticc";
 
-    public const string ProjectLogoUrl = "https://raw.githubusercontent.com/KloBraticc/Voidstrap/main/src/Voidstrap.App/Voidstrap.png";
+    public const string ProjectLogoUrl = "https://raw.githubusercontent.com/Luna-OS/MoonBlox/main/src/Voidstrap.App/Voidstrap.png";
 
-    public const string RpcLoadingImageUrl = "https://raw.githubusercontent.com/KloBraticc/Voidstrap/main/assets/Images/rpc-loading.gif";
+    public const string RpcLoadingImageUrl = "https://raw.githubusercontent.com/Luna-OS/MoonBlox/main/assets/Images/rpc-loading.gif";
     public const string RpcVoidstrapImageUrl =
-        "https://raw.githubusercontent.com/KloBraticc/Voidstrap/main/src/Voidstrap.App/Voidstrap.png";
+        "https://raw.githubusercontent.com/Luna-OS/MoonBlox/main/src/Voidstrap.App/Voidstrap.png";
 
-    public const string ProjectSupportLink = "https://github.com/KloBraticc/Voidstrap/issues/new";
+    public const string ProjectSupportLink = "https://github.com/Luna-OS/MoonBlox/issues/new";
     public const string ProjectFallbackSupportLink = ProjectFallbackRepository + "/issues/new";
-    public const string ProjectIssuesLink = "https://github.com/KloBraticc/Voidstrap/issues";
+    public const string ProjectIssuesLink = "https://github.com/Luna-OS/MoonBlox/issues";
     public const string ProjectFallbackIssuesLink = ProjectFallbackRepository + "/issues";
 
     public const string RobloxPlayerAppName = "RobloxPlayerBeta";
 #if SELF_CONTAINED
-    public const string WindowsReleaseAssetName = "Voidstrap-SelfContained.exe";
-    private const string DefaultUpdateRepository = "KloBraticc/Voidstrap-Winget";
+    public const string WindowsReleaseAssetName = "MoonBlox-SelfContained.exe";
+    private const string DefaultUpdateRepository = "Luna-OS/MoonBlox";
 #else
-    public const string WindowsReleaseAssetName = "Voidstrap.exe";
-    private const string DefaultUpdateRepository = "KloBraticc/Voidstrap";
+    public const string WindowsReleaseAssetName = "MoonBlox.exe";
+    private const string DefaultUpdateRepository = "Luna-OS/MoonBlox";
 #endif
 
     internal const string ClassicVisualCppDownloadUrl =
@@ -143,9 +143,9 @@ public partial class App : Application
         "sky512_up.tex",
     ];
 
-    public const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap";
+    public const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox";
 
-    public const string ApisKey = "Software\\Voidstrap";
+    public const string ApisKey = "Software\\MoonBlox";
 
     public static readonly string RobloxCookiesFilePath = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
@@ -283,7 +283,7 @@ public partial class App : Application
             }
             if (closed)
             {
-                Logger.WriteLine("App::CloseRuntimeOnExit", "Closed the Roblox runtime alongside Voidstrap");
+                Logger.WriteLine("App::CloseRuntimeOnExit", "Closed the Roblox runtime alongside MoonBlox");
             }
         }
         catch (Exception ex)
@@ -825,7 +825,7 @@ public partial class App : Application
             Logger.WriteLine("App::AssertWindowsOSVersion", $"Detected unsupported Windows version ({Environment.OSVersion.Version}).");
             if (!LaunchSettings.QuietFlag.Active)
             {
-                Frontend.ShowMessageBox("Your Windows Version is not supported with Voidstrap!", MessageBoxImage.Hand);
+                Frontend.ShowMessageBox("Your Windows Version is not supported with MoonBlox!", MessageBoxImage.Hand);
             }
             Terminate(ErrorCode.ERROR_INVALID_FUNCTION);
         }
@@ -883,7 +883,7 @@ public partial class App : Application
         {
             string root = System.IO.Path.Combine(
                 Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "Voidstrap",
+                "MoonBlox",
                 "JitProfile"
             );
             System.IO.Directory.CreateDirectory(root);
@@ -1049,7 +1049,7 @@ public partial class App : Application
             Voidstrap.Platform.IPlatformHost? host = Voidstrap.Utility.Platform.RuntimeHost;
             if (host == null)
             {
-                Frontend.ShowMessageBox("Voidstrap could not initialize its platform services.", MessageBoxImage.Hand);
+                Frontend.ShowMessageBox("MoonBlox could not initialize its platform services.", MessageBoxImage.Hand);
                 Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
                 return;
             }
@@ -1058,7 +1058,7 @@ public partial class App : Application
             if (!directoryResult.Succeeded)
             {
                 Frontend.ShowMessageBox(
-                    "Voidstrap could not prepare its data folders: " + (directoryResult.Failure?.Message ?? "Unknown error"),
+                    "MoonBlox could not prepare its data folders: " + (directoryResult.Failure?.Message ?? "Unknown error"),
                     MessageBoxImage.Hand
                 );
                 Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
@@ -1068,7 +1068,7 @@ public partial class App : Application
             string? applicationPath = Paths.Process;
             if (string.IsNullOrWhiteSpace(applicationPath))
             {
-                Frontend.ShowMessageBox("Voidstrap could not determine its application path.", MessageBoxImage.Hand);
+                Frontend.ShowMessageBox("MoonBlox could not determine its application path.", MessageBoxImage.Hand);
                 Terminate(ErrorCode.ERROR_INSTALL_FAILURE);
                 return;
             }
@@ -1254,7 +1254,7 @@ public partial class App : Application
             LinuxUiPerformance.Duration("Installed copy upgrade", upgradeStarted);
         }
         TryStartup("API registration", WindowsRegistry.RegisterApis);
-        TryStartup("Mod install link registration", () => WindowsRegistry.RegisterProtocol(Voidstrap.Utility.ModInstallLink.Scheme, "Voidstrap", Paths.Application));
+        TryStartup("Mod install link registration", () => WindowsRegistry.RegisterProtocol(Voidstrap.Utility.ModInstallLink.Scheme, "MoonBlox", Paths.Application));
         _macOSStartupReady.TrySetResult(true);
         LinuxUiPerformance.Mark("Launch dispatch");
         if (!LaunchSettings.UninstallFlag.Active)
@@ -1293,7 +1293,7 @@ public partial class App : Application
                         return;
                     if (isModInstall)
                     {
-                        Logger.WriteLine("App::OnMacOSUrlReceived", "Received Voidstrap mod install link for " + modId);
+                        Logger.WriteLine("App::OnMacOSUrlReceived", "Received MoonBlox mod install link for " + modId);
                         if (Windows.OfType<UI.Elements.Settings.MainWindow>().FirstOrDefault() is { } settings)
                         {
                             settings.Show();
@@ -1425,8 +1425,8 @@ public partial class App : Application
 
     private static void ConfigureBuildIdentity()
     {
-        Logger.WriteLine("App::OnStartup", "Starting Voidstrap v" + Version);
-        string userAgent = "Voidstrap/" + Version;
+        Logger.WriteLine("App::OnStartup", "Starting MoonBlox v" + Version);
+        string userAgent = "MoonBlox/" + Version;
         if (IsActionBuild)
         {
             Logger.WriteLine(
@@ -1467,7 +1467,7 @@ public partial class App : Application
                 using Process previousProcess = Process.GetProcessById(processId);
                 if (!previousProcess.WaitForExit(15000))
                 {
-                    throw new InvalidOperationException("The previous Voidstrap process did not close in time");
+                    throw new InvalidOperationException("The previous MoonBlox process did not close in time");
                 }
             }
         }
@@ -1514,7 +1514,7 @@ public partial class App : Application
             {
                 Logger.WriteLine(
                     "App::RunFactoryReset",
-                    "The legacy telemetry block in the hosts file could not be removed, continuing the reset. Voidstrap tries again on a later start"
+                    "The legacy telemetry block in the hosts file could not be removed, continuing the reset. MoonBlox tries again on a later start"
                 );
             }
             Voidstrap.Integrations.RobloxAppStorage.Reset();
@@ -1544,11 +1544,11 @@ public partial class App : Application
     {
         string[] shortcuts =
         [
-            Path.Combine(Paths.Desktop, "Voidstrap.lnk"),
+            Path.Combine(Paths.Desktop, "MoonBlox.lnk"),
             Path.Combine(Paths.Desktop, Strings.LaunchMenu_LaunchRoblox + ".lnk"),
             Path.Combine(Paths.Desktop, Strings.LaunchMenu_LaunchRobloxStudio + ".lnk"),
             Path.Combine(Paths.Desktop, Strings.Menu_Title + ".lnk"),
-            Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk"),
+            Path.Combine(Paths.WindowsStartMenu, "MoonBlox.lnk"),
         ];
 
         foreach (string shortcut in shortcuts.Distinct(StringComparer.OrdinalIgnoreCase))
@@ -1903,7 +1903,7 @@ public partial class App : Application
                 return;
             await Task.Delay(500);
         }
-        Logger.WriteLine(LOG_IDENT, "Another Voidstrap window keeps the Spotify engine");
+        Logger.WriteLine(LOG_IDENT, "Another MoonBlox window keeps the Spotify engine");
     }
 
     private static void StartSpotifyEngineFromSettings() =>
@@ -2081,7 +2081,7 @@ public partial class App : Application
         }
         Logger.WriteLine(
             "App::ActivateMacApplication",
-            (keyWindow ? "Brought Voidstrap to the front, " : "Voidstrap could not be brought to the front, ")
+            (keyWindow ? "Brought MoonBlox to the front, " : "MoonBlox could not be brought to the front, ")
                 + Voidstrap.Platform.MacOS.MacOSApplication.Describe()
         );
         Voidstrap.Utility.Branding.ApplyDockIcon();
@@ -2220,7 +2220,7 @@ public partial class App : Application
                         ? "Running inside the Flatpak sandbox with X11 access"
                         : "Running inside the Flatpak sandbox without X11 access, so windows cannot be dragged, snapped or shaped. Allow the X11 socket for "
                             + Voidstrap.Platform.Linux.LinuxFlatpakHost.CurrentApplicationId
-                            + " in Flatseal or with flatpak override, then restart Voidstrap"
+                            + " in Flatseal or with flatpak override, then restart MoonBlox"
                 );
             }
         }
@@ -2584,7 +2584,7 @@ public partial class App : Application
             {
                 Logger.WriteLine(
                     "App::OnExit",
-                    "Skipped a shutdown step because a library could not be loaded, usually because Voidstrap was just updated while running: "
+                    "Skipped a shutdown step because a library could not be loaded, usually because MoonBlox was just updated while running: "
                         + ex.Message
                 );
             }

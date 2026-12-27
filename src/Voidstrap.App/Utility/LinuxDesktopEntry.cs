@@ -14,11 +14,11 @@ namespace Voidstrap.Utility;
 
 internal static class LinuxDesktopEntry
 {
-    private const string EntryFileName = "io.github.KloBraticc.Voidstrap.desktop";
+    private const string EntryFileName = "io.github.luna_os.MoonBlox.desktop";
 
-    private const string IconName = "io.github.KloBraticc.Voidstrap";
+    private const string IconName = "io.github.luna_os.MoonBlox";
 
-    private const string LauncherFileName = "io.github.KloBraticc.Voidstrap";
+    private const string LauncherFileName = "io.github.luna_os.MoonBlox";
 
     private static string DataHome => ResolveXdgDirectory("XDG_DATA_HOME", ".local", "share");
 
@@ -153,7 +153,7 @@ internal static class LinuxDesktopEntry
                 switch (line[..separator].TrimEnd())
                 {
                     case "NoDisplay" or "Hidden" when string.Equals(value, "true", StringComparison.OrdinalIgnoreCase):
-                    case "X-Voidstrap-Managed":
+                    case "X-MoonBlox-Managed":
                         return false;
                     case "Exec":
                         exec = value;
@@ -175,7 +175,7 @@ internal static class LinuxDesktopEntry
             return true;
         if (
             !Path.GetFileName(file).StartsWith("appimagekit_", StringComparison.OrdinalIgnoreCase)
-            || !exec.Contains("Voidstrap", StringComparison.OrdinalIgnoreCase)
+            || !exec.Contains("MoonBlox", StringComparison.OrdinalIgnoreCase)
         )
             return false;
         string command = exec.StartsWith('"') ? exec[1..].Split('"')[0] : exec.Split(' ')[0];
@@ -228,11 +228,11 @@ internal static class LinuxDesktopEntry
 
     private static readonly string[] SupersededEntryFileNames =
     [
-        "voidstrap.desktop",
-        "voidstrap-roblox.desktop",
-        "voidstrap-roblox-player.desktop",
-        "voidstrap-roblox-studio.desktop",
-        "voidstrap-roblox-studio-auth.desktop",
+        "moonblox.desktop",
+        "moonblox-roblox.desktop",
+        "moonblox-roblox-player.desktop",
+        "moonblox-roblox-studio.desktop",
+        "moonblox-roblox-studio-auth.desktop",
     ];
 
     private static void RemoveSupersededEntries()
@@ -247,7 +247,7 @@ internal static class LinuxDesktopEntry
 
                 string contents = File.ReadAllText(path);
                 if (
-                    contents.IndexOf("Voidstrap", StringComparison.OrdinalIgnoreCase) < 0
+                    contents.IndexOf("MoonBlox", StringComparison.OrdinalIgnoreCase) < 0
                     || contents.IndexOf("Exec=", StringComparison.Ordinal) < 0
                 )
                     continue;
@@ -264,16 +264,16 @@ internal static class LinuxDesktopEntry
         try
         {
             string desktop = ResolveDesktopDirectory();
-            string path = Path.Combine(desktop, "voidstrap.desktop");
+            string path = Path.Combine(desktop, "moonblox.desktop");
             if (!string.IsNullOrEmpty(desktop) && File.Exists(path))
             {
                 string contents = File.ReadAllText(path);
-                if (contents.Contains("Voidstrap", StringComparison.OrdinalIgnoreCase) && contents.Contains("Exec="))
+                if (contents.Contains("MoonBlox", StringComparison.OrdinalIgnoreCase) && contents.Contains("Exec="))
                 {
                     File.Delete(path);
                     App.Logger?.WriteLine(
                         "LinuxDesktopEntry::RemoveSupersededEntries",
-                        "Removed the superseded desktop shortcut voidstrap.desktop"
+                        "Removed the superseded desktop shortcut moonblox.desktop"
                     );
                 }
             }
@@ -293,7 +293,7 @@ internal static class LinuxDesktopEntry
             '\n',
             "[Desktop Entry]",
             "Type=Application",
-            "Name=Voidstrap",
+            "Name=MoonBlox",
             "GenericName=Roblox Bootstrapper",
             "Comment=" + (Voidstrap.Platform.HostSystem.IsFreeBSD
                 ? "Customize and launch Roblox on FreeBSD"
@@ -302,12 +302,12 @@ internal static class LinuxDesktopEntry
             "Icon=" + IconName,
             "Terminal=false",
             "Categories=Game;",
-            "Keywords=roblox;voidstrap;bootstrapper;sober;mocktail;rosemary;",
+            "Keywords=roblox;moonblox;bootstrapper;sober;mocktail;rosemary;",
             "StartupNotify=true",
             "NoDisplay=" + (IsIntegratedByAppImageManager() ? "true" : "false"),
-            "StartupWMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "Voidstrap" : "voidstrap"),
-            "X-GNOME-WMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "Voidstrap" : "voidstrap"),
-            "MimeType=x-scheme-handler/roblox;x-scheme-handler/roblox-player;x-scheme-handler/roblox-studio;x-scheme-handler/roblox-studio-auth;x-scheme-handler/voidstrap;",
+            "StartupWMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "MoonBlox" : "moonblox"),
+            "X-GNOME-WMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "MoonBlox" : "moonblox"),
+            "MimeType=x-scheme-handler/roblox;x-scheme-handler/roblox-player;x-scheme-handler/roblox-studio;x-scheme-handler/roblox-studio-auth;x-scheme-handler/moonblox;",
             "Actions=LaunchRoblox;LaunchRobloxStudio;Settings;",
             "",
             "[Desktop Action LaunchRoblox]",
@@ -319,7 +319,7 @@ internal static class LinuxDesktopEntry
             "Exec=" + BuildExecValue(executablePath, "-studio"),
             "",
             "[Desktop Action Settings]",
-            "Name=Voidstrap Settings",
+            "Name=MoonBlox Settings",
             "Exec=" + BuildExecValue(executablePath, "-settings"),
             ""
         );
@@ -714,26 +714,26 @@ internal static class LinuxDesktopEntry
     {
         string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
         string user = Environment.UserName;
-        yield return "/run/current-system/sw/bin/voidstrap";
-        yield return "/run/current-system/sw/bin/Voidstrap";
+        yield return "/run/current-system/sw/bin/moonblox";
+        yield return "/run/current-system/sw/bin/MoonBlox";
         if (!string.IsNullOrWhiteSpace(user))
         {
-            yield return Path.Combine("/etc/profiles/per-user", user, "bin", "voidstrap");
-            yield return Path.Combine("/etc/profiles/per-user", user, "bin", "Voidstrap");
+            yield return Path.Combine("/etc/profiles/per-user", user, "bin", "moonblox");
+            yield return Path.Combine("/etc/profiles/per-user", user, "bin", "MoonBlox");
         }
         if (!string.IsNullOrWhiteSpace(home))
         {
-            yield return Path.Combine(home, ".nix-profile", "bin", "voidstrap");
-            yield return Path.Combine(home, ".nix-profile", "bin", "Voidstrap");
-            yield return Path.Combine(home, ".local", "state", "nix", "profile", "bin", "voidstrap");
-            yield return Path.Combine(home, ".local", "state", "nix", "profile", "bin", "Voidstrap");
-            yield return Path.Combine(home, ".guix-profile", "bin", "voidstrap");
-            yield return Path.Combine(home, ".guix-profile", "bin", "Voidstrap");
+            yield return Path.Combine(home, ".nix-profile", "bin", "moonblox");
+            yield return Path.Combine(home, ".nix-profile", "bin", "MoonBlox");
+            yield return Path.Combine(home, ".local", "state", "nix", "profile", "bin", "moonblox");
+            yield return Path.Combine(home, ".local", "state", "nix", "profile", "bin", "MoonBlox");
+            yield return Path.Combine(home, ".guix-profile", "bin", "moonblox");
+            yield return Path.Combine(home, ".guix-profile", "bin", "MoonBlox");
         }
-        yield return "/run/current-system/profile/bin/voidstrap";
-        yield return "/run/current-system/profile/bin/Voidstrap";
-        yield return "/usr/bin/voidstrap";
-        yield return "/usr/local/bin/voidstrap";
+        yield return "/run/current-system/profile/bin/moonblox";
+        yield return "/run/current-system/profile/bin/MoonBlox";
+        yield return "/usr/bin/moonblox";
+        yield return "/usr/local/bin/moonblox";
     }
 
     private static void RepairManagedShortcuts(string executablePath)
@@ -741,13 +741,13 @@ internal static class LinuxDesktopEntry
         string desktop = ResolveDesktopDirectory();
         if (!string.IsNullOrEmpty(desktop))
         {
-            RepairShortcutIfPresent(Path.Combine(desktop, "Voidstrap.desktop"), "Voidstrap", executablePath, "");
+            RepairShortcutIfPresent(Path.Combine(desktop, "MoonBlox.desktop"), "MoonBlox", executablePath, "");
             RepairConfiguredShortcut(desktop, "Settings", Strings.Menu_Title, executablePath, "-settings");
             RepairConfiguredShortcut(desktop, "RobloxPlayer", Strings.LaunchMenu_LaunchRoblox, executablePath, "-player");
             RepairConfiguredShortcut(desktop, "RobloxStudio", Strings.LaunchMenu_LaunchRobloxStudio, executablePath, "-studio");
         }
 
-        RepairShortcutIfPresent(Path.Combine(ApplicationsDirectory, "Voidstrap.desktop"), "Voidstrap", executablePath, "");
+        RepairShortcutIfPresent(Path.Combine(ApplicationsDirectory, "MoonBlox.desktop"), "MoonBlox", executablePath, "");
     }
 
     private static void RepairConfiguredShortcut(string desktop, string key, string defaultName, string executablePath, string arguments)
@@ -779,16 +779,16 @@ internal static class LinuxDesktopEntry
             '\n',
             "[Desktop Entry]",
             "Type=Application",
-            "Name=" + DesktopPathValue(string.IsNullOrWhiteSpace(name) ? "Voidstrap" : name),
-            "Comment=Launch through Voidstrap",
+            "Name=" + DesktopPathValue(string.IsNullOrWhiteSpace(name) ? "MoonBlox" : name),
+            "Comment=Launch through MoonBlox",
             "Exec=" + BuildExecValue(executablePath, arguments),
             "Icon=" + ResolveIconValue(iconPath),
             "Terminal=false",
             "Categories=Game;",
             "StartupNotify=true",
-            "StartupWMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "Voidstrap" : "voidstrap"),
-            "X-GNOME-WMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "Voidstrap" : "voidstrap"),
-            "X-Voidstrap-Managed=true",
+            "StartupWMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "MoonBlox" : "moonblox"),
+            "X-GNOME-WMClass=" + (Voidstrap.Platform.HostSystem.IsFreeBSD ? "MoonBlox" : "moonblox"),
+            "X-MoonBlox-Managed=true",
             ""
         );
     }
@@ -797,14 +797,14 @@ internal static class LinuxDesktopEntry
 
     private const string LocateScript = """
 		#!/bin/sh
-		launcher="$HOME/.local/bin/io.github.KloBraticc.Voidstrap"
+		launcher="$HOME/.local/bin/io.github.luna_os.MoonBlox"
 		if [ -x "$launcher" ]; then
 			exec "$launcher" "$@"
 		fi
 		found=
 		for dir in "$HOME/Applications" "$(xdg-user-dir DESKTOP 2>/dev/null)" "$HOME/Desktop" "$(xdg-user-dir DOWNLOAD 2>/dev/null)" "$HOME/Downloads" "$HOME"; do
 			[ -n "$dir" ] && [ -d "$dir" ] || continue
-			for file in "$dir"/Voidstrap*.AppImage "$dir"/voidstrap*.AppImage; do
+			for file in "$dir"/MoonBlox*.AppImage "$dir"/moonblox*.AppImage; do
 				[ -f "$file" ] || continue
 				if [ -z "$found" ] || [ "$file" -nt "$found" ]; then
 					found=$file
@@ -816,7 +816,7 @@ internal static class LinuxDesktopEntry
 			ln -sf "$found" "$launcher"
 			exec "$found" "$@"
 		fi
-		exec xdg-open "https://github.com/KloBraticc/Voidstrap/releases/latest"
+		exec xdg-open "https://github.com/Luna-OS/MoonBlox/releases/latest"
 
 		""";
 
@@ -852,7 +852,7 @@ internal static class LinuxDesktopEntry
     {
         System.Text.StringBuilder builder = new(
             LinuxFlatpakHost.IsSandboxed
-                ? "/usr/bin/flatpak run --command=voidstrap " + EscapeExecArgument(LinuxFlatpakHost.CurrentApplicationId)
+                ? "/usr/bin/flatpak run --command=moonblox " + EscapeExecArgument(LinuxFlatpakHost.CurrentApplicationId)
                 : EscapeExecArgument(ResolveEntryCommand(executablePath))
         );
         foreach (string token in SplitArguments(arguments))
@@ -983,8 +983,8 @@ internal static class LinuxDesktopEntry
             string legacyPath = Path.Combine(desktop, EntryFileName);
             if (File.Exists(legacyPath))
                 File.Delete(legacyPath);
-            string shortcutPath = Path.Combine(desktop, "Voidstrap.desktop");
-            if (CreateShortcut(shortcutPath, "Voidstrap", executablePath, "", IconFilePath))
+            string shortcutPath = Path.Combine(desktop, "MoonBlox.desktop");
+            if (CreateShortcut(shortcutPath, "MoonBlox", executablePath, "", IconFilePath))
                 App.Logger?.WriteLine("LinuxDesktopEntry::WriteDesktopShortcut", "Desktop shortcut written to " + shortcutPath);
         }
         catch (Exception ex)
@@ -1010,8 +1010,8 @@ internal static class LinuxDesktopEntry
             string legacyPath = Path.Combine(desktop, EntryFileName);
             if (File.Exists(legacyPath))
                 File.Delete(legacyPath);
-            string shortcutPath = Path.Combine(desktop, "Voidstrap.desktop");
-            if (File.Exists(shortcutPath) && File.ReadAllText(shortcutPath).Contains("X-Voidstrap-Managed=true", StringComparison.Ordinal))
+            string shortcutPath = Path.Combine(desktop, "MoonBlox.desktop");
+            if (File.Exists(shortcutPath) && File.ReadAllText(shortcutPath).Contains("X-MoonBlox-Managed=true", StringComparison.Ordinal))
                 File.Delete(shortcutPath);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
@@ -1097,7 +1097,7 @@ internal static class LinuxDesktopEntry
     private static readonly string[] SchemeHandlers =
     [
         "x-scheme-handler/roblox",
-        "x-scheme-handler/voidstrap",
+        "x-scheme-handler/moonblox",
         "x-scheme-handler/roblox-player",
         "x-scheme-handler/roblox-studio",
         "x-scheme-handler/roblox-studio-auth",
@@ -1112,7 +1112,7 @@ internal static class LinuxDesktopEntry
             RunQuiet("xdg-mime", "default", EntryFileName, scheme);
         App.Logger?.WriteLine(
             "LinuxDesktopEntry::RegisterSandboxSchemeHandlers",
-            "Asked the desktop to open Roblox links with the Voidstrap Flatpak"
+            "Asked the desktop to open Roblox links with the MoonBlox Flatpak"
         );
     }
 

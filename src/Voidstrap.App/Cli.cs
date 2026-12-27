@@ -28,10 +28,10 @@ internal static partial class Cli
     private const uint OpenExisting = 3;
 
     private const string Usage = """
-		Usage: Voidstrap cli <command>
+		Usage: MoonBlox cli <command>
 
-		  status                      Show Voidstrap and Roblox details
-		  version                     Show the Voidstrap version
+		  status                      Show MoonBlox and Roblox details
+		  version                     Show the MoonBlox version
 		  launch                      Launch Roblox
 		  join <placeId> [jobId]      Join a place, or a specific server
 		  studio                      Launch Roblox Studio
@@ -49,7 +49,7 @@ internal static partial class Cli
 		  settings list               List settings
 		  settings get <name>         Show one setting
 		  settings set <name> <value> Change a setting
-		  uninstall                   Uninstall Voidstrap
+		  uninstall                   Uninstall MoonBlox
 		""";
 
     private static readonly JsonSerializerOptions Indented = new() { WriteIndented = true };
@@ -213,7 +213,7 @@ internal static partial class Cli
     {
         if (args.Length < 2 || args[0].ToLowerInvariant() is not ("validate" or "test"))
         {
-            Console.Error.WriteLine("Usage: Voidstrap cli mod validate <folder> | mod test <folder>");
+            Console.Error.WriteLine("Usage: MoonBlox cli mod validate <folder> | mod test <folder>");
             return 2;
         }
         return args[0].Equals("validate", StringComparison.OrdinalIgnoreCase)
@@ -223,7 +223,7 @@ internal static partial class Cli
 
     private static int Status()
     {
-        Console.WriteLine("Voidstrap: " + App.Version);
+        Console.WriteLine("MoonBlox: " + App.Version);
         Console.WriteLine("Channel: " + App.Settings.Prop.Channel);
         Console.WriteLine("FastFlags: " + App.FastFlags.Prop.Count);
         if (Voidstrap.Utility.Platform.UsesLinuxHost)
@@ -248,7 +248,7 @@ internal static partial class Cli
     {
         if (args.Length < 1 || !long.TryParse(args[0], out long placeId) || placeId <= 0)
         {
-            Console.Error.WriteLine("Usage: Voidstrap cli join <placeId> [jobId]");
+            Console.Error.WriteLine("Usage: MoonBlox cli join <placeId> [jobId]");
             return Task.FromResult(2);
         }
         string link = "roblox://experiences/start?placeId=" + placeId;
@@ -331,7 +331,7 @@ internal static partial class Cli
     {
         if (args.Length != 1 || !args[0].Equals("clear", StringComparison.OrdinalIgnoreCase))
         {
-            Console.Error.WriteLine("Usage: Voidstrap cli cache clear");
+            Console.Error.WriteLine("Usage: MoonBlox cli cache clear");
             return 2;
         }
         if (SavedAccounts.IsRobloxRunning())
@@ -410,7 +410,7 @@ internal static partial class Cli
                 Console.WriteLine($"Exported {App.FastFlags.Prop.Count} FastFlags to {args[1]}");
                 return 0;
             default:
-                Console.Error.WriteLine("Usage: Voidstrap cli flags list|get|set|remove|import|export");
+                Console.Error.WriteLine("Usage: MoonBlox cli flags list|get|set|remove|import|export");
                 return 2;
         }
     }
@@ -448,7 +448,7 @@ internal static partial class Cli
                     return 0;
                 }
             default:
-                Console.Error.WriteLine("Usage: Voidstrap cli settings list|get|set");
+                Console.Error.WriteLine("Usage: MoonBlox cli settings list|get|set");
                 return 2;
         }
     }
@@ -479,13 +479,13 @@ internal static partial class Cli
         ProcessStartInfo startInfo = new(Paths.Process) { UseShellExecute = false };
         foreach (string argument in arguments)
             startInfo.ArgumentList.Add(argument);
-        using Process process = Process.Start(startInfo) ?? throw new InvalidOperationException("Voidstrap did not start");
+        using Process process = Process.Start(startInfo) ?? throw new InvalidOperationException("MoonBlox did not start");
         if (!wait)
         {
             Console.WriteLine("Started");
             return 0;
         }
-        Console.WriteLine("Working, follow the Voidstrap window for progress");
+        Console.WriteLine("Working, follow the MoonBlox window for progress");
         await process.WaitForExitAsync();
         Console.WriteLine(process.ExitCode == 0 ? "Done" : "Finished with exit code " + process.ExitCode);
         return process.ExitCode;
@@ -509,9 +509,9 @@ internal static partial class Cli
             + Environment.NewLine
             + "  mcp status                  Show MCP connection status"
             + Environment.NewLine
-            + "  mod validate <folder>       Check that a Voidstrap mod loads and list its hooks"
+            + "  mod validate <folder>       Check that a MoonBlox mod loads and list its hooks"
             + Environment.NewLine
-            + "  mod test <folder>           Run the *.test files of a Voidstrap mod";
+            + "  mod test <folder>           Run the *.test files of a MoonBlox mod";
     }
 
     public static bool TryRunMcpShortcut(string[] fullCommandLineArgs, out int exitCode)
@@ -587,13 +587,13 @@ internal static partial class Cli
         )
         {
             Console.WriteLine(
-                $"Usage: Voidstrap mcp [+{dLabel.ToLowerInvariant()}] [+{cLabel.ToLowerInvariant()}] [+{oLabel.ToLowerInvariant()}] [status]"
+                $"Usage: MoonBlox mcp [+{dLabel.ToLowerInvariant()}] [+{cLabel.ToLowerInvariant()}] [+{oLabel.ToLowerInvariant()}] [status]"
             );
-            Console.WriteLine($"  Voidstrap mcp             Auto connect MCP to {dLabel}, {cLabel}, and {oLabel}");
-            Console.WriteLine($"  Voidstrap mcp +{dLabel.ToLowerInvariant(),-10} Auto connect MCP to {dLabel}");
-            Console.WriteLine($"  Voidstrap mcp +{cLabel.ToLowerInvariant(),-10} Auto connect MCP to {cLabel}");
-            Console.WriteLine($"  Voidstrap mcp +{oLabel.ToLowerInvariant(),-10} Auto connect MCP to {oLabel}");
-            Console.WriteLine("  Voidstrap mcp status      Show MCP connection status");
+            Console.WriteLine($"  MoonBlox mcp             Auto connect MCP to {dLabel}, {cLabel}, and {oLabel}");
+            Console.WriteLine($"  MoonBlox mcp +{dLabel.ToLowerInvariant(),-10} Auto connect MCP to {dLabel}");
+            Console.WriteLine($"  MoonBlox mcp +{cLabel.ToLowerInvariant(),-10} Auto connect MCP to {cLabel}");
+            Console.WriteLine($"  MoonBlox mcp +{oLabel.ToLowerInvariant(),-10} Auto connect MCP to {oLabel}");
+            Console.WriteLine("  MoonBlox mcp status      Show MCP connection status");
             return 0;
         }
 
@@ -601,7 +601,7 @@ internal static partial class Cli
         {
             Voidstrap.Integrations.Mcp.McpConnectInfo.RefreshConnectedClients();
             Console.WriteLine(
-                "Voidstrap MCP Command: "
+                "MoonBlox MCP Command: "
                     + Voidstrap.Integrations.Mcp.McpConnectInfo.LaunchCommand().Command
                     + " "
                     + string.Join(" ", Voidstrap.Integrations.Mcp.McpConnectInfo.LaunchCommand().Args)
@@ -658,7 +658,7 @@ internal static partial class Cli
                 {
                     Console.Error.WriteLine("Unknown MCP target: " + raw);
                     Console.Error.WriteLine(
-                        $"Usage: Voidstrap mcp [+{dLabel.ToLowerInvariant()}] [+{cLabel.ToLowerInvariant()}] [+{oLabel.ToLowerInvariant()}] [status]"
+                        $"Usage: MoonBlox mcp [+{dLabel.ToLowerInvariant()}] [+{cLabel.ToLowerInvariant()}] [+{oLabel.ToLowerInvariant()}] [status]"
                     );
                     return 2;
                 }

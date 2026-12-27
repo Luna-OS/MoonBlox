@@ -12,7 +12,7 @@
                   Closing="OnWindowClosing"
                   Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
   <FrameworkElement.Resources>
-    <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
+    <ResourceDictionary Source="/MoonBlox;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
   </FrameworkElement.Resources>
   <Grid>
     <Grid.RowDefinitions>

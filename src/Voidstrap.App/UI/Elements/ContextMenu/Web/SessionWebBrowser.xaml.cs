@@ -1367,7 +1367,7 @@ public partial class SessionWebBrowser : Window
         }
         catch (Exception)
         {
-            folder = Path.Combine(Path.GetTempPath(), "Voidstrap", "WebView2", "Browser");
+            folder = Path.Combine(Path.GetTempPath(), "MoonBlox", "WebView2", "Browser");
         }
         try
         {

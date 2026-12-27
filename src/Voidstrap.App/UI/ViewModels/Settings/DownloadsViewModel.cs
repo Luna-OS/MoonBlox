@@ -408,8 +408,8 @@ namespace Voidstrap.UI.ViewModels.Settings
                     Subtitle = Strings.Menu_Rosemary_NotInstalledFreeBSD;
                 else if (!IsInstalled)
                     Subtitle = player
-                        ? "Not installed yet, Voidstrap installs Rosemary and macOS Roblox when you launch"
-                        : "Not installed yet, Voidstrap installs Rosemary and macOS Roblox Studio when you launch Studio";
+                        ? "Not installed yet, MoonBlox installs Rosemary and macOS Roblox when you launch"
+                        : "Not installed yet, MoonBlox installs Rosemary and macOS Roblox Studio when you launch Studio";
                 else
                     Subtitle =
                         (player ? "macOS Roblox " : "macOS Roblox Studio ")
@@ -446,8 +446,8 @@ namespace Voidstrap.UI.ViewModels.Settings
                     player && IsInstalled ? Voidstrap.Platform.Linux.LinuxSoberRuntimeProvider.GetInstalledRobloxVersion() : null;
                 if (!IsInstalled)
                     Subtitle = player
-                        ? "Not installed yet, Voidstrap installs Sober when you launch"
-                        : "Not installed yet, Voidstrap installs Vinegar when you launch Studio";
+                        ? "Not installed yet, MoonBlox installs Sober when you launch"
+                        : "Not installed yet, MoonBlox installs Vinegar when you launch Studio";
                 else if (player)
                     Subtitle = robloxVersion is null
                         ? "Roblox is not downloaded yet, it downloads on your first launch"
@@ -968,7 +968,7 @@ namespace Voidstrap.UI.ViewModels.Settings
                 {
                     App.Logger?.WriteLine("DownloadsViewModel::Uninstall", $"{Title} removal failed: {ex.Message}");
                     Frontend.ShowMessageBox(
-                        $"Could not fully remove {Title}. {ex.Message}" + "\n\nIf it keeps failing, run Voidstrap as administrator.",
+                        $"Could not fully remove {Title}. {ex.Message}" + "\n\nIf it keeps failing, run MoonBlox as administrator.",
                         MessageBoxImage.Error
                     );
                 }
@@ -1062,7 +1062,7 @@ namespace Voidstrap.UI.ViewModels.Settings
                 }
                 if (
                     Frontend.ShowMessageBox(
-                        $"{Title} will be installed at:\n{target}\n\nOnly {Title} moves, Voidstrap and the other Roblox app stay where they are. Continue?",
+                        $"{Title} will be installed at:\n{target}\n\nOnly {Title} moves, MoonBlox and the other Roblox app stay where they are. Continue?",
                         MessageBoxImage.Question,
                         MessageBoxButton.YesNo,
                         MessageBoxResult.No
@@ -1429,7 +1429,7 @@ namespace Voidstrap.UI.ViewModels.Settings
                     + (lines.Count > 8 ? $"\n  and {lines.Count - 8:N0} more" : "");
                 string heading = problemCount == 1 ? "1 problem" : $"{problemCount:N0} problems";
                 return Frontend.ShowMessageBox(
-                        $"{title} has {heading}:\n\n{shown}\n\nRepair it now? Voidstrap reinstalls {title} and checks it again.",
+                        $"{title} has {heading}:\n\n{shown}\n\nRepair it now? MoonBlox reinstalls {title} and checks it again.",
                         MessageBoxImage.Warning,
                         MessageBoxButton.YesNo
                     ) == MessageBoxResult.Yes;
@@ -1439,7 +1439,7 @@ namespace Voidstrap.UI.ViewModels.Settings
                 summary = "No install record to check against yet";
                 return interactive
                     && Frontend.ShowMessageBox(
-                        $"{title} was installed before Voidstrap recorded installs, so there is nothing to check its files against yet.\n\nRepair it now? Voidstrap reinstalls {title} and records every file so future checks are complete.",
+                        $"{title} was installed before MoonBlox recorded installs, so there is nothing to check its files against yet.\n\nRepair it now? MoonBlox reinstalls {title} and records every file so future checks are complete.",
                         MessageBoxImage.Question,
                         MessageBoxButton.YesNo
                     ) == MessageBoxResult.Yes;
@@ -1459,7 +1459,7 @@ namespace Voidstrap.UI.ViewModels.Settings
             App.Logger?.WriteLine("DownloadsViewModel::Verify", $"{title}: {summary}");
             if (interactive)
                 Frontend.ShowMessageBox(
-                    $"{title} is intact. Voidstrap checked {result.Checked:N0} files{skipped} and found no problems.",
+                    $"{title} is intact. MoonBlox checked {result.Checked:N0} files{skipped} and found no problems.",
                     MessageBoxImage.Information
                 );
             return false;

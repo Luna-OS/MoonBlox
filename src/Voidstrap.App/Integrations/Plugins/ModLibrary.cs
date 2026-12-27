@@ -117,7 +117,7 @@ public static partial class ModLibrary
         {
             Timeout = TimeSpan.FromSeconds(60),
         };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 
@@ -217,7 +217,7 @@ public static partial class ModLibrary
     {
         JsonObject root = JsonNode.Parse(bytes) as JsonObject ?? throw new InvalidDataException("the library index is not a JSON object");
         if (root["schema"]?.GetValue<int>() is not (1 or 2))
-            throw new InvalidDataException("the library index has an unknown format, update Voidstrap");
+            throw new InvalidDataException("the library index has an unknown format, update MoonBlox");
         if (!string.Equals(root["repository"]?.GetValue<string>(), Repository, StringComparison.Ordinal))
             throw new InvalidDataException("the library index belongs to another repository");
         string commit = root["commit"]?.GetValue<string>() ?? "";

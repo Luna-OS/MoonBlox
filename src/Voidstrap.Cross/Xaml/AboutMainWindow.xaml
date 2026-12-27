@@ -1,4 +1,4 @@
-<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.About.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:base="clr-namespace:Voidstrap.UI.Elements.Base" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:pages="clr-namespace:Voidstrap.UI.Elements.About.Pages" xmlns:resources="clr-namespace:Voidstrap.Resources" xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:vscontrols="clr-namespace:Voidstrap.UI.Elements.Controls" Title="{resources:Loc About_Title}" Width="820" Height="600" MinWidth="720" MinHeight="460" Background="{ui:ThemeResource ApplicationBackgroundBrush}" ExtendsContentIntoTitleBar="True" WindowBackdropType="Mica" WindowStartupLocation="CenterScreen" mc:Ignorable="d">
+<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.About.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:voidstrap="clr-namespace:Voidstrap" xmlns:controls="clr-namespace:Voidstrap.UI.Elements.Controls" xmlns:base="clr-namespace:Voidstrap.UI.Elements.Base" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:pages="clr-namespace:Voidstrap.UI.Elements.About.Pages" xmlns:resources="clr-namespace:Voidstrap.Resources" xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:vscontrols="clr-namespace:Voidstrap.UI.Elements.Controls" Title="{resources:Loc About_Title}" Width="820" Height="600" MinWidth="720" MinHeight="460" Background="{ui:ThemeResource ApplicationBackgroundBrush}" ExtendsContentIntoTitleBar="True" WindowBackdropType="Mica" WindowStartupLocation="CenterScreen" mc:Ignorable="d">
   <base:WpfUiWindow.Resources>
     <Style x:Key="LinksRow" TargetType="{x:Type Button}">
       <Setter Property="FocusVisualStyle" Value="{DynamicResource DefaultControlFocusVisualStyle}" />
@@ -156,6 +156,7 @@
       <RowDefinition Height="Auto" />
       <RowDefinition Height="*" />
     </Grid.RowDefinitions>
+    <controls:MoonSky Grid.RowSpan="2" ShowMoon="False" Opacity="0.7" />
     <ui:TitleBar x:Name="RootTitleBar" Grid.Row="0" Padding="8" Title="{resources:Loc About_Title}" Icon="pack://application:,,,/Voidstrap.png" ForceShutdown="False" MinimizeToTray="False" UseSnapLayout="True" />
     <Grid Grid.Row="1" Margin="8,4,0,0">
       <Grid.ColumnDefinitions>
@@ -179,17 +180,17 @@
       <vscontrols:AnimatedPopup x:Name="LinksPopup" PlacementTarget="{Binding ElementName=LinksNavItem}" Placement="Right" LightDismiss="True" AllowsTransparency="True" HorizontalOffset="8">
         <Border Margin="12" MinWidth="230" Padding="4" Background="{DynamicResource SolidBackgroundFillColorQuarternaryBrush}" BorderBrush="{DynamicResource ControlStrokeColorDefaultBrush}" BorderThickness="1" CornerRadius="8">
           <StackPanel>
-            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/KloBraticc/Voidstrap">
+            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/Luna-OS/MoonBlox">
               <StackPanel Orientation="Horizontal"><ui:SymbolIcon Style="{StaticResource LinksIcon}" Symbol="Code24" /><TextBlock Text="{resources:Loc Menu_About_GithubRepository}" /></StackPanel>
             </Button>
-            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/KloBraticc/Voidstrap#readme">
+            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/Luna-OS/MoonBlox#readme">
               <StackPanel Orientation="Horizontal"><ui:SymbolIcon Style="{StaticResource LinksIcon}" Symbol="BookQuestionMark24" /><TextBlock Text="{resources:Loc Menu_About_HelpInformation}" /></StackPanel>
             </Button>
-            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/KloBraticc/Voidstrap/issues">
+            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://github.com/Luna-OS/MoonBlox/issues">
               <StackPanel Orientation="Horizontal"><ui:SymbolIcon Style="{StaticResource LinksIcon}" Symbol="BookExclamationMark24" /><TextBlock Text="{resources:Loc Menu_About_ReportIssue}" /></StackPanel>
             </Button>
-            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="https://discord.gg/X3CRTP66VG">
-              <StackPanel Orientation="Horizontal"><ui:SymbolIcon Style="{StaticResource LinksIcon}" Symbol="Chat24" /><TextBlock Text="{resources:Loc Menu_About_DiscordServer}" /></StackPanel>
+            <Button Style="{StaticResource LinksRow}" Click="Link_Click" Tag="{x:Static voidstrap:Upstream.Repository}">
+              <StackPanel Orientation="Horizontal"><ui:SymbolIcon Style="{StaticResource LinksIcon}" Symbol="BranchFork24" /><TextBlock Text="{resources:Loc Ui_About_BasedOnVoidstrap}" /></StackPanel>
             </Button>
           </StackPanel>
         </Border>

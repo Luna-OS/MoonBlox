@@ -281,7 +281,7 @@ public sealed partial class SpotifyEngine
             if (IsAlive(owner) || ReadResumeOwner() != owner)
                 return;
             File.Delete(ResumePath);
-            App.Logger.WriteLine(LOG_IDENT, "Resuming the music that was playing before Voidstrap restarted");
+            App.Logger.WriteLine(LOG_IDENT, "Resuming the music that was playing before MoonBlox restarted");
             await ResumePlaybackAsync();
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)

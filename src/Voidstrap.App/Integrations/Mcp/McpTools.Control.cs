@@ -68,7 +68,7 @@ public static partial class McpTools
                 {
                     ["enabledCount"] = ManagedModStore.GetEnabledModCount(),
                     ["note"] =
-                        "Mods apply the next time Roblox launches through Voidstrap. Earlier entries win when two mods change the same file.",
+                        "Mods apply the next time Roblox launches through MoonBlox. Earlier entries win when two mods change the same file.",
                     ["mods"] = list,
                 }.ToJsonString(IndentedJson)
             );
@@ -378,7 +378,7 @@ public static partial class McpTools
             full = configFull;
         }
         if (full == null)
-            return new McpToolResult("The path must be relative and stay inside the Voidstrap folder.", true);
+            return new McpToolResult("The path must be relative and stay inside the MoonBlox folder.", true);
         if (IsPrivatePath(full))
             return new McpToolResult("That location holds account logins and cannot be read over MCP.", true);
         if (Directory.Exists(full))

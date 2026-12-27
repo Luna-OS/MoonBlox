@@ -727,7 +727,7 @@ public static partial class LinuxX11CompositorController
 		string stateHome = Environment.GetEnvironmentVariable("XDG_STATE_HOME") is { Length: > 0 } envState && Path.IsPathFullyQualified(envState)
 			? envState
 			: Path.Combine(home, ".local", "state");
-		return Path.Combine(stateHome, "voidstrap", "runtime", "x11-compositor-restore.json");
+		return Path.Combine(stateHome, "moonblox", "runtime", "x11-compositor-restore.json");
 	}
 
 	private static void SaveRestoreRecord(RestoreRecord record, Action<string>? log)

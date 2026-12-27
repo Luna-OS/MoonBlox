@@ -40,7 +40,7 @@ public static class LinuxHostsBlock
 		arguments.Add("/bin/sh");
 		arguments.Add("-c");
 		arguments.Add(Script);
-		arguments.Add("voidstrap");
+		arguments.Add("moonblox");
 		arguments.Add(marker);
 		arguments.AddRange(lines);
 

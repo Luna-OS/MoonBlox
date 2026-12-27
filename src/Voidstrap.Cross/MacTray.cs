@@ -37,7 +37,7 @@ public static class MacTray
         _refreshTimer.Tick += OnRefreshTick;
         _refreshTimer.Start();
         _started = true;
-        App.Logger?.WriteLine("MacTray::TryStart", "Voidstrap is in the menu bar");
+        App.Logger?.WriteLine("MacTray::TryStart", "MoonBlox is in the menu bar");
         RequestRefresh();
         return true;
     }

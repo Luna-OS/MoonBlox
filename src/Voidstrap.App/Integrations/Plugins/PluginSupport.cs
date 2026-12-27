@@ -117,7 +117,7 @@ internal static class PluginConsent
     {
         if (PluginNative.RefusalReason(manifest) is not { } refusal)
             return false;
-        App.Logger.WriteLine("VoidstrapMods", manifest.Name + ": refused: " + refusal);
+        App.Logger.WriteLine("MoonBloxMods", manifest.Name + ": refused: " + refusal);
         PluginHost.Problem(manifest.Name, refusal);
         return true;
     }
@@ -180,7 +180,7 @@ internal static class PluginConsent
             App.Settings.Prop.PluginConsent = updated;
         }
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", manifest.Name + ": extra permissions " + (answer ? "approved" : "declined") + " by the user");
+        App.Logger.WriteLine("MoonBloxMods", manifest.Name + ": extra permissions " + (answer ? "approved" : "declined") + " by the user");
         return answer;
     }
 
@@ -265,7 +265,7 @@ internal static class PluginConsent
             App.Settings.Prop.PluginConsent = updated;
         }
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", manifest.Name + ": " + (answer ? "turned on by the user" : "left off by the user"));
+        App.Logger.WriteLine("MoonBloxMods", manifest.Name + ": " + (answer ? "turned on by the user" : "left off by the user"));
         return answer;
     }
 }
@@ -425,7 +425,7 @@ internal static partial class PluginSettings
         }
         property.SetValue(App.Settings.Prop, converted);
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": changed the setting " + property.Name);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": changed the setting " + property.Name);
         PluginTheme.RefreshWindowsIfVisualSetting(property.Name);
         JsonObject changed = new() { ["name"] = property.Name, ["plugin"] = plugin };
         _ = Task.Run(() => PluginHost.Invoke("settings.changed", changed));
@@ -465,7 +465,7 @@ internal static class PluginFastFlags
         else
             App.FastFlags.SetValue(name, raw);
         App.FastFlags.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": updated FastFlag " + name);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": updated FastFlag " + name);
     }
 
     public static void Remove(string plugin, string name)
@@ -477,14 +477,14 @@ internal static class PluginFastFlags
         else
             App.FastFlags.SetValue(name, null);
         App.FastFlags.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": removed FastFlag " + name);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": removed FastFlag " + name);
     }
 
     public static void Clear(string plugin)
     {
         App.FastFlags.Prop.Clear();
         App.FastFlags.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": cleared all FastFlags");
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": cleared all FastFlags");
     }
 }
 
@@ -506,7 +506,7 @@ internal static class PluginOptions
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException)
         {
-            App.Logger.WriteLine("VoidstrapMods", manifest.Name + ": the saved settings could not be read: " + ex.Message);
+            App.Logger.WriteLine("MoonBloxMods", manifest.Name + ": the saved settings could not be read: " + ex.Message);
         }
         return merged;
     }
@@ -715,7 +715,7 @@ internal sealed class PluginStore
         }
         catch (JsonException ex)
         {
-            App.Logger.WriteLine("VoidstrapMods", "The saved data in " + Path.GetFileName(_path) + " is damaged and starts empty: " + ex.Message);
+            App.Logger.WriteLine("MoonBloxMods", "The saved data in " + Path.GetFileName(_path) + " is damaged and starts empty: " + ex.Message);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
@@ -813,7 +813,7 @@ public static class PluginSidebar
             else
                 ModPages.Add(info);
         }
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": added sidebar page " + id);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": added sidebar page " + id);
         Application.Current?.Dispatcher.BeginInvoke(new Action(ApplyToWindows));
         return new JsonObject
         {
@@ -942,7 +942,7 @@ public static class PluginSidebar
             settings.SidebarIcons = target;
         }
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": changed the sidebar layout");
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": changed the sidebar layout");
         Application.Current?.Dispatcher.BeginInvoke(new Action(ApplyToWindows));
     }
 
@@ -955,7 +955,7 @@ public static class PluginSidebar
         settings.SidebarIcons = [];
         settings.SidebarIconImages = [];
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": reset the sidebar layout");
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": reset the sidebar layout");
         Application.Current?.Dispatcher.BeginInvoke(new Action(ApplyToWindows));
     }
 
@@ -1093,7 +1093,7 @@ public static class PluginModPages
             else
                 Entries.Add(entry);
         }
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": added mod page " + id);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": added mod page " + id);
         if (changed)
             NotifyWindows();
         return new JsonObject
@@ -1173,7 +1173,7 @@ internal static class PluginNavigation
         "Extensions",
         "Manager",
         "Settings",
-        "VoidstrapMods",
+        "MoonBloxMods",
         "Library",
         "PrivateServers",
         "Accounts",
@@ -1234,7 +1234,7 @@ internal static class PluginNavigation
     {
         if (string.IsNullOrWhiteSpace(target))
             return;
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": navigating to " + target);
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": navigating to " + target);
         Application.Current?.Dispatcher.BeginInvoke(
             new Action(() =>
             {
@@ -1377,7 +1377,7 @@ internal static class PluginTheme
         if (changedBackground)
             Voidstrap.UI.GlobalBackground.Update(nextBgFile, nextGrad, nextBlack, nextDisp);
         App.Settings.SaveDeferred();
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": updated application theme settings");
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": updated application theme settings");
         Application.Current?.Dispatcher.BeginInvoke(
             new Action(() =>
             {
@@ -1551,7 +1551,7 @@ internal static class PluginTheme
         }
         if (affected.Count == 0)
             return;
-        App.Logger.WriteLine("VoidstrapMods", plugin + ": restored default theme brushes");
+        App.Logger.WriteLine("MoonBloxMods", plugin + ": restored default theme brushes");
         Application.Current?.Dispatcher.BeginInvoke(new Action(() => RestoreBrushes(affected)));
     }
 
@@ -1791,7 +1791,7 @@ internal static class PluginRoblox
         }
         string jobId = spec["jobId"]?.ToString().Trim() ?? "";
         App.Logger.WriteLine(
-            "VoidstrapMods",
+            "MoonBloxMods",
             plugin + ": requested Roblox launch (" + mode + (placeId > 0 ? ", place " + placeId : "") + ")"
         );
         try

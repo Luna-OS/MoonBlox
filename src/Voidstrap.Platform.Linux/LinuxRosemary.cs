@@ -81,7 +81,7 @@ public static partial class LinuxRosemary
 			string? data = Environment.GetEnvironmentVariable("XDG_DATA_HOME");
 			if (string.IsNullOrWhiteSpace(data) || !Path.IsPathRooted(data))
 				data = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share");
-			return Path.Combine(data, "voidstrap", "rosemary");
+			return Path.Combine(data, "moonblox", "rosemary");
 		}
 	}
 
@@ -387,7 +387,7 @@ public static partial class LinuxRosemary
 	public static string? InstalledRobloxVersion(RosemaryApplication application) =>
 		ReadRobloxStamp(ApplicationPath(application))?.Split('|')[0];
 
-	private const string RobloxVersionFileName = ".voidstrap-version";
+	private const string RobloxVersionFileName = ".moonblox-version";
 
 	private static string? ReadRobloxStamp(string bundle) =>
 		ReadText(Path.Combine(bundle, RobloxVersionFileName)) ?? ReadText(bundle + ".version");
@@ -1469,7 +1469,7 @@ public static partial class LinuxRosemary
 			ConnectTimeout = TimeSpan.FromSeconds(15)
 		};
 		HttpClient client = new(handler) { Timeout = TimeSpan.FromMinutes(30) };
-		client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+		client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
 		return client;
 	}
 

@@ -22,7 +22,7 @@ public static class LinuxAudioEqualizer
 		{
 			string home = Environment.GetEnvironmentVariable("HOME") ?? Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 			string state = Environment.GetEnvironmentVariable("XDG_STATE_HOME") ?? Path.Combine(home, ".local", "state");
-			return Path.Combine(state, "voidstrap", "runtime", "audio");
+			return Path.Combine(state, "moonblox", "runtime", "audio");
 		}
 	}
 
@@ -141,8 +141,8 @@ public static class LinuxAudioEqualizer
 		builder.AppendLine("    { name = libpipewire-module-adapter }");
 		builder.AppendLine("    { name = libpipewire-module-filter-chain");
 		builder.AppendLine("        args = {");
-		builder.AppendLine("            node.description = \"Voidstrap Roblox Equalizer\"");
-		builder.AppendLine("            media.name = \"Voidstrap Roblox Equalizer\"");
+		builder.AppendLine("            node.description = \"MoonBlox Roblox Equalizer\"");
+		builder.AppendLine("            media.name = \"MoonBlox Roblox Equalizer\"");
 		builder.AppendLine("            filter.graph = {");
 		builder.AppendLine("                nodes = [");
 		builder.AppendLine(Band("low", "bq_lowshelf", 120f, 0.7f, bands.LowGainDb));

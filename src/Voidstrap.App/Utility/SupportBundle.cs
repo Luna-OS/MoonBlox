@@ -24,7 +24,7 @@ internal static class SupportBundle
 
     private const string CrashFileName = "Crash records.txt";
 
-    private static readonly string[] CrashKeywords = ["Voidstrap", "Roblox", "rishade", "sober", "mocktail", "rosemary", "vinegar"];
+    private static readonly string[] CrashKeywords = ["MoonBlox", "Roblox", "rishade", "sober", "mocktail", "rosemary", "vinegar"];
 
     private sealed record CrashRecords(string Text, int Count);
 
@@ -36,7 +36,7 @@ internal static class SupportBundle
         List<FileInfo> logs = await Task.Run(CollectLogs, token).ConfigureAwait(false);
         CrashRecords crashes = await Task.Run(ReadCrashRecords, token).ConfigureAwait(false);
 
-        string fileName = "Voidstrap support " + DateTime.Now.ToString("yyyyMMdd HHmm", CultureInfo.InvariantCulture) + ".zip";
+        string fileName = "MoonBlox support " + DateTime.Now.ToString("yyyyMMdd HHmm", CultureInfo.InvariantCulture) + ".zip";
         Exception? lastError = null;
         foreach (string folder in OutputFolders())
         {
@@ -128,7 +128,7 @@ internal static class SupportBundle
             try
             {
                 if (Directory.Exists(folder))
-                    logs.AddRange(new DirectoryInfo(folder).EnumerateFiles("Voidstrap_*.log"));
+                    logs.AddRange(new DirectoryInfo(folder).EnumerateFiles("MoonBlox_*.log"));
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { }
         }
@@ -311,7 +311,7 @@ internal static class SupportBundle
     {
         if (relevant.Count == 0)
             return new CrashRecords(
-                "No Voidstrap or Roblox " + label.Replace("(s)", "s") + " in the last " + CrashLookback.Days + " days.",
+                "No MoonBlox or Roblox " + label.Replace("(s)", "s") + " in the last " + CrashLookback.Days + " days.",
                 0
             );
         return new CrashRecords(
@@ -331,12 +331,12 @@ internal static class SupportBundle
     private static string BuildSummary(List<FileInfo> logs, List<string> logTexts, CrashRecords crashes)
     {
         StringBuilder text = new();
-        text.AppendLine("VOIDSTRAP SUPPORT FILE");
+        text.AppendLine("MOONBLOX SUPPORT FILE");
         text.AppendLine("Send this whole zip file to whoever is helping you. Personal details were removed.");
         text.AppendLine();
         text.AppendLine("Created " + DateTime.UtcNow.ToString("yyyy'.'MM'.'dd HH':'mm", CultureInfo.InvariantCulture) + " UTC");
         string commit = App.BuildMetadata.CommitHash ?? "";
-        text.AppendLine("Voidstrap " + App.Version + (string.IsNullOrWhiteSpace(commit) ? "" : " (commit " + commit + ")"));
+        text.AppendLine("MoonBlox " + App.Version + (string.IsNullOrWhiteSpace(commit) ? "" : " (commit " + commit + ")"));
         foreach (string line in LogDiagnostics.EnvironmentLines())
             text.AppendLine(line);
         text.AppendLine();
@@ -352,7 +352,7 @@ internal static class SupportBundle
         {
             bool crashRecorded = CrashMentionsProcess(crashes.Text, match.Groups[1].Value);
             findings.Add(
-                "A Voidstrap session that started "
+                "A MoonBlox session that started "
                     + match.Groups[2].Value
                     + (
                         crashRecorded
@@ -371,7 +371,7 @@ internal static class SupportBundle
         int stuck = Regex.Matches(all, @"\[UiFreeze\] The window has not responded").Count;
         if (freezes + stuck > 0)
             findings.Add(
-                "The Voidstrap window froze "
+                "The MoonBlox window froze "
                     + (freezes + stuck)
                     + " time(s)"
                     + (stuck > 0 ? ", and " + stuck + " of those lasted over 5 seconds" : "")
@@ -381,7 +381,7 @@ internal static class SupportBundle
             findings.Add(
                 "The system recorded "
                     + crashes.Count
-                    + " crash or error record(s) mentioning Voidstrap or Roblox in the last "
+                    + " crash or error record(s) mentioning MoonBlox or Roblox in the last "
                     + CrashLookback.Days
                     + " days. See "
                     + CrashFileName
@@ -390,7 +390,7 @@ internal static class SupportBundle
         int crashLines = Regex.Matches(all, @"\[App::(DomainUnhandledException|GlobalExceptionHandler|UnobservedTaskException)\]").Count;
         if (crashLines > 0)
             findings.Add(
-                "Voidstrap logged "
+                "MoonBlox logged "
                     + crashLines
                     + " unexpected error(s) it could not recover from cleanly. Search the logs for UnhandledException."
             );
@@ -417,13 +417,13 @@ internal static class SupportBundle
         text.AppendLine(
             "* logs: the "
                 + logs.Count
-                + " most recent Voidstrap logs, newest first: "
+                + " most recent MoonBlox logs, newest first: "
                 + string.Join(", ", logs.Select(static log => log.Name))
         );
-        text.AppendLine("* " + CrashFileName + ": crashes and errors the system recorded for Voidstrap and Roblox");
+        text.AppendLine("* " + CrashFileName + ": crashes and errors the system recorded for MoonBlox and Roblox");
         text.AppendLine();
         text.AppendLine("FOR DEVELOPERS");
-        text.AppendLine("* HiddenErrors: errors Voidstrap caught and handled, with the code that caused them");
+        text.AppendLine("* HiddenErrors: errors MoonBlox caught and handled, with the code that caused them");
         text.AppendLine("* UiFreeze: times the window stopped responding");
         text.AppendLine("* App::Diagnostics: system details and sessions that ended uncleanly");
         return text.ToString();

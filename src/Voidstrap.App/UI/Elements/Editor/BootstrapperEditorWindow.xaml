@@ -2,8 +2,8 @@
   <FrameworkElement.Resources>
     <ResourceDictionary>
     <ResourceDictionary.MergedDictionaries>
-      <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Editor/EditorSearchResources.xaml" />
-      <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
+      <ResourceDictionary Source="/MoonBlox;component/UI/Elements/Editor/EditorSearchResources.xaml" />
+      <ResourceDictionary Source="/MoonBlox;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
     </ResourceDictionary.MergedDictionaries>
     <Style x:Key="PaneCard" TargetType="Border">
       <Setter Property="Background" Value="{DynamicResource CardBackgroundFillColorDefaultBrush}" />

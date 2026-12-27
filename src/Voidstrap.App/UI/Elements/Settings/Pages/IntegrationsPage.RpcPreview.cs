@@ -366,7 +366,7 @@ public partial class IntegrationsPage
         else
         {
             snapshot.SmallImageKey = VoidstrapImageKey;
-            snapshot.SmallImageText = "Voidstrap";
+            snapshot.SmallImageText = "MoonBlox";
         }
 
         foreach (DiscordRPC.Button button in DiscordRichPresence.BuildButtons(game.Activity))

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap ma setax ineħħi r-rotta AssetWarp li kien fadal mill-fajl tal-hosts Windows . Roblox mhux se jkun kapaċi jgħabbi nisġa jew assi oħra sakemm jitneħħa. MexxiVoidstrap bħala amministratur biex tneħħiha.</value>
+    <value>MoonBlox ma setax ineħħi r-rotta AssetWarp li kien fadal mill-fajl tal-hosts Windows . Roblox mhux se jkun kapaċi jgħabbi nisġa jew assi oħra sakemm jitneħħa. MexxiVoidstrap bħala amministratur biex tneħħiha.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox patched Fleasion u AssetWarp, u għalhekk m'għadhomx jaħdmu. Voidstrap issa qed ineħħi dak kollu li ħalla AssetWarp fis-sistema tiegħek, inklużi l-konfigurazzjonijiet, il-cache u ċ-ċertifikat tas-sigurtà tiegħu.
+    <value>Roblox patched Fleasion u AssetWarp, u għalhekk m'għadhomx jaħdmu. MoonBlox issa qed ineħħi dak kollu li ħalla AssetWarp fis-sistema tiegħek, inklużi l-konfigurazzjonijiet, il-cache u ċ-ċertifikat tas-sigurtà tiegħu.
 
 Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikklikkja Iva biex tlesti t-tindif sabiexRoblox jibqa' jaħdem b'mod normali.</value>
   </data>
@@ -129,22 +129,22 @@ Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikkl
     <value>Roblox jgħid li tħaddem aktar minn Roblox wieħed fl-istess ħin jikser it-Termini tal-Użu tiegħu. Il-kont tiegħek jista' jiġi mmoderat minħabba f'hekk.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Inbeda t-tieni Roblox, għalhekk Voidstrap għalqu.</value>
+    <value>Inbeda t-tieni Roblox, għalhekk MoonBlox għalqu.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Hemm aktar minn Roblox wieħed jaħdem. Agħlaq dak żejjed.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap ma bediex {0} għax jista' jiftaħ it-tieni Roblox.</value>
+    <value>MoonBlox ma bediex {0} għax jista' jiftaħ it-tieni Roblox.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>L-ewwel trid tinstalla Voidstrap qabel ma tiddiżinstalla.</value>
+    <value>L-ewwel trid tinstalla MoonBlox qabel ma tiddiżinstalla.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap m'għandux biżżejjed spazju fuq id-diska biex tniżżel u tinstalla Roblox. Jekk jogħġbok ħeles ftit spazju fuq id-diska u erġa' pprova.</value>
+    <value>MoonBlox m'għandux biżżejjed spazju fuq id-diska biex tniżżel u tinstalla Roblox. Jekk jogħġbok ħeles ftit spazju fuq id-diska u erġa' pprova.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Applikazzjoni ta' modifiki Voidstrap ...</value>
+    <value>Applikazzjoni ta' modifiki MoonBlox ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Jikkonfiguraw {product}...</value>
@@ -337,10 +337,10 @@ Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikkl
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap iddiżinstalla b'suċċess</value>
+    <value>MoonBlox iddiżinstalla b'suċċess</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox bħalissa qed jaħdem, iżda għandu jingħalaq qabel ma jiġi diżinstallat Voidstrap. Tixtieq tagħlaqRoblox issa?</value>
+    <value>Roblox bħalissa qed jaħdem, iżda għandu jingħalaq qabel ma jiġi diżinstallat MoonBlox. Tixtieq tagħlaqRoblox issa?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox jeħtieġ l-użu ta 'komponenti Windows Media Foundation. Jidher li qed jonqoshom, x'aktarx għax qed tuża edizzjoni N ta' Windows . Jekk jogħġbok installahom l-ewwel, u mbagħad tniediRoblox .</value>
@@ -488,7 +488,7 @@ Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikkl
     <value>Ma setgħetx tingħaqad ma' dak is-server</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Idħol permezz ta' Settings &gt; Server Matchmaker sabiex Voidstrap ikun jista' jsib fejn jinsab kull server</value>
+    <value>Idħol permezz ta' Settings &gt; Server Matchmaker sabiex MoonBlox ikun jista' jsib fejn jinsab kull server</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Il-lokalità tiegħek ma setgħetx tinstab, għalhekk is-servers ma jistgħux jiġu kklassifikati b'ping</value>
@@ -557,7 +557,7 @@ Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikkl
     <value>Żball fil-konnettività</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ma jistax jgħaqqad ma' {0}</value>
+    <value>MoonBlox ma jistax jgħaqqad ma' {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows se jgħidlek biex tikkonferma li tħassar iċ-ċertifikat li jmiss. Ikkl
     <value>Eċċezzjoni seħħet waqt li kien qed jaħdem Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Iċċekkja l-[Voidstrap Wiki]({0}) l-ewwel biex tara jekk din il-problema diġà ġietx indirizzata b'soluzzjoni.
+    <value>Iċċekkja l-[MoonBlox Wiki]({0}) l-ewwel biex tara jekk din il-problema diġà ġietx indirizzata b'soluzzjoni.
 
 Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni permezz ta' [ kwistjoniGitHub ]({1}) flimkien ma' kopja tal-fajl log li nħoloq.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap Eċċezzjoni</value>
+    <value>MoonBlox Eċċezzjoni</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Custom</value>
@@ -587,10 +587,10 @@ Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni permezz ta' [ kwis
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klassiku)</value>
+    <value>MoonBlox (Klassiku)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Ħġieġ)</value>
+    <value>MoonBlox (Ħġieġ)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Wirt (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni permezz ta' [ kwis
     <value>Blu</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap ġie aġġornat għal verżjoni ġdida</value>
+    <value>MoonBlox ġie aġġornat għal verżjoni ġdida</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Il-verżjoni ta' Voidstrap li nediet hija differenti mill-verżjoni li għandek installat bħalissa.
+    <value>Il-verżjoni ta' MoonBlox li nediet hija differenti mill-verżjoni li għandek installat bħalissa.
 Tixtieq taġġorna l-verżjoni installata bħalissa tiegħek?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Tixtieq taġġorna l-verżjoni installata bħalissa tiegħek?</value>
     <value>Jekk jogħġbok innota li mhux il-bidliet kollha tiegħek se japplikaw immedjatament sakemm tagħlaq l-istanzi Roblox kollha miftuħa bħalissa.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap diġà qed jaħdem</value>
+    <value>MoonBlox diġà qed jaħdem</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Tixtieq taġġorna l-verżjoni installata bħalissa tiegħek?</value>
     <value>Titolu</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Ikkonfigura kif Voidstrap għandu jidher.</value>
+    <value>Ikkonfigura kif MoonBlox għandu jidher.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Tema Globali</value>
@@ -808,13 +808,13 @@ Tixtieq taġġorna l-verżjoni installata bħalissa tiegħek?</value>
     <value>Dehra</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap awtomatikament jiċċekkja u jaġġorna lilu nnifsu meta jniedi Roblox.</value>
+    <value>MoonBlox awtomatikament jiċċekkja u jaġġorna lilu nnifsu meta jniedi Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Aġġorna awtomatikament Voidstrap</value>
+    <value>Aġġorna awtomatikament MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Ikkonfigura x'għandu jagħmel Voidstrap meta tniedi Roblox.</value>
+    <value>Ikkonfigura x'għandu jagħmel MoonBlox meta tniedi Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox se jiġi installat frisk fit-tnedija li jmiss.</value>
@@ -893,10 +893,10 @@ Tużax dan biex timporta "listi ta' bnadar" kbar magħmula minn nies oħra li jw
     <value>Fajls tal-ikoni</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap ma jistax jiġi installat hawn. Jekk jogħġbok agħżel post differenti, jew jirrikorri għall-użu tal-post default billi tikklikkja l-buttuna reset.</value>
+    <value>MoonBlox ma jistax jiġi installat hawn. Jekk jogħġbok agħżel post differenti, jew jirrikorri għall-użu tal-post default billi tikklikkja l-buttuna reset.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Il-folder li għażilt li tinstalla Voidstrap diġà jeżisti u MHUX vojt. Huwa rakkomandat ħafna li Voidstrap jiġi installat fil-folder indipendenti tiegħu stess.
+    <value>Il-folder li għażilt li tinstalla MoonBlox diġà jeżisti u MHUX vojt. Huwa rakkomandat ħafna li MoonBlox jiġi installat fil-folder indipendenti tiegħu stess.
 
 Huwa ssuġġerit li tibdel fil-post li ġej:
 {0}
@@ -909,7 +909,7 @@ Jekk tagħżel 'Le' tinjora din it-twissija u tkompli l-installazzjoni.</value>
     <value>Trid issettja post ta' installazzjoni</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap m'għandux aċċess għall-kitba għall-post ta' installazzjoni li għażilt. Jekk jogħġbok agħżel post ieħor.</value>
+    <value>MoonBlox m'għandux aċċess għall-kitba għall-post ta' installazzjoni li għażilt. Jekk jogħġbok agħżel post ieħor.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Traċċar tal-attività</value>
@@ -960,7 +960,7 @@ Jekk tagħżel 'Le' tinjora din it-twissija u tkompli l-installazzjoni.</value>
     <value>Toħroġx għall-app tad-desktop</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Jippermetti lil Voidstrap jiskopri liema logħba Roblox qed tilgħab. Ċerti karatteristiċi jistgħu jeħtieġu dan.</value>
+    <value>Jippermetti lil MoonBlox jiskopri liema logħba Roblox qed tilgħab. Ċerti karatteristiċi jistgħu jeħtieġu dan.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Ippermetti t-traċċar tal-attività</value>
@@ -1033,10 +1033,10 @@ Jekk tagħżel 'Le' tinjora din it-twissija u tkompli l-installazzjoni.</value>
     <value>Il-bidliet jidħlu fis-seħħ id-darba li jmiss li tniedi Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap Settings Issejvjati!</value>
+    <value>MoonBlox Settings Issejvjati!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Settings Voidstrap</value>
+    <value>Settings MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Agħżel il-lingwa preferuta</value>
@@ -1061,7 +1061,7 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <value>Lingwa tat-Traduzzjoni Awtomatika</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Ittraduċi l-interface Voidstrap kollu fi kwalunkwe lingwa. L-ewwel jintużaw traduzzjonijiet indiġeni, u t-test li jifdal jiġi tradott dirett.</value>
+    <value>Ittraduċi l-interface MoonBlox kollu fi kwalunkwe lingwa. L-ewwel jintużaw traduzzjonijiet indiġeni, u t-test li jifdal jiġi tradott dirett.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Ġdida)</value>
@@ -1070,7 +1070,7 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <value>Rendering u Grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ħalli Voidstrap jimmaniġġja Fast Flags</value>
+    <value>Ħalli MoonBlox jimmaniġġja Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Id-diżattivazzjoni ta' dan tipprevjeni xi ħaġa kkonfigurata hawn milli tiġi applikata għal Roblox.</value>
@@ -1101,7 +1101,7 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>L-ebda log file mhu se jinkiteb għal din it-tnedija minħabba li Voidstrap ma jistax jikteb fil-folder f''{0}'</value>
+    <value>L-ebda log file mhu se jinkiteb għal din it-tnedija minħabba li MoonBlox ma jistax jikteb fil-folder f''{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Default</value>
@@ -1113,7 +1113,7 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <value>Default tas-Sistema</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Installatur</value>
+    <value>MoonBlox Installatur</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Merħba</value>
@@ -1144,7 +1144,7 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <value>Ikona tal-Menu tal-Ibda</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Ikkonfigura s-settings ta' Voidstrap</value>
+    <value>Ikkonfigura s-settings ta' MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak mal-karatteristiċi kollha li għandha x'toffri</value>
@@ -1156,10 +1156,10 @@ Xi test jista' ma jiġix tradott fil-lingwa preferuta.</value>
     <value>Se jpoġġik fl-app tad-desktop ladarba kollox ikun lest</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Iddiżinstalla Voidstrap</value>
+    <value>Iddiżinstalla MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Id-diżinstallazzjoni ta' Voidstrap se tneħħiha mis-sistema tiegħek u tirrestawra l-lanċjar default Roblox jekk ikun għadu installat. 
+    <value>Id-diżinstallazzjoni ta' MoonBlox se tneħħiha mis-sistema tiegħek u tirrestawra l-lanċjar default Roblox jekk ikun għadu installat. 
  
 Kwalunkwe ħaġa li hija msakkra jew qed tintuża se titnaddaf awtomatikament ladarba tiġi rilaxxata.</value>
   </data>
@@ -1167,7 +1167,7 @@ Kwalunkwe ħaġa li hija msakkra jew qed tintuża se titnaddaf awtomatikament la
     <value>Żomm is-settings u l-mods tiegħi</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Huma ser jinżammu fejn Voidstrap kien installat, u awtomatikament jiġu restawrati mal-installazzjoni mill-ġdid.</value>
+    <value>Huma ser jinżammu fejn MoonBlox kien installat, u awtomatikament jiġu restawrati mal-installazzjoni mill-ġdid.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Iddiżinstalla</value>
@@ -1176,16 +1176,16 @@ Kwalunkwe ħaġa li hija msakkra jew qed tintuża se titnaddaf awtomatikament la
     <value>Tnedija Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap ma setax joħloq shortcuts għad-Desktop u l-menu Start. Ipprova oħloqhom aktar tard permezz tas-settings.</value>
+    <value>MoonBlox ma setax joħloq shortcuts għad-Desktop u l-menu Start. Ipprova oħloqhom aktar tard permezz tas-settings.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Iċċekkja l-[Voidstrap Wiki]({0}) l-ewwel biex tara jekk din il-problema diġà ġietx indirizzata b'soluzzjoni.
+    <value>Iċċekkja l-[MoonBlox Wiki]({0}) l-ewwel biex tara jekk din il-problema diġà ġietx indirizzata b'soluzzjoni.
 
-Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni lill-manutenzjoni ta 'din il-furketta. Tirrapportax dan lill-kwistjonijiet GitHub ta'Voidstrap , peress li din hija bini mhux uffiċjali.</value>
+Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni lill-manutenzjoni ta 'din il-furketta. Tirrapportax dan lill-kwistjonijiet GitHub ta'MoonBlox , peress li din hija bini mhux uffiċjali.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Ikkonfigura kif Voidstrap jista 'jiġi mniedi faċilment.</value>
+    <value>Ikkonfigura kif MoonBlox jista 'jiġi mniedi faċilment.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Ġenerali</value>
@@ -1215,7 +1215,7 @@ Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni lill-manutenzjoni 
     <value>Jekk jogħġbok stenna li tispiċċa d-diżinstallazzjoni.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Dwar Voidstrap</value>
+    <value>Dwar MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Liċenzji</value>
@@ -1225,7 +1225,7 @@ Jekk le, allura jekk jogħġbok irrapporta din l-eċċezzjoni lill-manutenzjoni 
     <value>Tradutturi</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Il-verżjoni ta' Voidstrap li nediet hija eqdem mill-verżjoni li għandek installat bħalissa.
+    <value>Il-verżjoni ta' MoonBlox li nediet hija eqdem mill-verżjoni li għandek installat bħalissa.
 Jistgħu jseħħu kwistjonijiet u s-settings tiegħek jistgħu jinbidlu. Installazzjoni mill-ġdid hija rakkomandata.
 Żgur li trid tkompli?</value>
   </data>
@@ -1257,9 +1257,9 @@ Jistgħu jseħħu kwistjonijiet u s-settings tiegħek jistgħu jinbidlu. Install
     <value>Jekk jogħġbok erġa' pprova aktar tard.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap ġie installat f'dan il-post qabel u għadu preżenti, madankollu l-installatur ma jistax jissostitwixxi l-eżekutibbli l-antik. 
+    <value>MoonBlox ġie installat f'dan il-post qabel u għadu preżenti, madankollu l-installatur ma jistax jissostitwixxi l-eżekutibbli l-antik. 
  
-Jekk jogħġbok manwalment ħassar Voidstrap.exe mill-post tal-installazzjoni jew ipprova erġa ibda s-sistema tiegħek, u mbagħad erġa pprova l-installazzjoni wara.</value>
+Jekk jogħġbok manwalment ħassar MoonBlox.exe mill-post tal-installazzjoni jew ipprova erġa ibda s-sistema tiegħek, u mbagħad erġa pprova l-installazzjoni wara.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Mhux disponibbli</value>
@@ -1274,7 +1274,7 @@ Jekk jogħġbok manwalment ħassar Voidstrap.exe mill-post tal-installazzjoni je
     <value>Ikkonfigura l-parametri tal-applikazzjoni bħall-imġiba tal-iskala DPI u [ottimizzazzjonijiet tal-iskrin sħiħ]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox għadu ma ġiex installat. Jekk jogħġbok iniediRoblox billi tuża Voidstrap mill-inqas darba qabel ma tipprova tuża din l-għażla.</value>
+    <value>Roblox għadu ma ġiex installat. Jekk jogħġbok iniediRoblox billi tuża MoonBlox mill-inqas darba qabel ma tipprova tuża din l-għażla.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Int żgur li trid tikkanċella l-installazzjoni?</value>
@@ -1292,10 +1292,10 @@ Jekk jogħġbok manwalment ħassar Voidstrap.exe mill-post tal-installazzjoni je
     <value>Oħroġ l-ikoni Roblox fil-folder</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Jippermettilek tuża l-firxa ta' Voidstrapta' ikoni Roblox għas-shortcuts tiegħek. [Ara kif.]({0})</value>
+    <value>Jippermettilek tuża l-firxa ta' MoonBloxta' ikoni Roblox għas-shortcuts tiegħek. [Ara kif.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ma jistax jikteb lir-Reġistru Windows . Antivirus x'aktarx jinterferixxi u jikkawża problemi. Jekk jogħġbok iċċekkja biex tiżgura li m'hemm xejn li jirrestrinġi l-operat ta'Voidstrap .</value>
+    <value>MoonBlox ma jistax jikteb lir-Reġistru Windows . Antivirus x'aktarx jinterferixxi u jikkawża problemi. Jekk jogħġbok iċċekkja biex tiżgura li m'hemm xejn li jirrestrinġi l-operat ta'MoonBlox .</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Irrisettja kollox għall-inadempjenzi</value>
@@ -1355,7 +1355,7 @@ Tixtieq li tippermetti l-mod tat-test?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Ibdel is-settings tal-iskjerament u l-installazzjoni għal Roblox &amp; Voidstrap.</value>
+    <value>Ibdel is-settings tal-iskjerament u l-installazzjoni għal Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Verżjoni</value>
@@ -1406,7 +1406,7 @@ Tixtieq li tippermetti l-mod tat-test?</value>
     <value>Messaġġ</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Grazzi talli użajt Bloxshade ma ' Voidstrap</value>
+    <value>Grazzi talli użajt Bloxshade ma ' MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>L-appoġġ Bloxshade ġie attivat</value>
@@ -1424,10 +1424,10 @@ Tixtieq li tippermetti l-mod tat-test?</value>
     <value>Ikkopja t-test</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>L-aċċelerazzjoni tal-hardware se tkun diżattivata l-ħin li jmiss jibda Voidstrap .</value>
+    <value>L-aċċelerazzjoni tal-hardware se tkun diżattivata l-ħin li jmiss jibda MoonBlox .</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>L-aċċelerazzjoni tal-hardware se terġa 'tiġi attivata l-ħin li jmiss li jibda Voidstrap .</value>
+    <value>L-aċċelerazzjoni tal-hardware se terġa 'tiġi attivata l-ħin li jmiss li jibda MoonBlox .</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>L-aħħar aġġornamenti u avviżi</value>
@@ -1436,7 +1436,7 @@ Tixtieq li tippermetti l-mod tat-test?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Ikkonfigura l- Linux runtimes Voidstrap tniedi Roblox bi. Sober imexxi l-plejer, Vinegar imexxi Studio. Voidstrap jibdel biss l-għażliet li inti espliċitament override.</value>
+    <value>Ikkonfigura l- Linux runtimes MoonBlox tniedi Roblox bi. Sober imexxi l-plejer, Vinegar imexxi Studio. MoonBlox jibdel biss l-għażliet li inti espliċitament override.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Uża Sober default</value>
@@ -1544,7 +1544,7 @@ Tixtieq li tippermetti l-mod tat-test?</value>
     <value>Tipa ċara</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Juża rendering tat-test aktar qawwi wara li Voidstrap jerġa' jibda.</value>
+    <value>Juża rendering tat-test aktar qawwi wara li MoonBlox jerġa' jibda.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Opaċità tal-gradjent</value>
@@ -1569,7 +1569,7 @@ Tixtieq li tippermetti l-mod tat-test?</value>
 
 Id-dħul f' Roblox VNG għall-ewwel darba jemigra l-kont tiegħek għal VNG . Roblox jiddikjara li mhux se tkun tista' aktar tuża dak il-kont fl-app Roblox globali.
 
-Ittratta din il-migrazzjoni tal-kont bħala permanenti. Voidstrap ma jistax ireġġa' lura. Id-diżinstallazzjoni ta' VNG jew id-diżattivazzjoni ta' din l-għażla ma tirrestawrax l-aċċess għall-kont globali. Il-kont VNG u r-restrizzjonijiet reġjonali se japplikaw.
+Ittratta din il-migrazzjoni tal-kont bħala permanenti. MoonBlox ma jistax ireġġa' lura. Id-diżinstallazzjoni ta' VNG jew id-diżattivazzjoni ta' din l-għażla ma tirrestawrax l-aċċess għall-kont globali. Il-kont VNG u r-restrizzjonijiet reġjonali se japplikaw.
 
 It-tniżżil tal-fajls waħdu ma jemigrax il-kont tiegħek. L-iffirmar jew it-tnedija b'kont eżistenti jista' jesponi dak il-kont għall-migrazzjoni.
 
@@ -1579,7 +1579,7 @@ Kompli biss jekk taċċetta li titlef l-aċċess globali għall-app għal kwalun
     <value>Int żgur?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Twissija finali: l-iffirmar f' Roblox VNG jista' jemigra b'mod permanenti l-kont tiegħek u jneħħi l-aċċess għall-app Roblox globali. Voidstrap ma jistax ibiddel dan.
+    <value>Twissija finali: l-iffirmar f' Roblox VNG jista' jemigra b'mod permanenti l-kont tiegħek u jneħħi l-aċċess għall-app Roblox globali. MoonBlox ma jistax ibiddel dan.
 
 Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjonijiet u tkompli.</value>
   </data>
@@ -1767,7 +1767,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Crosshair huwa kkonfigurat, iżda la tieqa crosshair u lanqas crosshair tal-kompożitur attiv ma nstabu f'dan il-proċess.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>L-istatistiċi huma kkonfigurati, iżda ma nstabet l-ebda tieqa tal-istatistiċi f'dan il-proċess. Dan ma jistabbilixxix falliment tal-ħolqien jew jeskludi proċess ieħor Voidstrap .</value>
+    <value>L-istatistiċi huma kkonfigurati, iżda ma nstabet l-ebda tieqa tal-istatistiċi f'dan il-proċess. Dan ma jistabbilixxix falliment tal-ħolqien jew jeskludi proċess ieħor MoonBlox .</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Klijent bla fruntieri jkopri l-monitor tiegħu</value>
@@ -1812,7 +1812,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>{0:HH:mm:ss.fff zzz}kampjun, aggornat kull sekonda u bidliet fit-tieqa</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Dan il-qari jiddeskrivi dan il-proċess Voidstrap . Windows proprjetà ta' proċess ieħor jista' ma jiġix elenkat.</value>
+    <value>Dan il-qari jiddeskrivi dan il-proċess MoonBlox . Windows proprjetà ta' proċess ieħor jista' ma jiġix elenkat.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Overlay tal istatistika</value>
@@ -2054,7 +2054,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Dan is-server privat mhuwiex fil-lista tas-server li jista' jara l-kont tiegħek, għalhekk l-għadd tal-plejers tiegħu ma jistax jinqara.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox jaqsam biss l-għadd tal-plejers tas-server privat b'kont iffirmat. Idħol f'Roblox f' Voidstrap biex tarah.</value>
+    <value>Roblox jaqsam biss l-għadd tal-plejers tas-server privat b'kont iffirmat. Idħol f'Roblox f' MoonBlox biex tarah.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ma jelenkax servers riżervati, użati għal teleports u partijiet, għalhekk l-għadd tal-plejers tagħhom ma jistax jinqara.</value>
@@ -2087,7 +2087,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Servers Privati</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Profili tas-settings</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Isem tal-profil</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Eżempju: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Eżempju: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Issejvja l-profil</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Profili salvati</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Applika profil</value></data>
@@ -2099,8 +2099,8 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Il-profil ma setax jiġi applikat u s-settings preċedenti ma setgħux jiġu restawrati.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Ibdel il-profil salvat "{0}" bis-settings attwali tiegħek?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Issejvjat "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Applika "{0}"? Dan jissostitwixxi l-issettjar Voidstrap u FastFlagsattwali tiegħek, imbagħad jerġa' jiftaħ is-settings Voidstrap .</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Il-profil ġie applikat. Ibda mill-ġdid Voidstrap biex taġġorna l-paġni tas-settings kollha.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Applika "{0}"? Dan jissostitwixxi l-issettjar MoonBlox u FastFlagsattwali tiegħek, imbagħad jerġa' jiftaħ is-settings MoonBlox .</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Il-profil ġie applikat. Ibda mill-ġdid MoonBlox biex taġġorna l-paġni tas-settings kollha.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Ibda mill-ġdid issa</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ħassar il-profil salvat "{0}"? Is-settings attwali tiegħek se jibqgħu kif inhuma.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Imħassar "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel huwa rreġistrat iżda l-fajls tal-app tiegħu huma neqsin. Iddiżinstalla u installaha mill-ġdid biex isewwiha</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>L-aħħar rilaxx SwiftTunnel m'għandu l-ebda installatur Windows verifikat għal dan il-kompjuter</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Agħżel fejn taħżen id-dejta Voidstrap</value>
+    <value>Agħżel fejn taħżen id-dejta MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Dan jaħdem biss fil-modalità skura ta' Roblox.</value>
@@ -2183,10 +2183,10 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Agħlaq</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Ibda mill-ġdid Voidstrap biex tapplika din il-bidla.</value>
+    <value>Ibda mill-ġdid MoonBlox biex tapplika din il-bidla.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Salvat U Imniedi Roblox!</value>
+    <value>MoonBlox Salvat U Imniedi Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Il-bidliet ġew salvati.</value>
@@ -2207,7 +2207,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Int kollha maqbuda</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Ħtiġt, żbalji u aġġornamenti importanti minn Voidstrap jidhru hawn.</value>
+    <value>Ħtiġt, żbalji u aġġornamenti importanti minn MoonBlox jidhru hawn.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Quddiem</value>
@@ -2222,7 +2222,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Iftaħ il-Folder tar-Zkuk</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap Zkuk</value>
+    <value>MoonBlox Zkuk</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox Zkuk</value>
@@ -2237,7 +2237,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Appoġġ Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Ibda mill-ġdid Voidstrap</value>
+    <value>Ibda mill-ġdid MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tutorial bażiku</value>
@@ -2249,7 +2249,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Home turi logħob Roblox dehru u rakkomandati. Agħżel Play fuq logħba biex tniediha.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Uża l-sidebar biex taqleb bejn il-paġni tas-settings ewlenin. L-iskjerament jikkontrolla kif jitnieda Roblox, u d-Dehra tbiddel kif jidher Voidstrap.</value>
+    <value>Uża l-sidebar biex taqleb bejn il-paġni tas-settings ewlenin. L-iskjerament jikkontrolla kif jitnieda Roblox, u d-Dehra tbiddel kif jidher MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Uża din il-buttuna biex tikkollassa l-sidebar għal ikoni jew tespandiha biex turi l-ismijiet tal-paġni.</value>
@@ -2258,7 +2258,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Gruppi tal-libreriji li ssalvajt u lgħabt reċentement logħob Roblox. Iftaħ mill-menu Paġni fil-bar ta 'fuq.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods iħallik tfittex mods tal-komunità. Uża l-menu Paġni fil-bar ta 'fuq biex terġa' lura hawn.</value>
+    <value>MoonBlox Mods iħallik tfittex mods tal-komunità. Uża l-menu Paġni fil-bar ta 'fuq biex terġa' lura hawn.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>F’«Mods», agħżel «Ippersonalizza» u mbagħad iftaħ «Overlays» biex tippersonalizza dawn l-elementi. Dock tas-sessjoni, sfond tal-homepage, kulur tal-iskrin u għodod tal-logħob.</value>
@@ -2363,7 +2363,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Immaġini fl-isfond</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importa immaġni, vidjo jew GIF bħala l-isfond Voidstrap .</value>
+    <value>Importa immaġni, vidjo jew GIF bħala l-isfond MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Issettja mid-dawl tal-immaġni fuq l-importazzjoni. Tista' tibdelha wara.</value>
@@ -2375,7 +2375,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Uri l-isfond kullimkien</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Juża l-isfond wara kull tieqa Voidstrap , mhux biss dik prinċipali.</value>
+    <value>Juża l-isfond wara kull tieqa MoonBlox , mhux biss dik prinċipali.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Snow</value>
@@ -2393,7 +2393,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Kantunieri tat-tieqa</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kemm huma tondi l-kantunieri ta 'kull tieqa Voidstrap .</value>
+    <value>Kemm huma tondi l-kantunieri ta 'kull tieqa MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Rotonna tond</value>
@@ -2417,13 +2417,13 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Sfond tat-Tieqa</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Agħżel il-materjal wara t-twieqi Voidstrap .</value>
+    <value>Agħżel il-materjal wara t-twieqi MoonBlox .</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Font Applikazzjoni</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Ibdel il-font użat fuq Voidstrapkollu.</value>
+    <value>Ibdel il-font użat fuq MoonBloxkollu.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Agħżel Font...</value>
@@ -2678,7 +2678,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Skybox Manager</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Agħżel skybox darba. Voidstrap iniżżlu u japplikah b'mod sikur meta jibda Roblox .</value>
+    <value>Agħżel skybox darba. MoonBlox iniżżlu u japplikah b'mod sikur meta jibda Roblox .</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skybox personalizzat</value>
@@ -3197,7 +3197,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>NVIDIA FFlags huma għal utenti avvanzati biss</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Dawn is-settings jibdlu l-profil tas-sewwieq NVIDIA li jaħdem bih Roblox . Valur ħażin jista' jbaxxi l- FPStiegħek, iżid id-dewmien tal-input, jikkawża stutters, glitches viżwali jew ħabtiet, u jista' saħansitra jwaqqaf lil Roblox milli jibda. Il-bidliet jiġu ssejvjati fis-sewwieq NVIDIA tiegħek, sabiex jibqgħu wara li tagħlaq jew tneħħi l- Voidstrap.</value>
+    <value>Dawn is-settings jibdlu l-profil tas-sewwieq NVIDIA li jaħdem bih Roblox . Valur ħażin jista' jbaxxi l- FPStiegħek, iżid id-dewmien tal-input, jikkawża stutters, glitches viżwali jew ħabtiet, u jista' saħansitra jwaqqaf lil Roblox milli jibda. Il-bidliet jiġu ssejvjati fis-sewwieq NVIDIA tiegħek, sabiex jibqgħu wara li tagħlaq jew tneħħi l- MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Biex tneħħihom, iftaħ l-Editur Avvanzat u uża Irrisettja NIP, li tpoġġi kull setting NVIDIA għal Roblox lura għall-default tas-sewwieq. Biss jekk ma tistax tirrisettjahom hawn, aġġorna jew installa mill-ġdid is-sewwieqa NVIDIA tiegħek biex tirrestawra l-inadempjenzi.</value>
@@ -3230,7 +3230,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Cleaner</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap se jneħħi data antika biex jiffranka l-ispazju</value>
+    <value>MoonBlox se jneħħi data antika biex jiffranka l-ispazju</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Meta l-fajls għandhom jitħassru</value>
@@ -3251,10 +3251,10 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Log files qodma se jitħassru.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap zkuk</value>
+    <value>MoonBlox zkuk</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap zkuk se jitħassru.</value>
+    <value>MoonBlox zkuk se jitħassru.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Naddaf il-cache Roblox</value>
@@ -3281,7 +3281,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Naqqas ir-riżorsi meta Roblox ma jkunx iffukat</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+    <value>MoonBlox Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Ippermettiet</value>
@@ -3293,7 +3293,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Dak li tingħaqad</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Kif Voidstrap jagħżel bejn is-servers li jsib</value>
+    <value>Kif MoonBlox jagħżel bejn is-servers li jsib</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Staqsi qabel ma tiċċaqlaq is-servers</value>
@@ -3311,7 +3311,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Datacenter preferut</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap dejjem se jipprova dan l-ewwel u jaqa 'lura biss meta ma jkollux spazju</value>
+    <value>MoonBlox dejjem se jipprova dan l-ewwel u jaqa 'lura biss meta ma jkollux spazju</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datacenters</value>
@@ -3332,7 +3332,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Meta tingħaqad ma' ħabib, żomm is-server tiegħu minflok tiġi mċaqlaq għal wieħed eqreb</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Itfi waħda biex qatt ma titqiegħed hemm. Jekk Roblox ipoġġik f'datacenter imblukkat, Voidstrap imexxik 'il barra.</value>
+    <value>Itfi waħda biex qatt ma titqiegħed hemm. Jekk Roblox ipoġġik f'datacenter imblukkat, MoonBlox imexxik 'il barra.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Fittex skont il-belt, ir-reġjun jew il-pajjiż</value>
@@ -3350,7 +3350,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Logħob maqbuż</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Żid dawk hawn u Voidstrap jingħaqad b'mod normali u qatt ma jċaqlaqek.</value>
+    <value>Żid dawk hawn u MoonBlox jingħaqad b'mod normali u qatt ma jċaqlaqek.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Fittex logħba bl-isem, jew waħħal id-post</value>
@@ -3359,13 +3359,13 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Aqbeż</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Qatt tħalli Voidstrap jagħżel server għal din il-logħba</value>
+    <value>Qatt tħalli MoonBlox jagħżel server għal din il-logħba</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Post id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Ħalli lil Voidstrap jerġa' jagħżel servers għal din il-logħba</value>
+    <value>Ħalli lil MoonBlox jerġa' jagħżel servers għal din il-logħba</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Avvanzat</value>
@@ -3383,13 +3383,13 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Erġa' qabbad il-limitu</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap jieqaf jipprova wara dan il-ħafna reconnects sabiex qatt ma jista 'loop.</value>
+    <value>MoonBlox jieqaf jipprova wara dan il-ħafna reconnects sabiex qatt ma jista 'loop.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Ingħaqad ma' API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Liema Roblox jissieħbu endpoint Voidstrap jitlob għal postijiet tas-server. Ibdel biss jekk il-joins jieqfu jaħdmu.</value>
+    <value>Liema Roblox jissieħbu endpoint MoonBlox jitlob għal postijiet tas-server. Ibdel biss jekk il-joins jieqfu jaħdmu.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Modalità skrin sħiħ</value>
@@ -3533,10 +3533,10 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Gruppi separati bil-virgoli u ċwievet bi spazji.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Fuq Linux, Snap Tap jieħu f'idejh it-tastiera biss waqt li Sober ikun iffukat u jagħtiha lura meta taqleb. Sober jibda fuq X11 filwaqt li Snap Tap ikun mixgħul sabiex Voidstrap ikun jista' jgħid meta jkun iffukat.</value>
+    <value>Fuq Linux, Snap Tap jieħu f'idejh it-tastiera biss waqt li Sober ikun iffukat u jagħtiha lura meta taqleb. Sober jibda fuq X11 filwaqt li Snap Tap ikun mixgħul sabiex MoonBlox ikun jista' jgħid meta jkun iffukat.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Fuq macOS, ippermetti aċċess għall-Aċċessibilità għal Voidstrap. Snap Tap isegwi t-tqassim tat-tastiera tiegħek, ibiddel iċ-ċwievet paired biss waqt li Roblox ikun iffukat, u jirrestawra l-input normali meta taqleb jew itfih.</value>
+    <value>Fuq macOS, ippermetti aċċess għall-Aċċessibilità għal MoonBlox. Snap Tap isegwi t-tqassim tat-tastiera tiegħek, ibiddel iċ-ċwievet paired biss waqt li Roblox ikun iffukat, u jirrestawra l-input normali meta taqleb jew itfih.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Startup u trej</value>
@@ -3596,7 +3596,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Installa Post</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Mexxi fejn Voidstrap huwa installat. L-app terġa 'tibda awtomatikament meta tkun lesta.</value>
+    <value>Mexxi fejn MoonBlox huwa installat. L-app terġa 'tibda awtomatikament meta tkun lesta.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Fittex...</value>
@@ -3608,10 +3608,10 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Aġġornamenti għat-test builds hekk kif jiġu ppubblikati. Dawn huma inqas ittestjati minn rilaxxi normali u jistgħu jinkisru, għalhekk ħalli dan barra sakemm ma tridx bini bikri.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Tnedija Roblox mingħajr Voidstrap</value>
+    <value>Tnedija Roblox mingħajr MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Li tingħaqad ma' logħba mill-browser tiegħek tiftaħ Roblox direttament, u t-tnedija minn Voidstrap tagħlaqha ladarba jibda Roblox . Overlays u kull karatteristika oħra fil-logħba Voidstrap jieqfu jaħdmu.</value>
+    <value>Li tingħaqad ma' logħba mill-browser tiegħek tiftaħ Roblox direttament, u t-tnedija minn MoonBlox tagħlaqha ladarba jibda Roblox . Overlays u kull karatteristika oħra fil-logħba MoonBlox jieqfu jaħdmu.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identifika</value>
@@ -3638,13 +3638,13 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Aċċelerazzjoni tal-ħardwer</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Juża l- GPU biex jirrendi Voidstrap. Itfi din għal kompatibilità jew użu aktar baxx tal-memorja tal-vidjo.</value>
+    <value>Juża l- GPU biex jirrendi MoonBlox. Itfi din għal kompatibilità jew użu aktar baxx tal-memorja tal-vidjo.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Juri Voidstraps discord RPC.</value>
+    <value>Juri MoonBloxs discord RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Reset tal-fabbrika</value>
@@ -3728,7 +3728,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Backend tar-renderer</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Jagħżel il-grafika backend Voidstrap jiġbed lilu nnifsu bihom. Awtomatiku jagħżel l-iktar wieħed mgħaġġel li s-sistema tiegħek tappoġġja. It-tibdil ta' dan jidħol fis-seħħ il-ħin li jmiss jibda Voidstrap .</value>
+    <value>Jagħżel il-grafika backend MoonBlox jiġbed lilu nnifsu bihom. Awtomatiku jagħżel l-iktar wieħed mgħaġġel li s-sistema tiegħek tappoġġja. It-tibdil ta' dan jidħol fis-seħħ il-ħin li jmiss jibda MoonBlox .</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Overlay</value>
@@ -3752,7 +3752,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Notifika tat-test</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Hekk jidhru n-notifiki Voidstrap .</value>
+    <value>Hekk jidhru n-notifiki MoonBlox .</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Ibgħat notifika tat-test</value>
@@ -3821,7 +3821,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Ħruġ tal-veloċità</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap header</value>
+    <value>MoonBlox header</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Il-badges u t-tfakkira tas-shortcut isegwu Server</value>
@@ -4256,7 +4256,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Fittex tabs</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap Sessjoni</value>
+    <value>MoonBlox Sessjoni</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Ħbieb f'dan is-server</value>
@@ -4469,7 +4469,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Iftaħ f'editur ieħor</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Iffrankar hemm jaġġorna Voidstrap minnufih.</value>
+    <value>Iffrankar hemm jaġġorna MoonBlox minnufih.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Għażliet ta 'tfittxija</value>
@@ -4553,7 +4553,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Sessjoni tal-istudjo</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Applika Voidstrap FastFlags</value>
+    <value>Applika MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Jikteb l- FastFlags mill-editur fil-konfigurazzjoni Vinegar Studio.</value>
@@ -4637,7 +4637,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Żid din il-logħba fil-librerija tiegħek</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Il-librerija tiegħek hija vojta. Ilgħab logħba permezz ta' Voidstrap jew żid waħda minn PlaceId mill-istrixxa tal-ġenb.</value>
+    <value>Il-librerija tiegħek hija vojta. Ilgħab logħba permezz ta' MoonBlox jew żid waħda minn PlaceId mill-istrixxa tal-ġenb.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Avvenimenti</value>
@@ -4847,13 +4847,13 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Jikkontrolla l-intensità tal-illixxar tal-qafas tal-ĦARIR NVIDIA .</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Fittex u mmaniġġja l-estensjonijiet għal Voidstrap u l-komunità tiegħu.</value>
+    <value>Fittex u mmaniġġja l-estensjonijiet għal MoonBlox u l-komunità tiegħu.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Fittex estensjonijiet</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Assi</value>
+    <value>MoonBlox Assi</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Iftaħ il-paġna tas-sors</value>
@@ -5009,7 +5009,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Rojo, miftuħ fl-Estensjonijiet</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio plugin, miftuħ fl-Estensjonijiet</value>
+    <value>MoonBlox Studio plugin, miftuħ fl-Estensjonijiet</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Ibdel il-post tal-installazzjoni</value>
@@ -5024,7 +5024,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Kontributuri Ewlenin</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>In-nies li għamlu Voidstrap possibbli.</value>
+    <value>In-nies li għamlu MoonBlox possibbli.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Ħobb lil Kulħadd Bi Skop.</value>
@@ -5048,7 +5048,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Avviżi ta' Partijiet Terzi</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>L-għażla topbar klassika tibni mill-ġdid żewġ mods tal-komunità. L-arti u l-imġieba tal-topbar u tal-menu tal-logħob tal-2014 sal-2015 ġejjin minn "2014 2015 Topbar and Menu (GUI Improvizzata)" minn HockuTM. Il-ħabi tal-topbar moderna juża "NoGuiRBX, Aħbi TopBar!" minn Einshine. It-tnejn jintużaw b'ringrazzjament taħt it-termini Creative Commons BY NC ND 4.0 tagħhom, il-fajls tagħhom jitniżżlu direttament minn GameBanana aktar milli miġbura, u l-ebda awtur ma huwa affiljat ma ' Voidstrap.</value>
+    <value>L-għażla topbar klassika tibni mill-ġdid żewġ mods tal-komunità. L-arti u l-imġieba tal-topbar u tal-menu tal-logħob tal-2014 sal-2015 ġejjin minn "2014 2015 Topbar and Menu (GUI Improvizzata)" minn HockuTM. Il-ħabi tal-topbar moderna juża "NoGuiRBX, Aħbi TopBar!" minn Einshine. It-tnejn jintużaw b'ringrazzjament taħt it-termini Creative Commons BY NC ND 4.0 tagħhom, il-fajls tagħhom jitniżżlu direttament minn GameBanana aktar milli miġbura, u l-ebda awtur ma huwa affiljat ma ' MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar u Menu minn HockuTM</value>
@@ -5057,7 +5057,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Mods tal-Komunità</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Community Mods jelenka sottomissjonijiet Roblox minn GameBanana u Kliko's Mods, miżmuma minn TheKliko għall-modloader ta' Kliko. Voidstrap mhuwiex affiljat ma 'jew approvat minn xi ħadd. Il-mods, l-immaġini u d-deskrizzjonijiet kollha jappartjenu lill-awturi tagħhom, li huma kkreditati fuq kull lista. Voidstrap jaqra biss id-dejta pubblika tagħhom u qatt ma jtella' xejn f'ismek.</value>
+    <value>Community Mods jelenka sottomissjonijiet Roblox minn GameBanana u Kliko's Mods, miżmuma minn TheKliko għall-modloader ta' Kliko. MoonBlox mhuwiex affiljat ma 'jew approvat minn xi ħadd. Il-mods, l-immaġini u d-deskrizzjonijiet kollha jappartjenu lill-awturi tagħhom, li huma kkreditati fuq kull lista. MoonBlox jaqra biss id-dejta pubblika tagħhom u qatt ma jtella' xejn f'ismek.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Għadu l-ebda aħbarijiet</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Aġġornamenti u avviżi ġodda Voidstrap se jidhru hawn</value>
+    <value>Aġġornamenti u avviżi ġodda MoonBlox se jidhru hawn</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Aktar kmieni</value>
@@ -5468,7 +5468,7 @@ Ittajpja l-frażi eżatta murija hawn taħt biex taċċetta dawn ir-restrizzjoni
     <value>Linux integrazzjoni tad-desktop</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap se jiżdied mal-menu tal-applikazzjoni u jiġi rreġistrat għal links Roblox . Tista 'wkoll toħloq launcher fuq id-desktop.</value>
+    <value>MoonBlox se jiżdied mal-menu tal-applikazzjoni u jiġi rreġistrat għal links Roblox . Tista 'wkoll toħloq launcher fuq id-desktop.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Oħloq lanċjar tad-desktop</value>
@@ -5659,7 +5659,7 @@ Erġa' pprova t-tneħħija?</value>
     <value>Stennija għall-mod li diġà qed jiġi ġġenerat biex jintemm</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>L-isfond tal-homepage jeħtieġ aċċess għal Screen Recording fuq macOS biex tara l-home screen Roblox . Ħalli Voidstrap f'Settings tas-Sistema, Privatezza u Sigurtà, Reġistrazzjoni tal-Iskrin, imbagħad erġa ibda Voidstrap . Taqra biss it-tieqa Roblox u qatt ma tirreġistra jew tissejvja xejn.</value>
+    <value>L-isfond tal-homepage jeħtieġ aċċess għal Screen Recording fuq macOS biex tara l-home screen Roblox . Ħalli MoonBlox f'Settings tas-Sistema, Privatezza u Sigurtà, Reġistrazzjoni tal-Iskrin, imbagħad erġa ibda MoonBlox . Taqra biss it-tieqa Roblox u qatt ma tirreġistra jew tissejvja xejn.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Paġni tal-mod</value>
@@ -5716,7 +5716,7 @@ Erġa' pprova t-tneħħija?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Naqset milli toħloq shortcut.
 
-Voidstrap ma setax jikteb fil-folder tad-desktop.</value>
+MoonBlox ma setax jikteb fil-folder tad-desktop.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Shortcut maħluqa:
@@ -6292,7 +6292,7 @@ Voidstrap ma setax jikteb fil-folder tad-desktop.</value>
     <value>Il-qbid tal-input globali fuq Linux jeħtieġ aċċess għall-qari għal /dev/input/event*. Jekk iċ-ċwievet ma jirreġistrawx, żid l-utent tiegħek mal-grupp 'input': sudo usermod -aG input $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Attiva Voidstrap f'Settings tas-Sistema, Privatezza u Sigurtà, Monitoraġġ tal-Input, imbagħad erġa' iftaħ Voidstrap. Sa dakinhar is-saff ta' fuq jirreaġixxi biss għall-klikks tal-maws.</value>
+    <value>Attiva MoonBlox f'Settings tas-Sistema, Privatezza u Sigurtà, Monitoraġġ tal-Input, imbagħad erġa' iftaħ MoonBlox. Sa dakinhar is-saff ta' fuq jirreaġixxi biss għall-klikks tal-maws.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Stil overlay</value>
@@ -6421,7 +6421,7 @@ Voidstrap ma setax jikteb fil-folder tad-desktop.</value>
     <value>Rosemary {0} huwa installat</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Għadu mhux installat, Voidstrap jinstalla Rosemary meta tniedi</value>
+    <value>Għadu mhux installat, MoonBlox jinstalla Rosemary meta tniedi</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} hija lesta</value>
@@ -6511,7 +6511,7 @@ Voidstrap ma setax jikteb fil-folder tad-desktop.</value>
     <value>Uri l-favoriti Roblox fil-Librerija</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Iżżid il-logħob li għamilt favorit fuq Roblox mal-Librerija Voidstrap tiegħek.</value>
+    <value>Iżżid il-logħob li għamilt favorit fuq Roblox mal-Librerija MoonBlox tiegħek.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Twissijiet ta' aġġornament tal-logħob favorit</value>
@@ -6549,7 +6549,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Tagħbija s-servers privati tiegħek</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Idħol f' Roblox f' Voidstrap biex tara s-servers privati tiegħek.</value>
+    <value>Idħol f' Roblox f' MoonBlox biex tara s-servers privati tiegħek.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ma bagħatx is-servers privati tiegħek. Erġa' pprova fi ftit mument.</value>
@@ -6795,7 +6795,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Idħol f' Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Idħol jew oħloq kont. Voidstrap jissejvjah hekk kif tkun iffirmat.</value>
+    <value>Idħol jew oħloq kont. MoonBlox jissejvjah hekk kif tkun iffirmat.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Idħol</value>
@@ -6945,7 +6945,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Roblox ma setax jingħalaq. Agħlaq lilek innifsek u erġa' pprova.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Neħħi {0} minn Voidstrap? Il-kont Roblox tiegħek mhuwiex affettwat.</value>
+    <value>Neħħi {0} minn MoonBlox? Il-kont Roblox tiegħek mhuwiex affettwat.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Iffirmat minn Roblox</value>
@@ -6963,7 +6963,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Xejn</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Idħol jew irreġistra fit-tieqa Roblox . Voidstrap jiffranka l-kont hekk kif tkun iffirmat.</value>
+    <value>Idħol jew irreġistra fit-tieqa Roblox . MoonBlox jiffranka l-kont hekk kif tkun iffirmat.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Agħfas ċavetta, Esc tikkanċella</value>
@@ -7008,7 +7008,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Ir-reviżjonijiet ma setgħux jitgħabbew bħalissa.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Idħol f' Roblox f' Voidstrap biex tħobb, tirrevedi u tippubblika plugins.</value>
+    <value>Idħol f' Roblox f' MoonBlox biex tħobb, tirrevedi u tippubblika plugins.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Ir-reviżjoni tiegħek ġiet imqiegħda.</value>
@@ -7137,7 +7137,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Ħalli kwalunkwe app AI li tappoġġja l-MCP taqra u teditja dan f'ħin reali</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Agħżel liema app AI tikkonnettja ma ' Voidstrap</value>
+    <value>Agħżel liema app AI tikkonnettja ma ' MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Konnessi</value>
@@ -7158,10 +7158,10 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Konnessjoni...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Konnessi ma ' {0}. Ibda mill-ġdid {0}sabiex jgħabbi Voidstrap.</value>
+    <value>Konnessi ma ' {0}. Ibda mill-ġdid {0}sabiex jgħabbi MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Ma setgħetx tikkonnettja ma' {0}. Il-fajl tal-konfigurazzjoni tiegħu jista 'jkun bil-ħsara, ara l-ġurnal Voidstrap .</value>
+    <value>Ma setgħetx tikkonnettja ma' {0}. Il-fajl tal-konfigurazzjoni tiegħu jista 'jkun bil-ħsara, ara l-ġurnal MoonBlox .</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Ikkupjat is-setup. Waħħalha fis-settings MCP tal-app AI tiegħek.</value>
@@ -7170,7 +7170,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Ma setgħetx tikkopja fil-clipboard, erġa' pprova.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} qed juża Voidstrap</value>
+    <value>{0} qed juża MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Qari {0}</value>
@@ -7200,7 +7200,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Tneħħi l-aħħar bidla tagħha</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>L-istat attwali ta'Voidstrap</value>
+    <value>L-istat attwali ta'MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>settings</value>
@@ -7221,10 +7221,10 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>kontijiet salvati</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap problemi</value>
+    <value>MoonBlox problemi</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>il-ħarsa Voidstrap</value>
+    <value>il-ħarsa MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>iz-zkuk</value>
@@ -7308,17 +7308,17 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Ma setgħetx timporta l-ikona: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Ixgħel il-mod Voidstrap "{0}"?
+    <value>Ixgħel il-mod MoonBlox "{0}"?
 
 {1}
 
- Voidstrap mods jistgħu jbiddlu kif jaħdem Voidstrap u jibdlu s-settings tiegħu. Ixgħel biss mods li tafda.</value>
+ MoonBlox mods jistgħu jbiddlu kif jaħdem MoonBlox u jibdlu s-settings tiegħu. Ixgħel biss mods li tafda.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap mods</value>
+    <value>MoonBlox mods</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>L-ebda mod Voidstrap ma fetaħ ħġieġa għadha. Poġġi mods fil-folder tal-mods u jgħabbu awtomatikament.</value>
+    <value>L-ebda mod MoonBlox ma fetaħ ħġieġa għadha. Poġġi mods fil-folder tal-mods u jgħabbu awtomatikament.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Iftaħ il-folder tal-mods</value>
@@ -7336,10 +7336,10 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Mod ġdid</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Oħloq mod Voidstrap</value>
+    <value>Oħloq mod MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Agħżel mudell, daħħal isem u ibda tippersonalizza Voidstrap minnufih.</value>
+    <value>Agħżel mudell, daħħal isem u ibda tippersonalizza MoonBlox minnufih.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>Mudell tal-bidu</value>
@@ -7381,7 +7381,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Mexxi testijiet</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ħassar il-mod Voidstrap "{0}" u l-fajls kollha tiegħu?</value>
+    <value>Ħassar il-mod MoonBlox "{0}" u l-fajls kollha tiegħu?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Editur tal-mod: {0}</value>
@@ -7438,7 +7438,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Fajls tal-ikoni (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Dak il-fajl mhuwiex ikona .ico valida.</value>
@@ -7461,7 +7461,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Panew b'counter u buttuni ta' navigazzjoni ta' malajr.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Iżżid il-paġna tagħha stess mal-sidebar Voidstrap .</value>
+    <value>Iżżid il-paġna tagħha stess mal-sidebar MoonBlox .</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Jagħmel kulur mill-ġdid l-app kollha u jibdel iż-żum u l-banners live.</value>
@@ -7470,7 +7470,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
     <value>Isem mill-ġdid, jaħbi u jibdel l-ikoni tal-oġġetti tal-sidebar.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Teditja l-issettjar ta' FastFlags u Voidstrap minn ħġieġa.</value>
+    <value>Teditja l-issettjar ta' FastFlags u MoonBlox minn ħġieġa.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Jirreaġixxi għall-logħba Roblox jingħaqad u tniedi postijiet.</value>
@@ -7519,7 +7519,7 @@ Ibgħat dak il-fajl lil min qed jgħinek. Dettalji personali bħall-isem tal-ute
 
 {3}
 
-Voidstrap jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaqsi qabel ma jixgħel il-mod.</value>
+MoonBlox jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaqsi qabel ma jixgħel il-mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" ma setgħetx tiġi installata:
@@ -7532,7 +7532,7 @@ Voidstrap jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaq
     <value>Iffirma</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Int se toħroġ minn Voidstrap (@{0}). Żgur li trid tkompli?</value>
+    <value>Int se toħroġ minn MoonBlox (@{0}). Żgur li trid tkompli?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Idħol ma ' GitHub biex tippubblika l-mods tiegħek. L-installazzjoni tal-mods ma teħtieġ l-ebda kont.</value>
@@ -7544,7 +7544,7 @@ Voidstrap jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaq
     <value>Idħol ma' GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Iftaħ GitHub, daħħal dan il-kodiċi u approva Voidstrap. Voidstrapjitlob biss aċċess għar-repożitorji pubbliċi tiegħek, u għalhekk jista 'jiftaħ talbiet ta' pull għalik.</value>
+    <value>Iftaħ GitHub, daħħal dan il-kodiċi u approva MoonBlox. MoonBloxjitlob biss aċċess għar-repożitorji pubbliċi tiegħek, u għalhekk jista 'jiftaħ talbiet ta' pull għalik.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Ikkopja kodiċi</value>
@@ -7559,13 +7559,13 @@ Voidstrap jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaq
     <value>Is-sinjal ma ħadimx: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Ippubblika dan il-mod fil-librerija tal-mods Voidstrap</value>
+    <value>Ippubblika dan il-mod fil-librerija tal-mods MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Ippubblika {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap itella' dan il-mod mill-kont GitHub tiegħek @{0} u jiftaħ talba għall-ġibda. Il-mantenitur jirrevediha qabel ma xi ħadd ikun jista' jinstallah, u l-kont tiegħek biss jista' jaġġornaha aktar tard.</value>
+    <value>MoonBlox itella' dan il-mod mill-kont GitHub tiegħek @{0} u jiftaħ talba għall-ġibda. Il-mantenitur jirrevediha qabel ma xi ħadd ikun jista' jinstallah, u l-kont tiegħek biss jista' jaġġornaha aktar tard.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Iċċekkja l-mod</value>
@@ -7625,7 +7625,7 @@ Voidstrap jiċċekkja kull fajl kontra l-librerija qabel ma jinstallah, u jistaq
     <value>Isem</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Dawn il-mods Voidstrap tneħħew mil-librerija u ġew mitfija:
+    <value>Dawn il-mods MoonBlox tneħħew mil-librerija u ġew mitfija:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7671,7 +7671,7 @@ Installa xorta?</value>
     <value>Iddiżinstalla</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Dan il-mod jitlob li tuża l-kont Roblox tiegħek. Voidstrap jibgħat it-talbiet tiegħu lil Roblox għaliha, għalhekk il-mod qatt ma jara l-cookie tal-login tiegħek u ma jistax jibgħatha imkien. Jista 'biss jaqra l-informazzjoni, mhux jixtri, jinnegozja jew ibiddel is-settings. Ħalli dan biss jekk tafda l-mod.</value>
+    <value>Dan il-mod jitlob li tuża l-kont Roblox tiegħek. MoonBlox jibgħat it-talbiet tiegħu lil Roblox għaliha, għalhekk il-mod qatt ma jara l-cookie tal-login tiegħek u ma jistax jibgħatha imkien. Jista 'biss jaqra l-informazzjoni, mhux jixtri, jinnegozja jew ibiddel is-settings. Ħalli dan biss jekk tafda l-mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Juża l-kont Roblox tiegħek (qari biss, qatt ma jara l-login tiegħek)</value>
@@ -7684,7 +7684,7 @@ Installa xorta?</value>
 
 {0}
 
-Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod stramb, iżda dan ma jistax jikkraxxja Voidstrap. Itfi waħda minnhom jekk xi ħaġa tidher ħażina.</value>
+Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod stramb, iżda dan ma jistax jikkraxxja MoonBlox. Itfi waħda minnhom jekk xi ħaġa tidher ħażina.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Settings tal-mod</value>
@@ -7696,13 +7696,13 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Problemi ċari</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Kodiċi Mod</value>
+    <value>MoonBlox Kodiċi Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kodiċi Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Fittex u editja l-kodiċi tal-mods Voidstrap tiegħek</value>
+    <value>Fittex u editja l-kodiċi tal-mods MoonBlox tiegħek</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Fajl</value>
@@ -7792,9 +7792,9 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Stampi|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Dan il-mod jitlob qawwa żejda. Jista 'jmexxi l-kodiċi tiegħu stess ġewwa Voidstrap, iżomm il-fajls fil-folder tiegħu stess jew tiftaħ it-twieqi tal-web.
+    <value>Dan il-mod jitlob qawwa żejda. Jista 'jmexxi l-kodiċi tiegħu stess ġewwa MoonBlox, iżomm il-fajls fil-folder tiegħu stess jew tiftaħ it-twieqi tal-web.
 
- Voidstrapjimblokka programmi, folders oħra u l-login Roblox tiegħek, iżda l-ebda protezzjoni mhi perfetta. Kompli biss jekk tafda bis-sħiħ min għamel dan il-mod. Inti ser tiġi mistoqsi mill-ġdid kull meta l-mod jinbidel.
+ MoonBloxjimblokka programmi, folders oħra u l-login Roblox tiegħek, iżda l-ebda protezzjoni mhi perfetta. Kompli biss jekk tafda bis-sħiħ min għamel dan il-mod. Inti ser tiġi mistoqsi mill-ġdid kull meta l-mod jinbidel.
 
 Ħallih?</value>
   </data>
@@ -7998,7 +7998,7 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Meta għandha tibda l-magna ta' Spotify?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Agħżel meta Voidstrap jibda l-plejer inkorporat. Il-buttuna Ibda dejjem tibdih.</value>
+    <value>Agħżel meta MoonBlox jibda l-plejer inkorporat. Il-buttuna Ibda dejjem tibdih.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Biss meta nagħfas Ibda</value>
@@ -8010,7 +8010,7 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Meta niftaħ plejer tal-mużika</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Meta jibda Voidstrap</value>
+    <value>Meta jibda MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Meta tagħfas Waqqaf, il-plejer inkorporat jagħlaq u tieqaf kull mużika ta' Spotify li tkun qed tindaqq.</value>
@@ -8055,7 +8055,7 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Ibda Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit huwa estensjoni alfa għal Voidstrap u għadu qed jinħadem fuqu.</value>
+    <value>Void Edit huwa estensjoni alfa għal MoonBlox u għadu qed jinħadem fuqu.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Iftaħ ir-reġistrazzjonijiet f'Void Edit</value>
@@ -8289,7 +8289,7 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Ilgħab din il-logħba qabel ma tivvalutaha</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Idħol fil-kont Roblox tiegħek f'Voidstrap biex tivvota</value>
+    <value>Idħol fil-kont Roblox tiegħek f'MoonBlox biex tivvota</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Mexxi fl-aktar baxx</value>
@@ -8427,10 +8427,10 @@ Mods li jikkoinċidu jistgħu jagħmlu Roblox jidhru jew iġibu ruħhom b'mod st
     <value>Agħżel is settings ta {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Ġew importati {0} settings u {1} FastFlags minn {2}. {3} settings ma kellhomx setting korrispondenti f Voidstrap.</value>
+    <value>Ġew importati {0} settings u {1} FastFlags minn {2}. {3} settings ma kellhomx setting korrispondenti f MoonBlox.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Dawn is settings se jiġu applikati meta tinstalla Voidstrap.</value>
+    <value>Dawn is settings se jiġu applikati meta tinstalla MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Is settings ma setgħux jiġu importati: {0}</value>
@@ -8459,7 +8459,7 @@ Parteċipanti: {2}</value>
     <value>Kun af aktar</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Segwi lil Voidstrap, ikseb l-għajnuna u appoġġja l-proġett.</value>
+    <value>Segwi lil MoonBlox, ikseb l-għajnuna u appoġġja l-proġett.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ħbieb</value>
@@ -8537,7 +8537,7 @@ Parteċipanti: {2}</value>
     <value>Ebda ħbieb x'juri</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Idħol f'Roblox fi Voidstrap biex tara sħabek</value>
+    <value>Idħol f'Roblox fi MoonBlox biex tara sħabek</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ma weġibx, erġa' pprova fi ftit mument</value>
@@ -8726,7 +8726,7 @@ Parteċipanti: {2}</value>
     <value>Uża l-ikona tal-logħba meta tingħaqad</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Uri l-ikona tal-logħba li qed tingħaqad magħha fit-tieqa tat-tnedija minflok l-ikona ta' Voidstrap.</value>
+    <value>Uri l-ikona tal-logħba li qed tingħaqad magħha fit-tieqa tat-tnedija minflok l-ikona ta' MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Aħbi l-istrixxa tat-titlu fuq skrin sħiħ</value>
@@ -8750,14 +8750,14 @@ Parteċipanti: {2}</value>
     <value>FastFlags tiegħek jagħmel Roblox jippreferi Vulkan, iżda Roblox VR jaħdem biss ma 'DirectX 11. Tnedija fil-VR xorta waħda?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap jinstalla SteamVR permezz Steam u jniedi Roblox fil-headset tiegħek, iżda xi karatteristiċi Voidstrap ma jistgħux jilħqu SteamVR:
+    <value>MoonBlox jinstalla SteamVR permezz Steam u jniedi Roblox fil-headset tiegħek, iżda xi karatteristiċi MoonBlox ma jistgħux jilħqu SteamVR:
 
 • Overlays bħall-counter FPS, crosshair, keystrokes u info tas-server ma jidhrux ġewwa l-headset
 • RiShade u shaders oħra ma japplikawx fil-VR
 • Moviment doppju, Snap Tap u l-kontrollur virtwali ma jaħdmux mal-kontrolluri VR
 • Il-gwardja tal-bar tat-titlu, it-tweaks tat-twieqi u l-għażliet fullscreen jaffettwaw biss il-mera tad-desktop
 • Il-ftuħ tal-FPS ma japplikax, il-headset tiegħek jistabbilixxi r-rata tal-qafas
-• Is-settings SteamVR, l-aġġornamenti u l-overlays tiegħu stess huma ġestiti minn Steam, mhux Voidstrap
+• Is-settings SteamVR, l-aġġornamenti u l-overlays tiegħu stess huma ġestiti minn Steam, mhux MoonBlox
 
 Installa SteamVR issa?</value>
   </data>
@@ -9008,13 +9008,13 @@ Installa SteamVR issa?</value>
     <value>Li tisforza l-livell tal-kwalità FRM jista' jikkawża problemi viżwali f'xi logħob. Użah b'attenzjoni.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Imġiba tat-tieqa ta’ Voidstrap</value>
+    <value>Imġiba tat-tieqa ta’ MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Żomm Voidstrap miftuħ wara li tniedi Roblox</value>
+    <value>Żomm MoonBlox miftuħ wara li tniedi Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Erġa' iftaħ Voidstrap wara li Roblox jingħalaq</value>
+    <value>Erġa' iftaħ MoonBlox wara li Roblox jingħalaq</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Liċenzja GNU GPL 3.0</value>
@@ -9152,7 +9152,7 @@ Installa SteamVR issa?</value>
     <value>Ippermetti rispons haptic Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox u Voidstrap jistgħu jissostitwixxu l-feedback tal-kontrollur ta &#x27;xulxin meta t-tnejn ikunu attivati.</value>
+    <value>Roblox u MoonBlox jistgħu jissostitwixxu l-feedback tal-kontrollur ta &#x27;xulxin meta t-tnejn ikunu attivati.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Ikkonfigura l-vibrazzjoni tal-kontrollur u l-attivaturi adattivi.</value>
@@ -9170,7 +9170,7 @@ Installa SteamVR issa?</value>
     <value>Dan jista’ jieħu ħafna ħin biex jitgħabba</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Żomm Voidstrap miftuħ meta jniedi Roblox, iftaħ mill-ġdid fuq il-paġna tad-dar meta jingħalaq Roblox, jew agħmel it-tnejn.</value>
+    <value>Żomm MoonBlox miftuħ meta jniedi Roblox, iftaħ mill-ġdid fuq il-paġna tad-dar meta jingħalaq Roblox, jew agħmel it-tnejn.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Ġenerali</value>
@@ -9389,7 +9389,7 @@ Installa SteamVR issa?</value>
     <value>Illimitat</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Magna ta' Prestazzjoni Għolja Voidstrap (Telf ta' Kwalità Żero)</value>
+    <value>Magna ta' Prestazzjoni Għolja MoonBlox (Telf ta' Kwalità Żero)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Jippermettu Magna ta 'Prestazzjoni Għolja</value>
@@ -9416,7 +9416,7 @@ Installa SteamVR issa?</value>
     <value>Juża buffering triplu tal-Kaxxa tal-Posta mingħajr stall VSync u jillimita l-kju tal-frejm imfassal minn qabel NVIDIA għal qafas 1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sessjoni u Wiri</value>
+    <value>MoonBlox Linux Sessjoni u Wiri</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Prefiss tal-kmand fakultattiv bħal mangohud jew gamemoderun imqiegħed quddiem Mocktail meta jitnieda.</value>
@@ -9446,7 +9446,7 @@ Installa SteamVR issa?</value>
     <value>Immedjata</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ma setax itemm l-installazzjoni f'dan il-post.{0}
+    <value>MoonBlox ma setax itemm l-installazzjoni f'dan il-post.{0}
 
 Agħżel folder differenti u erġa' pprova.</value>
   </data>
@@ -9535,16 +9535,16 @@ Agħżel folder differenti u erġa' pprova.</value>
     <value>Sober ma setax jitneħħa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Aqleb għall-Modalità Desktop biex iżżid Roblox u Voidstrap mal-librerija Steam tiegħek, Steam irid jagħlaq għal mument waqt li l-librerija tiegħu tkun aġġornata.</value>
+    <value>Aqleb għall-Modalità Desktop biex iżżid Roblox u MoonBlox mal-librerija Steam tiegħek, Steam irid jagħlaq għal mument waqt li l-librerija tiegħu tkun aġġornata.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Iżżid Roblox u Voidstrap mal-librerija Steam tiegħek b'xogħol artistiku, sabiex jinfetħu mill-Modalità Logħba fuq SteamOS u Steam Deck.</value>
+    <value>Iżżid Roblox u MoonBlox mal-librerija Steam tiegħek b'xogħol artistiku, sabiex jinfetħu mill-Modalità Logħba fuq SteamOS u Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>L-aċċess għall-aċċessibbiltà huwa lest. Snap Tap ibiddel biss iċ-ċwievet paired waqt li Roblox ikun iffukat.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ippermetti Voidstrap f'Settings tas-Sistema, Privatezza u Sigurtà, Aċċessibilità. Irritorna hawn u ppermetti Snap Tap wara li tagħti aċċess.</value>
+    <value>Ippermetti MoonBlox f'Settings tas-Sistema, Privatezza u Sigurtà, Aċċessibilità. Irritorna hawn u ppermetti Snap Tap wara li tagħti aċċess.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Agħti aċċess darba sabiex Snap Tap ikun jista' jieħu f'idejh it-tastiera waqt li Roblox ikun iffukat.</value>
@@ -9562,7 +9562,7 @@ Agħżel folder differenti u erġa' pprova.</value>
     <value>Ma nstabet l-ebda tastiera</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap għadu ma jistax juża t-tastiera tiegħek</value>
+    <value>MoonBlox għadu ma jistax juża t-tastiera tiegħek</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Tagħti aċċess għat-tastiera issa? Il-password tintalab darba biss.</value>
@@ -10004,7 +10004,7 @@ Tixgħel RiShade?</value>
     <value>Agħżel immaġini tal-isfond</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Agħżel post ġdid għall-installazzjoni ta' Voidstrap</value>
+    <value>Agħżel post ġdid għall-installazzjoni ta' MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Qed jitgħabbu l-mods minn {0}</value>
@@ -10058,7 +10058,7 @@ Tixgħel RiShade?</value>
     <value>Qed jiġi mċaqlaq</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Sib il-folder VoidstrapClient tiegħek</value>
+    <value>Sib il-folder MoonBloxClient tiegħek</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Agħżel folder tal-proġett Rojo</value>
@@ -10067,7 +10067,7 @@ Tixgħel RiShade?</value>
     <value>Għalissa Roblox iżomm in-nisġa tiegħu stess, għax Fast Flags huma mitfija jew japplikaw biss għal Roblox Studio.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Qed jibda Voidstrap</value>
+    <value>Qed jibda MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Agħżel ħoss tal-mewt personalizzat</value>
@@ -10238,7 +10238,7 @@ Tixgħel RiShade?</value>
     <value>ReShade jaqbad mal-passaġġi tar-rendering Vulkan ta' Roblox u jieħu l-buffer tal-fond flimkien mal-immaġni tas-swapchain, għalhekk l-effetti tal-fond jaħdmu mingħajr ma jmissu x-shaders ta' Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap iniżżel il-pakkett uffiċjali tax-shaders ta' ReShade l-ewwel darba li tixgħelu. Agħżel l-effetti hawn taħt, japplikaw id-darba li jmiss li jibda Roblox. Fil-logħba, agħfas Home biex tiftaħ il-menu ta' ReShade u Scroll Lock biex tixgħel jew titfi l-effetti.</value>
+    <value>MoonBlox iniżżel il-pakkett uffiċjali tax-shaders ta' ReShade l-ewwel darba li tixgħelu. Agħżel l-effetti hawn taħt, japplikaw id-darba li jmiss li jibda Roblox. Fil-logħba, agħfas Home biex tiftaħ il-menu ta' ReShade u Scroll Lock biex tixgħel jew titfi l-effetti.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Qbid tal-fond</value>
@@ -10277,7 +10277,7 @@ Tixgħel RiShade?</value>
     <value>Ispirazzjoni u krediti</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap ma teżistix mingħajr il-proġetti u n-nies hawn taħt. Grazzi lilkom ilkoll.</value>
+    <value>MoonBlox ma teżistix mingħajr il-proġetti u n-nies hawn taħt. Grazzi lilkom ilkoll.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Ispirazzjoni</value>
@@ -10316,7 +10316,7 @@ Tixgħel RiShade?</value>
     <value>Sa returnrqt, li l-liċenzja tagħha hija ppreservata.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Sa lepoco, il-librerija tal-UI wara kull Voidstrap tieqa, użata permezz tal-furketta tagħna stess.</value>
+    <value>Sa lepoco, il-librerija tal-UI wara kull MoonBlox tieqa, użata permezz tal-furketta tagħna stess.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Sa crosire, ix-shader runtime RiShade jibda.</value>
@@ -10358,10 +10358,10 @@ Tixgħel RiShade?</value>
     <value>Kont azzjonijiet</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Neħħi minn Voidstrap</value>
+    <value>Neħħi minn MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Dan iħassar il-login salvat minn Voidstrap. Il-kont Roblox tiegħek ma nbidilx.</value>
+    <value>Dan iħassar il-login salvat minn MoonBlox. Il-kont Roblox tiegħek ma nbidilx.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transazzjonijiet</value>
@@ -10484,7 +10484,7 @@ Tixgħel RiShade?</value>
     <value>Erġa' lura għall-menu tal-lanċjar meta tagħlaq</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Meta tagħlaq is-settings b'Agħlaq jew bil-buttuna X, terġa' lura għall-menu tal-lanċjar ta' Voidstrap minflok toħroġ.</value>
+    <value>Meta tagħlaq is-settings b'Agħlaq jew bil-buttuna X, terġa' lura għall-menu tal-lanċjar ta' MoonBlox minflok toħroġ.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>L-ebda kontrollur DualSense jew Xbox disponibbli. Qabbad wieħed u agħlaq għodod oħra tal-kontrollur jekk ikun okkupat.</value>
@@ -10547,13 +10547,13 @@ Tixgħel RiShade?</value>
     <value>Kollox lest</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap ġie installat. Roblox jitniżżel l-ewwel darba li tniedih.</value>
+    <value>MoonBlox ġie installat. Roblox jitniżżel l-ewwel darba li tniedih.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox jiġi installat hawn ukoll.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap iżomm hawn is-settings u l-mods tiegħu.</value>
+    <value>MoonBlox iżomm hawn is-settings u l-mods tiegħu.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>biex tagħżel</value>
@@ -10802,7 +10802,7 @@ Tixgħel RiShade?</value>
     <value>Xi ħaġa marret ħażin b'RoReview, erġa' pprova ftit wara</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Idħol fil-kont Roblox tiegħek f'Voidstrap biex tuża RoReview</value>
+    <value>Idħol fil-kont Roblox tiegħek f'MoonBlox biex tuża RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Tħassar ir-reviżjoni tiegħek? Dan ma jistax jitreġġa' lura.</value>
@@ -11051,7 +11051,7 @@ Tixgħel RiShade?</value>
     <value>M'hemm ħadd x'juri hawn.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Idħol f'Roblox f'Voidstrap biex tara l-ħbieb, il-badges u l-istatus online.</value>
+    <value>Idħol f'Roblox f'MoonBlox biex tara l-ħbieb, il-badges u l-istatus online.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Xi partijiet ta' dan il-profil ma setgħux jitgħabbew.</value>
@@ -11081,7 +11081,7 @@ Tixgħel RiShade?</value>
     <value>L-avviżi tad-dħul mixgħula</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Irċievi notifika ta' Voidstrap kull darba li dan l-utent jidħol fi kwalunkwe logħba. Dan jaħdem waqt li Voidstrap jew Roblox ikun miftuħ, u biss jekk l-utent jaqsam miegħek x'qed jilgħab.</value>
+    <value>Irċievi notifika ta' MoonBlox kull darba li dan l-utent jidħol fi kwalunkwe logħba. Dan jaħdem waqt li MoonBlox jew Roblox ikun miftuħ, u biss jekk l-utent jaqsam miegħek x'qed jilgħab.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Daħal f'{0}</value>
@@ -11096,6 +11096,6 @@ Tixgħel RiShade?</value>
     <value>{0} bħalissa mhux f'logħba li tista' tidħol fiha.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>In-notifiki ta' Voidstrap huma mitfija. Ixgħelhom fis-Settings biex tirċievi avviżi tad-dħul.</value>
+    <value>In-notifiki ta' MoonBlox huma mitfija. Ixgħelhom fis-Settings biex tirċievi avviżi tad-dħul.</value>
   </data>
 </root>

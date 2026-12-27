@@ -190,7 +190,7 @@ internal static partial class RobloxCursorOverlay
         {
             _sets = sets;
             _trackerLease = RobloxWindowTracker.Acquire();
-            _thread = new Thread(Run) { IsBackground = true, Name = "Voidstrap cursor overlay", Priority = ThreadPriority.AboveNormal };
+            _thread = new Thread(Run) { IsBackground = true, Name = "MoonBlox cursor overlay", Priority = ThreadPriority.AboveNormal };
             _thread.Start();
         }
 
@@ -219,7 +219,7 @@ internal static partial class RobloxCursorOverlay
                 window = CreateWindowExW(
                     WsExLayered | WsExTransparent | WsExTopmost | WsExToolWindow | WsExNoActivate,
                     ClassName,
-                    "Voidstrap Cursor",
+                    "MoonBlox Cursor",
                     WsPopup,
                     0,
                     0,

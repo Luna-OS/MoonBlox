@@ -8,7 +8,7 @@ namespace Voidstrap.Integrations.Plugins;
 
 public static partial class PluginHost
 {
-    private const string LogIdent = "VoidstrapMods";
+    private const string LogIdent = "MoonBloxMods";
 
     private const int ReloadDelayMs = 750;
 
@@ -488,7 +488,7 @@ public static partial class PluginHost
     {
         try
         {
-            App.Logger.WriteLine(LogIdent, "The mods folder changed, reloading Voidstrap mods");
+            App.Logger.WriteLine(LogIdent, "The mods folder changed, reloading MoonBlox mods");
             Reload();
         }
         catch (Exception ex)

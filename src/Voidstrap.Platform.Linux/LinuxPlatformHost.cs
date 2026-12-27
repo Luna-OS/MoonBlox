@@ -173,7 +173,7 @@ public sealed partial class LinuxPlatformHost : IPlatformHost
 			return new CapabilityDescriptor(feature, CapabilityState.Unavailable, "Rosemary only runs on x86_64 FreeBSD, this machine is " + RuntimeInformation.OSArchitecture);
 		return LinuxRosemary.IsRuntimeInstalled
 			? new CapabilityDescriptor(feature, CapabilityState.Experimental, "Roblox runs through Rosemary", null, true)
-			: new CapabilityDescriptor(feature, CapabilityState.RequiresExternalRuntime, "Rosemary is not installed. Voidstrap downloads it automatically on the first launch.", "Install Rosemary", true);
+			: new CapabilityDescriptor(feature, CapabilityState.RequiresExternalRuntime, "Rosemary is not installed. MoonBlox downloads it automatically on the first launch.", "Install Rosemary", true);
 	}
 
 	private static CapabilityDescriptor CreateAssetInjectionCapability(CapabilityDescriptor playerPrerequisite, CapabilityDescriptor studioPrerequisite)
@@ -239,7 +239,7 @@ public sealed partial class LinuxPlatformHost : IPlatformHost
 			processes,
 			capability,
 			executable,
-			static request => ["--app-name=Voidstrap", "--expire-time=5000", request.Title, request.Message]);
+			static request => ["--app-name=MoonBlox", "--expire-time=5000", request.Title, request.Message]);
 	}
 
 	private static CapabilityDescriptor CreateUpdaterCapability()
@@ -251,7 +251,7 @@ public sealed partial class LinuxPlatformHost : IPlatformHost
 	{
 		return LinuxWindowInterop.IsAvailable
 			? new CapabilityDescriptor(FeatureId.Overlay, CapabilityState.Experimental, "The X11 overlay adapter can track and cover the Roblox window", null, true)
-			: new CapabilityDescriptor(FeatureId.Overlay, CapabilityState.RequiresExternalRuntime, "Overlays require an X11 or XWayland session", "Start the desktop session on X11, or run Voidstrap with DISPLAY set");
+			: new CapabilityDescriptor(FeatureId.Overlay, CapabilityState.RequiresExternalRuntime, "Overlays require an X11 or XWayland session", "Start the desktop session on X11, or run MoonBlox with DISPLAY set");
 	}
 
 	private static CapabilityDescriptor CreateResourceOptimizationCapability()
@@ -265,7 +265,7 @@ public sealed partial class LinuxPlatformHost : IPlatformHost
 	{
 		return LinuxKeyboardInterceptor.CheckAccess() == LinuxInputAccessState.Ready
 			? new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.Experimental, "Snap Tap reads the keyboard through evdev and replays it through a uinput keyboard while Roblox is focused", null, true)
-			: new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.RequiresPermission, "Snap Tap needs access to the keyboard and to /dev/uinput", "Use Grant keyboard access in Voidstrap, or add your user to the input group");
+			: new CapabilityDescriptor(FeatureId.GlobalInput, CapabilityState.RequiresPermission, "Snap Tap needs access to the keyboard and to /dev/uinput", "Use Grant keyboard access in MoonBlox, or add your user to the input group");
 	}
 
 	private static CapabilityDescriptor CreateAudioSessionCapability()
@@ -291,9 +291,9 @@ public sealed partial class LinuxPaths : PlatformPathsBase
 		_processes = processes;
 	}
 
-	public static string DefaultDataDirectory => Path.Combine(GetXdgDirectory("XDG_DATA_HOME", ".local", "share"), "voidstrap");
+	public static string DefaultDataDirectory => Path.Combine(GetXdgDirectory("XDG_DATA_HOME", ".local", "share"), "moonblox");
 
-	public static string DataLocationFile => Path.Combine(GetXdgDirectory("XDG_CONFIG_HOME", ".config"), "voidstrap", "DataLocation");
+	public static string DataLocationFile => Path.Combine(GetXdgDirectory("XDG_CONFIG_HOME", ".config"), "moonblox", "DataLocation");
 
 	public void RelocateData(string dataDirectory)
 	{
@@ -346,10 +346,10 @@ public sealed partial class LinuxPaths : PlatformPathsBase
 
 	private static PlatformStoragePaths CreateStorage(IProcessService processes)
 	{
-		string config = Path.Combine(GetXdgDirectory("XDG_CONFIG_HOME", ".config"), "voidstrap");
+		string config = Path.Combine(GetXdgDirectory("XDG_CONFIG_HOME", ".config"), "moonblox");
 		string data = ResolveDataDirectory();
-		string cache = Path.Combine(GetXdgDirectory("XDG_CACHE_HOME", ".cache"), "voidstrap");
-		string state = Path.Combine(GetXdgDirectory("XDG_STATE_HOME", ".local", "state"), "voidstrap");
+		string cache = Path.Combine(GetXdgDirectory("XDG_CACHE_HOME", ".cache"), "moonblox");
+		string state = Path.Combine(GetXdgDirectory("XDG_STATE_HOME", ".local", "state"), "moonblox");
 		string downloads = GetDownloadsDirectory(processes);
 		string runtime = GetRuntimeStorageDirectory();
 
@@ -580,7 +580,7 @@ internal static partial class LinuxRuntimeDirectory
 			return false;
 		}
 
-		string candidate = Path.Combine(configuredRoot, "voidstrap");
+		string candidate = Path.Combine(configuredRoot, "moonblox");
 		if (Directory.Exists(candidate))
 		{
 			if (IsLink(candidate) || HostSystem.UsesLinuxHost && (!HasPrivateMode(candidate) || !ownershipCheck(candidate)))
@@ -630,7 +630,7 @@ internal static partial class LinuxRuntimeDirectory
 			user = "user";
 		}
 
-		string candidate = Path.Combine(root, $"voidstrap-{user}-{processId}-{nonce}");
+		string candidate = Path.Combine(root, $"moonblox-{user}-{processId}-{nonce}");
 		if (PathExists(candidate))
 		{
 			throw new IOException("The private runtime directory already exists");
@@ -652,7 +652,7 @@ internal static partial class LinuxRuntimeDirectory
 		try
 		{
 			Directory.CreateDirectory(configuredRoot);
-			string candidate = Path.Combine(configuredRoot, "voidstrap");
+			string candidate = Path.Combine(configuredRoot, "moonblox");
 			if (PathExists(candidate))
 			{
 				return false;
@@ -808,7 +808,7 @@ public sealed partial class LinuxSecureStore : ISecureStore
 
 		ProcessCommand command = new ProcessCommand(
 			secretTool,
-			["store", "--label=Voidstrap", "service", service, "key", key],
+			["store", "--label=MoonBlox", "service", service, "key", key],
 			value);
 		OperationResult<ProcessExecution> result = await _processes.ExecuteAsync(command, cancellationToken).ConfigureAwait(false);
 
@@ -1035,7 +1035,7 @@ public sealed partial class LinuxSoberRuntimeProvider : IRobloxRuntimeProvider
 
 	public static IDisposable? TryAcquireLaunchLease()
 	{
-		string directory = Path.Combine(LinuxPaths.GetHomeDirectory(), ".var", "app", LinuxFlatpakHost.DefaultApplicationId, "cache", "voidstrap");
+		string directory = Path.Combine(LinuxPaths.GetHomeDirectory(), ".var", "app", LinuxFlatpakHost.DefaultApplicationId, "cache", "moonblox");
 		return LinuxLaunchLease.TryAcquire(directory, "sober-launch.lock");
 	}
 
@@ -1250,7 +1250,7 @@ public sealed partial class LinuxSoberRuntimeProvider : IRobloxRuntimeProvider
 				const string marker = "FATAL: Crash:";
 				string text = line.TrimStart();
 				if (text.StartsWith("ERROR: window: SDL_INIT_VIDEO failed.", StringComparison.OrdinalIgnoreCase))
-					return new OperationFailure("SoberDisplayUnavailable", "Sober could not open a window. Start Voidstrap from your desktop session and check that Sober has access to its Wayland or X11 socket.", CapabilityState.Experimental);
+					return new OperationFailure("SoberDisplayUnavailable", "Sober could not open a window. Start MoonBlox from your desktop session and check that Sober has access to its Wayland or X11 socket.", CapabilityState.Experimental);
 				if (!text.StartsWith(marker, StringComparison.OrdinalIgnoreCase))
 					continue;
 				string detail = text[marker.Length..].Trim();
@@ -1265,7 +1265,7 @@ public sealed partial class LinuxSoberRuntimeProvider : IRobloxRuntimeProvider
 					|| detail.Contains("x11", StringComparison.OrdinalIgnoreCase)
 					|| detail.Contains("video driver", StringComparison.OrdinalIgnoreCase)
 					|| detail.Contains("video subsystem", StringComparison.OrdinalIgnoreCase))
-					return new OperationFailure("SoberDisplayUnavailable", "Sober could not open a window. Start Voidstrap from your desktop session and check that Sober has access to its Wayland or X11 socket.", CapabilityState.Experimental);
+					return new OperationFailure("SoberDisplayUnavailable", "Sober could not open a window. Start MoonBlox from your desktop session and check that Sober has access to its Wayland or X11 socket.", CapabilityState.Experimental);
 				detail = new string(detail.Where(character => !char.IsControl(character)).Take(256).ToArray());
 				if (detail.Contains("GLX visual", StringComparison.OrdinalIgnoreCase)
 					|| detail.Contains("graphics device", StringComparison.OrdinalIgnoreCase)
@@ -1432,7 +1432,7 @@ public sealed partial class LinuxSoberRuntimeProvider : IRobloxRuntimeProvider
 			exit 1
 			""";
 		SystemProcessService processes = new();
-		if (!LinuxFlatpakHost.TryCreateHostCommand(processes, "sh", ["-c", probe, "voidstrap", SoberDataDirectory], out ProcessCommand command))
+		if (!LinuxFlatpakHost.TryCreateHostCommand(processes, "sh", ["-c", probe, "moonblox", SoberDataDirectory], out ProcessCommand command))
 			return false;
 		using CancellationTokenSource timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
 		timeout.CancelAfter(TimeSpan.FromSeconds(5));
@@ -2400,7 +2400,7 @@ public sealed partial class LinuxProtocolRegistration : IProtocolRegistration
 		{
 			cancellationToken.ThrowIfCancellationRequested();
 			Directory.CreateDirectory(_paths.ApplicationsDirectory);
-			string desktopFileName = $"voidstrap-{request.Scheme}.desktop";
+			string desktopFileName = $"moonblox-{request.Scheme}.desktop";
 			desktopFilePath = Path.Combine(_paths.ApplicationsDirectory, desktopFileName);
 			if (File.Exists(desktopFilePath))
 			{

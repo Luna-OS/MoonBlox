@@ -51,7 +51,7 @@ namespace Voidstrap.Integrations.Rojo
         private static HttpClient CreateClient()
         {
             var http = Voidstrap.Utility.VpnHttpClient.Create(TimeSpan.FromMinutes(10));
-            http.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+            http.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
             return http;
         }
 

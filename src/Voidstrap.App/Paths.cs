@@ -18,7 +18,7 @@ internal static class Paths
         ? StringComparer.OrdinalIgnoreCase
         : StringComparer.Ordinal;
 
-    public static string Temp => Path.Combine(Path.GetTempPath(), "Voidstrap");
+    public static string Temp => Path.Combine(Path.GetTempPath(), "MoonBlox");
 
     public static string UserProfile => Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 
@@ -74,13 +74,13 @@ internal static class Paths
         get
         {
             string documents = Environment.GetFolderPath(Environment.SpecialFolder.Personal);
-            return string.IsNullOrWhiteSpace(documents) ? Path.Combine(UserData, "Account") : Path.Combine(documents, "Voidstrap");
+            return string.IsNullOrWhiteSpace(documents) ? Path.Combine(UserData, "Account") : Path.Combine(documents, "MoonBlox");
         }
     }
 
     private static string ResolveUserData()
     {
-        string preferred = Path.Combine(LocalAppData, "Voidstrap");
+        string preferred = Path.Combine(LocalAppData, "MoonBlox");
         try
         {
             Directory.CreateDirectory(preferred);
@@ -108,7 +108,7 @@ internal static class Paths
             string documents = Environment.GetFolderPath(Environment.SpecialFolder.Personal);
             if (string.IsNullOrWhiteSpace(documents))
                 return;
-            string legacy = Path.Combine(documents, "Voidstrap");
+            string legacy = Path.Combine(documents, "MoonBlox");
             if (string.Equals(Path.TrimEndingDirectorySeparator(legacy), Path.TrimEndingDirectorySeparator(target), PathComparison))
                 return;
             if (!Directory.Exists(legacy))
@@ -119,7 +119,7 @@ internal static class Paths
         catch { }
     }
 
-    private static bool CopyMissing(string source, string destination)
+    internal static bool CopyMissing(string source, string destination)
     {
         bool succeeded = true;
         Stack<(string Source, string Destination)> pending = new();
@@ -192,7 +192,7 @@ internal static class Paths
     public static string Application { get; private set; } = "";
 
     public static string RobloxBase { get; set; } =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Voidstrap");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MoonBlox");
 
     public static string Config { get; private set; } = "";
 
@@ -330,9 +330,9 @@ internal static class Paths
         }
         Base = baseDirectory;
         CloudSynced = Voidstrap.Installer.IsCloudSyncedPath(baseDirectory);
-        string offloadRoot = (robloxBaseDirectory ?? (CloudSynced ? Path.Combine(LocalAppData, "Voidstrap") : baseDirectory));
+        string offloadRoot = (robloxBaseDirectory ?? (CloudSynced ? Path.Combine(LocalAppData, "MoonBlox") : baseDirectory));
         RobloxBase = offloadRoot;
-        Application = Path.Combine(Base, Voidstrap.Utility.Platform.IsWindows ? "Voidstrap.exe" : "Voidstrap");
+        Application = Path.Combine(Base, Voidstrap.Utility.Platform.IsWindows ? "MoonBlox.exe" : "MoonBlox");
         Config = Path.Combine(Base, "Config");
         Data = Path.Combine(Base, "Data");
         Cache = Path.Combine(offloadRoot, "Cache");
@@ -345,9 +345,9 @@ internal static class Paths
         Integrations = Path.Combine(Base, "Integrations");
         Roblox = Path.Combine(Base, "Roblox");
         Versions = Path.Combine(RobloxBase, "RblxVersions");
-        Mods = Path.Combine(Base, "VoidstrapMods");
+        Mods = Path.Combine(Base, "MoonBloxMods");
         Plugins = Path.Combine(Base, "AppMods");
-        WebViewData = Path.Combine(LocalAppData, "Voidstrap", "WebView2");
+        WebViewData = Path.Combine(LocalAppData, "MoonBlox", "WebView2");
         RobloxLogs = Path.Combine(LocalAppData, "Roblox", "logs");
         InitializeDerivedPaths();
     }
@@ -380,7 +380,7 @@ internal static class Paths
         Integrations = Path.Combine(Data, "Integrations");
         Roblox = Path.Combine(Data, "Roblox");
         Versions = Path.Combine(RobloxBase, "RblxVersions");
-        Mods = Path.Combine(Data, "VoidstrapMods");
+        Mods = Path.Combine(Data, "MoonBloxMods");
         Plugins = Path.Combine(Data, "AppMods");
         WebViewData = Path.Combine(Cache, "WebView");
         string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
@@ -567,7 +567,7 @@ internal static class Paths
         string? baseRoot = Path.GetPathRoot(basePath)?.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
         if (string.IsNullOrWhiteSpace(basePath) || string.Equals(basePath, baseRoot, PathComparison))
         {
-            throw new InvalidOperationException("The Voidstrap data location is unsafe to reset");
+            throw new InvalidOperationException("The MoonBlox data location is unsafe to reset");
         }
 
         string[] directories =
@@ -624,7 +624,7 @@ internal static class Paths
         if (
             string.Equals(
                 Path.GetFileName(Path.TrimEndingDirectorySeparator(DocumentsData)),
-                "voidstrap",
+                "moonblox",
                 StringComparison.OrdinalIgnoreCase
             )
         )
@@ -695,10 +695,10 @@ internal static class Paths
             string.IsNullOrWhiteSpace(fullPath)
             || string.Equals(fullPath, pathRoot, PathComparison)
             || string.Equals(fullPath, profileRoot, PathComparison)
-            || !string.Equals(name, "voidstrap", StringComparison.OrdinalIgnoreCase)
+            || !string.Equals(name, "moonblox", StringComparison.OrdinalIgnoreCase)
         )
         {
-            throw new InvalidOperationException("The Linux Voidstrap data location is unsafe to reset");
+            throw new InvalidOperationException("The Linux MoonBlox data location is unsafe to reset");
         }
 
         string running = Path.GetFullPath(Process);
@@ -739,7 +739,7 @@ internal static class Paths
             && !string.Equals(fullPath, tempPath, PathComparison)
         )
         {
-            App.Logger?.WriteLine("Paths::DeleteOwnedDirectory", "Leaving a data location outside the Voidstrap folder untouched: " + fullPath);
+            App.Logger?.WriteLine("Paths::DeleteOwnedDirectory", "Leaving a data location outside the MoonBlox folder untouched: " + fullPath);
             return;
         }
 
@@ -773,7 +773,7 @@ internal static class Paths
             }
         }
 
-        throw new IOException("Voidstrap data could not be removed from " + fullPath + ": " + failure?.Message, failure);
+        throw new IOException("MoonBlox data could not be removed from " + fullPath + ": " + failure?.Message, failure);
     }
 
     private static void ClearReadOnly(string path)

@@ -71,7 +71,7 @@ public class VoidstrapViewModel : NotifyPropertyChangedViewModel
         string text = DateTime.UtcNow.ToString("yyyyMMdd'T'HHmmss'Z'");
         SaveFileDialog saveFileDialog = new SaveFileDialog
         {
-            FileName = "Voidstrap-export-" + text + ".zip",
+            FileName = "MoonBlox-export-" + text + ".zip",
             Filter = Strings.FileTypes_ZipArchive + "|*.zip"
         };
         if (saveFileDialog.ShowDialog() != true)

@@ -64,7 +64,7 @@ namespace Voidstrap.Integrations
             _activityWatcher = activityWatcher;
 
             _ownTitle = string.IsNullOrWhiteSpace(App.Settings.Prop.RobloxTitle)
-                ? "Voidstrap"
+                ? "MoonBlox"
                 : App.Settings.Prop.RobloxTitle;
             _currentDesiredTitle = _ownTitle;
         }
@@ -501,7 +501,7 @@ namespace Voidstrap.Integrations
 
             if (small == 0 && big == 0)
             {
-                App.Logger.WriteLine(LOG_IDENT, "No Voidstrap icon available, restoring the Roblox icon");
+                App.Logger.WriteLine(LOG_IDENT, "No MoonBlox icon available, restoring the Roblox icon");
                 ResetIcons();
                 return;
             }
@@ -554,7 +554,7 @@ namespace Voidstrap.Integrations
                     }
                     catch (Exception ex)
                     {
-                        App.Logger.WriteLine(LOG_IDENT, "Failed to load the Voidstrap icon: " + ex.Message);
+                        App.Logger.WriteLine(LOG_IDENT, "Failed to load the MoonBlox icon: " + ex.Message);
                     }
                 }
 
@@ -623,7 +623,7 @@ namespace Voidstrap.Integrations
 
                 if (string.IsNullOrWhiteSpace(url))
                 {
-                    App.Logger.WriteLine(LOG_IDENT, $"No icon for universe {universeId}, using the Voidstrap icon");
+                    App.Logger.WriteLine(LOG_IDENT, $"No icon for universe {universeId}, using the MoonBlox icon");
                     ApplyBaseIcon();
                     return;
                 }

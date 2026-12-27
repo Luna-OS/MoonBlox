@@ -60,7 +60,7 @@ internal static class LinuxSessionGuard
                     {
                         "-c",
                         Script,
-                        "voidstrap-session",
+                        "moonblox-session",
                         session.ProcessId.ToString(CultureInfo.InvariantCulture),
                         Paths.LaunchExecutable,
                         data,

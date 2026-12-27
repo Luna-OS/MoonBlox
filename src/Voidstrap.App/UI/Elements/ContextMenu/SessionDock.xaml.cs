@@ -2869,7 +2869,7 @@ public partial class SessionDock : Window
                 FriendsHeader.Text = friends.Count > 0 ? $"{Strings.Ui_Session_FriendsInThisServer} ({friends.Count})" : Strings.Ui_Session_FriendsInThisServer;
                 FriendsStatus.Text = result.Status switch
                 {
-                    FriendsInServerStatus.NotSignedIn => "Sign in to Roblox in Voidstrap to see friends in this server",
+                    FriendsInServerStatus.NotSignedIn => "Sign in to Roblox in MoonBlox to see friends in this server",
                     FriendsInServerStatus.SignInExpired => "Your Roblox sign in expired, sign in again to see friends",
                     FriendsInServerStatus.Unavailable => "Friends could not be checked right now",
                     _ => friends.Count == 0 ? "None of your friends are in this server" : string.Empty,

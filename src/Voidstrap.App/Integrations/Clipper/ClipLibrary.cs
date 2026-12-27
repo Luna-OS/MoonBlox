@@ -25,7 +25,7 @@ internal static class ClipLibrary
             const string LOG_IDENT = "ClipLibrary::Folder";
             string videos = Environment.GetFolderPath(Environment.SpecialFolder.MyVideos);
             string fallback = Path.Combine(Paths.DocumentsData, "Clips");
-            string[] choices = [App.Settings.Prop.ClipperOutputFolder, Path.Combine(videos, "Voidstrap Clips"), fallback];
+            string[] choices = [App.Settings.Prop.ClipperOutputFolder, Path.Combine(videos, "MoonBlox Clips"), fallback];
             foreach (string choice in choices.Where(Path.IsPathFullyQualified))
             {
                 try

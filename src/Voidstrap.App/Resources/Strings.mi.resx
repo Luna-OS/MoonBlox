@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Kaore i taea e Voidstrap te tango i nga toenga ararere AssetWarp mai i te konae kaihautu Windows. Ka kore e taea e Roblox te uta i nga kakano me etahi atu rawa kia tangohia ra ano. Whakahaerehia te Voidstrap hei kaiwhakahaere ki te whakakore.</value>
+    <value>Kaore i taea e MoonBlox te tango i nga toenga ararere AssetWarp mai i te konae kaihautu Windows. Ka kore e taea e Roblox te uta i nga kakano me etahi atu rawa kia tangohia ra ano. Whakahaerehia te MoonBlox hei kaiwhakahaere ki te whakakore.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Kua papaki a Roblox i te Fleasion me te AssetWarp, no reira kua kore e mahi. Kei te tango a Voidstrap i nga mea katoa e toe ana a AssetWarp ki to punaha, tae atu ki ona whirihora, keteroki me te tiwhikete haumarutanga.
+    <value>Kua papaki a Roblox i te Fleasion me te AssetWarp, no reira kua kore e mahi. Kei te tango a MoonBlox i nga mea katoa e toe ana a AssetWarp ki to punaha, tae atu ki ona whirihora, keteroki me te tiwhikete haumarutanga.
 
 Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Patohia te Ae ki te whakaoti i te horoi kia rere noa te Roblox.</value>
   </data>
@@ -129,22 +129,22 @@ Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Pato
     <value>E kī ana a Roblox ko te whakahaere i te neke atu i te kotahi Roblox i te wā kotahi he takahi i ōna Tikanga Whakamahi. Tērā pea ka whiua tō pūkete mō tēnei.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>I whakarewahia tētahi Roblox tuarua, nā reira i katia e Voidstrap.</value>
+    <value>I whakarewahia tētahi Roblox tuarua, nā reira i katia e MoonBlox.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Neke atu i te kotahi Roblox e rere ana. Katia te mea tāpiri.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Kāore a Voidstrap i whakarewa i a {0} nā te mea ka taea e ia te huaki i tētahi Roblox tuarua.</value>
+    <value>Kāore a MoonBlox i whakarewa i a {0} nā te mea ka taea e ia te huaki i tētahi Roblox tuarua.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Me whakauru tuatahi koe i te Voidstrap i mua i te tango.</value>
+    <value>Me whakauru tuatahi koe i te MoonBlox i mua i te tango.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>He iti rawa te mokowā kōpae a Voidstrap hei tango me te tāuta Roblox. Whakawātea koa he mokowā kōpae ka ngana anō.</value>
+    <value>He iti rawa te mokowā kōpae a MoonBlox hei tango me te tāuta Roblox. Whakawātea koa he mokowā kōpae ka ngana anō.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Hoatu ana i nga whakarereketanga Voidstrap...</value>
+    <value>Hoatu ana i nga whakarereketanga MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Whirihora ana {product}...</value>
@@ -337,10 +337,10 @@ Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Pato
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Kua pai te tango a Voidstrap</value>
+    <value>Kua pai te tango a MoonBlox</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Kei te whakahaere a Roblox i tenei wa, engari me kati i mua i te tango i te Voidstrap. Kei te pirangi koe ki te kati Roblox inaianei?</value>
+    <value>Kei te whakahaere a Roblox i tenei wa, engari me kati i mua i te tango i te MoonBlox. Kei te pirangi koe ki te kati Roblox inaianei?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Me whakamahi e Roblox nga waahanga Windows Media Foundation. Te ahua nei kei te ngaro koe, na te mea kei te whakamahi koe i te putanga N o Windows. Tena koa tāutahia i te tuatahi, ka whakarewahia te Roblox.</value>
@@ -488,7 +488,7 @@ Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Pato
     <value>Kāore i taea te hono atu ki tērā tūmau</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Waitohu mai i roto i nga Tautuhinga&gt; Kaitautoko Tūmau kia kitea e Voidstrap kei hea ia tūmau</value>
+    <value>Waitohu mai i roto i nga Tautuhinga&gt; Kaitautoko Tūmau kia kitea e MoonBlox kei hea ia tūmau</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Kaore i kitea to waahi, na reira kaore e taea te whakatau i nga kaitoro ma te ping</value>
@@ -557,7 +557,7 @@ Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Pato
     <value>Hapa hononga</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Kaore e taea e Voidstrap te hono atu ki te {0}</value>
+    <value>Kaore e taea e MoonBlox te hono atu ki te {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows ka tono koe ki te whakaū i te whakakore i te tiwhikete i muri mai. Pato
     <value>I puta he rereke i te wa e whakahaere ana a Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Tirohia te [Voidstrap Wiki]({0}) i te tuatahi kia kite mena kua whakatikahia tenei raru me te whakatika.
+    <value>Tirohia te [MoonBlox Wiki]({0}) i te tuatahi kia kite mena kua whakatikahia tenei raru me te whakatika.
 
 Ki te kore, tena koa ripoata mai i tenei tuunga ma te [GitHub issue]({1}) me te kape o te konae rangitaki i hangaia.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Hapa o Voidstrap</value>
+    <value>Hapa o MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Ritenga</value>
@@ -587,10 +587,10 @@ Ki te kore, tena koa ripoata mai i tenei tuunga ma te [GitHub issue]({1}) me te 
     <value>Byfron rūpahu (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Tawhito)</value>
+    <value>MoonBlox (Tawhito)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Moata)</value>
+    <value>MoonBlox (Moata)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Taonga tuku iho (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Ki te kore, tena koa ripoata mai i tenei tuunga ma te [GitHub issue]({1}) me te 
     <value>Kahurangi</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Kua whakahoutia a Voidstrap ki tetahi putanga hou</value>
+    <value>Kua whakahoutia a MoonBlox ki tetahi putanga hou</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>He rereke te putanga o Voidstrap i whakarewahia e koe ki te putanga kua whakauruhia e koe.
+    <value>He rereke te putanga o MoonBlox i whakarewahia e koe ki te putanga kua whakauruhia e koe.
 Kei te pirangi koe ki te whakahou i to putanga kua whakauruhia inaianei?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Kei te pirangi koe ki te whakahou i to putanga kua whakauruhia inaianei?</value>
     <value>Kia mahara kaore e pa katoa o huringa kia kati ra ano koe i nga waahanga Roblox katoa e tuwhera ana.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Kei te rere kē te Voidstrap</value>
+    <value>Kei te rere kē te MoonBlox</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Kei te pirangi koe ki te whakahou i to putanga kua whakauruhia inaianei?</value>
     <value>Taitara</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Whakaritehia te ahua o te Voidstrap.</value>
+    <value>Whakaritehia te ahua o te MoonBlox.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Kaupapa Ao</value>
@@ -808,13 +808,13 @@ Kei te pirangi koe ki te whakahou i to putanga kua whakauruhia inaianei?</value>
     <value>Te ahua</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Ka taki aunoa a Voidstrap i a ia ano ina whakarewahia te Roblox.</value>
+    <value>Ka taki aunoa a MoonBlox i a ia ano ina whakarewahia te Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Whakahou aunoatia te Voidstrap</value>
+    <value>Whakahou aunoatia te MoonBlox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Whakaritea he aha te mahi a Voidstrap ina whakarewahia te Roblox.</value>
+    <value>Whakaritea he aha te mahi a MoonBlox ina whakarewahia te Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Ka whakaurua hou te Roblox hei te whakarewatanga e whai ake nei.</value>
@@ -893,10 +893,10 @@ KAUA e whakamahi i tenei ki te kawemai i nga "rarangi haki" nui i mahia e etahi 
     <value>Kōnae ata</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Kaore e taea te whakauru Voidstrap ki konei. Whiriwhiria he waahi rereke, me whakamahi ranei i te waahi taunoa ma te paatene i te paatene tautuhi.</value>
+    <value>Kaore e taea te whakauru MoonBlox ki konei. Whiriwhiria he waahi rereke, me whakamahi ranei i te waahi taunoa ma te paatene i te paatene tautuhi.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Ko te kōpaki i kōwhiria e koe ki te tāuta Voidstrap ki te tīariari kē, karekau e putua. E tino taunaki ana kia whakauruhia a Voidstrap ki tana ake kōpaki motuhake.
+    <value>Ko te kōpaki i kōwhiria e koe ki te tāuta MoonBlox ki te tīariari kē, karekau e putua. E tino taunaki ana kia whakauruhia a MoonBlox ki tana ake kōpaki motuhake.
 
 Me huri ki te waahi e whai ake nei:
 {0}
@@ -909,7 +909,7 @@ Ko te kowhiri i te 'Kao' ka warewarehia tenei whakatupato ka haere tonu te whaka
     <value>Me whakarite e koe he waahi whakauru</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Karekau he uru tuhituhi a Voidstrap ki te waahi whakauru kua tohua e koe. Whiriwhiria tetahi atu waahi.</value>
+    <value>Karekau he uru tuhituhi a MoonBlox ki te waahi whakauru kua tohua e koe. Whiriwhiria tetahi atu waahi.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Te aroturuki mahi</value>
@@ -960,7 +960,7 @@ Ko te kowhiri i te 'Kao' ka warewarehia tenei whakatupato ka haere tonu te whaka
     <value>Kaua e puta ki te taupānga papamahi</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ka taea e Voidstrap te kite he aha te keemu Roblox e purei ana koe. Ko etahi ahuatanga ka hiahiatia tenei.</value>
+    <value>Ka taea e MoonBlox te kite he aha te keemu Roblox e purei ana koe. Ko etahi ahuatanga ka hiahiatia tenei.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Whakahohehia te aroturuki mahi</value>
@@ -1033,10 +1033,10 @@ Ko te kowhiri i te 'Kao' ka warewarehia tenei whakatupato ka haere tonu te whaka
     <value>Ka whai mana nga huringa i te wa ka whakarewahia e koe te Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap Tautuhinga Kua Tiaki!</value>
+    <value>MoonBlox Tautuhinga Kua Tiaki!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Tautuhinga Voidstrap</value>
+    <value>Tautuhinga MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Kōwhirihia te reo pai</value>
@@ -1061,7 +1061,7 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <value>Te Reo Whakamaori Aunoa</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Whakamaoritia te atanga Voidstrap katoa ki tetahi reo. Ko nga whakamaoritanga Maori ka whakamahia i te tuatahi, ko nga toenga tuhinga ka whakamaoritia oratia.</value>
+    <value>Whakamaoritia te atanga MoonBlox katoa ki tetahi reo. Ko nga whakamaoritanga Maori ka whakamahia i te tuatahi, ko nga toenga tuhinga ka whakamaoritia oratia.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Hōu)</value>
@@ -1070,7 +1070,7 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <value>Tāhuahua me te Whakairoiro</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Tukuna Voidstrap ki te whakahaere Fast Flags</value>
+    <value>Tukuna MoonBlox ki te whakahaere Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ko te whakakore i tenei ka aukati i nga mea katoa i whirihorahia i konei mai i te tono ki Roblox.</value>
@@ -1101,7 +1101,7 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Karekau he konae rangitaki ka tuhia mo tenei whakarewatanga na te mea kaore e taea e Voidstrap te tuhi ki te kōpaki i '{0}'</value>
+    <value>Karekau he konae rangitaki ka tuhia mo tenei whakarewatanga na te mea kaore e taea e MoonBlox te tuhi ki te kōpaki i '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Taunoa</value>
@@ -1113,7 +1113,7 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <value>Pūnaha Taunoa</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Kaihanga</value>
+    <value>MoonBlox Kaihanga</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Nau mai haere mai</value>
@@ -1144,7 +1144,7 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <value>Tohu Tahua Tīmata</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Whirihorahia nga tautuhinga Voidstrap</value>
+    <value>Whirihorahia nga tautuhinga MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Takawiri me nga ahuatanga katoa kei a ia</value>
@@ -1156,10 +1156,10 @@ Ko etahi tuhinga kare pea e whakamaoritia ki te reo pai.</value>
     <value>Ka tukuna koe ki te taupānga papamahi ina oti nga mea katoa</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Wetetāuta Voidstrap</value>
+    <value>Wetetāuta MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Ko te tango i te Voidstrap ka tangohia mai i to punaha ka whakahoki ano i te kaiwhakaputa Roblox taunoa mena kei te whakauru tonu.
+    <value>Ko te tango i te MoonBlox ka tangohia mai i to punaha ka whakahoki ano i te kaiwhakaputa Roblox taunoa mena kei te whakauru tonu.
 
 Ko nga mea katoa e maukati ana, e whakamahia ana ranei ka horoi aunoa ina tukuna.</value>
   </data>
@@ -1167,7 +1167,7 @@ Ko nga mea katoa e maukati ana, e whakamahia ana ranei ka horoi aunoa ina tukuna
     <value>Kia mau ki aku tautuhinga me aku mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ka pupurihia ki te waahi i whakauruhia ai a Voidstrap, a ka whakahokia aunoatia i runga i te whakaurunga ano.</value>
+    <value>Ka pupurihia ki te waahi i whakauruhia ai a MoonBlox, a ka whakahokia aunoatia i runga i te whakaurunga ano.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Wetetāuta</value>
@@ -1176,16 +1176,16 @@ Ko nga mea katoa e maukati ana, e whakamahia ana ranei ka horoi aunoa ina tukuna
     <value>Whakarewa Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Kaore i taea e Voidstrap te hanga pokatata mo te Papamahi me te tahua Tīmata. Ngana ki te hanga i muri mai ma nga tautuhinga.</value>
+    <value>Kaore i taea e MoonBlox te hanga pokatata mo te Papamahi me te tahua Tīmata. Ngana ki te hanga i muri mai ma nga tautuhinga.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tirohia te [Voidstrap Wiki]({0}) i te tuatahi kia kite mena kua whakatikahia tenei raru me te whakatika.
+    <value>Tirohia te [MoonBlox Wiki]({0}) i te tuatahi kia kite mena kua whakatikahia tenei raru me te whakatika.
 
-Ki te kore, tena koa ripoatahia tenei tuunga ki nga kai tiaki o tenei marau. KAUA e ripoatahia tenei ki nga take Voidstrap 's GitHub, he hanga kore mana tenei.</value>
+Ki te kore, tena koa ripoatahia tenei tuunga ki nga kai tiaki o tenei marau. KAUA e ripoatahia tenei ki nga take MoonBlox 's GitHub, he hanga kore mana tenei.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Whirihorahia me pehea te whakarewatanga o te Voidstrap.</value>
+    <value>Whirihorahia me pehea te whakarewatanga o te MoonBlox.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Whānui</value>
@@ -1215,7 +1215,7 @@ Ki te kore, tena koa ripoatahia tenei tuunga ki nga kai tiaki o tenei marau. KAU
     <value>Tatari koa kia mutu te tango.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Mo Voidstrap</value>
+    <value>Mo MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Raihana</value>
@@ -1225,7 +1225,7 @@ Ki te kore, tena koa ripoatahia tenei tuunga ki nga kai tiaki o tenei marau. KAU
     <value>Kaiwhakamaori</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Ko te putanga o Voidstrap i whakarewahia e koe he tawhito ake i te putanga kua whakauruhia e koe inaianei. Ka puta pea nga take, ka rereke pea o tautuhinga. Ka tūtohuhia he tāuta anō.
+    <value>Ko te putanga o MoonBlox i whakarewahia e koe he tawhito ake i te putanga kua whakauruhia e koe inaianei. Ka puta pea nga take, ka rereke pea o tautuhinga. Ka tūtohuhia he tāuta anō.
 Me haere tonu?</value>
   </data>
   <data name="Dialog.PlayerError.FailedLaunch" xml:space="preserve">
@@ -1256,9 +1256,9 @@ Me haere tonu?</value>
     <value>Me ngana ano i muri mai.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Kua whakauruhia a Voidstrap ki tenei waahi i mua, a kei te noho tonu, heoi, kaore e taea e te kaiwhakauru te tuhi i te mana whakahaere tawhito.
+    <value>Kua whakauruhia a MoonBlox ki tenei waahi i mua, a kei te noho tonu, heoi, kaore e taea e te kaiwhakauru te tuhi i te mana whakahaere tawhito.
 
-Tena koa mukua a Voidstrap.exe mai i te waahi whakauru, ngana ranei ki te whakaara ano i to punaha, katahi ka ngana ano te whakaurunga i muri mai.</value>
+Tena koa mukua a MoonBlox.exe mai i te waahi whakauru, ngana ranei ki te whakaara ano i to punaha, katahi ka ngana ano te whakaurunga i muri mai.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Kāore i te wātea</value>
@@ -1273,7 +1273,7 @@ Tena koa mukua a Voidstrap.exe mai i te waahi whakauru, ngana ranei ki te whakaa
     <value>Whirihorahia nga tawhā tono penei i te whanonga whakatauine DPI me [te arotautanga mata-katoa]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox kaore ano kia whakauruhia. Whakarewahia te Roblox ma te whakamahi i te Voidstrap i mua i te ngana ki te whakamahi i tenei whiringa.</value>
+    <value>Roblox kaore ano kia whakauruhia. Whakarewahia te Roblox ma te whakamahi i te MoonBlox i mua i te ngana ki te whakamahi i tenei whiringa.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Me whakakore te tāutanga?</value>
@@ -1291,10 +1291,10 @@ Tena koa mukua a Voidstrap.exe mai i te waahi whakauru, ngana ranei ki te whakaa
     <value>Tangohia nga tohu Roblox ki te kōpaki</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ka taea e koe te whakamahi i te awhe Voidstrap o nga tohu Roblox mo o pokatata. [Tirohia pehea.]({0})</value>
+    <value>Ka taea e koe te whakamahi i te awhe MoonBlox o nga tohu Roblox mo o pokatata. [Tirohia pehea.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Kaore e taea e Voidstrap te tuhi ki te Rehita Windows. Ko te wheori wheori kei te pokanoa me te raru. Tena koa tirohia kia mohio kaore he mea ka aukati i te mahi a Voidstrap.</value>
+    <value>Kaore e taea e MoonBlox te tuhi ki te Rehita Windows. Ko te wheori wheori kei te pokanoa me te raru. Tena koa tirohia kia mohio kaore he mea ka aukati i te mahi a MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Tautuhi ano nga mea katoa ki te taunoa</value>
@@ -1354,7 +1354,7 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Hurihia te whakatakotoranga me nga tautuhinga whakaurunga mo Roblox &amp; Voidstrap.</value>
+    <value>Hurihia te whakatakotoranga me nga tautuhinga whakaurunga mo Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Putanga</value>
@@ -1405,7 +1405,7 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
     <value>Karere</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Mauruuru koe mo te whakamahi Bloxshade me Voidstrap</value>
+    <value>Mauruuru koe mo te whakamahi Bloxshade me MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Kua whakahohea te tautoko Bloxshade</value>
@@ -1423,10 +1423,10 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
     <value>Tārua kupu</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Ka monokia te whakaterenga taputapu hei te wa e timata ai te Voidstrap.</value>
+    <value>Ka monokia te whakaterenga taputapu hei te wa e timata ai te MoonBlox.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Ka taea ano te whakaterenga o nga taputapu hei te wa e timata ai te Voidstrap.</value>
+    <value>Ka taea ano te whakaterenga o nga taputapu hei te wa e timata ai te MoonBlox.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Nga whakahoutanga hou me nga panui</value>
@@ -1435,7 +1435,7 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Whirihorahia te Linux runtime Voidstrap whakarewa Roblox ki. Ka whakahaerehia e Sober te kaitakaro, ko Vinegar te whakahaere Studio. Ka huri te Voidstrap i nga whiringa ka whakakorea e koe.</value>
+    <value>Whirihorahia te Linux runtime MoonBlox whakarewa Roblox ki. Ka whakahaerehia e Sober te kaitakaro, ko Vinegar te whakahaere Studio. Ka huri te MoonBlox i nga whiringa ka whakakorea e koe.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Whakamahia te Sober taunoa</value>
@@ -1543,7 +1543,7 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
     <value>Maamaa momotuhi</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Ka whakamahi i te tuhi kuputuhi koi ake i muri i te whakaara ano a Voidstrap.</value>
+    <value>Ka whakamahi i te tuhi kuputuhi koi ake i muri i te whakaara ano a MoonBlox.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Rōnaki opacity</value>
@@ -1568,7 +1568,7 @@ Kei te pirangi koe ki te whakahohe i te aratau whakamatautau?</value>
 
 Te takiuru ki Roblox VNG mo te wa tuatahi ka heke to putea ki VNG. E kii ana a Roblox ka kore koe e kaha ki te whakamahi i taua kaute i roto i te taupānga Roblox ao.
 
-Me noho tonu tenei hekenga kaute. Kaore e taea e Voidstrap te huri. Ko te tango i te VNG, te whakakore ranei i tenei whiringa kaore e whakahokia te urunga putea o te ao. Ka whakamahia nga kaute VNG me nga here a rohe.
+Me noho tonu tenei hekenga kaute. Kaore e taea e MoonBlox te huri. Ko te tango i te VNG, te whakakore ranei i tenei whiringa kaore e whakahokia te urunga putea o te ao. Ka whakamahia nga kaute VNG me nga here a rohe.
 
 Ko te tango i nga konae anake kaore e heke to putea. Ko te hainatanga, te whakarewatanga ranei me tetahi kaute o naianei ka taea te whakaatu i taua kaute ki te heke.
 
@@ -1578,7 +1578,7 @@ Me haere tonu mena ka whakaae koe ki te ngaro te uru ki te taupānga ao mo tetah
     <value>Kei te tino mohio koe?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Whakatupato Whakamutunga: te hainatanga ki te Roblox VNG ka taea te heke i to putea me te tango i te uru ki te taupānga Roblox ao. Kaore e taea e Voidstrap te huri i tenei.
+    <value>Whakatupato Whakamutunga: te hainatanga ki te Roblox VNG ka taea te heke i to putea me te tango i te uru ki te taupānga Roblox ao. Kaore e taea e MoonBlox te huri i tenei.
 
 Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka haere tonu.</value>
   </data>
@@ -1766,7 +1766,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Kua whirihorahia te whitiwhiti, engari kaore i kitea he matapihi whakawhiti, he kaitito hohe ranei i kitea i roto i tenei mahi.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Kua whirihorahia nga tatauranga, engari kaore he matapihi tatauranga i kitea i tenei mahi. Kaore tenei e whakatau i te kore hangahanga, ka whakakore ranei i tetahi atu tukanga Voidstrap.</value>
+    <value>Kua whirihorahia nga tatauranga, engari kaore he matapihi tatauranga i kitea i tenei mahi. Kaore tenei e whakatau i te kore hangahanga, ka whakakore ranei i tetahi atu tukanga MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Ka hipokina e te kiritaki taitapa tana aroturuki</value>
@@ -1811,7 +1811,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>He tauira {0:HH:mm:ss.fff zzz}, ka whakahoutia ia hekona me nga huringa matapihi</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ko enei panui e whakaatu ana i tenei mahinga Voidstrap. Ko te Windows na tetahi atu tukanga kaore pea e rarangihia.</value>
+    <value>Ko enei panui e whakaatu ana i tenei mahinga MoonBlox. Ko te Windows na tetahi atu tukanga kaore pea e rarangihia.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Whakakikoruatia nga tatauranga</value>
@@ -2053,7 +2053,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Karekau tenei tūmau tūmataiti i roto i te rārangi tūmau ka kitea e tō pūkete, nā reira karekau e taea te pānui i te tatauranga kaitākaro.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Ka tiritiri noa e Roblox nga kaute kaitoi tūmau tūmataiti me te pūkete kua hainatia. Waitohu ki Roblox i Voidstrap kia kite.</value>
+    <value>Ka tiritiri noa e Roblox nga kaute kaitoi tūmau tūmataiti me te pūkete kua hainatia. Waitohu ki Roblox i MoonBlox kia kite.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Karekau a Roblox e whakarārangi ana i ngā tūmau kua rāhuitia, e whakamahia ana mō ngā waea waea me ngā pāti, nā reira karekau e taea te pānui i te tatauranga kaitākaro.</value>
@@ -2086,7 +2086,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Tūmau Tūmataiti</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Tautuhinga pūkete</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Ingoa kōtaha</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Tauira: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Tauira: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Tiaki kōtaha</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Nga pūkete kua tiakina</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Hoatu te kōtaha</value></data>
@@ -2098,8 +2098,8 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Kāore i taea te kōtaha te tono me ngā tautuhinga o mua kāore i taea te whakaora.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Whakakapia te kōtaha kua tiakina "{0}" me o tautuhinga o naianei?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Kua tiakina "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Hoatu "{0}"? Ka whakakapihia o tautuhinga Voidstrap me FastFlagso naianei, ka whakatuwhera ano i nga tautuhinga Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>I tonohia te kōtaha. Tīmataria anō te Voidstrap hei tāmata i ngā whārangi tautuhinga katoa.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Hoatu "{0}"? Ka whakakapihia o tautuhinga MoonBlox me FastFlagso naianei, ka whakatuwhera ano i nga tautuhinga MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>I tonohia te kōtaha. Tīmataria anō te MoonBlox hei tāmata i ngā whārangi tautuhinga katoa.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Tīmata anō ināianei</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Mukua te kōtaha kua tiakina "{0}"? Ka noho tonu o tautuhinga o naianei.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Kua mukua "{0}".</value></data>
@@ -2131,7 +2131,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>Kua rehitatia aSwiftTunnel engari kei te ngaro ona konae taupānga. Wetetāuta ka tāuta anō hei whakatika</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Ko te tukunga hou SwiftTunnel karekau he kaiwhakauru Windows mo tenei rorohiko</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Kōwhirihia te waahi hei rokiroki raraunga Voidstrap</value>
+    <value>Kōwhirihia te waahi hei rokiroki raraunga MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Ka mahi noa tēnei i te aratau pōuri o Roblox.</value>
@@ -2182,10 +2182,10 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakakore</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Tīmataria anō te Voidstrap hei whakamahi i tēnei huringa.</value>
+    <value>Tīmataria anō te MoonBlox hei whakamahi i tēnei huringa.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap I Tiaki Ka Whakarewa Roblox!</value>
+    <value>MoonBlox I Tiaki Ka Whakarewa Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Kua tiakina nga huringa.</value>
@@ -2206,7 +2206,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Kua mau katoa koutou</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Ko nga tukinga, nga hapa me nga whakahou nui mai i te Voidstrap ka whakaatuhia ki konei.</value>
+    <value>Ko nga tukinga, nga hapa me nga whakahou nui mai i te MoonBlox ka whakaatuhia ki konei.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Whakamua</value>
@@ -2221,7 +2221,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakatuwheratia te Kōpaki Rangitaki</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap Rangitaki</value>
+    <value>MoonBlox Rangitaki</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox Rangitaki</value>
@@ -2236,7 +2236,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Tautoko Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Tīmata anō Voidstrap</value>
+    <value>Tīmata anō MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Akoranga taketake</value>
@@ -2248,7 +2248,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ko nga whakaaturanga o te kaainga kua whakaatuhia me te taunaki i nga keemu Roblox. Tīpakohia te Purei i runga i tetahi keemu hei whakarewa.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Whakamahia te paetaha ki te huri i waenga i nga wharangi tautuhinga matua. Ko te Whakamahinga te whakahaere me pehea te whakarewatanga o Roblox, ka huri te ahua ki te ahua o Voidstrap.</value>
+    <value>Whakamahia te paetaha ki te huri i waenga i nga wharangi tautuhinga matua. Ko te Whakamahinga te whakahaere me pehea te whakarewatanga o Roblox, ka huri te ahua ki te ahua o MoonBlox.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Whakamahia tenei paatene ki te tiango i te paetaha ki nga ata, ki te whakawhanui ranei hei whakaatu i nga ingoa wharangi.</value>
@@ -2257,7 +2257,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ka whakarōpūhia e te whare pukapuka o keemu Roblox kua tiakina, kua purei tata nei. Tuwhera mai i te tahua Whārangi kei te pae runga.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods ka taea e koe te tirotiro i nga mods hapori. Whakamahia te tahua Whārangi kei te pae o runga kia hoki mai ki konei.</value>
+    <value>MoonBlox Mods ka taea e koe te tirotiro i nga mods hapori. Whakamahia te tahua Whārangi kei te pae o runga kia hoki mai ki konei.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>I «Nga mods», tīpakohia a «Whakaritea», kātahi ka whakatuwhera i «Whakapaparua» hei whakarite i ēnei āhuatanga. Wātū ū, papamuri whārangi kāinga, tae mata me ngā taputapu kēmu.</value>
@@ -2362,7 +2362,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakaahua papamuri</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Kawemai he atahanga, he ataata, he GIF ranei hei papamuri Voidstrap.</value>
+    <value>Kawemai he atahanga, he ataata, he GIF ranei hei papamuri MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Tautuhi mai i te rama atahanga mo te kawemai. Ka taea e koe te huri i muri.</value>
@@ -2374,7 +2374,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakaatuhia te papamuri ki nga waahi katoa</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Ka whakamahi i te papamuri i muri i ia matapihi Voidstrap, kaua ko te mea matua anake.</value>
+    <value>Ka whakamahi i te papamuri i muri i ia matapihi MoonBlox, kaua ko te mea matua anake.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Hukarere</value>
@@ -2392,7 +2392,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Koki matapihi</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kia pehea te hurihanga o nga kokonga o ia matapihi Voidstrap.</value>
+    <value>Kia pehea te hurihanga o nga kokonga o ia matapihi MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Te porowhita o te kokonga</value>
@@ -2416,13 +2416,13 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Matapihi Papamuri</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Kōwhirihia te rauemi kei muri i nga matapihi Voidstrap.</value>
+    <value>Kōwhirihia te rauemi kei muri i nga matapihi MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Momotuhi Taupānga</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Hurihia te momotuhi i whakamahia puta noa i te Voidstrap katoa.</value>
+    <value>Hurihia te momotuhi i whakamahia puta noa i te MoonBlox katoa.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Kōwhiri Momotuhi...</value>
@@ -2677,7 +2677,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Kaiwhakahaere Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Kōwhiria he pouaka rangi kotahi. Ka tango a Voidstrap me te whakamahi humarie ina timata te Roblox.</value>
+    <value>Kōwhiria he pouaka rangi kotahi. Ka tango a MoonBlox me te whakamahi humarie ina timata te Roblox.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Pouaka rangi ritenga</value>
@@ -3196,7 +3196,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>NVIDIA FFlags mo nga kaiwhakamahi matatau anake</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ko enei tautuhinga ka huri i te tohu taraiwa NVIDIA e whakahaere ana a Roblox. Ka taea e te uara he te whakaheke i to FPS, te taapiri i te roa o te whakaurunga, te katoka, te raru o te tirohanga, te tukinga ranei, ka taea hoki te aukati i te Roblox mai i te tiimata. Ka tiakina nga huringa ki to taraiwa NVIDIA, no reira ka noho tonu i muri i to kati, tango ranei i te Voidstrap.</value>
+    <value>Ko enei tautuhinga ka huri i te tohu taraiwa NVIDIA e whakahaere ana a Roblox. Ka taea e te uara he te whakaheke i to FPS, te taapiri i te roa o te whakaurunga, te katoka, te raru o te tirohanga, te tukinga ranei, ka taea hoki te aukati i te Roblox mai i te tiimata. Ka tiakina nga huringa ki to taraiwa NVIDIA, no reira ka noho tonu i muri i to kati, tango ranei i te MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Hei whakakore i aua mea, whakatuwheratia te Kaiwhakatika Arā Atu Ake ka whakamahi Tautuhi NIP, ka whakahoki ia NVIDIA tautuhinga mo Roblox ki te taraiwa taunoa. Mena kaore e taea e koe te tautuhi i a raatau ki konei, whakahou me te whakauru ano i o taraiwa NVIDIA hei whakaora i nga hapa.</value>
@@ -3229,7 +3229,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Kaihoroi</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Ka tangohia e Voidstrap nga raraunga tawhito hei tiaki i te waahi</value>
+    <value>Ka tangohia e MoonBlox nga raraunga tawhito hei tiaki i te waahi</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Ahea te wa ka mukua nga konae</value>
@@ -3250,10 +3250,10 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ka mukua nga konae rangitaki tawhito.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap rangitaki</value>
+    <value>MoonBlox rangitaki</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Ka mukua nga raarangi Voidstrap.</value>
+    <value>Ka mukua nga raarangi MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Horoi keteroki Roblox</value>
@@ -3280,7 +3280,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakaitihia nga rauemi ka kore e aro te Roblox</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Kōwhiri tūmau Voidstrap</value>
+    <value>Kōwhiri tūmau MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Whakahohe</value>
@@ -3292,7 +3292,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>He aha te whakauru</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Me pehea te whiriwhiri a Voidstrap i waenga i nga kaitoro ka kitea e ia</value>
+    <value>Me pehea te whiriwhiri a MoonBlox i waenga i nga kaitoro ka kitea e ia</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Patai i mua i te neke i nga tūmau</value>
@@ -3310,7 +3310,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Pokapū raraunga pai</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Ka ngana tonu a Voidstrap i tenei i te tuatahi ka taka ki muri ka kore he waahi</value>
+    <value>Ka ngana tonu a MoonBlox i tenei i te tuatahi ka taka ki muri ka kore he waahi</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Pokapū Raraunga</value>
@@ -3331,7 +3331,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ka uru koe ki tētahi hoa, puritia tōna tūmau, kaua koe e nekehia ki tētahi e tata ake ana</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Whakawetohia tetahi kia kaua rawa e tuu ki reira. Mena ka tukuna koe e Roblox ki roto i te pokapū raraunga kua araia, ka nekehia koe e Voidstrap ki waho.</value>
+    <value>Whakawetohia tetahi kia kaua rawa e tuu ki reira. Mena ka tukuna koe e Roblox ki roto i te pokapū raraunga kua araia, ka nekehia koe e MoonBlox ki waho.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Rapua ma te taone, rohe, whenua ranei</value>
@@ -3349,7 +3349,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Keemu kua pekehia</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Tāpirihia ki konei ka hono mai a Voidstrap me te kore e nekehia koe.</value>
+    <value>Tāpirihia ki konei ka hono mai a MoonBlox me te kore e nekehia koe.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Rapua he keemu ma te ingoa, whakapiri ranei i tetahi id waahi</value>
@@ -3358,13 +3358,13 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Tīpoka</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Kaua rawa e tukua te Voidstrap ki te kowhiri i tetahi tūmau mo tenei keemu</value>
+    <value>Kaua rawa e tukua te MoonBlox ki te kowhiri i tetahi tūmau mo tenei keemu</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Wahi id</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Tukua a Voidstrap ki te kowhiri i nga kaitoro mo tenei keemu</value>
+    <value>Tukua a MoonBlox ki te kowhiri i nga kaitoro mo tenei keemu</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Arā atu</value>
@@ -3382,13 +3382,13 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Honoa tetepe</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Ka mutu te ngana a Voidstrap i muri i te maha o nga hononga kia kore rawa e kopikopiko.</value>
+    <value>Ka mutu te ngana a MoonBlox i muri i te maha o nga hononga kia kore rawa e kopikopiko.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Hono API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Ko tehea Roblox ka uru ki te pito mutunga ka patai a Voidstrap mo nga waahi tūmau. Hurihia mena ka mutu nga mahi hono.</value>
+    <value>Ko tehea Roblox ka uru ki te pito mutunga ka patai a MoonBlox mo nga waahi tūmau. Hurihia mena ka mutu nga mahi hono.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Aratau Mata Katoa</value>
@@ -3532,10 +3532,10 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakawehea nga roopu me nga piko me nga ki me nga waahi.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>I runga i te Linux, ka mau te Snap Tap i te papapātuhi i te wa e arotahi ana a Sober me te whakahoki ano ina huri koe. Ka tiimata te Sober i te X11 i te wa e ka ana a Snap Tap kia mohio ai a Voidstrap i te wa e arotahi ana.</value>
+    <value>I runga i te Linux, ka mau te Snap Tap i te papapātuhi i te wa e arotahi ana a Sober me te whakahoki ano ina huri koe. Ka tiimata te Sober i te X11 i te wa e ka ana a Snap Tap kia mohio ai a MoonBlox i te wa e arotahi ana.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>I runga i te macOS, tukua te urunga urunga mo Voidstrap. Ka whai a Snap Tap i to tahora papapātuhi, whakarereke i nga taviri takirua i te wa e arotahi ana a Roblox, ka whakahoki ano i te whakaurunga noa ina huri kee koe, whakawetohia ranei.</value>
+    <value>I runga i te macOS, tukua te urunga urunga mo MoonBlox. Ka whai a Snap Tap i to tahora papapātuhi, whakarereke i nga taviri takirua i te wa e arotahi ana a Roblox, ka whakahoki ano i te whakaurunga noa ina huri kee koe, whakawetohia ranei.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Whakaoho me te paepae</value>
@@ -3595,7 +3595,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Tāuta Tauwāhi</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Nuku ki te waahi kua whakauruhia te Voidstrap. Ka timata ano te taupānga ina oti.</value>
+    <value>Nuku ki te waahi kua whakauruhia te MoonBlox. Ka timata ano te taupānga ina oti.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Tirotiro...</value>
@@ -3607,10 +3607,10 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ko nga whakahōutanga ki te hanga whakamatautau i te wa e whakaputahia ana. He iti ake te whakamatautauria i nga putanga noa, ka pakaru, no reira waiho tenei ki te kore koe e hiahia ki te hanga wawe.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Whakarewa Roblox kore Voidstrap</value>
+    <value>Whakarewa Roblox kore MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ko te hono atu ki tetahi keemu mai i to kaitirotiro ka whakatuwhera tika i te Roblox, a ko te whakarewatanga mai i te Voidstrap ka kati ina timata te Roblox. Ka mutu te mahi o nga whakakikorua me era atu o te keemu Voidstrap.</value>
+    <value>Ko te hono atu ki tetahi keemu mai i to kaitirotiro ka whakatuwhera tika i te Roblox, a ko te whakarewatanga mai i te MoonBlox ka kati ina timata te Roblox. Ka mutu te mahi o nga whakakikorua me era atu o te keemu MoonBlox.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tautuhia</value>
@@ -3637,13 +3637,13 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakaterenga taputapu</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Ka whakamahi i te GPU ki te whakaputa Voidstrap. Whakawetohia tenei mo te hototahi me te whakaiti i te whakamahinga mahara ataata.</value>
+    <value>Ka whakamahi i te GPU ki te whakaputa MoonBlox. Whakawetohia tenei mo te hototahi me te whakaiti i te whakamahinga mahara ataata.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Ka whakaatu i te RPC discord Voidstraps.</value>
+    <value>Ka whakaatu i te RPC discord MoonBloxs.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Tautuhi wheketere</value>
@@ -3727,7 +3727,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Renderer backend</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Ka kowhiri i te tuara whakairoiro ka kumea mai e Voidstrap. Ka kowhiri aunoa i te mea tere ka tautokohia e to punaha. Ko te whakarereke i tenei ka whai mana i te wa ka timata te Voidstrap.</value>
+    <value>Ka kowhiri i te tuara whakairoiro ka kumea mai e MoonBlox. Ka kowhiri aunoa i te mea tere ka tautokohia e to punaha. Ko te whakarereke i tenei ka whai mana i te wa ka timata te MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Whakakikorua</value>
@@ -3751,7 +3751,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Whakaaturanga whakamatautau</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Koinei te ahua o nga whakamohiotanga Voidstrap.</value>
+    <value>Koinei te ahua o nga whakamohiotanga MoonBlox.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Tukuna he panui whakamatautau</value>
@@ -3820,7 +3820,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Puta tere</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap pane</value>
+    <value>MoonBlox pane</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Ko nga tohu me te whakamaumahara pokatata ka whai i te Tūmau</value>
@@ -4255,7 +4255,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Rapu ripa</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Wātū Voidstrap</value>
+    <value>Wātū MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>E hoa i roto i tenei tūmau</value>
@@ -4468,7 +4468,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Tuwhera ki tetahi atu ētita</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Ko te penapena ki reira ka whakahou ake i te Voidstrap.</value>
+    <value>Ko te penapena ki reira ka whakahou ake i te MoonBlox.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Kōwhiringa rapu</value>
@@ -4552,7 +4552,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Wātū studio</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Hoatu Voidstrap FastFlags</value>
+    <value>Hoatu MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Tuhia te FastFlags mai i te ētita ki te whirihoranga Vinegar Studio.</value>
@@ -4636,7 +4636,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Tāpirihia tēnei kēmu ki tō whare pukapuka</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Kei te putua to whare pukapuka. Takarohia he keemu ma Voidstrap, taapirihia ranei ma PlaceId mai i te paetaha.</value>
+    <value>Kei te putua to whare pukapuka. Takarohia he keemu ma MoonBlox, taapirihia ranei ma PlaceId mai i te paetaha.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Nga Takahanga</value>
@@ -4846,13 +4846,13 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Ka whakahaere i te kaha whakaene anga NVIDIA SILK.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Tirotiro me te whakahaere i nga toronga mo Voidstrap me tona hapori.</value>
+    <value>Tirotiro me te whakahaere i nga toronga mo MoonBlox me tona hapori.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Rapu toronga</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Rawa</value>
+    <value>MoonBlox Rawa</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Whakatuwheratia te whaarangi puna</value>
@@ -5008,7 +5008,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Rojo, tuwhera ki Toronga</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio mono, tuwhera i roto i nga Toronga</value>
+    <value>MoonBlox Studio mono, tuwhera i roto i nga Toronga</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Hurihia te waahi whakauru</value>
@@ -5023,7 +5023,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Nga Kaituku Matua</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ko nga tangata nana i taea te Voidstrap.</value>
+    <value>Ko nga tangata nana i taea te MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Aroha ki nga tangata katoa me te whai whakaaro.</value>
@@ -5047,7 +5047,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Panui Tuatoru</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Ko te whiringa topbar matarohia ka hanga ano i nga mods hapori e rua. Ko te 2014 ki te 2015 topbar me nga mahi toi tahua kēmu me te whanonga i ahu mai i "2014 2015 Topbar me te Tahua (Improvised GUI)" na HockuTM. Ko te hunanga i te pae runga hou e whakamahi ana "NoGuiRBX, Huna TopBar!" na Einshine. Ka whakamahia nga mea e rua me te mihi i raro i o raatau kupu Creative Commons BY NC ND 4.0, ka tangohia tika mai a raatau konae mai i GameBanana, kaua ki te paihere, kaore tetahi kaituhi e hono ana ki te Voidstrap.</value>
+    <value>Ko te whiringa topbar matarohia ka hanga ano i nga mods hapori e rua. Ko te 2014 ki te 2015 topbar me nga mahi toi tahua kēmu me te whanonga i ahu mai i "2014 2015 Topbar me te Tahua (Improvised GUI)" na HockuTM. Ko te hunanga i te pae runga hou e whakamahi ana "NoGuiRBX, Huna TopBar!" na Einshine. Ka whakamahia nga mea e rua me te mihi i raro i o raatau kupu Creative Commons BY NC ND 4.0, ka tangohia tika mai a raatau konae mai i GameBanana, kaua ki te paihere, kaore tetahi kaituhi e hono ana ki te MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar me te Tahua na HockuTM</value>
@@ -5056,7 +5056,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Nga Huringa Hapori</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Ka whakarārangihia e Community Mods ngā tāpaetanga Roblox mai i te GameBanana me nga Mods a Kliko, i tiakina e TheKliko mo te modloader a Kliko. Ko te Voidstrap kaore i te hono me te tautoko ranei e tetahi. Ko nga ahuatanga katoa, nga whakaahua me nga whakaahuatanga no o raatau kaituhi, e kiia ana i runga i ia raarangi. Ka panui noa a Voidstrap i o raatau raraunga whanui kaore rawa e tuku i tetahi mea mo koe.</value>
+    <value>Ka whakarārangihia e Community Mods ngā tāpaetanga Roblox mai i te GameBanana me nga Mods a Kliko, i tiakina e TheKliko mo te modloader a Kliko. Ko te MoonBlox kaore i te hono me te tautoko ranei e tetahi. Ko nga ahuatanga katoa, nga whakaahua me nga whakaahuatanga no o raatau kaituhi, e kiia ana i runga i ia raarangi. Ka panui noa a MoonBlox i o raatau raraunga whanui kaore rawa e tuku i tetahi mea mo koe.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5245,7 +5245,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Kaore ano he korero</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Ko nga whakahoutanga hou me nga panui Voidstrap ka whakaatuhia ki konei</value>
+    <value>Ko nga whakahoutanga hou me nga panui MoonBlox ka whakaatuhia ki konei</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>I mua atu</value>
@@ -5467,7 +5467,7 @@ Patohia te kupu tika e whakaatuhia ana i raro nei hei whakaae ki enei here ka ha
     <value>Linux whakauru papamahi</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Ka taapirihia a Voidstrap ki te tahua tono ka rehitatia mo nga hononga Roblox. Ka taea hoki e koe te hanga he kaiwhakarewa i runga i te papamahi.</value>
+    <value>Ka taapirihia a MoonBlox ki te tahua tono ka rehitatia mo nga hononga Roblox. Ka taea hoki e koe te hanga he kaiwhakarewa i runga i te papamahi.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Waihangahia he kaiwhakarewa papamahi</value>
@@ -5658,7 +5658,7 @@ Ngana ano ki te tango?</value>
     <value>E tatari ana kia oti te mod e hangaia ana</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Ko te papamuri o te papamuri e hiahia ana ki te uru ki te Rekoata Mata ki te macOS kia kite i te mata o te Roblox. Tukua a Voidstrap i roto i nga Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Hopu Mata, ka tīmata anō Voidstrap. Ka panui noa i te matapihi Roblox kaore rawa e tuhi, e penapena ranei i tetahi mea.</value>
+    <value>Ko te papamuri o te papamuri e hiahia ana ki te uru ki te Rekoata Mata ki te macOS kia kite i te mata o te Roblox. Tukua a MoonBlox i roto i nga Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Hopu Mata, ka tīmata anō MoonBlox. Ka panui noa i te matapihi Roblox kaore rawa e tuhi, e penapena ranei i tetahi mea.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Nga wharangi ahua</value>
@@ -5715,7 +5715,7 @@ Hapa: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>I rahua te hanga pokatata.
 
-Voidstrap i taea te tuhi ki te kōpaki papamahi.</value>
+MoonBlox i taea te tuhi ki te kōpaki papamahi.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Pokatata hanga:
@@ -6291,7 +6291,7 @@ Hapa: {0}</value>
     <value>Ko te hopu whakaurunga o te ao i runga i te Linux me whai urunga panui ki /dev/input/takahanga*. Ki te kore nga taviri e rehita, taapirihia to kaiwhakamahi ki te roopu 'whakauru': sudo usermod -aG whakauru $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Whakahohea a Voidstrap i Ngā Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Aroturuki Tāuru, kātahi ka whakatuwhera anō i a Voidstrap. Kia tae rā anō ki tērā, ka urupare noa te paparanga ki ngā pāwhiritanga kiore.</value>
+    <value>Whakahohea a MoonBlox i Ngā Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Aroturuki Tāuru, kātahi ka whakatuwhera anō i a MoonBlox. Kia tae rā anō ki tērā, ka urupare noa te paparanga ki ngā pāwhiritanga kiore.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>kāhua whakakikorua</value>
@@ -6420,7 +6420,7 @@ Hapa: {0}</value>
     <value>Rosemary {0} kua whakauruhia</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Kaore ano kia whakauruhia, ka whakauruhia e Voidstrap te Rosemary ina whakarewa koe</value>
+    <value>Kaore ano kia whakauruhia, ka whakauruhia e MoonBlox te Rosemary ina whakarewa koe</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} kua rite</value>
@@ -6510,7 +6510,7 @@ Hapa: {0}</value>
     <value>Whakaatu Roblox makau i te Whare Pukapuka</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Ka taapirihia nga keemu i pai ki a koe i runga i te Roblox ki to Whare Pukapuka Voidstrap.</value>
+    <value>Ka taapirihia nga keemu i pai ki a koe i runga i te Roblox ki to Whare Pukapuka MoonBlox.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Matohi whakahōu kēmu tino pai</value>
@@ -6548,7 +6548,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Uta ana i o tūmau tūmataiti</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Waitohu ki Roblox i Voidstrap kia kite i o tūmau tūmataiti.</value>
+    <value>Waitohu ki Roblox i MoonBlox kia kite i o tūmau tūmataiti.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Kāore a Roblox i tuku i ō tūmau tūmataiti. Ngana ano i te wa poto.</value>
@@ -6794,7 +6794,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Waitohu ki Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Takiuru, hangaia he kaute. Ka tiakina e Voidstrap ina kua haina koe.</value>
+    <value>Takiuru, hangaia he kaute. Ka tiakina e MoonBlox ina kua haina koe.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Takiuru</value>
@@ -6944,7 +6944,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Roblox kaore i taea te kati. Katia koe ka ngana ano.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Tango {0} i Voidstrap? Kaore to putea Roblox e pa ana.</value>
+    <value>Tango {0} i MoonBlox? Kaore to putea Roblox e pa ana.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>I waitohu mai i te Roblox</value>
@@ -6962,7 +6962,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Karekau</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Waitohu, haina ranei ki te matapihi Roblox. Ka tiakina e Voidstrap te kaute ina haina koe.</value>
+    <value>Waitohu, haina ranei ki te matapihi Roblox. Ka tiakina e MoonBlox te kaute ina haina koe.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pēhia te kī, ka whakakorehia e Esc</value>
@@ -7007,7 +7007,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Kāore i taea te utaina ngā arotake ināianei.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Waitohu ki Roblox i Voidstrap ki te pai, arotake me te whakaputa monomai.</value>
+    <value>Waitohu ki Roblox i MoonBlox ki te pai, arotake me te whakaputa monomai.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>I whakairihia to arotake.</value>
@@ -7136,7 +7136,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Tukuna tetahi taupānga AI e tautoko ana i te MCP ki te panui me te whakatika i tenei i roto i te waa</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Kōwhirihia ko tēhea taupānga AI hei hono atu ki te Voidstrap</value>
+    <value>Kōwhirihia ko tēhea taupānga AI hei hono atu ki te MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Kua hono</value>
@@ -7157,10 +7157,10 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Tūhono ana...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Honoa ki {0}. Tīmatahia te {0} kia utaina te Voidstrap.</value>
+    <value>Honoa ki {0}. Tīmatahia te {0} kia utaina te MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Kaore i taea te hono atu ki te {0}. Ka pakaru pea tana konae whirihora, tirohia te raarangi Voidstrap.</value>
+    <value>Kaore i taea te hono atu ki te {0}. Ka pakaru pea tana konae whirihora, tirohia te raarangi MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>I tāruatia te tatūnga. Whakapiri ki nga tautuhinga MCP o to taupānga AI.</value>
@@ -7169,7 +7169,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Kaore i taea te kape ki te papatopenga, ngana ano.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>Kei te whakamahi a{0} i te Voidstrap</value>
+    <value>Kei te whakamahi a{0} i te MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Panui {0}</value>
@@ -7199,7 +7199,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Te whakakore i tana huringa whakamutunga</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap te ahua o naianei</value>
+    <value>MoonBlox te ahua o naianei</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>tautuhinga</value>
@@ -7220,10 +7220,10 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>nga kaute kua tiakina</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap raruraru</value>
+    <value>MoonBlox raruraru</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>te ahua Voidstrap</value>
+    <value>te ahua MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>nga rakau</value>
@@ -7307,17 +7307,17 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Kāore i taea te kawemai te ata: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Tahurihia te Voidstrap mod "{0}"?
+    <value>Tahurihia te MoonBlox mod "{0}"?
 
 {1}
 
- Voidstrap mods ka taea te whakarereke i te mahi a Voidstrap me te whakarereke i ona tautuhinga. Whakakāhia nga mods e whakawhirinaki ana koe.</value>
+ MoonBlox mods ka taea te whakarereke i te mahi a MoonBlox me te whakarereke i ona tautuhinga. Whakakāhia nga mods e whakawhirinaki ana koe.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap mods</value>
+    <value>MoonBlox mods</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Kaore ano he Voidstrap mod i whakatuwhera i te pihanga. Whakauruhia nga mods ki te kōpaki mods ka utaina aunoa.</value>
+    <value>Kaore ano he MoonBlox mod i whakatuwhera i te pihanga. Whakauruhia nga mods ki te kōpaki mods ka utaina aunoa.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Whakatuwherahia te kōpaki mods</value>
@@ -7335,10 +7335,10 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>mod hou</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Waihangahia he Voidstrap mod</value>
+    <value>Waihangahia he MoonBlox mod</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Kōwhiria he tauira, whakauruhia he ingoa ka timata ki te whakarite Voidstrap i tenei wa tonu.</value>
+    <value>Kōwhiria he tauira, whakauruhia he ingoa ka timata ki te whakarite MoonBlox i tenei wa tonu.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>tauira timata</value>
@@ -7380,7 +7380,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Whakahaerehia nga whakamatautau</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Mukua te Voidstrap mod "{0}" me ona konae katoa?</value>
+    <value>Mukua te MoonBlox mod "{0}" me ona konae katoa?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Etita ahua: {0}</value>
@@ -7437,7 +7437,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Kōnae ata (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Ehara taua kōnae i te ata.ico whaimana.</value>
@@ -7460,7 +7460,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>He pihanga me te porotiti me nga paatene whakatere tere.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Ka taapiri i tana ake wharangi ki te paetaha Voidstrap.</value>
+    <value>Ka taapiri i tana ake wharangi ki te paetaha MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Ka whakahouhia te taupānga katoa me te whakarereke i te topa me nga haki kia ora.</value>
@@ -7469,7 +7469,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
     <value>Whakaingoa ano, huna me te whakarereke i nga tohu o nga taonga paetaha.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Ka whakatika i nga tautuhinga FastFlags me Voidstrap mai i te pihanga.</value>
+    <value>Ka whakatika i nga tautuhinga FastFlags me MoonBlox mai i te pihanga.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Ka tauhohe ki te keemu Roblox ka hono me te whakarewa i nga waahi.</value>
@@ -7518,7 +7518,7 @@ Tukua taua kōnae ki te tangata e awhina ana ia koe. Ko nga taipitopito whaiaro 
 
 {3}
 
-Voidstrap nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai i mua i te whakahuri i te mod.</value>
+MoonBlox nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai i mua i te whakahuri i te mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" kaore i taea te whakauru:
@@ -7531,7 +7531,7 @@ Voidstrap nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai 
     <value>Waitohu atu</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Kua tata koe ki te haina ki waho o Voidstrap (@{0}). Me haere tonu?</value>
+    <value>Kua tata koe ki te haina ki waho o MoonBlox (@{0}). Me haere tonu?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Waitohu me GitHub ki te whakaputa i o ake ake mods. Ko te whakauru i nga mods kaore he putea.</value>
@@ -7543,7 +7543,7 @@ Voidstrap nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai 
     <value>Waitohu me GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Whakatuwherahia te GitHub, whakauruhia tenei waehere me te whakaae Voidstrap. Ka tono noa a Voidstrap kia uru atu koe ki o whare putunga a te iwi, kia taea ai e ia te whakatuwhera i nga tono toia mo koe.</value>
+    <value>Whakatuwherahia te GitHub, whakauruhia tenei waehere me te whakaae MoonBlox. Ka tono noa a MoonBlox kia uru atu koe ki o whare putunga a te iwi, kia taea ai e ia te whakatuwhera i nga tono toia mo koe.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Tārua waehere</value>
@@ -7558,13 +7558,13 @@ Voidstrap nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai 
     <value>Kaore i mahi te waitohu: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Whakaputaina tenei mod ki te whare pukapuka mods Voidstrap</value>
+    <value>Whakaputaina tenei mod ki te whare pukapuka mods MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Whakaputa {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Ka tukuna e Voidstrap tenei mod mai i to putea GitHub @{0} ka whakatuwhera i te tono toia. Ka arotakehia e te kaitiaki i mua i te whakaurunga e tetahi, ka taea e to putea anake te whakahou i muri mai.</value>
+    <value>Ka tukuna e MoonBlox tenei mod mai i to putea GitHub @{0} ka whakatuwhera i te tono toia. Ka arotakehia e te kaitiaki i mua i te whakaurunga e tetahi, ka taea e to putea anake te whakahou i muri mai.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Te tirotiro i te mod</value>
@@ -7624,7 +7624,7 @@ Voidstrap nga konae katoa ki te whare pukapuka i mua i te whakaurunga, ka patai 
     <value>Ingoa</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ko enei Voidstrap mods i tangohia mai i te whare pukapuka, kua whakawetohia:
+    <value>Ko enei MoonBlox mods i tangohia mai i te whare pukapuka, kua whakawetohia:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7670,7 +7670,7 @@ Tāuta tonu?</value>
     <value>Wetetāuta</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ka tono tenei mod ki te whakamahi i to putea Roblox. Ka tukuna e Voidstrap ana tono ki a Roblox mo taua mea, na reira kaore te mod e kite i to pihikete takiuru kaore e taea te tuku ki hea. Ka taea anake te panui korero, kaua e hoko, hokohoko, whakarereke ranei i nga tautuhinga. Whakaaetia tenei mena ka whakawhirinaki koe ki te mod.</value>
+    <value>Ka tono tenei mod ki te whakamahi i to putea Roblox. Ka tukuna e MoonBlox ana tono ki a Roblox mo taua mea, na reira kaore te mod e kite i to pihikete takiuru kaore e taea te tuku ki hea. Ka taea anake te panui korero, kaua e hoko, hokohoko, whakarereke ranei i nga tautuhinga. Whakaaetia tenei mena ka whakawhirinaki koe ki te mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Ka whakamahi i to putea Roblox (panui anake, kaua e kite i to takiuru)</value>
@@ -7683,7 +7683,7 @@ Tāuta tonu?</value>
 
 {0}
 
-Ka taea e nga mods inaki te ahua o Roblox te ahua kee ranei, engari kaore e taea e tenei te pakaru Voidstrap. Whakawetohia tetahi ki te ahua he.</value>
+Ka taea e nga mods inaki te ahua o Roblox te ahua kee ranei, engari kaore e taea e tenei te pakaru MoonBlox. Whakawetohia tetahi ki te ahua he.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Tautuhinga mod</value>
@@ -7695,13 +7695,13 @@ Ka taea e nga mods inaki te ahua o Roblox te ahua kee ranei, engari kaore e taea
     <value>Maamaa nga raruraru</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Waehere Mod</value>
+    <value>MoonBlox Waehere Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Waehere Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Tirotiro me te whakatika i te waehere o to Voidstrap mods</value>
+    <value>Tirotiro me te whakatika i te waehere o to MoonBlox mods</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Kōnae</value>
@@ -7791,9 +7791,9 @@ Ka taea e nga mods inaki te ahua o Roblox te ahua kee ranei, engari kaore e taea
     <value>Whakaahua|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ka tono tenei mod mo te kaha ake. Ka taea e ia te whakahaere i tana ake waehere i roto i te Voidstrap, pupuri i nga konae ki roto i tana ake kōpaki me te whakatuwhera i nga matapihi tukutuku. Ka poraka a
+    <value>Ka tono tenei mod mo te kaha ake. Ka taea e ia te whakahaere i tana ake waehere i roto i te MoonBlox, pupuri i nga konae ki roto i tana ake kōpaki me te whakatuwhera i nga matapihi tukutuku. Ka poraka a
 
- Voidstrap i nga papatono, i etahi atu kōpaki me to takiuru Roblox, engari kaore he whakamarumaru e tino tika ana. Me haere tonu mena ka tino whakapono koe na wai i hanga tenei mod. Ka patai ano koe i nga wa ka huri te mod.
+ MoonBlox i nga papatono, i etahi atu kōpaki me to takiuru Roblox, engari kaore he whakamarumaru e tino tika ana. Me haere tonu mena ka tino whakapono koe na wai i hanga tenei mod. Ka patai ano koe i nga wa ka huri te mod.
 
 Whakaaetia?</value>
   </data>
@@ -7997,7 +7997,7 @@ Whakaaetia?</value>
     <value>Āhea te miihini Spotify e tīmata ai?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Whirihorahia te wā e tīmata ai a Voidstrap i te pūoro ā-roto. Ka tīmata tonu te paatene Tīmata i a ia.</value>
+    <value>Whirihorahia te wā e tīmata ai a MoonBlox i te pūoro ā-roto. Ka tīmata tonu te paatene Tīmata i a ia.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Anake ina pāwhiria e au te Tīmata</value>
@@ -8009,7 +8009,7 @@ Whakaaetia?</value>
     <value>Ina whakatuwherahia e au tētahi pūoro puoro</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Ina tīmata a Voidstrap</value>
+    <value>Ina tīmata a MoonBlox</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Ka katia e te paatene Kati te pūoro ā-roto, ā, ka mutu hoki ngā puoro Spotify e purei ana ia.</value>
@@ -8054,7 +8054,7 @@ Whakaaetia?</value>
     <value>Tīmatahia a Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>He toronga arepa a Void Edit mō Voidstrap, ā, kei te mahia tonutia.</value>
+    <value>He toronga arepa a Void Edit mō MoonBlox, ā, kei te mahia tonutia.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Huakina ngā hopunga ki Void Edit</value>
@@ -8288,7 +8288,7 @@ Whakaaetia?</value>
     <value>Tākarohia tēnei kēmu i mua i te whakatau</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Takiuru ki tō pūkete Roblox i Voidstrap kia pōti ai</value>
+    <value>Takiuru ki tō pūkete Roblox i MoonBlox kia pōti ai</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Nekehia ki raro rawa</value>
@@ -8426,10 +8426,10 @@ Whakaaetia?</value>
     <value>Kōwhiria ngā tautuhinga {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>I kawemaihia ngā tautuhinga {0} me ngā FastFlags {1} mai i {2}. Kāore he tautuhinga Voidstrap ōrite mō ngā tautuhinga {3}.</value>
+    <value>I kawemaihia ngā tautuhinga {0} me ngā FastFlags {1} mai i {2}. Kāore he tautuhinga MoonBlox ōrite mō ngā tautuhinga {3}.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ka whakamahia ēnei tautuhinga ina tāuta koe i a Voidstrap.</value>
+    <value>Ka whakamahia ēnei tautuhinga ina tāuta koe i a MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Kāore i taea te kawemai i ngā tautuhinga: {0}</value>
@@ -8458,7 +8458,7 @@ Kaitākaro: {2}</value>
     <value>Ako atu anō</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Whāia a Voidstrap, tikina he āwhina, tautokona te kaupapa.</value>
+    <value>Whāia a MoonBlox, tikina he āwhina, tautokona te kaupapa.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>E hoa ma</value>
@@ -8536,7 +8536,7 @@ Kaitākaro: {2}</value>
     <value>Kaore he hoa hei whakaatu</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Waitohu ki Roblox i Voidstrap kia kite i o hoa</value>
+    <value>Waitohu ki Roblox i MoonBlox kia kite i o hoa</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Karekau a Roblox i whakautu, ka ngana ano</value>
@@ -8725,7 +8725,7 @@ Kaitākaro: {2}</value>
     <value>Whakamahia te tohu o te kēmu i te wā e hono ana</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Whakaaturia te tohu o te kēmu e hono ana koe ki te matapihi whakarewa, kaua ko te tohu Voidstrap.</value>
+    <value>Whakaaturia te tohu o te kēmu e hono ana koe ki te matapihi whakarewa, kaua ko te tohu MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Hunaia te pae taitara mata katoa</value>
@@ -8749,14 +8749,14 @@ Kaitākaro: {2}</value>
     <value>Ko to FastFlags ka pai ake a Roblox ki te Vulkan, engari ko Roblox VR anake te mahi me DirectX 11. Whakarewa tonu i roto i te VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Ka whakauruhia e Voidstrap te SteamVR na roto i te Steam ka whakarewahia te Roblox ki to pane, engari kaore e taea e etahi waahanga Voidstrap te tae atu ki te SteamVR:
+    <value>Ka whakauruhia e MoonBlox te SteamVR na roto i te Steam ka whakarewahia te Roblox ki to pane, engari kaore e taea e etahi waahanga MoonBlox te tae atu ki te SteamVR:
 
 • Ko nga whakakikorua penei i te porotiti FPS, te whitiwhiti, te patuhi me nga korero a te tūmau kaore e kitea i roto i te pane
 • Ko te RiShade me etahi atu atarangi kaore e uru ki te VR
 • Ko te nekehanga takirua, Snap Tap me te kaiwhakahaere mariko kaore e mahi me nga kaiwhakahaere VR
 • Ko te kaitiaki pae taitara, nga takawiri matapihi me nga whiringa mata katoa ka pa ki te whakaata papamahi anake
 • Karekau te iriti FPS e pa ana, ka whakatauhia e to pane te reeti anga
-• Ko nga tautuhinga SteamVR, nga whakahou me ona ake whakakikorua kei te whakahaeretia e Steam, ehara i te Voidstrap
+• Ko nga tautuhinga SteamVR, nga whakahou me ona ake whakakikorua kei te whakahaeretia e Steam, ehara i te MoonBlox
 
 Tāuta SteamVR ināianei?</value>
   </data>
@@ -9007,13 +9007,13 @@ Tāuta SteamVR ināianei?</value>
     <value>Mā te akiaki i te taumata kounga FRM ka puta pea he raruraru ataata i ētahi kēmu. Whakamahia mā te tūpato.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Te whanonga o te matapihi Voidstrap</value>
+    <value>Te whanonga o te matapihi MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Waiho kia tuwhera a Voidstrap i muri i te whakarewatanga o Roblox</value>
+    <value>Waiho kia tuwhera a MoonBlox i muri i te whakarewatanga o Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Whakatuwhera anō i a Voidstrap ina kati a Roblox</value>
+    <value>Whakatuwhera anō i a MoonBlox ina kati a Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Raihana GNU GPL 3.0</value>
@@ -9151,7 +9151,7 @@ Tāuta SteamVR ināianei?</value>
     <value>Whakahohehia te urupare haptic Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Ka taea e Roblox me Voidstrap te tuhi i nga urupare a tetahi ki tetahi i te wa e whakahohea ana e rua.</value>
+    <value>Ka taea e Roblox me MoonBlox te tuhi i nga urupare a tetahi ki tetahi i te wa e whakahohea ana e rua.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Whirihorahia te wiri kaiwhakahaere me nga keu urutau.</value>
@@ -9169,7 +9169,7 @@ Tāuta SteamVR ināianei?</value>
     <value>Ka roa pea te wā e utaina ai</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Kia tuwhera tonu a Voidstrap ina whakarewa ana a Roblox, whakatuwheratia ano ki te wharangi Kainga ka kati a Roblox, mahia nga mea e rua.</value>
+    <value>Kia tuwhera tonu a MoonBlox ina whakarewa ana a Roblox, whakatuwheratia ano ki te wharangi Kainga ka kati a Roblox, mahia nga mea e rua.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Whānui</value>
@@ -9388,7 +9388,7 @@ Tāuta SteamVR ināianei?</value>
     <value>He mutunga kore</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap Miihini Mahi Nui (Kounga Kounga Kore)</value>
+    <value>MoonBlox Miihini Mahi Nui (Kounga Kounga Kore)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Whakahohe Miihini Mahinga Nui</value>
@@ -9415,7 +9415,7 @@ Tāuta SteamVR ināianei?</value>
     <value>Ka whakamahi i te Pouaka Pouaka reta takitoru karekau he turanga VSync me te whakawhāiti i te NVIDIA anga kua tukuna i mua e tutira ana ki te 1 anga.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Wātū me te Whakaaturanga</value>
+    <value>MoonBlox Linux Wātū me te Whakaaturanga</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Ko te tohu tuatahi o te whakahau penei i te mangohud, gamemoderun ranei kua tuu ki mua o Mocktail i te wa e whakarewa ana.</value>
@@ -9445,7 +9445,7 @@ Tāuta SteamVR ināianei?</value>
     <value>Inamata</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Kaore i taea e Voidstrap te whakaoti i te whakaurunga ki tenei waahi.{0}
+    <value>Kaore i taea e MoonBlox te whakaoti i te whakaurunga ki tenei waahi.{0}
 
 Tīpakohia he kōpaki kē ka ngana anō.</value>
   </data>
@@ -9534,16 +9534,16 @@ Tīpakohia he kōpaki kē ka ngana anō.</value>
     <value>Kaore i taea te tango Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Hurihia ki te Aratau Papamahi hei taapiri Roblox me Voidstrap ki to whare pukapuka Steam, me kati a Steam mo tetahi wa i te wa e whakahouhia ana tana whare pukapuka.</value>
+    <value>Hurihia ki te Aratau Papamahi hei taapiri Roblox me MoonBlox ki to whare pukapuka Steam, me kati a Steam mo tetahi wa i te wa e whakahouhia ana tana whare pukapuka.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Ka taapirihia te Roblox me te Voidstrap ki to whare pukapuka Steam me nga mahi toi, na reira ka tuwhera mai i te Aratau Keemu i runga SteamOS me te Steam Deck.</value>
+    <value>Ka taapirihia te Roblox me te MoonBlox ki to whare pukapuka Steam me nga mahi toi, na reira ka tuwhera mai i te Aratau Keemu i runga SteamOS me te Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Kua reri te uru uru. Ko Snap Tap anake ka huri i nga taviri takirua i te wa e arotahi ana a Roblox.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Whakahohehia te Voidstrap i roto i nga Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Whakaaetanga. Hoki mai ki konei ka taea te Snap Tap i muri i te tuku urunga.</value>
+    <value>Whakahohehia te MoonBlox i roto i nga Tautuhinga Pūnaha, Tūmataitinga me te Haumarutanga, Whakaaetanga. Hoki mai ki konei ka taea te Snap Tap i muri i te tuku urunga.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Tukuna he urunga kotahi kia taea e Snap Tap te tango i te papapātuhi i te wa e arotahi ana a Roblox.</value>
@@ -9561,7 +9561,7 @@ Tīpakohia he kōpaki kē ka ngana anō.</value>
     <value>Kāore i kitea he papapātuhi</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Kāore anō a Voidstrap kia āhei te whakamahi i tō papapātuhi</value>
+    <value>Kāore anō a MoonBlox kia āhei te whakamahi i tō papapātuhi</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Tukua te uru papapātuhi ināianei? Ka tonoa tō kupuhipa kia kotahi noa.</value>
@@ -10003,7 +10003,7 @@ Whakahohe i a RiShade?</value>
     <value>Kōwhiria he atahanga papamuri</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Kōwhiria he wāhi whakauru hou mō Voidstrap</value>
+    <value>Kōwhiria he wāhi whakauru hou mō MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ka uta ana i ngā āpiti mai i {0}</value>
@@ -10057,7 +10057,7 @@ Whakahohe i a RiShade?</value>
     <value>Ka nukenuke ana</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Kimihia tō kōpaki VoidstrapClient</value>
+    <value>Kimihia tō kōpaki MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Kōwhiria he kōpaki kaupapa Rojo</value>
@@ -10066,7 +10066,7 @@ Whakahohe i a RiShade?</value>
     <value>Kei te pupuri a Roblox i ōna ake kakano mō tēnei wā, nā te mea kua whakawetohia ngā Fast Flags, mō Roblox Studio anake rānei.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Ka tīmata ana a Voidstrap</value>
+    <value>Ka tīmata ana a MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Kōwhiria he oro matenga ake</value>
@@ -10237,7 +10237,7 @@ Whakahohe i a RiShade?</value>
     <value>Ka hono a ReShade ki ngā tukanga whakaputa Vulkan a Roblox, ka tango i te pūrongo hōhonu me ngā atahanga swapchain, nō reira ka mahi ngā pānga hōhonu me te kore e pā ki ngā atarangi a Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Ka tikiake a Voidstrap i te pākete atarangi ReShade ōkawa i te wā tuatahi e whakakāngia ana. Kōwhiria ō pānga i raro, ka whai mana hei te tīmatanga e whai ake nei o Roblox. I te kēmu, pēhia a Home hei whakatuwhera i te tahua ReShade, ā, ko Scroll Lock hei huri i ngā pānga.</value>
+    <value>Ka tikiake a MoonBlox i te pākete atarangi ReShade ōkawa i te wā tuatahi e whakakāngia ana. Kōwhiria ō pānga i raro, ka whai mana hei te tīmatanga e whai ake nei o Roblox. I te kēmu, pēhia a Home hei whakatuwhera i te tahua ReShade, ā, ko Scroll Lock hei huri i ngā pānga.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Hopu hōhonu</value>
@@ -10276,7 +10276,7 @@ Whakahohe i a RiShade?</value>
     <value>Inspiration and credits</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap karekau e noho me kore nga kaupapa me nga tangata kei raro nei. Tēnā koutou katoa.</value>
+    <value>MoonBlox karekau e noho me kore nga kaupapa me nga tangata kei raro nei. Tēnā koutou katoa.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Hiranga</value>
@@ -10315,7 +10315,7 @@ Whakahohe i a RiShade?</value>
     <value>Na returnrqt, kua tiakina tana raihana.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Na lepoco, te whare pukapuka UI kei muri i ia Voidstrap matapihi, i whakamahia ma ta tatou ake marau.</value>
+    <value>Na lepoco, te whare pukapuka UI kei muri i ia MoonBlox matapihi, i whakamahia ma ta tatou ake marau.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Hei te crosire, ka rere te wa mahi whakamarumaru RiShade.</value>
@@ -10357,10 +10357,10 @@ Whakahohe i a RiShade?</value>
     <value>Nga mahi kaute</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Tangohia mai i Voidstrap</value>
+    <value>Tangohia mai i MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ka mukua te takiuru kua tiakina mai i Voidstrap. Ko to putea Roblox kaore i hurihia.</value>
+    <value>Ka mukua te takiuru kua tiakina mai i MoonBlox. Ko to putea Roblox kaore i hurihia.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Nga tauwhitinga</value>
@@ -10483,7 +10483,7 @@ Whakahohe i a RiShade?</value>
     <value>Hoki ki te tahua whakarewa ina katia</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Mā te kati i ngā tautuhinga ki te Kati, ki te pātene X rānei, ka hoki koe ki te tahua whakarewa o Voidstrap, kaua e puta.</value>
+    <value>Mā te kati i ngā tautuhinga ki te Kati, ki te pātene X rānei, ka hoki koe ki te tahua whakarewa o MoonBlox, kaua e puta.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Kāore he kaiwhakahaere DualSense, Xbox rānei e wātea ana. Honoa tētahi ka kati i ētahi atu taputapu kaiwhakahaere mēnā kei te pukumahi.</value>
@@ -10546,13 +10546,13 @@ Whakahohe i a RiShade?</value>
     <value>Kua rite katoa</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Kua whakauruhia a Voidstrap. Ka tikiake a Roblox i te wā tuatahi ka whakarewaina e koe.</value>
+    <value>Kua whakauruhia a MoonBlox. Ka tikiake a Roblox i te wā tuatahi ka whakarewaina e koe.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Ka whakauruhia hoki a Roblox ki konei.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Ka puritia e Voidstrap ōna tautuhinga me ōna mod ki konei.</value>
+    <value>Ka puritia e MoonBlox ōna tautuhinga me ōna mod ki konei.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>ki te kōwhiri</value>
@@ -10801,7 +10801,7 @@ Whakahohe i a RiShade?</value>
     <value>I hē tētahi mea ki a RoReview, ngana anō ā tōna wā</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Takiuru ki tō pūkete Roblox i Voidstrap kia whakamahi ai i a RoReview</value>
+    <value>Takiuru ki tō pūkete Roblox i MoonBlox kia whakamahi ai i a RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Me muku tō arotake? Kāore e taea te whakakore.</value>
@@ -11050,7 +11050,7 @@ Whakahohe i a RiShade?</value>
     <value>Kāore he tangata hei whakaatu i konei.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Waitohu ki Roblox i Voidstrap kia kite i ngā hoa, ngā tohu me te tūnga tuihono.</value>
+    <value>Waitohu ki Roblox i MoonBlox kia kite i ngā hoa, ngā tohu me te tūnga tuihono.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Kāore i taea te uta ētahi wāhanga o tēnei kōtaha.</value>
@@ -11080,7 +11080,7 @@ Whakahohe i a RiShade?</value>
     <value>Kua kā ngā matohi uru</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Whiwhi whakamōhiotanga Voidstrap ia wā ka uru tēnei kaiwhakamahi ki tētahi kēmu. Ka mahi tēnei i te wā e tuwhera ana a Voidstrap, a Roblox rānei, ā, mēnā anake ka tohaina e te kaiwhakamahi tāna e tākaro ana ki a koe.</value>
+    <value>Whiwhi whakamōhiotanga MoonBlox ia wā ka uru tēnei kaiwhakamahi ki tētahi kēmu. Ka mahi tēnei i te wā e tuwhera ana a MoonBlox, a Roblox rānei, ā, mēnā anake ka tohaina e te kaiwhakamahi tāna e tākaro ana ki a koe.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Kua uru ki {0}</value>
@@ -11095,6 +11095,6 @@ Whakahohe i a RiShade?</value>
     <value>Kāore a {0} i roto i tētahi kēmu ka taea e koe te uru ināianei.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Kua weto ngā whakamōhiotanga a Voidstrap. Whakakāhia i Tautuhinga kia whiwhi matohi uru.</value>
+    <value>Kua weto ngā whakamōhiotanga a MoonBlox. Whakakāhia i Tautuhinga kia whiwhi matohi uru.</value>
   </data>
 </root>

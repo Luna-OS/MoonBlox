@@ -332,7 +332,7 @@ namespace System.Windows.Forms
 		private EventHandler? _balloonTipClicked;
 
 		public System.Drawing.Icon? Icon { get; set; }
-		public string Text { get; set; } = "Voidstrap";
+		public string Text { get; set; } = "MoonBlox";
 
 		public bool Visible
 		{

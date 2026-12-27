@@ -90,7 +90,7 @@ namespace Voidstrap.Models.Persistable
         public string BootstrapperTitle { get; set; } = App.ProjectName;
         public string BootstrapperIconCustomLocation { get; set; } = "";
         public List<string> RecentCustomIcons { get; set; } = [];
-        public Theme Theme2 { get; set; } = Theme.Dark;
+        public Theme Theme2 { get; set; } = Theme.Moon;
         public string? CustomAccentColor { get; set; }
         public string? CustomAccentGradient { get; set; }
         public Dictionary<string, Models.SettingTasks.ShortcutAppearance> ShortcutAppearances { get; set; } = new();
@@ -456,11 +456,11 @@ namespace Voidstrap.Models.Persistable
         public string KeystrokesMouseSoundPack { get; set; } = "Crisp";
         public string KeystrokesMouseCustomWav { get; set; } = string.Empty;
         public double KeystrokesMouseVolume { get; set; } = 0.5;
-        private string _keystrokesThemeName = "Voidstrap (Default)";
+        private string _keystrokesThemeName = "MoonBlox (Default)";
         public string KeystrokesThemeName
         {
             get => _keystrokesThemeName;
-            set => _keystrokesThemeName = string.IsNullOrWhiteSpace(value) ? "Voidstrap (Default)" : value;
+            set => _keystrokesThemeName = string.IsNullOrWhiteSpace(value) ? "MoonBlox (Default)" : value;
         }
         private string _keystrokesScalePreset = "Normal";
         public string KeystrokesScalePreset
@@ -636,7 +636,7 @@ namespace Voidstrap.Models.Persistable
         public BootstrapperIcon RobloxIcon { get; set; } = BootstrapperIcon.IconVoidstrap;
         public string RobloxIconCustomLocation { get; set; } = "";
         public List<Voidstrap.Models.RobloxWindowIconOverride> RobloxWindowIconOverrides { get; set; } = [];
-        public string RobloxTitle { get; set; } = "Voidstrap";
+        public string RobloxTitle { get; set; } = "MoonBlox";
         public int RobloxWindowBackdropType { get; set; } = 0;
         public bool RpcAutoTranslate { get; set; } = false;
         public string? RpcIdleIcon { get; set; } = "blue";

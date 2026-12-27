@@ -26,7 +26,7 @@ public enum LinuxInputAccessState
 
 public sealed unsafe partial class LinuxKeyboardInterceptor : IDisposable
 {
-	public const string VirtualDeviceName = "Voidstrap Snap Tap";
+	public const string VirtualDeviceName = "MoonBlox Snap Tap";
 	public const int KeyCodeCount = 0x300;
 	private const string PointerDeviceName = VirtualDeviceName + " Pointer";
 
@@ -204,13 +204,13 @@ public sealed unsafe partial class LinuxKeyboardInterceptor : IDisposable
 			_thread = new Thread(Run)
 			{
 				IsBackground = true,
-				Name = "Voidstrap Snap Tap",
+				Name = "MoonBlox Snap Tap",
 				Priority = ThreadPriority.Highest
 			};
 			_focusThread = new Thread(WatchFocus)
 			{
 				IsBackground = true,
-				Name = "Voidstrap Snap Tap focus"
+				Name = "MoonBlox Snap Tap focus"
 			};
 			_thread.Start();
 			_focusThread.Start();
@@ -268,7 +268,7 @@ public sealed unsafe partial class LinuxKeyboardInterceptor : IDisposable
 	private bool AcquireOwnership()
 	{
 		string directory = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR") is { Length: > 0 } runtime ? runtime : Path.GetTempPath();
-		string path = Path.Combine(directory, "voidstrap-snaptap.lock");
+		string path = Path.Combine(directory, "moonblox-snaptap.lock");
 		_lockFile = open(path, OpenReadWrite | OpenCreate | OpenCloseOnExec, 384);
 		if (_lockFile < 0)
 		{
@@ -288,7 +288,7 @@ public sealed unsafe partial class LinuxKeyboardInterceptor : IDisposable
 			if (!_ownershipReported)
 			{
 				_ownershipReported = true;
-				Log("Another Voidstrap process owns Snap Tap, taking over when it exits");
+				Log("Another MoonBlox process owns Snap Tap, taking over when it exits");
 			}
 			WaitForWake(OwnershipRetryMs);
 		}

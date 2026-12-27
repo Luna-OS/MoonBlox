@@ -134,7 +134,7 @@ public static class McpActivity
             ),
             "save_editor" => string.Format(Strings.Ui_Mcp_Activity_Saving, EditorTarget(args)),
             "undo_editor" or "undo_last_change" => Strings.Ui_Mcp_Activity_Undoing,
-            "navigate_ui" => string.Format(Strings.Ui_Mcp_Activity_Opening, Clip(McpArgs.Trimmed(args, "page", "Voidstrap"))),
+            "navigate_ui" => string.Format(Strings.Ui_Mcp_Activity_Opening, Clip(McpArgs.Trimmed(args, "page", "MoonBlox"))),
             "manage_themes_and_mods" => string.Format(
                 reading ? Strings.Ui_Mcp_Activity_Reading : Strings.Ui_Mcp_Activity_Changing,
                 Strings.Ui_Mcp_Activity_Themes
@@ -157,12 +157,12 @@ public static class McpActivity
                 reading ? Strings.Ui_Mcp_Activity_Reading : Strings.Ui_Mcp_Activity_Changing,
                 Strings.Ui_Nav_VoidstrapMods
             ),
-            "read_voidstrap_file" => string.Format(Strings.Ui_Mcp_Activity_Reading, Clip(McpArgs.Trimmed(args, "path", "Voidstrap"))),
+            "read_voidstrap_file" => string.Format(Strings.Ui_Mcp_Activity_Reading, Clip(McpArgs.Trimmed(args, "path", "MoonBlox"))),
             "diagnose_app" => string.Format(Strings.Ui_Mcp_Activity_Reading, Strings.Ui_Mcp_Activity_Problems),
             "fix_app_issue" => string.Format(Strings.Ui_Mcp_Activity_Fixing, Strings.Ui_Mcp_Activity_Problems),
             "test_bootstrapper_theme" => string.Format(
                 Strings.Ui_Mcp_Activity_Testing,
-                Clip(McpArgs.Trimmed(args, "name", App.Settings.Prop.SelectedCustomTheme ?? "Voidstrap"))
+                Clip(McpArgs.Trimmed(args, "name", App.Settings.Prop.SelectedCustomTheme ?? "MoonBlox"))
             ),
             "launch_roblox" => Strings.Ui_Mcp_Activity_Launching,
             "get_logs_and_activity" => string.Format(Strings.Ui_Mcp_Activity_Reading, Strings.Ui_Mcp_Activity_Logs),

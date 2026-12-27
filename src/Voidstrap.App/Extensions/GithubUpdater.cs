@@ -22,7 +22,7 @@ public static class GithubUpdater
     private static HttpClient CreateClient()
     {
         HttpClient client = Voidstrap.Utility.VpnHttpClient.Create(TimeSpan.FromMinutes(10));
-        client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "Voidstrap-Updater");
+        client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", "MoonBlox-Updater");
         return client;
     }
 
@@ -153,7 +153,7 @@ public static class GithubUpdater
                     cancellationToken
                 );
 
-            App.Logger.WriteLine("GitHubUpdater", "No valid Voidstrap executable asset found.");
+            App.Logger.WriteLine("GitHubUpdater", "No valid MoonBlox executable asset found.");
             return false;
         }
         catch (OperationCanceledException)
@@ -221,7 +221,7 @@ public static class GithubUpdater
     }
 
     private static string MacAssetName =>
-        "Voidstrap-"
+        "MoonBlox-"
         + (
             System.Runtime.InteropServices.RuntimeInformation.OSArchitecture == System.Runtime.InteropServices.Architecture.Arm64
                 ? "osx-arm64"
@@ -301,12 +301,12 @@ public static class GithubUpdater
                 "GitHubUpdater",
                 asset == null
                     ? "The release " + tag + " has no macOS build for this Mac"
-                    : "Voidstrap is not running from an app bundle, so the update was skipped"
+                    : "MoonBlox is not running from an app bundle, so the update was skipped"
             );
             return false;
         }
         string parent = Path.GetDirectoryName(bundle)!;
-        string probe = Path.Combine(parent, ".voidstrap-update-" + Guid.NewGuid().ToString("N"));
+        string probe = Path.Combine(parent, ".moonblox-update-" + Guid.NewGuid().ToString("N"));
         try
         {
             File.WriteAllBytes(probe, []);
@@ -314,14 +314,14 @@ public static class GithubUpdater
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
         {
-            App.Logger.WriteLine("GitHubUpdater", "The folder holding Voidstrap is not writable, so the update was skipped: " + parent);
+            App.Logger.WriteLine("GitHubUpdater", "The folder holding MoonBlox is not writable, so the update was skipped: " + parent);
             return false;
         }
 
         using Voidstrap.Utility.InterProcessLock updateLock = new("AutoUpdater", TimeSpan.FromSeconds(5));
         if (!updateLock.IsAcquired)
             throw new IOException("Another update is already in progress");
-        string tempDirectory = Path.Combine(Path.GetTempPath(), "Voidstrap_Update_" + Guid.NewGuid().ToString("N"));
+        string tempDirectory = Path.Combine(Path.GetTempPath(), "MoonBlox_Update_" + Guid.NewGuid().ToString("N"));
         string staging = Path.Combine(parent, "." + Path.GetFileName(bundle) + ".update-" + Guid.NewGuid().ToString("N"));
         string backup = Path.Combine(parent, "." + Path.GetFileName(bundle) + ".old-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(tempDirectory);
@@ -334,7 +334,7 @@ public static class GithubUpdater
             string? fresh = Directory.GetDirectories(extracted, "*.app").FirstOrDefault();
             if (fresh == null || !File.Exists(Path.Combine(fresh, "Contents", "MacOS", Path.GetFileName(Paths.Process))))
             {
-                App.Logger.WriteLine("GitHubUpdater", "The downloaded macOS build did not contain Voidstrap");
+                App.Logger.WriteLine("GitHubUpdater", "The downloaded macOS build did not contain MoonBlox");
                 return false;
             }
             await RunMacToolAsync("/usr/bin/ditto", [fresh, staging], cancellationToken).ConfigureAwait(false);
@@ -353,8 +353,8 @@ public static class GithubUpdater
             App.Logger.WriteLine("GitHubUpdater", "Installed " + tag + " into " + bundle);
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "upgrade:" + tag.TrimStart('v', 'V'),
-                "Voidstrap updated",
-                "Voidstrap was updated to version " + tag.TrimStart('v', 'V') + "."
+                "MoonBlox updated",
+                "MoonBlox was updated to version " + tag.TrimStart('v', 'V') + "."
             );
             return true;
         }
@@ -461,7 +461,7 @@ public static class GithubUpdater
         {
             App.Logger.WriteLine(
                 "GitHubUpdater",
-                "The folder holding Voidstrap is not writable, so the update was skipped: " + installation.ExecutablePath
+                "The folder holding MoonBlox is not writable, so the update was skipped: " + installation.ExecutablePath
             );
             return false;
         }
@@ -559,7 +559,7 @@ public static class GithubUpdater
         if (!updateLock.IsAcquired)
             throw new IOException("Another update is already in progress");
 
-        string temporaryDirectory = Path.Combine(Path.GetTempPath(), "Voidstrap_Update_" + Guid.NewGuid().ToString("N"));
+        string temporaryDirectory = Path.Combine(Path.GetTempPath(), "MoonBlox_Update_" + Guid.NewGuid().ToString("N"));
         string recipeDirectory = Path.Combine(temporaryDirectory, "recipe");
         Directory.CreateDirectory(recipeDirectory);
         try
@@ -623,7 +623,7 @@ public static class GithubUpdater
             throw new IOException("Another update is already in progress");
 
         string temporaryParent = installation.Kind == LinuxInstallationKind.Flatpak ? ResolveFlatpakUpdateDirectory() : Path.GetTempPath();
-        string temporaryDirectory = Path.Combine(temporaryParent, "Voidstrap_Update_" + Guid.NewGuid().ToString("N"));
+        string temporaryDirectory = Path.Combine(temporaryParent, "MoonBlox_Update_" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(temporaryDirectory);
         try
         {
@@ -655,7 +655,7 @@ public static class GithubUpdater
         if (string.IsNullOrWhiteSpace(directory) || !Path.IsPathRooted(directory))
         {
             string profile = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-            directory = Path.Combine(profile, ".var", "app", LinuxInstallationUpdates.ApplicationId, "cache", "Voidstrap", "Updates");
+            directory = Path.Combine(profile, ".var", "app", LinuxInstallationUpdates.ApplicationId, "cache", "MoonBlox", "Updates");
         }
         Directory.CreateDirectory(directory);
         return directory;
@@ -675,7 +675,7 @@ public static class GithubUpdater
             throw new IOException("Another update is already in progress");
         cancellationToken.ThrowIfCancellationRequested();
 
-        string tempDirectory = Path.Combine(Path.GetTempPath(), "Voidstrap_Update_" + Guid.NewGuid().ToString("N"));
+        string tempDirectory = Path.Combine(Path.GetTempPath(), "MoonBlox_Update_" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(tempDirectory);
         try
         {
@@ -712,7 +712,7 @@ public static class GithubUpdater
         if (!updateLock.IsAcquired)
             throw new IOException("Another update is already in progress");
 
-        string tempDirectory = Path.Combine(Path.GetTempPath(), "Voidstrap_Update_" + Guid.NewGuid().ToString("N"));
+        string tempDirectory = Path.Combine(Path.GetTempPath(), "MoonBlox_Update_" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(tempDirectory);
         try
         {
@@ -743,7 +743,7 @@ public static class GithubUpdater
         if (!updateLock.IsAcquired)
             throw new IOException("Another update is already in progress");
         cancellationToken.ThrowIfCancellationRequested();
-        string tempDir = Path.Combine(Path.GetTempPath(), "Voidstrap_Update");
+        string tempDir = Path.Combine(Path.GetTempPath(), "MoonBlox_Update");
         Directory.CreateDirectory(tempDir);
 
         string exePath = Path.Combine(tempDir, name);
@@ -822,7 +822,7 @@ public static class GithubUpdater
             if (version.Length == 0 || version.Length > 64 || version.Any(char.IsControl))
                 return;
             using RegistryKey? key = Registry.CurrentUser.OpenSubKey(
-                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap",
+                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\MoonBlox",
                 true
             );
             key?.SetValueSafe("DisplayVersion", version);

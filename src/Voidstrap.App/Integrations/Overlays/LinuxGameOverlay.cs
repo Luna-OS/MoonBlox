@@ -30,7 +30,7 @@ internal static class LinuxGameOverlay
 				"library_path": "./libvoidstrap_overlay.so",
 				"api_version": "1.3.0",
 				"implementation_version": "1",
-				"description": "Voidstrap draw only overlay",
+				"description": "MoonBlox draw only overlay",
 				"functions": {
 					"vkNegotiateLoaderLayerInterfaceVersion": "voidstrap_overlay_NegotiateLoaderLayerInterfaceVersion",
 					"vkGetInstanceProcAddr": "voidstrap_overlay_GetInstanceProcAddr",
@@ -235,7 +235,7 @@ internal static class LinuxGameOverlay
             return;
         string? runtime = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR");
         string folder = !string.IsNullOrWhiteSpace(runtime) && Directory.Exists(runtime) ? runtime : Path.GetTempPath();
-        _path = Path.Combine(folder, "voidstrap-overlay-" + Environment.ProcessId + ".shm");
+        _path = Path.Combine(folder, "moonblox-overlay-" + Environment.ProcessId + ".shm");
         long size = HeaderSize + 3 * SlotSize;
         using (FileStream stream = new(_path, FileMode.Create, FileAccess.ReadWrite, FileShare.ReadWrite))
             stream.SetLength(size);

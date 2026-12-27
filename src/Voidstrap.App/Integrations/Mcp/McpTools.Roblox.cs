@@ -85,7 +85,7 @@ public static partial class McpTools
 
             startInfo.ArgumentList.Add("-studio");
             using Process? proc = Process.Start(startInfo);
-            return new McpToolResult("Launched Roblox Studio via Voidstrap.");
+            return new McpToolResult("Launched Roblox Studio via MoonBlox.");
         }
 
         if (Voidstrap.Utility.Platform.IsWindows ? RobloxPlayerGuard.IsRunning() : RobloxProcesses.PlayerRunning())
@@ -106,8 +106,8 @@ public static partial class McpTools
         using Process? playerProc = Process.Start(startInfo);
         return new McpToolResult(
             string.IsNullOrWhiteSpace(placeId)
-                ? "Launched Roblox Player via Voidstrap."
-                : $"Launched Roblox Player into placeId {placeId}{(string.IsNullOrWhiteSpace(jobId) ? "" : $" (jobId {jobId})")} via Voidstrap."
+                ? "Launched Roblox Player via MoonBlox."
+                : $"Launched Roblox Player into placeId {placeId}{(string.IsNullOrWhiteSpace(jobId) ? "" : $" (jobId {jobId})")} via MoonBlox."
         );
     }
 }

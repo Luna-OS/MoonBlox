@@ -23,7 +23,7 @@ internal static class MacRobloxIcon
                 return;
             string path = string.IsNullOrWhiteSpace(bundlePath) ? File.ReadAllText(MarkerFile).Trim() : bundlePath;
             if (Voidstrap.Platform.MacOS.MacOSShortcut.SetCustomIcon(path, null))
-                App.Logger.WriteLine(LogIdent, "Removed the custom icon an earlier Voidstrap version set on Roblox");
+                App.Logger.WriteLine(LogIdent, "Removed the custom icon an earlier MoonBlox version set on Roblox");
             File.Delete(MarkerFile);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)

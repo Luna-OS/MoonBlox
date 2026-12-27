@@ -254,7 +254,7 @@ public sealed partial class LinuxSoberInstaller
 			string? cache = Environment.GetEnvironmentVariable("XDG_CACHE_HOME");
 			if (string.IsNullOrWhiteSpace(cache) || !Path.IsPathRooted(cache))
 				cache = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".cache");
-			return Path.Combine(cache, "voidstrap", "sober-install.log");
+			return Path.Combine(cache, "moonblox", "sober-install.log");
 		}
 	}
 

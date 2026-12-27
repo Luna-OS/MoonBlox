@@ -67,7 +67,7 @@ public sealed class LinuxMocktailRuntimeProvider : IRobloxRuntimeProvider
 		string directory = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR") is { Length: > 0 } runtime && Path.IsPathRooted(runtime)
 			? runtime
 			: Path.GetTempPath();
-		return LinuxLaunchLease.TryAcquire(directory, "voidstrap-mocktail-launch.lock");
+		return LinuxLaunchLease.TryAcquire(directory, "moonblox-mocktail-launch.lock");
 	}
 
 	public static bool IsInstalled(string? configuredPath = null)
@@ -1012,7 +1012,7 @@ public sealed class LinuxMocktailRuntimeProvider : IRobloxRuntimeProvider
 
 	private static string NativeOutputFile => Path.Combine(
 		GetXdgHome("XDG_STATE_HOME", Path.Combine(GetHome(), ".local", "state")),
-		"voidstrap",
+		"moonblox",
 		"runtime",
 		"mocktail-output.txt");
 

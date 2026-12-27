@@ -59,7 +59,7 @@ public static class GitHubPublisher
         {
             Timeout = TimeSpan.FromSeconds(60),
         };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("Voidstrap");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 
@@ -165,7 +165,7 @@ public static class GitHubPublisher
     public static async Task<DeviceCode> StartSignInAsync(CancellationToken token)
     {
         if (!IsConfigured)
-            throw new InvalidOperationException("publishing is not set up in this build of Voidstrap");
+            throw new InvalidOperationException("publishing is not set up in this build of MoonBlox");
         JsonObject response = await PostFormAsync(
             "https://github.com/login/device/code",
             new Dictionary<string, string> { ["client_id"] = ClientId, ["scope"] = "public_repo" },
@@ -689,7 +689,7 @@ public static class GitHubPublisher
             lines.AddRange(check.Warnings.Select(w => "- " + w));
         }
         lines.Add("");
-        lines.Add("Owner id " + account.Id + ", published from Voidstrap.");
+        lines.Add("Owner id " + account.Id + ", published from MoonBlox.");
         return string.Join("\n", lines) + "\n";
     }
 

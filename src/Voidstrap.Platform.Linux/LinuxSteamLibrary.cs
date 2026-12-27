@@ -143,7 +143,7 @@ public static partial class LinuxSteamLibrary
 			{
 				byte[] existing = File.ReadAllBytes(shortcutsPath);
 				document = existing.Length == 0 ? new SteamVdfNode() : SteamBinaryVdf.Read(existing);
-				string backup = shortcutsPath + ".voidstrap.bak";
+				string backup = shortcutsPath + ".moonblox.bak";
 				if (!File.Exists(backup))
 					File.WriteAllBytes(backup, existing);
 			}

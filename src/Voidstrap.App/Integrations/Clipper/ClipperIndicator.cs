@@ -139,7 +139,7 @@ internal sealed class ClipperIndicator : IDisposable
         if (!visible)
             return;
         _badge = new ClipperOverlayWindow(
-            "Voidstrap Clipper Badge",
+            "MoonBlox Clipper Badge",
             _badgePicture,
             RobloxOverlayPlacement.TopRight,
             static (area, scaleX, scaleY, width, _) =>
@@ -165,7 +165,7 @@ internal sealed class ClipperIndicator : IDisposable
                 MinWidth = 3,
                 MinHeight = 3,
             };
-            _border.Add(new ClipperOverlayWindow("Voidstrap Clipper Border " + edge, line, edge));
+            _border.Add(new ClipperOverlayWindow("MoonBlox Clipper Border " + edge, line, edge));
         }
     }
 

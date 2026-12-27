@@ -187,7 +187,7 @@ internal static class FleasionModInstaller
                 entry,
                 configs.Count == 0 ? suffix : (suffix.Length > 0 ? suffix + " " : "") + Path.GetFileNameWithoutExtension(zipEntry.Name)
             );
-            string assetRoot = "Voidstrap Mods/" + SafeName(entry.Name) + " " + entry.Id;
+            string assetRoot = "MoonBlox Mods/" + SafeName(entry.Name) + " " + entry.Id;
             HashSet<string> used = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             int wired = AutoWireRules(config["replacement_rules"] as JsonArray, assets.Keys.ToArray());
             if (wired > 0)
@@ -276,7 +276,7 @@ internal static class FleasionModInstaller
             return null;
         }
         string configsFolder = ConfigsFolder;
-        string assetRoot = "Voidstrap Mods/" + SafeName(entry.Name) + " " + entry.Id;
+        string assetRoot = "MoonBlox Mods/" + SafeName(entry.Name) + " " + entry.Id;
         foreach (ZipArchiveEntry asset in assets)
         {
             token.ThrowIfCancellationRequested();

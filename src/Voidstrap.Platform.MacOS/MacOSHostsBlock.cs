@@ -28,7 +28,7 @@ public static class MacOSHostsBlock
 		{
 			await File.WriteAllLinesAsync(staged, content, cancellationToken).ConfigureAwait(false);
 			string shell = "cat " + ShellQuote(staged) + " > " + HostsPath + " && /usr/bin/dscacheutil -flushcache; /usr/bin/killall -HUP mDNSResponder 2>/dev/null; true";
-			string script = "do shell script " + AppleScriptQuote(shell) + " with prompt \"Voidstrap needs to update the hosts file.\" with administrator privileges";
+			string script = "do shell script " + AppleScriptQuote(shell) + " with prompt \"MoonBlox needs to update the hosts file.\" with administrator privileges";
 			OperationResult<ProcessExecution> result = await new SystemProcessService()
 				.ExecuteAsync(new ProcessCommand("/usr/bin/osascript", ["-e", script]), cancellationToken)
 				.ConfigureAwait(false);

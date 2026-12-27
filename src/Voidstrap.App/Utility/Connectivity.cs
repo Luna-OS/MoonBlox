@@ -86,11 +86,11 @@ internal static class Connectivity
             return;
         }
         Volatile.Write(ref _lastOnline, 0);
-        App.Logger.WriteLine("Connectivity::WarnOffline", feature + " could not be saved because Voidstrap is offline");
+        App.Logger.WriteLine("Connectivity::WarnOffline", feature + " could not be saved because MoonBlox is offline");
         try
         {
             Frontend.ShowBalloonTip(
-                "Voidstrap is offline",
+                "MoonBlox is offline",
                 feature + " could not be saved. Everything else keeps working, and it will sync again once you are back online.",
                 ToolTipIcon.Warning,
                 8

@@ -24,14 +24,14 @@ public static partial class McpStdioServer
         + "   Overview: Roblox restricts local client configuration via ClientAppSettings.json on PC so that only FastFlags on the official allowlist are applied by the standard client.\n"
         + "   Official Allowlisted Flags by Category:\n"
         + "     The live list comes from Roblox client setting DFStringAllowedPublicFlags, read it with list_fastflags.\n\n"
-        + "   Recommended Allowlisted Profiles in Voidstrap:\n"
+        + "   Recommended Allowlisted Profiles in MoonBlox:\n"
         + "     Performance: DFFlagTextureQualityOverrideEnabled=True, DFIntTextureQualityOverride=0, FIntDebugForceMSAASamples=1\n"
         + "     Balanced:    DFFlagTextureQualityOverrideEnabled=True, DFIntTextureQualityOverride=2, FIntDebugForceMSAASamples=2\n"
         + "     Quality:     DFFlagTextureQualityOverrideEnabled=True, DFIntTextureQualityOverride=3, FIntDebugForceMSAASamples=4\n\n"
         + "2. MaximumADHD Roblox-FFlag-Tracker & Roblox-Client-Tracker\n"
         + "   Tracker Repository: https://github.com/MaximumADHD/Roblox-FFlag-Tracker\n"
         + "   Client Tracker Repository: https://github.com/MaximumADHD/Roblox-Client-Tracker\n"
-        + "   Live Data Feeds Queried by Voidstrap (via search_fastflag_tracker):\n"
+        + "   Live Data Feeds Queried by MoonBlox (via search_fastflag_tracker):\n"
         + "     * PCDesktopClient: https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/refs/heads/main/PCDesktopClient.json\n"
         + "     * PCClientBootstrapper: https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/refs/heads/main/PCClientBootstrapper.json\n"
         + "     * PCStudioApp: https://raw.githubusercontent.com/MaximumADHD/Roblox-FFlag-Tracker/refs/heads/main/PCStudioApp.json\n"
@@ -147,7 +147,7 @@ public static partial class McpStdioServer
         })
         {
             IsBackground = true,
-            Name = "Voidstrap MCP orphan watch",
+            Name = "MoonBlox MCP orphan watch",
         };
         watcher.Start();
     }
@@ -156,7 +156,7 @@ public static partial class McpStdioServer
 
     private static void ExitBecauseAppClosed()
     {
-        App.Logger?.WriteLine("McpStdioServer", "Voidstrap was closed, closing the MCP stdio server too");
+        App.Logger?.WriteLine("McpStdioServer", "MoonBlox was closed, closing the MCP stdio server too");
         try
         {
             Console.Out.Flush();
@@ -202,7 +202,7 @@ public static partial class McpStdioServer
         })
         {
             IsBackground = true,
-            Name = "Voidstrap MCP app probe",
+            Name = "MoonBlox MCP app probe",
         };
         probe.Start();
     }
@@ -238,7 +238,7 @@ public static partial class McpStdioServer
         })
         {
             IsBackground = true,
-            Name = "Voidstrap MCP app watch",
+            Name = "MoonBlox MCP app watch",
         };
         watcher.Start();
     }
@@ -374,8 +374,8 @@ public static partial class McpStdioServer
             new JsonObject
             {
                 ["uri"] = "voidstrap://guide/overview",
-                ["name"] = "Voidstrap Capabilities Guide",
-                ["description"] = "Complete guide to Voidstrap settings, FastFlags, editors, themes, mods, UI navigation, and MCP tools.",
+                ["name"] = "MoonBlox Capabilities Guide",
+                ["description"] = "Complete guide to MoonBlox settings, FastFlags, editors, themes, mods, UI navigation, and MCP tools.",
                 ["mimeType"] = "text/plain",
             },
             new JsonObject
@@ -392,19 +392,19 @@ public static partial class McpStdioServer
                 "Exact Theme.xml elements and attributes, the HTML web panel and its window.voidstrap JavaScript API, a step by step workflow, and examples."
             ),
             Guide("keystroke_theme", "Keystroke Theme Guide", "How to edit keystroke overlay themes, written in the same XML as launcher themes."),
-            Guide("app_theme", "Voidstrap App Theme Guide", "How to recolor Voidstrap itself."),
-            Guide("fixing", "Fixing Voidstrap Guide", "How to find and fix in app errors and broken state."),
+            Guide("app_theme", "MoonBlox App Theme Guide", "How to recolor MoonBlox itself."),
+            Guide("fixing", "Fixing MoonBlox Guide", "How to find and fix in app errors and broken state."),
             Guide(
                 "workflow",
-                "Voidstrap Workflow Guide",
+                "MoonBlox Workflow Guide",
                 "Choose the correct tool, read current state, apply changes and verify what actually works."
             ),
-            Guide("mods", "Voidstrap Mods Guide", "Sandbox APIs, UI placement, cursor timing, a working pointer overlay and render tests."),
+            Guide("mods", "MoonBlox Mods Guide", "Sandbox APIs, UI placement, cursor timing, a working pointer overlay and render tests."),
             new JsonObject
             {
                 ["uri"] = "voidstrap://state/overview",
-                ["name"] = "Voidstrap Live Overview",
-                ["description"] = "Live snapshot of Voidstrap state, paths, active settings, installed themes, and running processes.",
+                ["name"] = "MoonBlox Live Overview",
+                ["description"] = "Live snapshot of MoonBlox state, paths, active settings, installed themes, and running processes.",
                 ["mimeType"] = "text/plain",
             },
         };
@@ -508,13 +508,13 @@ public static partial class McpStdioServer
             catch (OperationCanceledException)
             {
                 return new McpToolResult(
-                    $"Voidstrap did not answer within {wait.TotalSeconds:0} seconds. It may be busy or showing a dialog.",
+                    $"MoonBlox did not answer within {wait.TotalSeconds:0} seconds. It may be busy or showing a dialog.",
                     true
                 );
             }
 
             if (string.IsNullOrEmpty(reply))
-                return new McpToolResult("Voidstrap closed the connection before replying.", true);
+                return new McpToolResult("MoonBlox closed the connection before replying.", true);
 
             JsonObject? parsed = JsonNode.Parse(reply) as JsonObject;
             string text = McpArgs.String(parsed, "text") ?? reply;
@@ -523,11 +523,11 @@ public static partial class McpStdioServer
         }
         catch (TimeoutException)
         {
-            return new McpToolResult("Voidstrap is not currently open. Open Voidstrap first so the MCP bridge is active.", true);
+            return new McpToolResult("MoonBlox is not currently open. Open MoonBlox first so the MCP bridge is active.", true);
         }
         catch (Exception ex)
         {
-            return new McpToolResult("Could not reach the running Voidstrap instance: " + ex.Message, true);
+            return new McpToolResult("Could not reach the running MoonBlox instance: " + ex.Message, true);
         }
     }
 

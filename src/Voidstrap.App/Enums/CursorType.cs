@@ -8,7 +8,7 @@ public enum CursorType
     [EnumName(StaticName = "Default Cursor")]
     Default = 0,
     [EnumSort(Order = 2)]
-    [EnumName(StaticName = "Voidstrap Default")]
+    [EnumName(StaticName = "MoonBlox Default")]
     VoidstrapDefault = 9,
     [EnumSort(Order = 6)]
     [EnumName(StaticName = "FPS Cursor (V1)")]

@@ -59,7 +59,7 @@ public static class IconEx
             }
         }
 
-        string assembly = typeof(IconEx).Assembly.GetName().Name ?? "Voidstrap";
+        string assembly = typeof(IconEx).Assembly.GetName().Name ?? "MoonBlox";
         foreach (string candidate in new[]
         {
             "pack://application:,,,/Resources/" + icon + ".ico",

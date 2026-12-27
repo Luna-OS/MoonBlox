@@ -195,7 +195,7 @@ public static partial class RobloxCookie
         {
             using HttpRequestMessage req = new HttpRequestMessage(HttpMethod.Get, "https://users.roblox.com/v1/users/authenticated");
             req.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
-            req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             using HttpResponseMessage res = await _authClient
                 .SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct)
                 .ConfigureAwait(continueOnCapturedContext: false);
@@ -260,7 +260,7 @@ public static partial class RobloxCookie
         {
             using HttpRequestMessage req = new HttpRequestMessage(HttpMethod.Get, url);
             req.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
-            req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             using HttpResponseMessage res = await _authClient
                 .SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct)
                 .ConfigureAwait(continueOnCapturedContext: false);
@@ -307,7 +307,7 @@ public static partial class RobloxCookie
             {
                 req.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
             }
-            req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+            req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
             req.Headers.TryAddWithoutValidation("Accept", "application/json");
             using HttpResponseMessage res = await _authClient
                 .SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct)
@@ -399,7 +399,7 @@ public static partial class RobloxCookie
                 {
                     req.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + cookie);
                 }
-                req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+                req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
                 req.Headers.TryAddWithoutValidation("Accept", "application/json");
                 if (attempt > 0)
                 {
@@ -650,7 +650,7 @@ public static partial class RobloxCookie
                     "https://develop.roblox.com/v1/assets?assetIds=" + text2
                 );
                 req.Headers.TryAddWithoutValidation("Cookie", ".ROBLOSECURITY=" + text);
-                req.Headers.TryAddWithoutValidation("User-Agent", "Voidstrap/1.0");
+                req.Headers.TryAddWithoutValidation("User-Agent", "MoonBlox/1.0");
                 using HttpResponseMessage res = await _authClient
                     .SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct)
                     .ConfigureAwait(continueOnCapturedContext: false);

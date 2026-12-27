@@ -1367,7 +1367,7 @@ public partial class FastFlagEditorPage : UiPage
         {
             Filter = "JSON files (*.json)|*.json|Text files (*.txt)|*.txt",
             Title = Strings.Ui_SaveJsonOrTxt,
-            FileName = "VoidstrapExport.json",
+            FileName = "MoonBloxExport.json",
         };
         if (saveFileDialog.ShowDialog() != true)
         {

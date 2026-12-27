@@ -197,9 +197,9 @@ public class ShortcutsViewModel : NotifyPropertyChangedViewModel
             ? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Applications")
         : Paths.WindowsStartMenu;
 
-    public ShortcutTask DesktopIconTask { get; } = new ShortcutTask("Desktop", Paths.Desktop, "Voidstrap" + ShortcutSuffix);
+    public ShortcutTask DesktopIconTask { get; } = new ShortcutTask("Desktop", Paths.Desktop, "MoonBlox" + ShortcutSuffix);
 
-    public ShortcutTask StartMenuIconTask { get; } = new ShortcutTask("StartMenu", ApplicationsFolder, "Voidstrap" + ShortcutSuffix);
+    public ShortcutTask StartMenuIconTask { get; } = new ShortcutTask("StartMenu", ApplicationsFolder, "MoonBlox" + ShortcutSuffix);
 
     public ShortcutTask PlayerIconTask { get; } =
         new ShortcutTask("RobloxPlayer", Paths.Desktop, Strings.LaunchMenu_LaunchRoblox + ShortcutSuffix, "-player", true);

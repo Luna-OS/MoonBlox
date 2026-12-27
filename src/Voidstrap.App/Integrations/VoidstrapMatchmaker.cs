@@ -86,9 +86,9 @@ public static class VoidstrapMatchmaker
 
     private static readonly ConcurrentDictionary<(long PlaceId, bool PreferEmpty), WarmPage> _warmPages = new();
 
-    private static readonly HttpClient _geoClient = CreateClient("Voidstrap/1.0", TimeSpan.FromSeconds(8.0), acceptJson: true);
+    private static readonly HttpClient _geoClient = CreateClient("MoonBlox/1.0", TimeSpan.FromSeconds(8.0), acceptJson: true);
 
-    private static readonly HttpClient _serverListClient = CreateClient("Voidstrap/1.0", TimeSpan.FromSeconds(10.0), acceptJson: true);
+    private static readonly HttpClient _serverListClient = CreateClient("MoonBlox/1.0", TimeSpan.FromSeconds(10.0), acceptJson: true);
 
     private static readonly HttpClient _joinClient = CreateClient(
         "Roblox/WinInet",

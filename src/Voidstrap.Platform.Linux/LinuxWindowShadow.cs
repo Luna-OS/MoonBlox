@@ -138,7 +138,7 @@ public static unsafe partial class LinuxWindowShadow
 			_thread = new Thread(Run)
 			{
 				IsBackground = true,
-				Name = "Voidstrap window shadows"
+				Name = "MoonBlox window shadows"
 			};
 			_thread.Start();
 			return true;
@@ -173,7 +173,7 @@ public static unsafe partial class LinuxWindowShadow
 				Disable(reason);
 				return;
 			}
-			_log?.Invoke("Voidstrap draws its own window shadows because " + host.WindowManager + " leaves frameless windows without one");
+			_log?.Invoke("MoonBlox draws its own window shadows because " + host.WindowManager + " leaves frameless windows without one");
 			host.Run();
 		}
 		catch (Exception ex)
@@ -846,7 +846,7 @@ public static unsafe partial class LinuxWindowShadow
 			SetLongs(window, WmHintsAtom, WmHintsAtom, [1, 0, 0, 0, 0, 0, 0, 0, 0]);
 			SetLongs(window, _netWmUserTime, CardinalType, [0]);
 			SetLongs(window, _comptonShadow, CardinalType, [0]);
-			SetText(window, _netWmName, _utf8String, "Voidstrap window shadow");
+			SetText(window, _netWmName, _utf8String, "MoonBlox window shadow");
 			SetLongs(window, WmTransientForAtom, WindowType, [shadow.Target]);
 			CopyProperty(shadow.Target, window, WmClassAtom);
 			XShapeCombineRectangles(_display, window, ShapeInput, 0, 0, 0, 0, ShapeSet, Unsorted);

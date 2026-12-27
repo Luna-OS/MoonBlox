@@ -2,7 +2,7 @@
   <UserControl.Resources>
     <ResourceDictionary>
       <ResourceDictionary.MergedDictionaries>
-        <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Controls/ServerCardResources.xaml" />
+        <ResourceDictionary Source="/MoonBlox;component/UI/Elements/Controls/ServerCardResources.xaml" />
       </ResourceDictionary.MergedDictionaries>
     <conv:NullToVisibilityConverter x:Key="NullToVisibilityConverter" />
     <Style x:Key="SubplaceCardButton" TargetType="{x:Type Button}">

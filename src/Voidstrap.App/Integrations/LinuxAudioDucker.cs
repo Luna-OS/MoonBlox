@@ -97,7 +97,7 @@ internal static class LinuxAudioDucker
                             ownershipReported = true;
                             App.Logger?.WriteLine(
                                 LOG_IDENT,
-                                "Another Voidstrap process is handling Roblox audio, taking over when it exits"
+                                "Another MoonBlox process is handling Roblox audio, taking over when it exits"
                             );
                         }
                         await Task.Delay(OwnershipRetryMs, token).ConfigureAwait(false);
@@ -132,7 +132,7 @@ internal static class LinuxAudioDucker
                         waylandReported = true;
                         App.Logger?.WriteLine(
                             LOG_IDENT,
-                            "Roblox is playing audio but its window is not on X11, so Voidstrap cannot tell when it loses focus"
+                            "Roblox is playing audio but its window is not on X11, so MoonBlox cannot tell when it loses focus"
                         );
                     }
                 }

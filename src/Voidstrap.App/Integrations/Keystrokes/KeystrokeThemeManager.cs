@@ -7,7 +7,7 @@ namespace Voidstrap.Integrations.Keystrokes;
 
 internal static class KeystrokeThemeManager
 {
-    public const string DefaultThemeName = "Voidstrap (Default)";
+    public const string DefaultThemeName = "MoonBlox (Default)";
 
     private const string ThemeFileName = "Theme.xml";
     private const string LegacyFileName = "Theme.json";
@@ -20,7 +20,7 @@ internal static class KeystrokeThemeManager
         new() { Name = DefaultThemeName },
         new()
         {
-            Name = "Voidstrap (Glass)",
+            Name = "MoonBlox (Glass)",
             KeyBackground = "#2418181E",
             KeyBorderColor = "#38FFFFFF",
             CpsTextColor = "#94A3B8",

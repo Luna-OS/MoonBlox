@@ -8,6 +8,7 @@ public enum Theme
     Default,
     Dark,
     Light,
+    [EnumName(StaticName = "Voidstrap")]
     Voidstrap,
     UltraGray,
     Berry,
@@ -19,5 +20,7 @@ public enum Theme
     Purple,
     Red,
     Yellow,
-    Custom
+    Custom,
+    [EnumName(StaticName = "Moon")]
+    Moon
 }

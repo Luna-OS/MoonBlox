@@ -11,8 +11,8 @@ namespace Voidstrap.UI.Tray;
 public class StatusNotifierItemProperties
 {
     public string Category = "ApplicationStatus";
-    public string Id = "Voidstrap";
-    public string Title = "Voidstrap";
+    public string Id = "MoonBlox";
+    public string Title = "MoonBlox";
     public string Status = "Active";
     public string IconName = "";
     public (int, int, byte[])[] IconPixmap = [];
@@ -21,7 +21,7 @@ public class StatusNotifierItemProperties
     public (int, int, byte[])[] AttentionIconPixmap = [];
     public string OverlayIconName = "";
     public (int, int, byte[])[] OverlayIconPixmap = [];
-    public (string, (int, int, byte[])[], string, string) ToolTip = ("", [], "Voidstrap", "");
+    public (string, (int, int, byte[])[], string, string) ToolTip = ("", [], "MoonBlox", "");
     public bool ItemIsMenu = true;
     public int WindowId = 0;
     public ObjectPath Menu = DbusMenuObject.Path;
@@ -94,7 +94,7 @@ public sealed class StatusNotifierItemObject : IStatusNotifierItem
 
     public void SetTitle(string title)
     {
-        string shown = string.IsNullOrWhiteSpace(title) ? "Voidstrap" : title;
+        string shown = string.IsNullOrWhiteSpace(title) ? "MoonBlox" : title;
         lock (_gate)
         {
             _properties.Title = shown;
@@ -150,7 +150,7 @@ public sealed class StatusNotifierItemObject : IStatusNotifierItem
     public Task ActivateAsync(int X, int Y)
     {
         if (Activated is null)
-            throw new DBusException("org.freedesktop.DBus.Error.UnknownMethod", "Voidstrap opens its menu when the icon is clicked");
+            throw new DBusException("org.freedesktop.DBus.Error.UnknownMethod", "MoonBlox opens its menu when the icon is clicked");
 
         RaiseOffBus(Activated);
         return Task.CompletedTask;
@@ -342,7 +342,7 @@ public static class LinuxTray
 
     private static uint _lastNotificationId;
 
-    private static string _notificationIcon = "voidstrap";
+    private static string _notificationIcon = "moonblox";
 
     private static Func<Task<List<LinuxTrayMenuItem>>>? _menuProvider;
 
@@ -497,12 +497,12 @@ public static class LinuxTray
         if (installed.Length > 0)
             return installed;
         if (icon == null)
-            return "voidstrap";
+            return "moonblox";
 
         try
         {
             string runtime = Environment.GetEnvironmentVariable("XDG_RUNTIME_DIR") ?? System.IO.Path.GetTempPath();
-            string directory = System.IO.Path.Combine(runtime, "voidstrap");
+            string directory = System.IO.Path.Combine(runtime, "moonblox");
             System.IO.Directory.CreateDirectory(directory);
             string path = System.IO.Path.Combine(directory, "icon.png");
             System.IO.File.WriteAllBytes(path, icon);
@@ -510,7 +510,7 @@ public static class LinuxTray
         }
         catch (Exception ex) when (ex is System.IO.IOException or UnauthorizedAccessException)
         {
-            return "voidstrap";
+            return "moonblox";
         }
     }
 
@@ -532,7 +532,7 @@ public static class LinuxTray
         _ = Task.Run(() =>
         {
             item.SetIcon(BuildPixmaps(icon));
-            Voidstrap.App.Logger?.WriteLine("LinuxTray::UpdateIcon", "The tray icon now shows the selected Voidstrap icon");
+            Voidstrap.App.Logger?.WriteLine("LinuxTray::UpdateIcon", "The tray icon now shows the selected MoonBlox icon");
         });
     }
 
@@ -778,7 +778,7 @@ public static class LinuxTray
 
             uint id = await notifications
                 .NotifyAsync(
-                    "Voidstrap",
+                    "MoonBlox",
                     replaces,
                     _notificationIcon,
                     title,

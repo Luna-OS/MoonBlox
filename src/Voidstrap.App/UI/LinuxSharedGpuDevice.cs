@@ -283,7 +283,7 @@ public static class LinuxSharedGpuDevice
 		App.Logger.WriteLine(
 			"LinuxSharedGpuDevice",
 			registered
-				? (_shareDevice ? "New windows reuse one GPU device" : "New windows use the Voidstrap host setup")
+				? (_shareDevice ? "New windows reuse one GPU device" : "New windows use the MoonBlox host setup")
 				: "The window activation service was unavailable, windows use the default host setup"
 		);
 #endif

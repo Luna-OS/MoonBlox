@@ -1002,7 +1002,7 @@ public partial class Watcher : IDisposable
         }
         string list = string.Join("\n", disabled.Select(name => "  " + name));
         MessageBoxResult answer = Frontend.ShowMessageBox(
-            "Roblox crashed while loading your mods, so Voidstrap turned these off:\n\n"
+            "Roblox crashed while loading your mods, so MoonBlox turned these off:\n\n"
                 + list
                 + "\n\nYou can turn them back on in the settings. Launch Roblox again now?",
             MessageBoxImage.Warning,
@@ -1216,7 +1216,7 @@ public partial class Watcher : IDisposable
             using Process? settingsProcess = Process.Start(startInfo);
             App.Logger.WriteLine(
                 LOG_IDENT,
-                settingsProcess == null ? "Voidstrap could not reopen: " + reason : reason + ", Voidstrap reopened on the Home page"
+                settingsProcess == null ? "MoonBlox could not reopen: " + reason : reason + ", MoonBlox reopened on the Home page"
             );
         }
         catch (Exception ex)
@@ -1272,7 +1272,7 @@ public partial class Watcher : IDisposable
         {
             return true;
         }
-        return !string.IsNullOrWhiteSpace(prop.RobloxTitle) && prop.RobloxTitle != "Voidstrap";
+        return !string.IsNullOrWhiteSpace(prop.RobloxTitle) && prop.RobloxTitle != "MoonBlox";
     }
 
     private delegate bool WatcherEnumWindowsProc(IntPtr hwnd, IntPtr lparam);

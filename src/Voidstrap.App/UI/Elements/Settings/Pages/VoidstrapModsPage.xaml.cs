@@ -624,7 +624,7 @@ public partial class VoidstrapModsPage : UiPage
                     continue;
                 }
                 await Task.Run(() => ModFiles.Install(package));
-                App.Logger.WriteLine("VoidstrapMods", "Imported " + name + " from a mod file");
+                App.Logger.WriteLine("MoonBloxMods", "Imported " + name + " from a mod file");
                 last = name;
             }
             catch (Exception ex)
@@ -643,7 +643,7 @@ public partial class VoidstrapModsPage : UiPage
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine("VoidstrapMods", "The mod list could not be rendered: " + ex.Message);
+            App.Logger.WriteLine("MoonBloxMods", "The mod list could not be rendered: " + ex.Message);
         }
     }
 

@@ -142,13 +142,13 @@ namespace Voidstrap.Utility
             if (App.RestartApplication(arguments, closeRuntime: false))
                 return true;
 
-            App.Logger?.WriteLine("RenderAcceleration::Recover", "The restart failed, Voidstrap closes so it can be opened again");
+            App.Logger?.WriteLine("RenderAcceleration::Recover", "The restart failed, MoonBlox closes so it can be opened again");
             try
             {
                 _ = MessageBoxW(
                     0,
-                    "Your display driver reset while Voidstrap was drawing its window. Please open Voidstrap again.",
-                    "Voidstrap",
+                    "Your display driver reset while MoonBlox was drawing its window. Please open MoonBlox again.",
+                    "MoonBlox",
                     MB_ICONWARNING | MB_SETFOREGROUND | MB_TOPMOST
                 );
                 if (!App.LaunchSettings.WatcherFlag.Active)

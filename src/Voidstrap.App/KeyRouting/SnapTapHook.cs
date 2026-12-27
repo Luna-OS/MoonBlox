@@ -411,7 +411,7 @@ public static unsafe partial class SnapTapHook
             {
                 return true;
             }
-            App.Logger?.WriteLine(LOG_IDENT, "Another Voidstrap process owns Snap Tap, taking over when it exits");
+            App.Logger?.WriteLine(LOG_IDENT, "Another MoonBlox process owns Snap Tap, taking over when it exits");
             logged = true;
         }
     }
@@ -563,7 +563,7 @@ public static unsafe partial class SnapTapHook
         if (sent != (uint)count && !_injectFailureReported)
         {
             _injectFailureReported = true;
-            Report("Windows rejected the Snap Tap key event, error " + Marshal.GetLastWin32Error() + ". Run Voidstrap with the same rights as Roblox");
+            Report("Windows rejected the Snap Tap key event, error " + Marshal.GetLastWin32Error() + ". Run MoonBlox with the same rights as Roblox");
         }
         return sent;
     }

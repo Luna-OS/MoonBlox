@@ -137,7 +137,7 @@ internal static partial class PluginRestyle
         };
     }
 
-    private static JsonObject Unavailable() => Failed("the Voidstrap window did not answer in time");
+    private static JsonObject Unavailable() => Failed("the MoonBlox window did not answer in time");
 
     public static JsonObject AddRule(string plugin, JsonObject request) => OnUi(() => AddRuleCore(plugin, request), Unavailable());
 

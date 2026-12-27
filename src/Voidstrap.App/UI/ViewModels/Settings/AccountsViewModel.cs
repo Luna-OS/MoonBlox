@@ -518,7 +518,7 @@ namespace Voidstrap.UI.ViewModels.Settings
             Microsoft.Win32.SaveFileDialog picker = new()
             {
                 FileName = account.Username + AccountVault.Extension,
-                Filter = "Voidstrap|*" + AccountVault.Extension,
+                Filter = "MoonBlox|*" + AccountVault.Extension,
             };
             if (picker.ShowDialog() != true || AskVaultPassword(true) is not { } password)
                 return;
@@ -546,7 +546,7 @@ namespace Voidstrap.UI.ViewModels.Settings
             const string LOG_IDENT = "AccountsViewModel::VaultImportAsync";
             if (_busy)
                 return;
-            Microsoft.Win32.OpenFileDialog picker = new() { Filter = "Voidstrap|*" + AccountVault.Extension };
+            Microsoft.Win32.OpenFileDialog picker = new() { Filter = "MoonBlox|*" + AccountVault.Extension };
             if (picker.ShowDialog() != true || AskVaultPassword(false) is not { } password)
                 return;
             IsBusy = true;

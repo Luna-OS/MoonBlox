@@ -13,7 +13,7 @@ internal static class Program
 		if (string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("DISPLAY"))
 			&& string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable("WAYLAND_DISPLAY")))
 		{
-			Console.Error.WriteLine("Voidstrap requires an X11 or Wayland desktop session.");
+			Console.Error.WriteLine("MoonBlox requires an X11 or Wayland desktop session.");
 			Environment.ExitCode = 1;
 			return;
 		}
@@ -25,7 +25,7 @@ internal static class Program
 		}
 		catch (Exception exception)
 		{
-			Console.Error.WriteLine("Voidstrap could not start: " + exception.Message);
+			Console.Error.WriteLine("MoonBlox could not start: " + exception.Message);
 			Environment.ExitCode = 1;
 		}
 	}

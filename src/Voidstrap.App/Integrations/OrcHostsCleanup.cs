@@ -4,7 +4,7 @@ namespace Voidstrap.Integrations;
 
 public static class OrcHostsCleanup
 {
-    private const string Marker = "# VOIDSTRAP-ORC";
+    private const string Marker = "# MOONBLOX-ORC";
 
     private static readonly SemaphoreSlim MutationGate = new(1, 1);
 

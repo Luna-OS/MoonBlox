@@ -75,7 +75,7 @@ public class Logger : IDisposable
             text = Paths.TempLogs;
         }
         string text2 = DateTime.UtcNow.ToString("yyyyMMdd'T'HHmmssfff'Z'");
-        string path = "Voidstrap_" + text2 + "_" + Environment.ProcessId + ".log";
+        string path = "MoonBlox_" + text2 + "_" + Environment.ProcessId + ".log";
         string text3 = Path.Combine(text, path);
         try
         {
@@ -128,7 +128,7 @@ public class Logger : IDisposable
             {
                 return;
             }
-            files = new DirectoryInfo(directory).GetFiles("Voidstrap_*.log");
+            files = new DirectoryInfo(directory).GetFiles("MoonBlox_*.log");
         }
         catch (Exception ex)
         {

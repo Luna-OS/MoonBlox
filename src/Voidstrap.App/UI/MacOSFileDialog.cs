@@ -224,7 +224,7 @@ internal static class MacOSFileDialog
 
 	private static string BuildScript(PortableFileDialogRequest request)
 	{
-		string prompt = Escape(string.IsNullOrWhiteSpace(request.Title) ? "Voidstrap" : request.Title);
+		string prompt = Escape(string.IsNullOrWhiteSpace(request.Title) ? "MoonBlox" : request.Title);
 		string directory = string.IsNullOrWhiteSpace(request.InitialDirectory) ? request.DefaultDirectory : request.InitialDirectory;
 		string location = Directory.Exists(directory) ? " default location POSIX file \"" + Escape(Path.GetFullPath(directory)) + "\"" : string.Empty;
 		if (string.Equals(request.Kind, "OpenFolder", StringComparison.Ordinal))
@@ -240,7 +240,7 @@ internal static class MacOSFileDialog
 
 	private static string BuildOpenScript(string? title, string? filter, string? directory, bool allowMultiple)
 	{
-		string prompt = Escape(string.IsNullOrWhiteSpace(title) ? "Voidstrap" : title);
+		string prompt = Escape(string.IsNullOrWhiteSpace(title) ? "MoonBlox" : title);
 		string location = !string.IsNullOrWhiteSpace(directory) && Directory.Exists(directory)
 			? " default location POSIX file \"" + Escape(Path.GetFullPath(directory)) + "\""
 			: string.Empty;

@@ -35,7 +35,7 @@ public sealed class LinuxMocktailInstaller
 			string? dataHome = Environment.GetEnvironmentVariable("XDG_DATA_HOME");
 			if (string.IsNullOrWhiteSpace(dataHome) || !Path.IsPathRooted(dataHome))
 				dataHome = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share");
-			return Path.Combine(dataHome, "voidstrap", "mocktail");
+			return Path.Combine(dataHome, "moonblox", "mocktail");
 		}
 	}
 
@@ -452,7 +452,7 @@ public sealed class LinuxMocktailInstaller
 	private static HttpClient CreateHttpClient()
 	{
 		HttpClient client = new() { Timeout = TimeSpan.FromMinutes(10) };
-		client.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("Voidstrap", "2.0"));
+		client.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("MoonBlox", "2.0"));
 		client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
 		return client;
 	}

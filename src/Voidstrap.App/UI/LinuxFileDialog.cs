@@ -130,7 +130,7 @@ namespace Voidstrap.UI
                     return chosen;
 
                 Frontend.ShowMessageBox(
-                    "Voidstrap needs a file picker to choose files on Linux. Install zenity or kdialog with your package manager, then try again.",
+                    "MoonBlox needs a file picker to choose files on Linux. Install zenity or kdialog with your package manager, then try again.",
                     System.Windows.MessageBoxImage.Information
                 );
                 return null;
@@ -226,7 +226,7 @@ namespace Voidstrap.UI
             using Connection connection = Voidstrap.Utility.LinuxSessionBus.Open(Voidstrap.Utility.LinuxSessionBus.RequireAddress());
             ConnectionInfo info = await connection.ConnectAsync().ConfigureAwait(false);
 
-            string token = "voidstrap" + Guid.NewGuid().ToString("N");
+            string token = "moonblox" + Guid.NewGuid().ToString("N");
             string sender = info.LocalName.TrimStart(':').Replace('.', '_');
             ObjectPath expected = new("/org/freedesktop/portal/desktop/request/" + sender + "/" + token);
             TaskCompletionSource<(uint Response, IDictionary<string, object> Results)> completion = new(
@@ -241,7 +241,7 @@ namespace Voidstrap.UI
             try
             {
                 IFileChooserPortal chooser = connection.CreateProxy<IFileChooserPortal>(PortalService, PortalPath);
-                string title = string.IsNullOrWhiteSpace(request.Title) ? "Voidstrap" : request.Title;
+                string title = string.IsNullOrWhiteSpace(request.Title) ? "MoonBlox" : request.Title;
                 Dictionary<string, object> options = BuildPortalOptions(request, token);
                 ObjectPath handle;
                 try

@@ -126,7 +126,7 @@ public partial class ShortcutsPage : UiPage
             }
             catch (Exception ex)
             {
-                App.Logger.WriteLine("Shortcuts::CreateShortcut", "Game icon lookup failed, using the Voidstrap icon instead");
+                App.Logger.WriteLine("Shortcuts::CreateShortcut", "Game icon lookup failed, using the MoonBlox icon instead");
                 App.Logger.WriteException("Shortcuts::CreateShortcut", ex);
             }
             if (string.IsNullOrEmpty(iconPath) || !File.Exists(iconPath))

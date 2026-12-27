@@ -126,7 +126,7 @@ public static class AppNotifications
                     OverflowKey,
                     KindError,
                     "More errors were logged",
-                    "Voidstrap logged more errors than this inbox shows. Open the log for the full details.",
+                    "MoonBlox logged more errors than this inbox shows. Open the log for the full details.",
                     source,
                     false
                 );
@@ -146,7 +146,7 @@ public static class AppNotifications
         try
         {
             Exception root = Unwrap(ex);
-            Stage(BuildKey(root), KindCrash, "Voidstrap crashed", Describe(root), source, true);
+            Stage(BuildKey(root), KindCrash, "MoonBlox crashed", Describe(root), source, true);
         }
         catch { }
         finally
@@ -523,7 +523,7 @@ public static class AppNotifications
     private static string Area(string source)
     {
         if (string.IsNullOrWhiteSpace(source))
-            return "Voidstrap";
+            return "MoonBlox";
         int separator = source.IndexOf("::", StringComparison.Ordinal);
         return separator > 0 ? source.Substring(0, separator) : source;
     }

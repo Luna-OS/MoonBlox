@@ -1100,7 +1100,7 @@ public class CommunityModsViewModel : NotifyPropertyChangedViewModel, IDisposabl
                     entry.Name + " may overwrite other mods",
                     "It replaces files that these enabled mods also replace: "
                         + string.Join(", ", conflicts)
-                        + ". Overlapping mods can make Roblox look or behave oddly, but this cannot crash Voidstrap."
+                        + ". Overlapping mods can make Roblox look or behave oddly, but this cannot crash MoonBlox."
                 );
             }
             Report(message, 1.0, HoldMilliseconds);

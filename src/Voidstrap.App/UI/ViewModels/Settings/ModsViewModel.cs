@@ -55,7 +55,7 @@ public partial class ModsViewModel : NotifyPropertyChangedViewModel
     private static HttpClient CreateHttpClient()
     {
         HttpClient client = Voidstrap.Utility.VpnHttpClient.Create();
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("VoidstrapApp");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("MoonBlox");
         return client;
     }
 
@@ -3374,7 +3374,7 @@ public partial class ModsViewModel : NotifyPropertyChangedViewModel
             built = new List<ModFile>();
             status = Directory.Exists(path)
                 ? "This folder could not be read."
-                : "The Roblox install folder was not found. Launch Roblox once through Voidstrap, then refresh.";
+                : "The Roblox install folder was not found. Launch Roblox once through MoonBlox, then refresh.";
         }
 
         if (token.IsCancellationRequested)

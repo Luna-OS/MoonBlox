@@ -387,7 +387,7 @@ public static class CommunityModGuard
         }
         if (HiddenCategories.Contains(entry.Category) || HiddenCategories.Contains(entry.SuperCategory))
         {
-            return CommunityModVerdict.Block("The entry is in a category Voidstrap does not show.");
+            return CommunityModVerdict.Block("The entry is in a category MoonBlox does not show.");
         }
         string haystack = Flatten(entry.Name, entry.Summary, entry.Category, entry.SuperCategory, string.Join(" ", entry.Tags));
         string? term = FindBlockedTerm(haystack);

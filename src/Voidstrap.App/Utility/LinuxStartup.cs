@@ -49,9 +49,9 @@ internal static partial class LinuxStartup
 
     private const string SoftwareStage = "software";
 
-    private const string ApplicationName = "Voidstrap";
+    private const string ApplicationName = "MoonBlox";
 
-    private const string MissingVulkanDriver = "/nonexistent/voidstrap-no-vulkan.json";
+    private const string MissingVulkanDriver = "/nonexistent/moonblox-no-vulkan.json";
 
     private const int MaximumArenaParameter = -8;
 
@@ -165,7 +165,7 @@ internal static partial class LinuxStartup
             if (headless)
             {
                 WriteError(
-                    "Voidstrap needs a desktop session with X11 or Wayland, but no display was found. Start it from your desktop instead of a text console or SSH session."
+                    "MoonBlox needs a desktop session with X11 or Wayland, but no display was found. Start it from your desktop instead of a text console or SSH session."
                 );
                 if (CurrentArguments().Length == 0)
                 {
@@ -317,7 +317,7 @@ internal static partial class LinuxStartup
         if (UnsetNativeEnvironment("WAYLAND_DISPLAY") == 0)
         {
             WriteError(
-                "Voidstrap draws its own windows through XWayland while it uses the "
+                "MoonBlox draws its own windows through XWayland while it uses the "
                     + (_activeStage == SoftwareStage ? "software" : "OpenGL")
                     + " renderer, because that renderer cannot present to Wayland windows. Roblox still runs on Wayland."
             );
@@ -345,7 +345,7 @@ internal static partial class LinuxStartup
         )
         {
             DeleteProbeFallbackNote();
-            WriteError("Vulkan now works on your graphics card, so Voidstrap switches back to hardware rendering.");
+            WriteError("Vulkan now works on your graphics card, so MoonBlox switches back to hardware rendering.");
             stage = DefaultStage;
         }
         else if (string.IsNullOrEmpty(requested) && !(markerConfirmed && recorded == stage) && stage is DefaultStage or OpaqueStage)
@@ -359,7 +359,7 @@ internal static partial class LinuxStartup
         )
         {
             WriteError(
-                "This Mesa release's software Vulkan driver keeps growing in memory, so Voidstrap switches to OpenGL software rendering."
+                "This Mesa release's software Vulkan driver keeps growing in memory, so MoonBlox switches to OpenGL software rendering."
             );
             WriteProbeFallbackNote();
             stage = HardwareGlStage;
@@ -367,7 +367,7 @@ internal static partial class LinuxStartup
         if (stage == HardwareGlStage && HasOpenGlBackend() && !GlSupportsVertexStorage() && SoftwareRendererAvailable())
         {
             WriteError(
-                "OpenGL on your graphics card cannot run the Voidstrap renderer because its driver has no vertex storage buffer support, so Voidstrap uses software rendering instead."
+                "OpenGL on your graphics card cannot run the MoonBlox renderer because its driver has no vertex storage buffer support, so MoonBlox uses software rendering instead."
             );
             stage = SoftwareStage;
         }
@@ -463,7 +463,7 @@ internal static partial class LinuxStartup
         if (support == VulkanSupport.SoftwareOnly && _leakyLavapipe && CanUseHardwareGl())
         {
             WriteError(
-                "No graphics card is available through Vulkan and this Mesa release's software Vulkan driver keeps growing in memory, so Voidstrap starts with OpenGL software rendering. Install or update your graphics drivers for full speed."
+                "No graphics card is available through Vulkan and this Mesa release's software Vulkan driver keeps growing in memory, so MoonBlox starts with OpenGL software rendering. Install or update your graphics drivers for full speed."
             );
             WriteProbeFallbackNote();
             return HardwareGlStage;
@@ -471,7 +471,7 @@ internal static partial class LinuxStartup
         if (support == VulkanSupport.SoftwareOnly && SoftwareRendererAvailable())
         {
             WriteError(
-                "No graphics card is available through Vulkan, so Voidstrap starts with software rendering. Install or update your graphics drivers for full speed."
+                "No graphics card is available through Vulkan, so MoonBlox starts with software rendering. Install or update your graphics drivers for full speed."
             );
             WriteProbeFallbackNote();
             return SoftwareStage;
@@ -479,7 +479,7 @@ internal static partial class LinuxStartup
         if (support == VulkanSupport.None && CanUseHardwareGl())
         {
             WriteError(
-                "Vulkan is not working on this system, so Voidstrap starts with OpenGL on your graphics card. Install or update your Vulkan drivers for the best results."
+                "Vulkan is not working on this system, so MoonBlox starts with OpenGL on your graphics card. Install or update your Vulkan drivers for the best results."
             );
             WriteProbeFallbackNote();
             return HardwareGlStage;
@@ -487,7 +487,7 @@ internal static partial class LinuxStartup
         if (support == VulkanSupport.None && LavapipeDrivers().Length > 0)
         {
             WriteError(
-                "Vulkan is not working with your graphics drivers, so Voidstrap starts with software rendering. Install or update your graphics drivers for full speed."
+                "Vulkan is not working with your graphics drivers, so MoonBlox starts with software rendering. Install or update your graphics drivers for full speed."
             );
             WriteProbeFallbackNote();
             return SoftwareStage;
@@ -679,7 +679,7 @@ internal static partial class LinuxStartup
                 {
                     WriteRendererMarker(DefaultStage, false, 0);
                     WriteError(
-                        "Voidstrap could not start a GPU or software renderer on this system. Install your graphics drivers, or the Mesa Vulkan drivers package for software rendering, and try again. The next launch tries every renderer again."
+                        "MoonBlox could not start a GPU or software renderer on this system. Install your graphics drivers, or the Mesa Vulkan drivers package for software rendering, and try again. The next launch tries every renderer again."
                     );
                 }
                 Environment.Exit(exitCode);
@@ -702,7 +702,7 @@ internal static partial class LinuxStartup
     {
         WriteRendererMarker(DefaultStage, false, 0);
         WriteError(
-            "Voidstrap could not start the renderer on your graphics card, and no software renderer is installed. Install the Mesa Vulkan drivers package (lavapipe) or update your graphics drivers, then start Voidstrap again."
+            "MoonBlox could not start the renderer on your graphics card, and no software renderer is installed. Install the Mesa Vulkan drivers package (lavapipe) or update your graphics drivers, then start MoonBlox again."
         );
         Environment.Exit(RendererFailedExitCode);
     }
@@ -711,10 +711,10 @@ internal static partial class LinuxStartup
     {
         return nextStage switch
         {
-            OpaqueStage => "Voidstrap could not start the Vulkan renderer with transparent windows, retrying with opaque windows.",
-            HardwareGlStage => "Voidstrap could not start the Vulkan renderer, retrying with OpenGL on your graphics card.",
+            OpaqueStage => "MoonBlox could not start the Vulkan renderer with transparent windows, retrying with opaque windows.",
+            HardwareGlStage => "MoonBlox could not start the Vulkan renderer, retrying with OpenGL on your graphics card.",
             _ =>
-                "Voidstrap could not start an accelerated renderer, retrying with software rendering. Expect reduced performance until your graphics drivers are updated.",
+                "MoonBlox could not start an accelerated renderer, retrying with software rendering. Expect reduced performance until your graphics drivers are updated.",
         };
     }
 
@@ -843,7 +843,7 @@ internal static partial class LinuxStartup
             {
                 cache = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".cache");
             }
-            return Path.Combine(cache, "voidstrap");
+            return Path.Combine(cache, "moonblox");
         }
     }
 
@@ -974,7 +974,7 @@ internal static partial class LinuxStartup
                 config = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config");
             }
 
-            return Path.Combine(config, "voidstrap", "AppSettings.json");
+            return Path.Combine(config, "moonblox", "AppSettings.json");
         }
     }
 
@@ -1017,7 +1017,7 @@ internal static partial class LinuxStartup
                 state = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "state");
             }
 
-            return Path.Combine(state, "voidstrap", "renderer-stage");
+            return Path.Combine(state, "moonblox", "renderer-stage");
         }
     }
 
@@ -1485,14 +1485,14 @@ internal static partial class LinuxStartup
         {
             WriteRendererMarker(DefaultStage, false, 0);
             WriteError(
-                "Voidstrap could not start a GPU or software renderer on this system. Install your graphics drivers, or the Mesa Vulkan drivers package for software rendering, and try again. The next launch tries every renderer again."
+                "MoonBlox could not start a GPU or software renderer on this system. Install your graphics drivers, or the Mesa Vulkan drivers package for software rendering, and try again. The next launch tries every renderer again."
             );
             Environment.Exit(1);
             return;
         }
         if (Environment.GetEnvironmentVariable(ForceGpuFlag) == "1")
         {
-            WriteError("Voidstrap could not start the requested GPU renderer. Update your graphics drivers or remove VOIDSTRAP_USE_GPU.");
+            WriteError("MoonBlox could not start the requested GPU renderer. Update your graphics drivers or remove VOIDSTRAP_USE_GPU.");
             Environment.Exit(1);
             return;
         }

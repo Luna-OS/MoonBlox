@@ -99,7 +99,7 @@ internal static class ManagedModStore
         {
             shared = SharedSync?.WaitOne(TimeSpan.FromSeconds(10)) == true;
             if (!shared && SharedSync != null)
-                App.Logger?.WriteLine(LOG_IDENT, "Another Voidstrap is still using the mod library, continuing without it");
+                App.Logger?.WriteLine(LOG_IDENT, "Another MoonBlox is still using the mod library, continuing without it");
         }
         catch (AbandonedMutexException)
         {

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap haikuweza kuondoa uelekezaji uliobaki wa AssetWarp kutoka kwa faili ya wapangishi wa Windows. Roblox haitaweza kupakia maandishi au vipengee vingine hadi itakapoondolewa. Endesha Voidstrap kama msimamizi ili kuifuta.</value>
+    <value>MoonBlox haikuweza kuondoa uelekezaji uliobaki wa AssetWarp kutoka kwa faili ya wapangishi wa Windows. Roblox haitaweza kupakia maandishi au vipengee vingine hadi itakapoondolewa. Endesha MoonBlox kama msimamizi ili kuifuta.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox imeweka viraka Fleasion na AssetWarp, kwa hivyo hazifanyi kazi tena. Voidstrap sasa inaondoa kila kitu cha AssetWarp kilichosalia kwenye mfumo wako, ikijumuisha usanidi wake, akiba na cheti cha usalama.
+    <value>Roblox imeweka viraka Fleasion na AssetWarp, kwa hivyo hazifanyi kazi tena. MoonBlox sasa inaondoa kila kitu cha AssetWarp kilichosalia kwenye mfumo wako, ikijumuisha usanidi wake, akiba na cheti cha usalama.
 
 Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumaliza kusafisha ili Roblox iendelee kufanya kazi kama kawaida.</value>
   </data>
@@ -129,22 +129,22 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Roblox inasema kuendesha zaidi ya Roblox moja kwa wakati mmoja kunakiuka Masharti yake ya Matumizi. Akaunti yako inaweza kuchukuliwa hatua kwa hilo.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Closed" xml:space="preserve">
-    <value>Roblox ya pili ilianzishwa, kwa hivyo Voidstrap iliifunga.</value>
+    <value>Roblox ya pili ilianzishwa, kwa hivyo MoonBlox iliifunga.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.CloseExtra" xml:space="preserve">
     <value>Zaidi ya Roblox moja inaendeshwa. Funga ile ya ziada.</value>
   </data>
   <data name="Bootstrapper.SecondRoblox.Integration" xml:space="preserve">
-    <value>Voidstrap haikuanzisha {0} kwa sababu inaweza kufungua Roblox ya pili.</value>
+    <value>MoonBlox haikuanzisha {0} kwa sababu inaweza kufungua Roblox ya pili.</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Lazima kwanza usakinishe Voidstrap kabla ya kusanidua.</value>
+    <value>Lazima kwanza usakinishe MoonBlox kabla ya kusanidua.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap haina nafasi ya kutosha ya diski kupakua na kusakinisha Roblox. Tafadhali futa baadhi ya nafasi kwenye diski na ujaribu tena.</value>
+    <value>MoonBlox haina nafasi ya kutosha ya diski kupakua na kusakinisha Roblox. Tafadhali futa baadhi ya nafasi kwenye diski na ujaribu tena.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Inaweka marekebisho ya Voidstrap...</value>
+    <value>Inaweka marekebisho ya MoonBlox...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Inasanidi {product}...</value>
@@ -337,10 +337,10 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap imesanidua</value>
+    <value>MoonBlox imesanidua</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox inafanya kazi kwa sasa, lakini lazima ifungwe kabla ya kusanidua Voidstrap. Je, ungependa kufunga Roblox sasa?</value>
+    <value>Roblox inafanya kazi kwa sasa, lakini lazima ifungwe kabla ya kusanidua MoonBlox. Je, ungependa kufunga Roblox sasa?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox inahitaji matumizi ya vipengele vya Windows Media Foundation. Unaonekana kuzikosa, labda kwa sababu unatumia toleo la N la Windows. Tafadhali zisakinishe kwanza, na kisha uzindue Roblox.</value>
@@ -488,7 +488,7 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Haikuweza kujiunga na seva hiyo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Ingia kupitia Mipangilio &gt; Kilinganishi cha Seva ili Voidstrap iweze kupata kila seva ilipo</value>
+    <value>Ingia kupitia Mipangilio &gt; Kilinganishi cha Seva ili MoonBlox iweze kupata kila seva ilipo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Eneo lako halikuweza kupatikana, kwa hivyo seva haziwezi kuorodheshwa kwa ping</value>
@@ -557,7 +557,7 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Hitilafu ya muunganisho</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap haiwezi kuunganishwa kwa {0}</value>
+    <value>MoonBlox haiwezi kuunganishwa kwa {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
@@ -567,12 +567,12 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Hali ya kipekee ilitokea wakati wa kuendesha Corestrap/Voidstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Angalia [Voidstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
+    <value>Angalia [MoonBlox Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
 
 Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) pamoja na nakala ya faili ya kumbukumbu ambayo iliundwa.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Hitilafu ya Voidstrap</value>
+    <value>Hitilafu ya MoonBlox</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Desturi</value>
@@ -587,10 +587,10 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) p
     <value>Byfron Bandia (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (ya Kikale)</value>
+    <value>MoonBlox (ya Kikale)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Kioo)</value>
+    <value>MoonBlox (Kioo)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Urithi (2008 - 2011)</value>
@@ -710,13 +710,13 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) p
     <value>Bluu</value>
   </data>
   <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+    <value>MoonBlox</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap imeboreshwa hadi toleo jipya</value>
+    <value>MoonBlox imeboreshwa hadi toleo jipya</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Toleo la Voidstrap ambalo umezindua ni tofauti na toleo ambalo umesakinisha kwa sasa.
+    <value>Toleo la MoonBlox ambalo umezindua ni tofauti na toleo ambalo umesakinisha kwa sasa.
 Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -769,7 +769,7 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Tafadhali kumbuka kuwa sio mabadiliko yako yote yatatumika mara moja hadi ufunge matukio yote ya sasa ya Roblox yaliyofunguliwa.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap tayari inafanya kazi</value>
+    <value>MoonBlox tayari inafanya kazi</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -790,7 +790,7 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Kichwa</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Sanidi jinsi Voidstrap inapaswa kuonekana.</value>
+    <value>Sanidi jinsi MoonBlox inapaswa kuonekana.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Mandhari ya Ulimwengu</value>
@@ -808,13 +808,13 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Muonekano</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap itakagua na kujisasisha kiotomatiki inapozindua Roblox.</value>
+    <value>MoonBlox itakagua na kujisasisha kiotomatiki inapozindua Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Sasisha Voidstrap kiotomatiki</value>
+    <value>Sasisha MoonBlox kiotomatiki</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Sanidi kile Voidstrap inapaswa kufanya wakati wa kuzindua Roblox.</value>
+    <value>Sanidi kile MoonBlox inapaswa kufanya wakati wa kuzindua Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox itasakinishwa mpya kwenye uzinduzi ujao.</value>
@@ -893,10 +893,10 @@ USITUMIE hii kuagiza "orodha kubwa za bendera" zilizoundwa na watu wengine ambao
     <value>Faili za ikoni</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap haiwezi kusakinishwa hapa. Tafadhali chagua eneo tofauti, au amua kutumia eneo chaguomsingi kwa kubofya kitufe cha kuweka upya.</value>
+    <value>MoonBlox haiwezi kusakinishwa hapa. Tafadhali chagua eneo tofauti, au amua kutumia eneo chaguomsingi kwa kubofya kitufe cha kuweka upya.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Folda ambayo umechagua kusakinisha Voidstrap tayari ipo na SIYO tupu. Inapendekezwa sana kwa Voidstrap kusakinishwa kwenye folda yake inayojitegemea.
+    <value>Folda ambayo umechagua kusakinisha MoonBlox tayari ipo na SIYO tupu. Inapendekezwa sana kwa MoonBlox kusakinishwa kwenye folda yake inayojitegemea.
 
 Kubadilisha hadi eneo lifuatalo kunapendekezwa:
 {0}
@@ -909,7 +909,7 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Lazima uweke mahali pa kusakinisha</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap haina ufikiaji wa kuandika kwa eneo la kusakinisha ambalo umechagua. Tafadhali chagua eneo lingine.</value>
+    <value>MoonBlox haina ufikiaji wa kuandika kwa eneo la kusakinisha ambalo umechagua. Tafadhali chagua eneo lingine.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Ufuatiliaji wa shughuli</value>
@@ -960,7 +960,7 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Usiondoke kwenye programu ya eneo-kazi</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Huruhusu Voidstrap kutambua ni mchezo gani wa Roblox unaocheza. Huenda vipengele vingine vikahitaji hili.</value>
+    <value>Huruhusu MoonBlox kutambua ni mchezo gani wa Roblox unaocheza. Huenda vipengele vingine vikahitaji hili.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Washa ufuatiliaji wa shughuli</value>
@@ -1033,10 +1033,10 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Mabadiliko yataanza kutumika wakati mwingine utakapozindua Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Mipangilio ya Voidstrap Imehifadhiwa!</value>
+    <value>Mipangilio ya MoonBlox Imehifadhiwa!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Mipangilio ya Voidstrap</value>
+    <value>Mipangilio ya MoonBlox</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Chagua lugha unayopendelea</value>
@@ -1061,7 +1061,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Tafsiri Lugha Kiotomatiki</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Tafsiri kiolesura chote cha Voidstrap katika lugha yoyote. Tafsiri za asili hutumiwa kwanza, na maandishi yaliyobaki yanatafsiriwa moja kwa moja.</value>
+    <value>Tafsiri kiolesura chote cha MoonBlox katika lugha yoyote. Tafsiri za asili hutumiwa kwanza, na maandishi yaliyobaki yanatafsiriwa moja kwa moja.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Mpya)</value>
@@ -1070,7 +1070,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Utoaji na Graphics</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ruhusu Voidstrap kudhibiti Fast Flags</value>
+    <value>Ruhusu MoonBlox kudhibiti Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Kuzima hii kutazuia chochote kilichosanidiwa hapa kutumika kwa Roblox.</value>
@@ -1101,7 +1101,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Hakuna faili ya kumbukumbu itakayoandikwa kwa uzinduzi huu kwa sababu Voidstrap haiwezi kuandikia folda kwenye '{0}'.</value>
+    <value>Hakuna faili ya kumbukumbu itakayoandikwa kwa uzinduzi huu kwa sababu MoonBlox haiwezi kuandikia folda kwenye '{0}'.</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Chaguomsingi</value>
@@ -1113,7 +1113,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Chaguomsingi ya Mfumo</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Kisakinishi cha Voidstrap</value>
+    <value>Kisakinishi cha MoonBlox</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Karibu</value>
@@ -1144,7 +1144,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Anzisha ikoni ya Menyu</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Sanidi mipangilio ya Voidstrap</value>
+    <value>Sanidi mipangilio ya MoonBlox</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak na vipengele vyote ina kutoa</value>
@@ -1156,10 +1156,10 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Nitakuacha kwenye programu ya eneo-kazi mara tu kila kitu kitakapokamilika</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Ondoa Voidstrap</value>
+    <value>Ondoa MoonBlox</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Kuondoa Voidstrap kutaiondoa kwenye mfumo wako na kurejesha kizindua chaguomsingi cha Roblox ikiwa bado kimesakinishwa.
+    <value>Kuondoa MoonBlox kutaiondoa kwenye mfumo wako na kurejesha kizindua chaguomsingi cha Roblox ikiwa bado kimesakinishwa.
 
 Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitakapotolewa.</value>
   </data>
@@ -1167,7 +1167,7 @@ Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitak
     <value>Weka mipangilio yangu na mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Zitawekwa mahali Voidstrap ilisakinishwa, na zitarejeshwa kiotomatiki baada ya kusakinisha tena.</value>
+    <value>Zitawekwa mahali MoonBlox ilisakinishwa, na zitarejeshwa kiotomatiki baada ya kusakinisha tena.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Sanidua</value>
@@ -1176,16 +1176,16 @@ Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitak
     <value>Zindua Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap haikuweza kuunda njia za mkato za Menyu ya Kompyuta ya Mezani na Anza. Jaribu kuziunda baadaye kupitia mipangilio.</value>
+    <value>MoonBlox haikuweza kuunda njia za mkato za Menyu ya Kompyuta ya Mezani na Anza. Jaribu kuziunda baadaye kupitia mipangilio.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Angalia [Voidstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
+    <value>Angalia [MoonBlox Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
 
-Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripoti hii kwa maswala ya Voidstrap ya GitHub, kwani hii ni muundo usio rasmi.</value>
+Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripoti hii kwa maswala ya MoonBlox ya GitHub, kwani hii ni muundo usio rasmi.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Sanidi jinsi Voidstrap inaweza kuzinduliwa kwa urahisi.</value>
+    <value>Sanidi jinsi MoonBlox inaweza kuzinduliwa kwa urahisi.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Mkuu</value>
@@ -1215,7 +1215,7 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripo
     <value>Tafadhali subiri usakinishaji ukamilike.</value>
   </data>
   <data name="About.Title" xml:space="preserve">
-    <value>Kuhusu Voidstrap</value>
+    <value>Kuhusu MoonBlox</value>
   </data>
   <data name="About.Licenses.Title" xml:space="preserve">
     <value>Leseni</value>
@@ -1225,7 +1225,7 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripo
     <value>Wafasiri</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Toleo la Voidstrap ambalo umezindua ni la zamani kuliko toleo ambalo umesakinisha kwa sasa. Matatizo ya
+    <value>Toleo la MoonBlox ambalo umezindua ni la zamani kuliko toleo ambalo umesakinisha kwa sasa. Matatizo ya
 yanaweza kutokea na mipangilio yako inaweza kubadilishwa. Kusakinisha upya kunapendekezwa.
 Je, una uhakika unataka kuendelea?</value>
   </data>
@@ -1257,9 +1257,9 @@ Je, una uhakika unataka kuendelea?</value>
     <value>Tafadhali jaribu tena baadaye.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap imesakinishwa kwenye eneo hili hapo awali na bado iko, hata hivyo kisakinishi hakiwezi kubatilisha kitekelezo cha zamani.
+    <value>MoonBlox imesakinishwa kwenye eneo hili hapo awali na bado iko, hata hivyo kisakinishi hakiwezi kubatilisha kitekelezo cha zamani.
 
-Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwasha upya mfumo wako, kisha ujaribu tena kusakinisha baadaye.</value>
+Tafadhali futa mwenyewe MoonBlox.exe kutoka eneo la kusakinisha au jaribu kuwasha upya mfumo wako, kisha ujaribu tena kusakinisha baadaye.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Haipatikani</value>
@@ -1274,7 +1274,7 @@ Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwas
     <value>Sanidi vigezo vya programu kama vile tabia ya kuongeza alama ya DPI na [uboreshaji wa skrini nzima]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox bado haijasakinishwa. Tafadhali zindua Roblox ukitumia Voidstrap angalau mara moja kabla ya kujaribu kutumia chaguo hili.</value>
+    <value>Roblox bado haijasakinishwa. Tafadhali zindua Roblox ukitumia MoonBlox angalau mara moja kabla ya kujaribu kutumia chaguo hili.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Je, una uhakika unataka kughairi usakinishaji?</value>
@@ -1292,10 +1292,10 @@ Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwas
     <value>Toa ikoni za Roblox kwenye folda</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Inakuruhusu kutumia anuwai ya aikoni za Voidstrap za Roblox kwa njia zako za mkato. [Angalia jinsi gani.]({0})</value>
+    <value>Inakuruhusu kutumia anuwai ya aikoni za MoonBlox za Roblox kwa njia zako za mkato. [Angalia jinsi gani.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap haiwezi kuandikia Usajili wa Windows. Antivirus inaweza kuingilia kati na kusababisha shida. Tafadhali angalia ili kuhakikisha kuwa hakuna kitu chochote ambacho kinaweza kuzuia uendeshaji wa Voidstrap.</value>
+    <value>MoonBlox haiwezi kuandikia Usajili wa Windows. Antivirus inaweza kuingilia kati na kusababisha shida. Tafadhali angalia ili kuhakikisha kuwa hakuna kitu chochote ambacho kinaweza kuzuia uendeshaji wa MoonBlox.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Weka upya kila kitu kwa chaguo-msingi</value>
@@ -1355,7 +1355,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Badilisha mipangilio ya uwekaji na usakinishaji ya Roblox &amp; Voidstrap.</value>
+    <value>Badilisha mipangilio ya uwekaji na usakinishaji ya Roblox &amp; MoonBlox.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Toleo</value>
@@ -1406,7 +1406,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Ujumbe</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Asante kwa kutumia Bloxshade na Voidstrap</value>
+    <value>Asante kwa kutumia Bloxshade na MoonBlox</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Usaidizi wa Bloxshade umewashwa</value>
@@ -1424,10 +1424,10 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Nakili maandishi</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Uongezaji kasi wa maunzi utazimwa Voidstrap itakapoanza tena.</value>
+    <value>Uongezaji kasi wa maunzi utazimwa MoonBlox itakapoanza tena.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Uongezaji kasi wa maunzi utawashwa tena Voidstrap itakapoanza tena.</value>
+    <value>Uongezaji kasi wa maunzi utawashwa tena MoonBlox itakapoanza tena.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Taarifa za hivi punde na matangazo</value>
@@ -1436,7 +1436,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Sanidi nyakati za utekelezaji za Linux Voidstrap itazindua Roblox na. Sober inaendesha kicheza, Vinegar inaendesha Studio. Voidstrap hubadilisha chaguo pekee unazobatilisha kwa uwazi.</value>
+    <value>Sanidi nyakati za utekelezaji za Linux MoonBlox itazindua Roblox na. Sober inaendesha kicheza, Vinegar inaendesha Studio. MoonBlox hubadilisha chaguo pekee unazobatilisha kwa uwazi.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Tumia chaguo-msingi la Sober</value>
@@ -1544,7 +1544,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Futa fonti</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Hutumia uonyeshaji wa maandishi makali zaidi baada ya Voidstrap kuwasha tena.</value>
+    <value>Hutumia uonyeshaji wa maandishi makali zaidi baada ya MoonBlox kuwasha tena.</value>
   </data>
   <data name="Installer.Appearance.GradientOpacity" xml:space="preserve">
     <value>Uwazi wa gradient</value>
@@ -1569,7 +1569,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
 
 Kuingia kwenye Roblox VNG kwa mara ya kwanza huhamisha akaunti yako hadi VNG. Roblox inasema kuwa hutaweza tena kutumia akaunti hiyo katika programu ya kimataifa ya Roblox.
 
-Tumia uhamishaji huu wa akaunti kuwa wa kudumu. Voidstrap haiwezi kuibadilisha. Kuondoa VNG au kuzima chaguo hili hakurejeshi ufikiaji wa akaunti ya kimataifa. Akaunti ya VNG na vikwazo vya kikanda vitatumika.
+Tumia uhamishaji huu wa akaunti kuwa wa kudumu. MoonBlox haiwezi kuibadilisha. Kuondoa VNG au kuzima chaguo hili hakurejeshi ufikiaji wa akaunti ya kimataifa. Akaunti ya VNG na vikwazo vya kikanda vitatumika.
 
 Kupakua faili pekee hakuhamishi akaunti yako. Kuingia au kuzindua kwa kutumia akaunti iliyopo kunaweza kuanika akaunti hiyo kuhama.
 
@@ -1579,7 +1579,7 @@ Endelea tu ikiwa unakubali kupoteza ufikiaji wa programu ya kimataifa kwa akaunt
     <value>Je, una uhakika?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Onyo la mwisho: kuingia katika Roblox VNG kunaweza kuhamisha akaunti yako kabisa na kuondoa ufikiaji wa programu ya kimataifa ya Roblox. Voidstrap haiwezi kutendua hii.
+    <value>Onyo la mwisho: kuingia katika Roblox VNG kunaweza kuhamisha akaunti yako kabisa na kuondoa ufikiaji wa programu ya kimataifa ya Roblox. MoonBlox haiwezi kutendua hii.
 
 Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo hivi na uendelee.</value>
   </data>
@@ -1767,7 +1767,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Crosshair imesanidiwa, lakini hakuna dirisha linalovuka nywele wala sehemu ya nywele inayotumika ya mtunzi iliyopatikana katika mchakato huu.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Takwimu zimesanidiwa, lakini hakuna dirisha la takwimu lililopatikana katika mchakato huu. Hii haiashirii kutofaulu kwa uundaji au kuondoa mchakato mwingine wa Voidstrap.</value>
+    <value>Takwimu zimesanidiwa, lakini hakuna dirisha la takwimu lililopatikana katika mchakato huu. Hii haiashirii kutofaulu kwa uundaji au kuondoa mchakato mwingine wa MoonBlox.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Mteja asiye na mipaka hufunika mfuatiliaji wake</value>
@@ -1812,7 +1812,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Sampuli ya {0:HH:mm:ss.fff zzz}, iliyoonyeshwa upya kila sekunde na mabadiliko ya dirisha</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Usomaji huu unaelezea mchakato huu wa Voidstrap. Windows inayomilikiwa na mchakato mwingine inaweza isiorodheshwe.</value>
+    <value>Usomaji huu unaelezea mchakato huu wa MoonBlox. Windows inayomilikiwa na mchakato mwingine inaweza isiorodheshwe.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Uwekeleaji wa takwimu</value>
@@ -2054,7 +2054,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Seva hii ya faragha haiko katika orodha ya seva ambayo akaunti yako inaweza kuona, kwa hivyo hesabu ya wachezaji wake haiwezi kusomeka.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox inashiriki tu hesabu za wachezaji wa seva ya kibinafsi na akaunti iliyoingia. Ingia katika Roblox katika Voidstrap ili kuiona.</value>
+    <value>Roblox inashiriki tu hesabu za wachezaji wa seva ya kibinafsi na akaunti iliyoingia. Ingia katika Roblox katika MoonBlox ili kuiona.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox haijaorodhesha seva zilizohifadhiwa, zinazotumiwa kwa vituo vya simu na vyama, kwa hivyo hesabu ya wachezaji wao haiwezi kusomeka.</value>
@@ -2087,7 +2087,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Seva za Kibinafsi</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Mipangilio profaili</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Jina la wasifu</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mfano: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mfano: MoonBloxProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Hifadhi wasifu</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Wasifu uliohifadhiwa</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Tumia wasifu</value></data>
@@ -2099,8 +2099,8 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Wasifu haukuweza kutumika na mipangilio ya awali haikuweza kurejeshwa.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Je, ungependa kubadilisha wasifu uliohifadhiwa "{0}" na mipangilio yako ya sasa?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Imehifadhiwa "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Je, ungependa kutumia "{0}"? Hii inachukua nafasi ya mipangilio yako ya sasa ya Voidstrap na FastFlags, kisha itafungua tena mipangilio ya Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Wasifu ulitumika. Anzisha tena Voidstrap ili kuonyesha upya kurasa zote za mipangilio.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Je, ungependa kutumia "{0}"? Hii inachukua nafasi ya mipangilio yako ya sasa ya MoonBlox na FastFlags, kisha itafungua tena mipangilio ya MoonBlox.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Wasifu ulitumika. Anzisha tena MoonBlox ili kuonyesha upya kurasa zote za mipangilio.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Anzisha upya sasa</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ungependa kufuta wasifu uliohifadhiwa "{0}"? Mipangilio yako ya sasa itasalia kama ilivyo.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Imefutwa "{0}".</value></data>
@@ -2132,7 +2132,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel imesajiliwa lakini faili za programu yake hazipo. Sanidua na usakinishe tena ili kuirekebisha</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Toleo la hivi punde la SwiftTunnel halina kisakinishi cha Windows kilichothibitishwa cha kompyuta hii</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Chagua mahali pa kuhifadhi data ya Voidstrap</value>
+    <value>Chagua mahali pa kuhifadhi data ya MoonBlox</value>
   </data>
   <data name="Ui.Mods.Homepage.DarkModeNotice" xml:space="preserve">
     <value>Hii inafanya kazi tu katika hali ya giza ya Roblox.</value>
@@ -2183,10 +2183,10 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Ondoa</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Anzisha tena Voidstrap ili kutumia mabadiliko haya.</value>
+    <value>Anzisha tena MoonBlox ili kutumia mabadiliko haya.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Imehifadhiwa na Kuzinduliwa Roblox!</value>
+    <value>MoonBlox Imehifadhiwa na Kuzinduliwa Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Mabadiliko yamehifadhiwa.</value>
@@ -2207,7 +2207,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Wote mmeshikwa</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Kuacha kufanya kazi, hitilafu na masasisho muhimu kutoka kwa Voidstrap yanaonekana hapa.</value>
+    <value>Kuacha kufanya kazi, hitilafu na masasisho muhimu kutoka kwa MoonBlox yanaonekana hapa.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Mbele</value>
@@ -2222,7 +2222,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Fungua Folda ya Kumbukumbu</value>
   </data>
   <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Magogo ya Voidstrap</value>
+    <value>Magogo ya MoonBlox</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Magogo ya Roblox</value>
@@ -2237,7 +2237,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Msaada wa Voidstrap</value>
   </data>
   <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Anzisha tena Voidstrap</value>
+    <value>Anzisha tena MoonBlox</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Mafunzo ya msingi</value>
@@ -2249,7 +2249,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Vipindi vya nyumbani vilivyoangaziwa na vilivyopendekezwa vya michezo ya Roblox. Chagua Cheza kwenye mchezo ili kuuzindua.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Tumia utepe kubadili kati ya kurasa kuu za mipangilio. Usambazaji hudhibiti jinsi Roblox inazinduliwa, na Mwonekano hubadilisha jinsi Voidstrap inavyoonekana.</value>
+    <value>Tumia utepe kubadili kati ya kurasa kuu za mipangilio. Usambazaji hudhibiti jinsi Roblox inazinduliwa, na Mwonekano hubadilisha jinsi MoonBlox inavyoonekana.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Tumia kitufe hiki kukunja utepe kwa aikoni au uipanue ili kuonyesha majina ya kurasa.</value>
@@ -2258,7 +2258,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Maktaba hupanga michezo uliyohifadhi na iliyocheza hivi majuzi ya Roblox. Ifungue kutoka kwa menyu ya Kurasa kwenye upau wa juu.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Mods za Voidstrap hukuruhusu kuvinjari mods za jamii. Tumia menyu ya Kurasa katika upau wa juu ili kurudi hapa.</value>
+    <value>Mods za MoonBlox hukuruhusu kuvinjari mods za jamii. Tumia menyu ya Kurasa katika upau wa juu ili kurudi hapa.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Katika «Mods», chagua «Geuza kukufaa», kisha fungua «Viwekeleo» ili kubinafsisha vipengele hivi. Gati la kipindi, usuli wa ukurasa wa nyumbani, rangi ya skrini na zana za mchezo.</value>
@@ -2363,7 +2363,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Picha ya usuli</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Ingiza picha, video au GIF kama usuli wa Voidstrap.</value>
+    <value>Ingiza picha, video au GIF kama usuli wa MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Weka kutoka kwa taa ya picha kwenye uingizaji. Unaweza kuibadilisha baadaye.</value>
@@ -2375,7 +2375,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Onyesha usuli kila mahali</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Hutumia usuli nyuma ya kila dirisha la Voidstrap, sio kuu pekee.</value>
+    <value>Hutumia usuli nyuma ya kila dirisha la MoonBlox, sio kuu pekee.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Theluji</value>
@@ -2393,7 +2393,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Pembe za dirisha</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Jinsi pande zote za pembe za kila dirisha la Voidstrap zilivyo.</value>
+    <value>Jinsi pande zote za pembe za kila dirisha la MoonBlox zilivyo.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Mviringo wa kona</value>
@@ -2417,13 +2417,13 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Mandhari ya Dirisha</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Chagua nyenzo nyuma ya madirisha ya Voidstrap.</value>
+    <value>Chagua nyenzo nyuma ya madirisha ya MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Fonti ya Maombi</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Badilisha fonti inayotumika kote Voidstrap.</value>
+    <value>Badilisha fonti inayotumika kote MoonBlox.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Chagua Fonti...</value>
@@ -2678,7 +2678,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Meneja wa Skybox</value>
   </data>
   <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Chagua skybox mara moja. Voidstrap inapakua na kuitumia kwa usalama wakati Roblox inapoanza.</value>
+    <value>Chagua skybox mara moja. MoonBlox inapakua na kuitumia kwa usalama wakati Roblox inapoanza.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>skybox maalum</value>
@@ -3197,7 +3197,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>NVIDIA FFlags ni za watumiaji wa hali ya juu pekee</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Mipangilio hii inabadilisha wasifu wa dereva wa NVIDIA Roblox inayoendeshwa nayo. Thamani isiyo sahihi inaweza kupunguza FPSyako, kuongeza ucheleweshaji wa ingizo, kusababisha kukwama, hitilafu za kuona au kuacha kufanya kazi, na inaweza hata kusimamisha Roblox kuanza. Mabadiliko yanahifadhiwa katika kiendeshi chako cha NVIDIA, kwa hivyo yatabaki baada ya wewe kufunga au kusanidua Voidstrap.</value>
+    <value>Mipangilio hii inabadilisha wasifu wa dereva wa NVIDIA Roblox inayoendeshwa nayo. Thamani isiyo sahihi inaweza kupunguza FPSyako, kuongeza ucheleweshaji wa ingizo, kusababisha kukwama, hitilafu za kuona au kuacha kufanya kazi, na inaweza hata kusimamisha Roblox kuanza. Mabadiliko yanahifadhiwa katika kiendeshi chako cha NVIDIA, kwa hivyo yatabaki baada ya wewe kufunga au kusanidua MoonBlox.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Ili kutendua, fungua Kihariri cha Juu na utumie Weka Upya NIP, ambayo inaweka kila mpangilio wa NVIDIA wa Roblox kurudi kwenye chaguo-msingi la kiendeshi. Ikiwa tu huwezi kuziweka upya hapa, sasisha au usakinishe upya viendeshaji vyako vya NVIDIA ili kurejesha chaguomsingi.</value>
@@ -3230,7 +3230,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Kisafishaji</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap itaondoa data ya zamani ili kuokoa kwenye nafasi</value>
+    <value>MoonBlox itaondoa data ya zamani ili kuokoa kwenye nafasi</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Faili zinapaswa kufutwa lini</value>
@@ -3251,10 +3251,10 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Faili za kumbukumbu za zamani zitafutwa.</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap kumbukumbu</value>
+    <value>MoonBlox kumbukumbu</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Kumbukumbu za Voidstrap zitafutwa.</value>
+    <value>Kumbukumbu za MoonBlox zitafutwa.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Safisha akiba ya Roblox</value>
@@ -3281,7 +3281,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Punguza rasilimali wakati Roblox haijalenga</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Uchaguzi wa seva wa Voidstrap</value>
+    <value>Uchaguzi wa seva wa MoonBlox</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Wezesha</value>
@@ -3293,7 +3293,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Nini cha kujiunga</value>
   </data>
   <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Jinsi Voidstrap inavyochagua kati ya seva inazopata</value>
+    <value>Jinsi MoonBlox inavyochagua kati ya seva inazopata</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Uliza kabla ya kuhamisha seva</value>
@@ -3311,7 +3311,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Kituo cha data kinachopendekezwa</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap itajaribu hii kila mara kwanza na kurudi tu wakati haina nafasi</value>
+    <value>MoonBlox itajaribu hii kila mara kwanza na kurudi tu wakati haina nafasi</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datacenters</value>
@@ -3332,7 +3332,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Unapojiunga na rafiki, baki kwenye seva yake badala ya kuhamishwa kwenda iliyo karibu zaidi</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Zima moja ili usiwahi kuwekwa hapo. Ikiwa Roblox itakuweka kwenye kituo cha data kilichozuiwa, Voidstrap itakutoa nje.</value>
+    <value>Zima moja ili usiwahi kuwekwa hapo. Ikiwa Roblox itakuweka kwenye kituo cha data kilichozuiwa, MoonBlox itakutoa nje.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Tafuta kulingana na jiji, eneo au nchi</value>
@@ -3350,7 +3350,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Michezo iliyoruka</value>
   </data>
   <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ongeza hizo hapa na Voidstrap ijiunge kama kawaida na haitakusogeza kamwe.</value>
+    <value>Ongeza hizo hapa na MoonBlox ijiunge kama kawaida na haitakusogeza kamwe.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Tafuta mchezo kwa jina, au ubandike kitambulisho cha mahali</value>
@@ -3359,13 +3359,13 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Ruka</value>
   </data>
   <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Usiruhusu kamwe Voidstrap ichague seva ya mchezo huu</value>
+    <value>Usiruhusu kamwe MoonBlox ichague seva ya mchezo huu</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Kitambulisho cha mahali</value>
   </data>
   <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Acha Voidstrap ichague seva za mchezo huu tena</value>
+    <value>Acha MoonBlox ichague seva za mchezo huu tena</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Advanced</value>
@@ -3383,13 +3383,13 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Unganisha tena kikomo</value>
   </data>
   <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap huacha kujaribu baada ya kuunganishwa tena kwa wengi ili isiweze kuzunguka.</value>
+    <value>MoonBlox huacha kujaribu baada ya kuunganishwa tena kwa wengi ili isiweze kuzunguka.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Jiunge na API</value>
   </data>
   <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Ambayo Roblox inajiunga na mwisho wa Voidstrap inauliza maeneo ya seva. Badilisha tu ikiwa viungo vitaacha kufanya kazi.</value>
+    <value>Ambayo Roblox inajiunga na mwisho wa MoonBlox inauliza maeneo ya seva. Badilisha tu ikiwa viungo vitaacha kufanya kazi.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Hali ya skrini nzima</value>
@@ -3533,10 +3533,10 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Tenganisha vikundi kwa koma na funguo zenye nafasi.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Kwenye Linux, Snap Tap inachukua kibodi pekee huku Sober ikiwa imeangaziwa na kuirejesha unapoondoka. Sober huanza kwenye X11 huku Snap Tap ikiwa imewashwa ili Voidstrap iweze kujua inapoangaziwa.</value>
+    <value>Kwenye Linux, Snap Tap inachukua kibodi pekee huku Sober ikiwa imeangaziwa na kuirejesha unapoondoka. Sober huanza kwenye X11 huku Snap Tap ikiwa imewashwa ili MoonBlox iweze kujua inapoangaziwa.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Kwenye macOS, ruhusu ufikiaji wa Ufikivu kwa Voidstrap. Snap Tap hufuata mpangilio wa kibodi yako, hubadilisha vitufe vilivyooanishwa tu wakati Roblox imeangaziwa, na kurejesha uingizaji wa kawaida unapoizima au kuizima.</value>
+    <value>Kwenye macOS, ruhusu ufikiaji wa Ufikivu kwa MoonBlox. Snap Tap hufuata mpangilio wa kibodi yako, hubadilisha vitufe vilivyooanishwa tu wakati Roblox imeangaziwa, na kurejesha uingizaji wa kawaida unapoizima au kuizima.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Kuanzisha na tray</value>
@@ -3596,7 +3596,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Sakinisha Mahali</value>
   </data>
   <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Sogeza mahali Voidstrap imesakinishwa. Programu huanza upya kiotomatiki inapokamilika.</value>
+    <value>Sogeza mahali MoonBlox imesakinishwa. Programu huanza upya kiotomatiki inapokamilika.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Vinjari...</value>
@@ -3608,10 +3608,10 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Masasisho ya majaribio yanaundwa mara tu yanapochapishwa. Hizi hazijajaribiwa kidogo kuliko matoleo ya kawaida na zinaweza kuvunjika, kwa hivyo acha hii isipokuwa ungependa miundo ya mapema.</value>
   </data>
   <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Zindua Roblox bila Voidstrap</value>
+    <value>Zindua Roblox bila MoonBlox</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Kujiunga na mchezo kutoka kwa kivinjari chako hufungua Roblox moja kwa moja, na kuzindua kutoka Voidstrap huifunga mara tu Roblox inapoanza. Uwekeleaji na kila kipengele kingine katika mchezo wa Voidstrap huacha kufanya kazi.</value>
+    <value>Kujiunga na mchezo kutoka kwa kivinjari chako hufungua Roblox moja kwa moja, na kuzindua kutoka MoonBlox huifunga mara tu Roblox inapoanza. Uwekeleaji na kila kipengele kingine katika mchezo wa MoonBlox huacha kufanya kazi.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tambua</value>
@@ -3638,13 +3638,13 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Kuongeza kasi ya vifaa</value>
   </data>
   <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Inatumia GPU kutoa Voidstrap. Zima hii kwa uoanifu au utumiaji mdogo wa kumbukumbu ya video.</value>
+    <value>Inatumia GPU kutoa MoonBlox. Zima hii kwa uoanifu au utumiaji mdogo wa kumbukumbu ya video.</value>
   </data>
   <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Huonyesha Voidstraps discord RPC.</value>
+    <value>Huonyesha MoonBloxs discord RPC.</value>
   </data>
   <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+    <value>MoonBlox RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Weka upya kiwandani</value>
@@ -3728,7 +3728,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Mazingira ya nyuma ya kionyeshi</value>
   </data>
   <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Huchagua mandharinyuma ya michoro ya Voidstrap inayojichora nayo. Kiotomatiki huchagua ya haraka zaidi ambayo mfumo wako unaweza kutumia. Kubadilisha hii kutaanza kutumika wakati Voidstrap itakapoanza.</value>
+    <value>Huchagua mandharinyuma ya michoro ya MoonBlox inayojichora nayo. Kiotomatiki huchagua ya haraka zaidi ambayo mfumo wako unaweza kutumia. Kubadilisha hii kutaanza kutumika wakati MoonBlox itakapoanza.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Uwekeleaji</value>
@@ -3752,7 +3752,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Arifa ya jaribio</value>
   </data>
   <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Hivi ndivyo arifa za Voidstrap zinavyoonekana.</value>
+    <value>Hivi ndivyo arifa za MoonBlox zinavyoonekana.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Tuma arifa ya jaribio</value>
@@ -3821,7 +3821,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Kasi ya kutoka</value>
   </data>
   <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Kichwa cha Voidstrap</value>
+    <value>Kichwa cha MoonBlox</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Beji na kikumbusho cha njia ya mkato hufuata Seva</value>
@@ -4256,7 +4256,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Vichupo vya utafutaji</value>
   </data>
   <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Kipindi cha Voidstrap</value>
+    <value>Kipindi cha MoonBlox</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Marafiki katika seva hii</value>
@@ -4469,7 +4469,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Fungua katika kihariri kingine</value>
   </data>
   <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Kuhifadhi hapo kunasasisha Voidstrap mara moja.</value>
+    <value>Kuhifadhi hapo kunasasisha MoonBlox mara moja.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Chaguzi za utafutaji</value>
@@ -4553,7 +4553,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Kipindi cha studio</value>
   </data>
   <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Tumia Voidstrap FastFlags</value>
+    <value>Tumia MoonBlox FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Huandika FastFlags kutoka kwa kihariri hadi kwenye usanidi wa Studio ya Vinegar.</value>
@@ -4637,7 +4637,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Ongeza mchezo huu kwenye maktaba yako</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Maktaba yako ni tupu. Cheza mchezo kupitia Voidstrap au ongeza mmoja kwa PlaceId kutoka utepe.</value>
+    <value>Maktaba yako ni tupu. Cheza mchezo kupitia MoonBlox au ongeza mmoja kwa PlaceId kutoka utepe.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Matukio</value>
@@ -4847,13 +4847,13 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Hudhibiti kiwango cha kulainisha fremu ya NVIDIA SILK.</value>
   </data>
   <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Vinjari na udhibiti viendelezi vya Voidstrap na jumuiya yake.</value>
+    <value>Vinjari na udhibiti viendelezi vya MoonBlox na jumuiya yake.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Tafuta viendelezi</value>
   </data>
   <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Mali ya Voidstrap</value>
+    <value>Mali ya MoonBlox</value>
   </data>
   <data name="Ui.Pages.OpenTheSourcePage" xml:space="preserve">
     <value>Fungua ukurasa wa chanzo</value>
@@ -5009,7 +5009,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Rojo, fungua katika Viendelezi</value>
   </data>
   <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Programu-jalizi ya Studio ya Voidstrap, fungua katika Viendelezi</value>
+    <value>Programu-jalizi ya Studio ya MoonBlox, fungua katika Viendelezi</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Badilisha eneo la kusakinisha</value>
@@ -5024,7 +5024,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Wachangiaji wakuu</value>
   </data>
   <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Watu waliofanikisha Voidstrap.</value>
+    <value>Watu waliofanikisha MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Mpende Kila Mtu kwa Kusudi.</value>
@@ -5048,7 +5048,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Notisi za Mtu wa Tatu</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Chaguo la upau wa juu huunda upya mods mbili za jumuiya. Upau wa juu wa 2014 hadi 2015 na mchoro wa menyu ya mchezo na tabia hutoka kwa "Topbar na Menyu ya 2014 2015 (GUI Iliyoboreshwa)" na HockuTM. Kuficha upau wa juu wa kisasa hutumia "NoGuiRBX, Ficha TopBar!" by Einshine. Zote mbili zinatumiwa kwa shukrani chini ya masharti yao ya Creative Commons BY NC ND 4.0, faili zao hupakuliwa moja kwa moja kutoka kwa GameBanana badala ya kuunganishwa, na hakuna mwandishi anayehusishwa na Voidstrap.</value>
+    <value>Chaguo la upau wa juu huunda upya mods mbili za jumuiya. Upau wa juu wa 2014 hadi 2015 na mchoro wa menyu ya mchezo na tabia hutoka kwa "Topbar na Menyu ya 2014 2015 (GUI Iliyoboreshwa)" na HockuTM. Kuficha upau wa juu wa kisasa hutumia "NoGuiRBX, Ficha TopBar!" by Einshine. Zote mbili zinatumiwa kwa shukrani chini ya masharti yao ya Creative Commons BY NC ND 4.0, faili zao hupakuliwa moja kwa moja kutoka kwa GameBanana badala ya kuunganishwa, na hakuna mwandishi anayehusishwa na MoonBlox.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar na Menyu na HockuTM</value>
@@ -5057,7 +5057,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Mods za Jumuiya</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mods za Jumuiya huorodhesha mawasilisho ya Roblox kutoka kwa GameBanana na Mods za Kliko, zinazodumishwa na TheKliko kwa kiboreshaji cha Kliko. Voidstrap haihusiani na au kuidhinishwa na aidha. Mods, picha na maelezo yote ni ya waandishi wao, ambao wamepewa sifa kwenye kila tangazo. Voidstrap husoma data yao ya umma pekee na haipakii chochote kwa niaba yako.</value>
+    <value>Mods za Jumuiya huorodhesha mawasilisho ya Roblox kutoka kwa GameBanana na Mods za Kliko, zinazodumishwa na TheKliko kwa kiboreshaji cha Kliko. MoonBlox haihusiani na au kuidhinishwa na aidha. Mods, picha na maelezo yote ni ya waandishi wao, ambao wamepewa sifa kwenye kila tangazo. MoonBlox husoma data yao ya umma pekee na haipakii chochote kwa niaba yako.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5246,7 +5246,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Hakuna habari bado</value>
   </data>
   <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Masasisho na matangazo mapya ya Voidstrap yataonekana hapa</value>
+    <value>Masasisho na matangazo mapya ya MoonBlox yataonekana hapa</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Mapema</value>
@@ -5468,7 +5468,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Ujumuishaji wa desktop yaLinux</value>
   </data>
   <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap itaongezwa kwenye menyu ya programu na kusajiliwa kwa viungo vya Roblox. Unaweza pia kuunda kizindua kwenye eneo-kazi.</value>
+    <value>MoonBlox itaongezwa kwenye menyu ya programu na kusajiliwa kwa viungo vya Roblox. Unaweza pia kuunda kizindua kwenye eneo-kazi.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Unda kizindua cha eneo-kazi</value>
@@ -5659,7 +5659,7 @@ Ungependa kujaribu kuondoa tena?</value>
     <value>Inasubiri mod ambayo tayari inatolewa kumaliza</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Mandharinyuma ya ukurasa wa nyumbani yanahitaji ufikiaji wa Kurekodi Skrini kwenye macOS ili kuona skrini ya kwanza ya Roblox. Ruhusu Voidstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Rekodi ya Skrini, kisha uwashe tena Voidstrap. Inasoma tu dirisha la Roblox na hairekodi au kuhifadhi chochote.</value>
+    <value>Mandharinyuma ya ukurasa wa nyumbani yanahitaji ufikiaji wa Kurekodi Skrini kwenye macOS ili kuona skrini ya kwanza ya Roblox. Ruhusu MoonBlox katika Mipangilio ya Mfumo, Faragha na Usalama, Rekodi ya Skrini, kisha uwashe tena MoonBlox. Inasoma tu dirisha la Roblox na hairekodi au kuhifadhi chochote.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Kurasa za Mod</value>
@@ -5712,7 +5712,7 @@ Ungependa kujaribu kuondoa tena?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Imeshindwa kuunda njia ya mkato.
 
-Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
+MoonBlox haikuweza kuandika kwa folda ya eneo-kazi.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Njia ya mkato imeundwa:
@@ -6286,7 +6286,7 @@ Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
     <value>Ukamataji wa ingizo la kimataifa kwenye Linux unahitaji ufikiaji wa kusoma kwa /dev/input/event*. Ikiwa funguo hazijasajiliwa, ongeza mtumiaji wako kwenye kikundi cha 'input': sudo usermod -aG ingizo $USER</value>
   </data>
   <data name="Ui.Keystrokes.MacInputNotice" xml:space="preserve">
-    <value>Washa Voidstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Ufuatiliaji wa Ingizo, kisha ufungue Voidstrap tena. Hadi wakati huo, wekeleo huitikia mibofyo ya kipanya pekee.</value>
+    <value>Washa MoonBlox katika Mipangilio ya Mfumo, Faragha na Usalama, Ufuatiliaji wa Ingizo, kisha ufungue MoonBlox tena. Hadi wakati huo, wekeleo huitikia mibofyo ya kipanya pekee.</value>
   </data>
   <data name="Ui.Keystrokes.Theme" xml:space="preserve">
     <value>Mtindo wa kufunika</value>
@@ -6415,7 +6415,7 @@ Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
     <value>Rosemary {0} imesakinishwa</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Bado haijasakinishwa, Voidstrap husakinisha Rosemary unapozindua</value>
+    <value>Bado haijasakinishwa, MoonBlox husakinisha Rosemary unapozindua</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} iko tayari</value>
@@ -6505,7 +6505,7 @@ Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
     <value>Onyesha vipendwa vya Roblox kwenye Maktaba</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Huongeza michezo uliyoipenda kwenye Roblox kwenye Maktaba yako ya Voidstrap.</value>
+    <value>Huongeza michezo uliyoipenda kwenye Roblox kwenye Maktaba yako ya MoonBlox.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Arifa za sasisho za mchezo unaoupenda</value>
@@ -6543,7 +6543,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inapakia seva zako za kibinafsi</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Ingia katika Roblox katika Voidstrap ili kuona seva zako za faragha.</value>
+    <value>Ingia katika Roblox katika MoonBlox ili kuona seva zako za faragha.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox haikutuma seva zako za kibinafsi. Jaribu tena baada ya muda mfupi.</value>
@@ -6789,7 +6789,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Ingia kwa Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Ingia au unda akaunti. Voidstrap huihifadhi mara tu unapoingia.</value>
+    <value>Ingia au unda akaunti. MoonBlox huihifadhi mara tu unapoingia.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Ingia</value>
@@ -6939,7 +6939,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Roblox haikuweza kufungwa. Ifunge mwenyewe na ujaribu tena.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Ondoa {0} kutoka Voidstrap? Akaunti yako ya Roblox haijaathirika.</value>
+    <value>Ondoa {0} kutoka MoonBlox? Akaunti yako ya Roblox haijaathirika.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Umeondoka kwenye Roblox</value>
@@ -6957,7 +6957,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Hakuna</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Ingia au jisajili kwenye dirisha la Roblox. Voidstrap huhifadhi akaunti mara tu unapoingia.</value>
+    <value>Ingia au jisajili kwenye dirisha la Roblox. MoonBlox huhifadhi akaunti mara tu unapoingia.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Bonyeza kitufe, Esc inaghairi</value>
@@ -7002,7 +7002,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Maoni hayakuweza kupakiwa sasa hivi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Ingia katika Roblox katika Voidstrap ili kupenda, kukagua na kuchapisha programu-jalizi.</value>
+    <value>Ingia katika Roblox katika MoonBlox ili kupenda, kukagua na kuchapisha programu-jalizi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Maoni yako yalichapishwa.</value>
@@ -7131,7 +7131,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Ruhusu programu yoyote ya AI inayoauni MCP isome na kuhariri hii kwa wakati halisi</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Chagua ni programu gani ya AI ya kuunganisha kwenye Voidstrap</value>
+    <value>Chagua ni programu gani ya AI ya kuunganisha kwenye MoonBlox</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Imeunganishwa</value>
@@ -7152,10 +7152,10 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inaunganisha...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Imeunganishwa kwa {0}. Anzisha tena {0} ili ipakie Voidstrap.</value>
+    <value>Imeunganishwa kwa {0}. Anzisha tena {0} ili ipakie MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Haikuweza kuunganisha kwa {0}. Faili yake ya usanidi inaweza kuharibiwa, angalia logi ya Voidstrap.</value>
+    <value>Haikuweza kuunganisha kwa {0}. Faili yake ya usanidi inaweza kuharibiwa, angalia logi ya MoonBlox.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Imenakili usanidi. Ibandike kwenye mipangilio ya MCP ya programu yako ya AI.</value>
@@ -7164,7 +7164,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Haikuweza kunakili kwenye ubao wa kunakili, jaribu tena.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} inatumia Voidstrap</value>
+    <value>{0} inatumia MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Kusoma {0}</value>
@@ -7194,7 +7194,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inatengua mabadiliko yake ya mwisho</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Hali ya sasa ya Voidstrap</value>
+    <value>Hali ya sasa ya MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>mipangilio</value>
@@ -7215,10 +7215,10 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>akaunti zilizohifadhiwa</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Matatizo ya Voidstrap</value>
+    <value>Matatizo ya MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>muonekano wa Voidstrap</value>
+    <value>muonekano wa MoonBlox</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>magogo</value>
@@ -7302,17 +7302,17 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Haikuweza kuleta ikoni: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Washa muundo wa Voidstrap "{0}"?
+    <value>Washa muundo wa MoonBlox "{0}"?
 
 {1}
 
- Voidstrap mods zinaweza kubadilisha jinsi Voidstrap inavyofanya kazi na kubadilisha mipangilio yake. Washa mods unazoamini pekee.</value>
+ MoonBlox mods zinaweza kubadilisha jinsi MoonBlox inavyofanya kazi na kubadilisha mipangilio yake. Washa mods unazoamini pekee.</value>
   </data>
   <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mtoaji wa Voidstrap</value>
+    <value>Mtoaji wa MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Bado hakuna mod ya Voidstrap iliyofungua kidirisha. Weka mods kwenye folda ya mods na hupakia moja kwa moja.</value>
+    <value>Bado hakuna mod ya MoonBlox iliyofungua kidirisha. Weka mods kwenye folda ya mods na hupakia moja kwa moja.</value>
   </data>
   <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
     <value>Fungua folda ya mods</value>
@@ -7330,10 +7330,10 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Mod mpya</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Unda muundo wa Voidstrap</value>
+    <value>Unda muundo wa MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Chagua kiolezo, weka jina na uanze kubinafsisha Voidstrap mara moja.</value>
+    <value>Chagua kiolezo, weka jina na uanze kubinafsisha MoonBlox mara moja.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
     <value>template Starter</value>
@@ -7375,7 +7375,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Endesha majaribio</value>
   </data>
   <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ungependa kufuta mod ya Voidstrap "{0}" na faili zake zote?</value>
+    <value>Ungependa kufuta mod ya MoonBlox "{0}" na faili zake zote?</value>
   </data>
   <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
     <value>Mhariri wa Mod: {0}</value>
@@ -7432,7 +7432,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Faili za ikoni (*.ico)|*.ico</value>
   </data>
   <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+    <value>MoonBlox mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
   <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
     <value>Faili hiyo si aikoni halali ya.ico.</value>
@@ -7455,7 +7455,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Kidirisha kilicho na kaunta na vitufe vya kusogeza kwa haraka.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Inaongeza ukurasa wake kwenye upau wa kando wa Voidstrap.</value>
+    <value>Inaongeza ukurasa wake kwenye upau wa kando wa MoonBlox.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Hupaka rangi upya programu nzima na kubadilisha zoom na mabango moja kwa moja.</value>
@@ -7464,7 +7464,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Hubadilisha majina, huficha na hubadilisha aikoni za vipengee vya utepe.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Huhariri mipangilio ya FastFlags na Voidstrap kutoka kwa kidirisha.</value>
+    <value>Huhariri mipangilio ya FastFlags na MoonBlox kutoka kwa kidirisha.</value>
   </data>
   <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Humenyuka kwa kujiunga na mchezo wa Roblox na kuzindua maeneo.</value>
@@ -7513,7 +7513,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
 
 {3}
 
-Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza kabla ya kuwasha mod.</value>
+MoonBlox hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza kabla ya kuwasha mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" haikuweza kusakinishwa:
@@ -7526,7 +7526,7 @@ Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza 
     <value>Ondoka</value>
   </data>
   <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Unakaribia kuondoka kwenye Voidstrap (@{0}). Je, una uhakika ungependa kuendelea?</value>
+    <value>Unakaribia kuondoka kwenye MoonBlox (@{0}). Je, una uhakika ungependa kuendelea?</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
     <value>Ingia ukitumia GitHub ili kuchapisha mods zako mwenyewe. Kusakinisha mods hakuhitaji akaunti.</value>
@@ -7538,7 +7538,7 @@ Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza 
     <value>Ingia ukitumia GitHub</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Fungua GitHub, weka msimbo huu na uidhinishe Voidstrap. Voidstrap inauliza tu ufikiaji wa hazina zako za umma, ili iweze kukufungulia maombi ya kuvuta.</value>
+    <value>Fungua GitHub, weka msimbo huu na uidhinishe MoonBlox. MoonBlox inauliza tu ufikiaji wa hazina zako za umma, ili iweze kukufungulia maombi ya kuvuta.</value>
   </data>
   <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
     <value>Nakili msimbo</value>
@@ -7553,13 +7553,13 @@ Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza 
     <value>Kuingia hakukufanya kazi: {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Chapisha mod hii kwenye maktaba ya mods za Voidstrap</value>
+    <value>Chapisha mod hii kwenye maktaba ya mods za MoonBlox</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
     <value>Chapisha {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap inapakia mod hii kutoka kwa akaunti yako ya GitHub @{0} na kufungua ombi la kuvuta. Msimamizi huikagua kabla ya mtu yeyote kuisakinisha, na ni akaunti yako pekee inayoweza kuisasisha baadaye.</value>
+    <value>MoonBlox inapakia mod hii kutoka kwa akaunti yako ya GitHub @{0} na kufungua ombi la kuvuta. Msimamizi huikagua kabla ya mtu yeyote kuisakinisha, na ni akaunti yako pekee inayoweza kuisasisha baadaye.</value>
   </data>
   <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
     <value>Kuangalia mod</value>
@@ -7619,7 +7619,7 @@ Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza 
     <value>Jina</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Aina hizi za Voidstrap ziliondolewa kwenye maktaba na zimezimwa:
+    <value>Aina hizi za MoonBlox ziliondolewa kwenye maktaba na zimezimwa:
 {0}</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
@@ -7665,7 +7665,7 @@ Sakinisha hata hivyo?</value>
     <value>Sanidua</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mod hii inauliza kutumia akaunti yako ya Roblox. Voidstrap hutuma maombi yake kwa Roblox kwa hiyo, kwa hivyo mod huwa haioni kidakuzi chako cha kuingia na haiwezi kuituma popote. Inaweza tu kusoma habari, si kununua, kufanya biashara au kubadilisha mipangilio. Ruhusu hii tu ikiwa unaamini mod.</value>
+    <value>Mod hii inauliza kutumia akaunti yako ya Roblox. MoonBlox hutuma maombi yake kwa Roblox kwa hiyo, kwa hivyo mod huwa haioni kidakuzi chako cha kuingia na haiwezi kuituma popote. Inaweza tu kusoma habari, si kununua, kufanya biashara au kubadilisha mipangilio. Ruhusu hii tu ikiwa unaamini mod.</value>
   </data>
   <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Inatumia akaunti yako ya Roblox (soma tu, haioni kuingia kwako)</value>
@@ -7678,7 +7678,7 @@ Sakinisha hata hivyo?</value>
 
 {0}
 
-Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo ya kawaida, lakini hii haiwezi kuvuruga Voidstrap. Zima moja wapo ikiwa kuna kitu kibaya.</value>
+Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo ya kawaida, lakini hii haiwezi kuvuruga MoonBlox. Zima moja wapo ikiwa kuna kitu kibaya.</value>
   </data>
   <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
     <value>Mipangilio ya Mod</value>
@@ -7690,13 +7690,13 @@ Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo y
     <value>Wazi matatizo</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Nambari ya Mod ya Voidstrap</value>
+    <value>Nambari ya Mod ya MoonBlox</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kanuni ya Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Vinjari na uhariri msimbo wa mods zako za Voidstrap</value>
+    <value>Vinjari na uhariri msimbo wa mods zako za MoonBlox</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Faili</value>
@@ -7786,9 +7786,9 @@ Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo y
     <value>Picha|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mod hii inauliza nguvu ya ziada. Inaweza kuendesha msimbo wake ndani ya Voidstrap, kuweka faili kwenye folda yake au kufungua madirisha ya wavuti.
+    <value>Mod hii inauliza nguvu ya ziada. Inaweza kuendesha msimbo wake ndani ya MoonBlox, kuweka faili kwenye folda yake au kufungua madirisha ya wavuti.
 
- Voidstrap huzuia programu, folda zingine na kuingia kwako kwa Roblox, lakini hakuna ulinzi kamili. Endelea tu ikiwa unamwamini kikamilifu aliyeunda muundo huu. Utaulizwa tena wakati mod inabadilika.
+ MoonBlox huzuia programu, folda zingine na kuingia kwako kwa Roblox, lakini hakuna ulinzi kamili. Endelea tu ikiwa unamwamini kikamilifu aliyeunda muundo huu. Utaulizwa tena wakati mod inabadilika.
 
 Je, unairuhusu?</value>
   </data>
@@ -7991,7 +7991,7 @@ Je, unairuhusu?</value>
     <value>Injini ya Spotify ianze lini?</value>
   </data>
   <data name="Ui.Spotify.EngineStartupDescription" xml:space="preserve">
-    <value>Chagua wakati Voidstrap inapoanzisha kicheza kilichojengwa ndani. Kitufe cha Anza Spotify huanzisha kila wakati.</value>
+    <value>Chagua wakati MoonBlox inapoanzisha kicheza kilichojengwa ndani. Kitufe cha Anza Spotify huanzisha kila wakati.</value>
   </data>
   <data name="Ui.Spotify.EngineStartManual" xml:space="preserve">
     <value>Ni wakati nabonyeza Anza tu</value>
@@ -8003,7 +8003,7 @@ Je, unairuhusu?</value>
     <value>Ninapofungua kicheza muziki</value>
   </data>
   <data name="Ui.Spotify.EngineStartApp" xml:space="preserve">
-    <value>Voidstrap inapoanza</value>
+    <value>MoonBlox inapoanza</value>
   </data>
   <data name="Ui.Spotify.EngineControlsDescription" xml:space="preserve">
     <value>Kusimamisha hufunga kicheza kilichojengwa ndani na kusimamisha muziki wowote wa Spotify unaochezwa.</value>
@@ -8048,7 +8048,7 @@ Je, unairuhusu?</value>
     <value>Anza Spotify</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit ni kiendelezi cha alfa cha Voidstrap na bado kinaendelea kufanyiwa kazi.</value>
+    <value>Void Edit ni kiendelezi cha alfa cha MoonBlox na bado kinaendelea kufanyiwa kazi.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Fungua rekodi katika Void Edit</value>
@@ -8282,7 +8282,7 @@ Je, unairuhusu?</value>
     <value>Cheza mchezo huu kabla ya kuukadiria</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ingia kwenye akaunti yako ya Roblox katika Voidstrap ili kupiga kura</value>
+    <value>Ingia kwenye akaunti yako ya Roblox katika MoonBlox ili kupiga kura</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Hamisha chini kabisa</value>
@@ -8420,10 +8420,10 @@ Je, unairuhusu?</value>
     <value>Chagua mipangilio ya {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Mipangilio {0} na FastFlags {1} imeingizwa kutoka {2}. Mipangilio {3} haikuwa na mpangilio unaolingana katika Voidstrap.</value>
+    <value>Mipangilio {0} na FastFlags {1} imeingizwa kutoka {2}. Mipangilio {3} haikuwa na mpangilio unaolingana katika MoonBlox.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Mipangilio hii itatumika unaposakinisha Voidstrap.</value>
+    <value>Mipangilio hii itatumika unaposakinisha MoonBlox.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Mipangilio haikuweza kuingizwa: {0}</value>
@@ -8452,7 +8452,7 @@ Wachezaji: {2}</value>
     <value>Pata maelezo zaidi</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Fuata Voidstrap, pata usaidizi na uunge mkono mradi.</value>
+    <value>Fuata MoonBlox, pata usaidizi na uunge mkono mradi.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Marafiki</value>
@@ -8530,7 +8530,7 @@ Wachezaji: {2}</value>
     <value>Hakuna marafiki wa kuonyesha</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Ingia kwa Roblox katika Voidstrap ili kuona marafiki zako</value>
+    <value>Ingia kwa Roblox katika MoonBlox ili kuona marafiki zako</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox haikujibu, jaribu tena baada ya muda mfupi</value>
@@ -8719,7 +8719,7 @@ Wachezaji: {2}</value>
     <value>Tumia aikoni ya mchezo unapojiunga</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Onyesha aikoni ya mchezo unaojiunga nao kwenye dirisha la kuanzisha badala ya aikoni ya Voidstrap.</value>
+    <value>Onyesha aikoni ya mchezo unaojiunga nao kwenye dirisha la kuanzisha badala ya aikoni ya MoonBlox.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Ficha upau wa kichwa wa skrini nzima</value>
@@ -8743,14 +8743,14 @@ Wachezaji: {2}</value>
     <value>FastFlags yako hufanya Roblox ipende zaidi Vulkan, lakini Roblox VR inafanya kazi na DirectX 11 pekee. Ungependa kuzindua katika Uhalisia Pepe?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap husakinisha SteamVR kupitia Steam na kuzindua Roblox kwenye vifaa vyako vya sauti, lakini baadhi ya vipengele vya Voidstrap haviwezi kufikia SteamVR:
+    <value>MoonBlox husakinisha SteamVR kupitia Steam na kuzindua Roblox kwenye vifaa vyako vya sauti, lakini baadhi ya vipengele vya MoonBlox haviwezi kufikia SteamVR:
 
 • Viwekeleo kama vile kihesabu cha FPS, nywele zilizovuka, mibofyo ya vitufe na maelezo ya seva hayaonyeshi ndani ya kifaa cha sauti.
 • RiShade na vivuli vingine havitumiki katika Uhalisia Pepe
 • Kusonga mara mbili, Snap Tap na kidhibiti pepe havifanyi kazi na vidhibiti vya Uhalisia Pepe
 • Kilinda upau wa kichwa, marekebisho ya dirisha na chaguo za skrini nzima huathiri tu kioo cha eneo-kazi
 • Ufunguaji wa FPS hautumiki, vifaa vyako vya sauti huweka kasi ya fremu
-• Mipangilio ya SteamVR, masasisho na viwekeleo vyake yenyewe vinadhibitiwa na Steam, si Voidstrap
+• Mipangilio ya SteamVR, masasisho na viwekeleo vyake yenyewe vinadhibitiwa na Steam, si MoonBlox
 
 Sakinisha SteamVR sasa?</value>
   </data>
@@ -9001,13 +9001,13 @@ Sakinisha SteamVR sasa?</value>
     <value>Kulazimisha kiwango cha ubora cha FRM kunaweza kusababisha matatizo ya kuona katika baadhi ya michezo. Kitumie kwa tahadhari.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Tabia ya dirisha la Voidstrap</value>
+    <value>Tabia ya dirisha la MoonBlox</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Weka Voidstrap wazi baada ya kuanzisha Roblox</value>
+    <value>Weka MoonBlox wazi baada ya kuanzisha Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Fungua Voidstrap tena baada ya Roblox kufungwa</value>
+    <value>Fungua MoonBlox tena baada ya Roblox kufungwa</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Leseni ya GNU GPL 3.0</value>
@@ -9145,7 +9145,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Washa maoni haptic ya Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox na Voidstrap zinaweza kubatilisha maoni ya kidhibiti cha kila mmoja wakati zote zimewashwa.</value>
+    <value>Roblox na MoonBlox zinaweza kubatilisha maoni ya kidhibiti cha kila mmoja wakati zote zimewashwa.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Sanidi mtetemo wa kidhibiti na vichochezi vinavyobadilika.</value>
@@ -9163,7 +9163,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Huenda ikachukua muda mrefu kupakia</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Weka Voidstrap wazi wakati Roblox inapozinduliwa, ifungue tena kwenye ukurasa wa Nyumbani Roblox inapofunga, au fanya zote mbili.</value>
+    <value>Weka MoonBlox wazi wakati Roblox inapozinduliwa, ifungue tena kwenye ukurasa wa Nyumbani Roblox inapofunga, au fanya zote mbili.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Mkuu</value>
@@ -9382,7 +9382,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Bila kikomo</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Injini ya Utendaji wa Juu Voidstrap (Kupoteza Ubora Sifuri)</value>
+    <value>Injini ya Utendaji wa Juu MoonBlox (Kupoteza Ubora Sifuri)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Washa Injini ya Utendaji wa Juu</value>
@@ -9409,7 +9409,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Hutumia uakibishaji mara tatu wa kisanduku cha barua bila VSync na huwekea mipaka ya NVIDIA iliyotolewa kabla ya fremu kupanga foleni kwa fremu 1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Kipindi cha Voidstrap Linux na Onyesho</value>
+    <value>Kipindi cha MoonBlox Linux na Onyesho</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Kiambishi awali cha amri kama vile mangohud au gamemoderun kilichowekwa mbele ya Mocktail wakati wa kuzindua.</value>
@@ -9439,7 +9439,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Mara moja</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap haikumaliza kusakinisha mahali hapa.
+    <value>MoonBlox haikumaliza kusakinisha mahali hapa.
 
 {0}
 
@@ -9530,16 +9530,16 @@ Chagua folda tofauti na ujaribu tena.</value>
     <value>Sober haikuweza kuondolewa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Badili hadi Hali ya Eneo-kazi ili kuongeza Roblox na Voidstrap kwenye maktaba yako ya Steam, Steam inapaswa kufungwa kwa muda maktaba yake inaposasishwa.</value>
+    <value>Badili hadi Hali ya Eneo-kazi ili kuongeza Roblox na MoonBlox kwenye maktaba yako ya Steam, Steam inapaswa kufungwa kwa muda maktaba yake inaposasishwa.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Huongeza Roblox na Voidstrap kwenye maktaba yako ya Steam kwa kazi ya sanaa, ili zifunguke kutoka kwa Modi ya Mchezo kwenye SteamOS na Steam Deck.</value>
+    <value>Huongeza Roblox na MoonBlox kwenye maktaba yako ya Steam kwa kazi ya sanaa, ili zifunguke kutoka kwa Modi ya Mchezo kwenye SteamOS na Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Ufikiaji wa ufikiaji uko tayari. Snap Tap hubadilisha vitufe vilivyooanishwa pekee huku Roblox ikiwa imelenga.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Washa Voidstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Ufikivu. Rudi hapa na uwashe Snap Tap baada ya kutoa ufikiaji.</value>
+    <value>Washa MoonBlox katika Mipangilio ya Mfumo, Faragha na Usalama, Ufikivu. Rudi hapa na uwashe Snap Tap baada ya kutoa ufikiaji.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Toa idhini ya kufikia mara moja ili Snap Tap iweze kuchukua kibodi huku Roblox akiwa amelenga.</value>
@@ -9557,7 +9557,7 @@ Chagua folda tofauti na ujaribu tena.</value>
     <value>Hakuna kibodi iliyopatikana</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.NotAllowed" xml:space="preserve">
-    <value>Voidstrap bado haiwezi kutumia kibodi yako</value>
+    <value>MoonBlox bado haiwezi kutumia kibodi yako</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxQuestion" xml:space="preserve">
     <value>Ruhusu ufikiaji wa kibodi sasa? Nenosiri lako litaulizwa mara moja.</value>
@@ -9999,7 +9999,7 @@ Washa RiShade?</value>
     <value>Chagua picha ya mandharinyuma</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Chagua mahali pengine pa kusakinisha Voidstrap</value>
+    <value>Chagua mahali pengine pa kusakinisha MoonBlox</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Inapakia modi kutoka {0}</value>
@@ -10053,7 +10053,7 @@ Washa RiShade?</value>
     <value>Inahamisha</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Tafuta folda yako ya VoidstrapClient</value>
+    <value>Tafuta folda yako ya MoonBloxClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Chagua folda ya mradi wa Rojo</value>
@@ -10062,7 +10062,7 @@ Washa RiShade?</value>
     <value>Roblox inabaki na michoro yake yenyewe kwa sasa, kwa sababu Fast Flags zimezimwa au zinatumika kwa Roblox Studio pekee.</value>
   </data>
   <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Inaanzisha Voidstrap</value>
+    <value>Inaanzisha MoonBlox</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Chagua sauti maalum ya kufa</value>
@@ -10233,7 +10233,7 @@ Washa RiShade?</value>
     <value>ReShade hujiunga na hatua za uchoraji za Vulkan za Roblox na huchukua bafa ya kina pamoja na picha za swapchain, hivyo athari za kina hufanya kazi bila kugusa shader za Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap hupakua kifurushi rasmi cha shader za ReShade mara ya kwanza unapokiwasha. Chagua athari hapa chini, zitatumika Roblox itakapoanza tena. Ndani ya mchezo, bonyeza Home kufungua menyu ya ReShade na Scroll Lock kuwasha au kuzima athari.</value>
+    <value>MoonBlox hupakua kifurushi rasmi cha shader za ReShade mara ya kwanza unapokiwasha. Chagua athari hapa chini, zitatumika Roblox itakapoanza tena. Ndani ya mchezo, bonyeza Home kufungua menyu ya ReShade na Scroll Lock kuwasha au kuzima athari.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Kunasa kina</value>
@@ -10272,7 +10272,7 @@ Washa RiShade?</value>
     <value>Msukumo na mikopo</value>
   </data>
   <data name="Ui.About.Credits.Intro" xml:space="preserve">
-    <value>Voidstrap haingekuwapo bila miradi na watu walio hapa chini. Asanteni nyote.</value>
+    <value>MoonBlox haingekuwapo bila miradi na watu walio hapa chini. Asanteni nyote.</value>
   </data>
   <data name="Ui.About.Credits.Inspiration" xml:space="preserve">
     <value>Msukumo</value>
@@ -10311,7 +10311,7 @@ Washa RiShade?</value>
     <value>Na returnrqt, ambaye leseni yake imehifadhiwa.</value>
   </data>
   <data name="Ui.About.Credits.WpfUi" xml:space="preserve">
-    <value>Na lepoco, maktaba ya UI nyuma ya kila Voidstrap dirisha, inayotumiwa kupitia uma wetu wenyewe.</value>
+    <value>Na lepoco, maktaba ya UI nyuma ya kila MoonBlox dirisha, inayotumiwa kupitia uma wetu wenyewe.</value>
   </data>
   <data name="Ui.About.Credits.ReShade" xml:space="preserve">
     <value>Ifikapo crosire, muda wa utekelezaji wa shader RiShade huendeshwa.</value>
@@ -10353,10 +10353,10 @@ Washa RiShade?</value>
     <value>Vitendo vya akaunti</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Ondoa kutoka kwa Voidstrap</value>
+    <value>Ondoa kutoka kwa MoonBlox</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Hii inafuta kuingia kuhifadhiwa kutoka kwa Voidstrap. Akaunti yako ya Roblox haijabadilishwa.</value>
+    <value>Hii inafuta kuingia kuhifadhiwa kutoka kwa MoonBlox. Akaunti yako ya Roblox haijabadilishwa.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Shughuli</value>
@@ -10479,7 +10479,7 @@ Washa RiShade?</value>
     <value>Rudi kwenye menyu ya kizindua unapofunga</value>
   </data>
   <data name="Ui.Channel.CloseSettingsToLauncherMenu.Description" xml:space="preserve">
-    <value>Kufunga mipangilio kwa Funga au kitufe cha X kunakurudisha kwenye menyu ya kizindua cha Voidstrap badala ya kutoka.</value>
+    <value>Kufunga mipangilio kwa Funga au kitufe cha X kunakurudisha kwenye menyu ya kizindua cha MoonBlox badala ya kutoka.</value>
   </data>
   <data name="Ui.Controller.NoControllerAny" xml:space="preserve">
     <value>Hakuna kidhibiti cha DualSense au Xbox kinachopatikana. Unganisha kimoja na ufunge zana zingine za kidhibiti ikiwa kina shughuli.</value>
@@ -10542,13 +10542,13 @@ Washa RiShade?</value>
     <value>Kila kitu kiko tayari</value>
   </data>
   <data name="Installer.Done.Text" xml:space="preserve">
-    <value>Voidstrap imesakinishwa. Roblox itapakuliwa mara ya kwanza utakapoizindua.</value>
+    <value>MoonBlox imesakinishwa. Roblox itapakuliwa mara ya kwanza utakapoizindua.</value>
   </data>
   <data name="Installer.Install.Location.Caption" xml:space="preserve">
     <value>Roblox pia husakinishwa hapa.</value>
   </data>
   <data name="Installer.Install.DataLocation.Caption" xml:space="preserve">
-    <value>Voidstrap huhifadhi mipangilio na mods zake hapa.</value>
+    <value>MoonBlox huhifadhi mipangilio na mods zake hapa.</value>
   </data>
   <data name="Ui.Main.ToChoose" xml:space="preserve">
     <value>kuchagua</value>
@@ -10797,7 +10797,7 @@ Washa RiShade?</value>
     <value>Hitilafu imetokea kwenye RoReview, jaribu tena baada ya muda mfupi</value>
   </data>
   <data name="Ui.Session.RoReviewNeedsAccount" xml:space="preserve">
-    <value>Ingia kwenye akaunti yako ya Roblox katika Voidstrap ili kutumia RoReview</value>
+    <value>Ingia kwenye akaunti yako ya Roblox katika MoonBlox ili kutumia RoReview</value>
   </data>
   <data name="Ui.Session.DeleteReviewConfirm" xml:space="preserve">
     <value>Futa ukaguzi wako? Hili haliwezi kutenduliwa.</value>
@@ -11046,7 +11046,7 @@ Washa RiShade?</value>
     <value>Hakuna mtu wa kuonyesha hapa.</value>
   </data>
   <data name="Ui.Profile.SignIn" xml:space="preserve">
-    <value>Ingia kwenye Roblox katika Voidstrap ili kuona marafiki, beji na hali ya mtandaoni.</value>
+    <value>Ingia kwenye Roblox katika MoonBlox ili kuona marafiki, beji na hali ya mtandaoni.</value>
   </data>
   <data name="Ui.Profile.Incomplete" xml:space="preserve">
     <value>Baadhi ya sehemu za wasifu huu hazikuweza kupakiwa.</value>
@@ -11076,7 +11076,7 @@ Washa RiShade?</value>
     <value>Arifa za kujiunga zimewashwa</value>
   </data>
   <data name="Ui.JoinAlerts.Hint" xml:space="preserve">
-    <value>Pata arifa ya Voidstrap kila mtumiaji huyu anapojiunga na mchezo wowote. Hii hufanya kazi wakati Voidstrap au Roblox imefunguliwa, na tu ikiwa mtumiaji anashiriki nawe anachocheza.</value>
+    <value>Pata arifa ya MoonBlox kila mtumiaji huyu anapojiunga na mchezo wowote. Hii hufanya kazi wakati MoonBlox au Roblox imefunguliwa, na tu ikiwa mtumiaji anashiriki nawe anachocheza.</value>
   </data>
   <data name="Ui.JoinAlerts.Joined" xml:space="preserve">
     <value>Amejiunga na {0}</value>
@@ -11091,6 +11091,6 @@ Washa RiShade?</value>
     <value>{0} hayuko kwenye mchezo unaoweza kujiunga nao sasa hivi.</value>
   </data>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
-    <value>Arifa za Voidstrap zimezimwa. Ziwashe kwenye Mipangilio ili kupata arifa za kujiunga.</value>
+    <value>Arifa za MoonBlox zimezimwa. Ziwashe kwenye Mipangilio ili kupata arifa za kujiunga.</value>
   </data>
 </root>

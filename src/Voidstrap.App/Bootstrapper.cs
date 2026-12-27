@@ -30,7 +30,7 @@ public partial class Bootstrapper
 
     internal readonly record struct MatchmakerDispatchTarget(string Target, MatchmakerRewriteOutcome Outcome, string? Error);
 
-    private const string VersionOwnershipFileName = ".voidstrap-managed";
+    private const string VersionOwnershipFileName = ".moonblox-managed";
 
     private const string AppSettingsXml =
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Settings>\r\n\t<ContentFolder>content</ContentFolder>\r\n\t<BaseUrl>http://www.roblox.com</BaseUrl>\r\n</Settings>\r\n";
@@ -345,7 +345,7 @@ public partial class Bootstrapper
     {
         if (!string.IsNullOrEmpty(message) && message.Contains("{product}"))
         {
-            message = message.Replace("{product}", "Voidstrap");
+            message = message.Replace("{product}", "MoonBlox");
         }
         if (App.LaunchSettings.MatchmakerRejoinFlag.Active)
         {
@@ -597,11 +597,11 @@ public partial class Bootstrapper
         bool mutexExists = false;
         try
         {
-            if (Mutex.TryOpenExisting("Voidstrap-Bootstrapper", out Mutex? existing))
+            if (Mutex.TryOpenExisting("MoonBlox-Bootstrapper", out Mutex? existing))
             {
                 using (existing)
                 {
-                    App.Logger.WriteLine(LOG_IDENT, "Voidstrap-Bootstrapper mutex exists, waiting...");
+                    App.Logger.WriteLine(LOG_IDENT, "MoonBlox-Bootstrapper mutex exists, waiting...");
                     SetStatus(Strings.Bootstrapper_Status_WaitingOtherInstances);
                     mutexExists = true;
                 }
@@ -611,7 +611,7 @@ public partial class Bootstrapper
         {
             App.Logger.WriteLine(LOG_IDENT, $"Unexpected error checking mutex: {value}");
         }
-        await using AsyncMutex mutex = new(initiallyOwned: false, "Voidstrap-Bootstrapper");
+        await using AsyncMutex mutex = new(initiallyOwned: false, "MoonBlox-Bootstrapper");
         await mutex.AcquireAsync(_cancelTokenSource.Token);
         _mutex = mutex;
         if (mutexExists)
@@ -833,7 +833,7 @@ public partial class Bootstrapper
             SetStatus("Updating to v" + text2 + "...");
             if (await GithubUpdater.DownloadAndInstallUpdate(text))
             {
-                App.Logger.WriteLine(logIdent, "Update installed restarting Voidstrap...");
+                App.Logger.WriteLine(logIdent, "Update installed restarting MoonBlox...");
                 _cancelTokenSource.Cancel();
                 App.RestartApplication(App.LaunchSettings.Args);
                 return true;
@@ -1867,7 +1867,7 @@ public partial class Bootstrapper
         catch { }
         try
         {
-            App.Logger.WriteLine(LOG_IDENT, "Keeping Voidstrap in the background for the Studio session");
+            App.Logger.WriteLine(LOG_IDENT, "Keeping MoonBlox in the background for the Studio session");
             try
             {
                 Voidstrap.Integrations.Studio.StudioIntegration.Start();
@@ -1937,7 +1937,7 @@ public partial class Bootstrapper
         {
             App.Logger.WriteLine(
                 LOG_IDENT,
-                "Launch without Voidstrap is on, nothing keeps running after Roblox starts"
+                "Launch without MoonBlox is on, nothing keeps running after Roblox starts"
             );
             return Task.CompletedTask;
         }
@@ -2242,7 +2242,7 @@ public partial class Bootstrapper
         string reason = root switch
         {
             UnauthorizedAccessException =>
-                "Windows blocked access to the install folder. Check that antivirus or controlled folder access is not blocking Voidstrap, then try again.",
+                "Windows blocked access to the install folder. Check that antivirus or controlled folder access is not blocking MoonBlox, then try again.",
             IOException io when IsDiskFull(io) => "The drive ran out of space while unpacking Roblox.",
             IOException io => "A file could not be written: " + io.Message,
             HttpRequestException http => "Roblox could not be downloaded: " + http.Message,

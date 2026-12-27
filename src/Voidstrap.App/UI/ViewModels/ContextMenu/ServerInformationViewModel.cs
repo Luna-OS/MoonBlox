@@ -714,12 +714,12 @@ public class ServerInformationViewModel : NotifyPropertyChangedViewModel, IDispo
                 case FriendsInServerStatus.NotSignedIn:
                     Friends = [];
                     FriendsHeader = "Friends in this server";
-                    FriendsStatus = "Sign in to your Roblox account in Voidstrap to see which friends are here.";
+                    FriendsStatus = "Sign in to your Roblox account in MoonBlox to see which friends are here.";
                     break;
                 case FriendsInServerStatus.SignInExpired:
                     Friends = [];
                     FriendsHeader = "Friends in this server";
-                    FriendsStatus = "Your saved Roblox sign in has expired. Sign in again in Voidstrap to see which friends are here.";
+                    FriendsStatus = "Your saved Roblox sign in has expired. Sign in again in MoonBlox to see which friends are here.";
                     break;
                 case FriendsInServerStatus.NoFriends:
                     Friends = [];

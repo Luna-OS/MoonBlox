@@ -1238,7 +1238,7 @@ public class IntegrationsViewModel : NotifyPropertyChangedViewModel, IDisposable
         if (Voidstrap.Platform.Linux.LinuxSteamOS.Current.IsGameMode)
         {
             Frontend.ShowMessageBox(
-                "Switch to Desktop Mode first. Steam has to close for a moment while Voidstrap updates its library, and Game Mode cannot run without Steam.",
+                "Switch to Desktop Mode first. Steam has to close for a moment while MoonBlox updates its library, and Game Mode cannot run without Steam.",
                 MessageBoxImage.Information
             );
             return;
@@ -1247,7 +1247,7 @@ public class IntegrationsViewModel : NotifyPropertyChangedViewModel, IDisposable
         if (Voidstrap.Platform.Linux.LinuxSteamLibrary.IsSteamRunning())
         {
             MessageBoxResult answer = Frontend.ShowMessageBox(
-                "Steam has to close for a moment while Voidstrap adds Roblox and Voidstrap to your library. Close Steam now and open it again afterwards?",
+                "Steam has to close for a moment while MoonBlox adds Roblox and MoonBlox to your library. Close Steam now and open it again afterwards?",
                 MessageBoxImage.Question,
                 MessageBoxButton.YesNo
             );

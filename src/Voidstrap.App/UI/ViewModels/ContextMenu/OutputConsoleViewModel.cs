@@ -98,7 +98,7 @@ internal sealed class OutputConsoleViewModel : NotifyPropertyChangedViewModel, I
 
     private void Export()
     {
-        var dialog = new SaveFileDialog { Filter = "CSV file (*.csv)|*.csv", FileName = "Voidstrap Player Logs.csv" };
+        var dialog = new SaveFileDialog { Filter = "CSV file (*.csv)|*.csv", FileName = "MoonBlox Player Logs.csv" };
         if (dialog.ShowDialog() != true)
             return;
         try

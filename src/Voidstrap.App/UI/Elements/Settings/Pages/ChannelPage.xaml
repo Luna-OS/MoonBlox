@@ -89,7 +89,7 @@
           </Expander>
                     <StackPanel Orientation="Horizontal">
             <ui:Button Content="{resources:Loc Ui_Channel_FactoryReset}" Appearance="Danger" Margin="0,8,8,0" Icon="ArrowReset24" Click="ResetSettingsButton_Click" />
-            <ui:Button Content="{resources:Loc Ui_Channel_Donate}" Icon="Heart24" Margin="0,8,8,0" Click="DonateButton_Click" />
+            <ui:Button Content="{resources:Loc Ui_Main_SupportVoidstrap}" Icon="Heart24" Margin="0,8,8,0" Click="DonateButton_Click" />
             <ui:Button Content="{resources:Loc Ui_Bootstrapper_Logs}" Icon="DocumentText24" Margin="0,8,8,0" Click="LogsButton_Click" />
             <ui:Button Content="{resources:Loc Uninstaller_Uninstall}" Icon="Delete24" Margin="0,8,8,0" Click="UninstallButton_Click" />
           </StackPanel>

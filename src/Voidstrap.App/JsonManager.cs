@@ -90,13 +90,13 @@ public class JsonManager<T>
                 "cloud:" + ClassName,
                 ClassName + " is not available offline",
                 ClassName
-                    + " could not be read because its folder is synced to the cloud. Voidstrap is running on defaults for now and will not overwrite the saved copy. Make the folder always available on this device, then restart."
+                    + " could not be read because its folder is synced to the cloud. MoonBlox is running on defaults for now and will not overwrite the saved copy. Make the folder always available on this device, then restart."
             );
             if (alertFailure)
             {
                 Frontend.ShowMessageBox(
                     ClassName
-                        + " could not be read because its folder is synced to the cloud and the file is not available offline. Voidstrap is running on defaults for now and will not overwrite your saved copy. Make the Voidstrap folder always available on this device, then restart.",
+                        + " could not be read because its folder is synced to the cloud and the file is not available offline. MoonBlox is running on defaults for now and will not overwrite your saved copy. Make the MoonBlox folder always available on this device, then restart.",
                     MessageBoxImage.Exclamation
                 );
             }
@@ -314,7 +314,7 @@ public class JsonManager<T>
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine(identifier, "Changes saved by another Voidstrap process could not be merged: " + ex.Message);
+            App.Logger.WriteLine(identifier, "Changes saved by another MoonBlox process could not be merged: " + ex.Message);
             return [];
         }
     }
@@ -368,7 +368,7 @@ public class JsonManager<T>
             Interlocked.Increment(ref _revision);
             App.Logger.WriteLine(
                 identifier,
-                $"Kept {adopted.Count} change(s) another Voidstrap process saved: " + string.Join(", ", adopted.Take(12))
+                $"Kept {adopted.Count} change(s) another MoonBlox process saved: " + string.Join(", ", adopted.Take(12))
             );
         }
         return adopted;

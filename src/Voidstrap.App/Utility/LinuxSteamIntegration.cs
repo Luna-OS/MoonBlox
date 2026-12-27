@@ -11,8 +11,8 @@ namespace Voidstrap.Utility;
 internal static class LinuxSteamIntegration
 {
     private const string LOG_IDENT = "LinuxSteamIntegration";
-    public const string RobloxShortcutName = "Roblox (Voidstrap)";
-    public const string VoidstrapShortcutName = "Voidstrap";
+    public const string RobloxShortcutName = "Roblox (MoonBlox)";
+    public const string VoidstrapShortcutName = "MoonBlox";
     private static readonly TimeSpan SteamExitTimeout = TimeSpan.FromSeconds(30);
 
     public static bool IsSteamInstalled => Platform.UsesLinuxHost && LinuxSteamLibrary.FindSteamRoots().Count > 0;
@@ -27,7 +27,7 @@ internal static class LinuxSteamIntegration
         if (steamWasRunning)
         {
             if (!closeSteam)
-                return "Steam has to be closed while Voidstrap updates your library";
+                return "Steam has to be closed while MoonBlox updates your library";
             App.Logger?.WriteLine(LOG_IDENT, "Closing Steam so its library file can be updated");
             if (!await CloseSteamAsync(roots, cancellationToken).ConfigureAwait(false))
                 return "Steam did not close in time, close it yourself and try again";
@@ -49,7 +49,7 @@ internal static class LinuxSteamIntegration
         {
             App.Logger?.WriteException(LOG_IDENT, ex);
             summaries.Clear();
-            summaries.Add("Voidstrap could not update the Steam library: " + ex.Message);
+            summaries.Add("MoonBlox could not update the Steam library: " + ex.Message);
         }
         finally
         {

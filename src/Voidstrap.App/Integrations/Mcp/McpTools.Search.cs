@@ -200,7 +200,7 @@ public static partial class McpTools
                 if (errorsOnly && !MatchesErrorsFilter(line))
                     continue;
                 if (regex.Match(line).Success)
-                    Emit("Voidstrap log", line);
+                    Emit("MoonBlox log", line);
             }
         }
         if (source is "all" or "roblox" && hits < max && !string.IsNullOrWhiteSpace(Paths.RobloxLogs) && Directory.Exists(Paths.RobloxLogs))
@@ -321,7 +321,7 @@ public static partial class McpTools
         if (failures == 0)
             output.AppendLine("  none");
 
-        output.AppendLine("Error and warning lines in the Voidstrap log:");
+        output.AppendLine("Error and warning lines in the MoonBlox log:");
         int logErrors = 0;
         foreach (string line in App.Logger.History)
         {
@@ -345,7 +345,7 @@ public static partial class McpTools
         output.AppendLine("  " + logErrors + " total, showing the first 40");
 
         return found == 0
-            ? new McpToolResult("No hidden errors found anywhere. Voidstrap is clean.")
+            ? new McpToolResult("No hidden errors found anywhere. MoonBlox is clean.")
             : new McpToolResult(found + " finding(s):\n" + output.ToString().TrimEnd());
     }
 
@@ -532,7 +532,7 @@ public static partial class McpTools
                 )
             ?? Application.Current.Windows.OfType<Window>().FirstOrDefault(candidate => candidate.IsVisible);
         if (window == null)
-            return new McpToolResult("No visible Voidstrap window is open.", true);
+            return new McpToolResult("No visible MoonBlox window is open.", true);
         Point point = new(x, y);
         List<(FrameworkElement Element, Rect Bounds)> under = [];
         foreach (FrameworkElement element in WalkElements(window))
@@ -636,7 +636,7 @@ public static partial class McpTools
             }
         }
         return hits == 0
-            ? new McpToolResult("No file name or content matches " + query + " in the Voidstrap data, mods or plugin folders.")
+            ? new McpToolResult("No file name or content matches " + query + " in the MoonBlox data, mods or plugin folders.")
             : new McpToolResult(
                 hits + " match(es)" + (hits >= max ? ", stopped at the " + max + " limit" : "") + ":\n" + output.ToString().TrimEnd()
             );

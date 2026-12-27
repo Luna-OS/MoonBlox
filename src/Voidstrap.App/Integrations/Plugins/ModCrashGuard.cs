@@ -9,9 +9,9 @@ internal static class ModCrashGuard
         string? mod = FindMod(ex);
         if (mod == null)
             return false;
-        App.Logger.WriteLine(LogIdent, mod + ": contained an error that would have crashed Voidstrap");
+        App.Logger.WriteLine(LogIdent, mod + ": contained an error that would have crashed MoonBlox");
         App.Logger.WriteException(LogIdent, ex);
-        PluginHost.Problem(mod, "caused an error that would have crashed Voidstrap: " + ex.Message);
+        PluginHost.Problem(mod, "caused an error that would have crashed MoonBlox: " + ex.Message);
         return true;
     }
 
@@ -29,7 +29,7 @@ internal static class ModCrashGuard
                     return mod;
             }
             if (current.StackTrace?.Contains("Voidstrap.Integrations.Plugins.", StringComparison.Ordinal) == true)
-                return "Voidstrap mods";
+                return "MoonBlox mods";
         }
         return null;
     }
