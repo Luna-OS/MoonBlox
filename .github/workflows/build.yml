@@ -75,8 +75,7 @@ jobs:
           VERSION: ${{ steps.version.outputs.version }}
         run: |
           $publishDir = Join-Path $env:RUNNER_TEMP 'moonblox-publish'
-          $buildRoot = Join-Path $env:RUNNER_TEMP 'moonblox-build'
-          dotnet publish src/Voidstrap.App/Voidstrap.csproj -c Release -r win-x64 --self-contained false "-p:Version=$env:VERSION" "-p:VoidstrapLinuxPackagingRoot=$buildRoot/" -p:PublishProfile=FolderProfile -p:PublishReadyToRun=false -p:IncludeAllContentForSelfExtract=false -p:PublishSingleFile=true -p:UseAppHost=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -p:DebugSymbols=false -p:ContinuousIntegrationBuild=true -p:IncludeSourceRevisionInInformationalVersion=false -p:RestoreUseStaticGraphEvaluation=true -p:TreatWarningsAsErrors=true -p:EnableWindowsTargeting=true -o $publishDir
+          dotnet publish src/Voidstrap.App/Voidstrap.csproj -c Release -r win-x64 --self-contained false "-p:Version=$env:VERSION" -p:PublishProfile=FolderProfile -p:PublishReadyToRun=false -p:IncludeAllContentForSelfExtract=false -p:PublishSingleFile=true -p:UseAppHost=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -p:DebugSymbols=false -p:ContinuousIntegrationBuild=true -p:IncludeSourceRevisionInInformationalVersion=false -p:RestoreUseStaticGraphEvaluation=true -p:TreatWarningsAsErrors=true -p:EnableWindowsTargeting=true -o $publishDir
           if ($LASTEXITCODE -ne 0) { throw 'Die App konnte nicht gebaut werden.' }
           $exe = Join-Path $publishDir 'MoonBlox.exe'
           if (-not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw 'MoonBlox.exe fehlt.' }
