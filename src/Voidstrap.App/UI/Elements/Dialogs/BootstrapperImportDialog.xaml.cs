@@ -16,10 +16,14 @@ public partial class BootstrapperImportDialog : UserControl
     public BootstrapperImportDialog()
     {
         InitializeComponent();
+        VoidstrapCard.Tag = Voidstrap.Utility.VoidstrapInstallImport.Source;
+        VoidstrapTitle.Text = string.Format(Strings.Menu_Import_From, Voidstrap.Utility.VoidstrapInstallImport.Source);
         CorestrapTitle.Text = string.Format(Strings.Menu_Import_From, "Corestrap");
         FishstrapTitle.Text = string.Format(Strings.Menu_Import_From, "Fishstrap");
+        VoidstrapStatus.Text = Strings.Menu_Import_Checking;
         CorestrapStatus.Text = Strings.Menu_Import_Checking;
         FishstrapStatus.Text = Strings.Menu_Import_Checking;
+        _ = DetectAsync(Voidstrap.Utility.VoidstrapInstallImport.Source, VoidstrapStatus);
         _ = DetectAsync("Corestrap", CorestrapStatus);
         _ = DetectAsync("Fishstrap", FishstrapStatus);
     }

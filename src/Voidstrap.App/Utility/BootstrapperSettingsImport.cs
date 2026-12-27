@@ -16,7 +16,8 @@ internal sealed record BootstrapperImportPlan(
     Dictionary<string, object>? Flags,
     int Skipped,
     string SourceSettingsPath,
-    string SourceFlagsPath
+    string SourceFlagsPath,
+    string? SourceRoot = null
 );
 
 internal static class BootstrapperSettingsImport
@@ -99,7 +100,7 @@ internal static class BootstrapperSettingsImport
     public static async Task<string?> FindSettingsAsync(string source, CancellationToken token)
     {
         ValidateSource(source);
-        if (Platform.UsesLinuxHost)
+        if (Platform.UsesLinuxHost && source != VoidstrapInstallImport.Source)
             return await LinuxBootstrapperSources.FindSettingsAsync(source, token).ConfigureAwait(false);
         return FindSettings(source);
     }
@@ -135,6 +136,8 @@ internal static class BootstrapperSettingsImport
     public static string? FindSettings(string source)
     {
         ValidateSource(source);
+        if (source == VoidstrapInstallImport.Source)
+            return VoidstrapInstallImport.FindSettings();
         foreach (string folder in SourceFolders(source))
         {
             if (Platform.IsWindows)
@@ -164,6 +167,12 @@ internal static class BootstrapperSettingsImport
                 documentOptions: new JsonDocumentOptions { AllowTrailingCommas = true, CommentHandling = JsonCommentHandling.Skip }
             ) as JsonObject
             ?? throw new InvalidDataException("The source settings must be a JSON object");
+        if (source == VoidstrapInstallImport.Source)
+        {
+            JsonObject own = VoidstrapInstallImport.ReadSettings(original, token, out int ignored);
+            string ownFlags = VoidstrapInstallImport.FlagsPath(settingsPath);
+            return await FinishAsync(own, ignored, settingsPath, ownFlags, VoidstrapInstallImport.FindRoot(settingsPath), token).ConfigureAwait(false);
+        }
         JsonObject settings = new();
         int skipped = 0;
         foreach ((string name, JsonNode? value) in original)
@@ -295,13 +304,25 @@ internal static class BootstrapperSettingsImport
                 skipped++;
         }
 
-        Dictionary<string, object>? flags = null;
         string flagPath = Path.Combine(
             Path.GetDirectoryName(Path.GetFullPath(settingsPath))!,
             "Modifications",
             "ClientSettings",
             "ClientAppSettings.json"
         );
+        return await FinishAsync(settings, skipped, settingsPath, flagPath, null, token).ConfigureAwait(false);
+    }
+
+    private static async Task<BootstrapperImportPlan> FinishAsync(
+        JsonObject settings,
+        int skipped,
+        string settingsPath,
+        string flagPath,
+        string? sourceRoot,
+        CancellationToken token
+    )
+    {
+        Dictionary<string, object>? flags = null;
         string? flagText = null;
         try
         {
@@ -333,7 +354,7 @@ internal static class BootstrapperSettingsImport
         }
         if (settings.Count == 0 && (flags == null || flags.Count == 0))
             throw new InvalidDataException("No compatible settings were found");
-        return new(settings, flags, skipped, Path.GetFullPath(settingsPath), flagPath);
+        return new(settings, flags, skipped, Path.GetFullPath(settingsPath), flagPath, sourceRoot);
     }
 
     public static void Apply(BootstrapperImportPlan plan, JsonManager<AppSettings> settings, FastFlagManager flags)
@@ -349,7 +370,7 @@ internal static class BootstrapperSettingsImport
         Dictionary<string, object> previousFlags = flags.Prop;
         JsonObject merged = JsonSerializer.SerializeToNode(previous)!.AsObject();
         foreach ((string name, JsonNode? value) in plan.Settings)
-            merged[name] = value?.DeepClone();
+            merged[name] = plan.SourceRoot == null ? value?.DeepClone() : VoidstrapInstallImport.Relocate(value, plan.SourceRoot);
         AppSettings imported = merged.Deserialize<AppSettings>(JsonOptions.Tolerant)!;
         Dictionary<string, object> importedFlags = previousFlags.ToDictionary(
             pair => pair.Key,
@@ -358,6 +379,8 @@ internal static class BootstrapperSettingsImport
         if (plan.Flags != null)
             foreach ((string name, object value) in plan.Flags)
                 importedFlags[name] = value;
+        if (plan.SourceRoot != null)
+            VoidstrapInstallImport.CopyFiles(plan.SourceRoot);
         bool settingsSaved = false;
         try
         {
@@ -410,7 +433,7 @@ internal static class BootstrapperSettingsImport
 
     private static void ValidateSource(string source)
     {
-        if (source is not "Corestrap" and not "Bloxstrap" and not "Fishstrap")
-            throw new ArgumentException("Select Corestrap or Fishstrap", nameof(source));
+        if (source is not VoidstrapInstallImport.Source and not "Corestrap" and not "Bloxstrap" and not "Fishstrap")
+            throw new ArgumentException("Select one of the listed apps", nameof(source));
     }
 }
