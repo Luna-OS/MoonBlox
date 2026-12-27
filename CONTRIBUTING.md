@@ -1,32 +1,36 @@
-# Contributing to Voidstrap
+# Contributing to MoonBlox
 
-Thank you for contributing to Voidstrap. You can help by reporting a reproducible bug, improving a translation, correcting documentation, or submitting code. This guide explains what to include and how changes are reviewed.
+Thank you for contributing to MoonBlox. You can help by reporting a reproducible bug, improving a translation, correcting documentation, or submitting code. This guide explains what to include and how changes are reviewed.
 
 By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+MoonBlox is a fork of [Voidstrap](https://github.com/KloBraticc/Voidstrap). If a bug also happens there and is not about the moon look, report it to Voidstrap so everyone gets the fix.
+
+After changing text or merging Voidstrap, run `python3 tools/moon/rebrand.py`. The build checks it with `--check`.
+
 ## Reporting a bug
 
-1. Search the [existing issues](https://github.com/KloBraticc/Voidstrap/issues), including closed reports, for the same problem. If a matching report is open, add useful reproduction details there.
-2. Check whether the problem still occurs in the [latest release](https://github.com/KloBraticc/Voidstrap/releases/latest).
-3. Choose **Bug report** from the [issue forms](https://github.com/KloBraticc/Voidstrap/issues/new/choose).
-4. Include your Voidstrap version, operating system, steps to reproduce the problem, expected result, and actual result. Describe one problem per report.
+1. Search the [existing issues](https://github.com/Luna-OS/MoonBlox/issues), including closed reports, for the same problem. If a matching report is open, add useful reproduction details there.
+2. Check whether the problem still occurs in the [latest release](https://github.com/Luna-OS/MoonBlox/releases/latest).
+3. Choose **Bug report** from the [issue forms](https://github.com/Luna-OS/MoonBlox/issues/new/choose).
+4. Include your MoonBlox version, operating system, steps to reproduce the problem, expected result, and actual result. Describe one problem per report.
 5. Attach a relevant log, screenshot, or recording when available. Remove passwords, login cookies, access tokens, private server links, and other private information first.
 
-Voidstrap supports Windows, Linux, macOS, and Android. For Linux, include your distribution, package format, desktop session, and Roblox runtime when relevant. For macOS, include your macOS version and whether the Mac uses Intel or Apple silicon. For Android, include the app flavor (`play` or `direct`) and whether you use Shizuku, ADB, or root.
+MoonBlox supports Windows, Linux, macOS, and Android. For Linux, include your distribution, package format, desktop session, and Roblox runtime when relevant. For macOS, include your macOS version and whether the Mac uses Intel or Apple silicon. For Android, include the app flavor (`play` or `direct`) and whether you use Shizuku, ADB, or root.
 
-Windows logs normally live in `%LOCALAPPDATA%\Voidstrap\Logs`. Use the app's log-folder shortcut when available, especially if you chose a different installation folder. If you cannot obtain a log, explain that in the report; do not post credentials to make a report more complete.
+Windows logs normally live in `%LOCALAPPDATA%\MoonBlox\Logs`. Use the app's log-folder shortcut when available, especially if you chose a different installation folder. If you cannot obtain a log, explain that in the report; do not post credentials to make a report more complete.
 
-For setup questions or help using a feature, ask in the [Voidstrap Discord server](https://discord.gg/5tJBqBH8ck). Security reports use the private process below.
+The [Voidstrap wiki](https://wiki.voidstrapp.pages.dev) explains most features. Security reports use the private process below.
 
 ## Suggesting a feature
 
-Choose **Feature request** from the [issue forms](https://github.com/KloBraticc/Voidstrap/issues/new/choose). Explain the problem, who it affects, the behavior you want, and any workarounds you have tried. Screenshots or a short example can help.
+Choose **Feature request** from the [issue forms](https://github.com/Luna-OS/MoonBlox/issues/new/choose). Explain the problem, who it affects, the behavior you want, and any workarounds you have tried. Screenshots or a short example can help.
 
-Voidstrap does not accept features intended for cheating, exploitation, account theft, or bypassing Roblox's security. A feature request starts a discussion; it is not a promise that the feature will be implemented.
+MoonBlox does not accept features intended for cheating, exploitation, account theft, or bypassing Roblox's security. A feature request starts a discussion; it is not a promise that the feature will be implemented.
 
 ## Reporting a security problem
 
-Do not open a public issue for security problems. Follow the [security policy](SECURITY.md) to report them privately through GitHub or Discord.
+Do not open a public issue for security problems. Follow the [security policy](SECURITY.md) to report them privately through GitHub.
 
 ## Contributing code
 
@@ -82,7 +86,7 @@ Android app, from the `android` folder (on Windows, use `.\gradlew.bat`):
 For native archive changes, also run the affected Cargo tests. On Windows, use the MSVC target:
 
 ```powershell
-cargo test --manifest-path native/voidpkg/Cargo.toml --locked --target x86_64-pc-windows-msvc --target-dir "$env:TEMP\VoidstrapTests\voidpkg"
+cargo test --manifest-path native/voidpkg/Cargo.toml --locked --target x86_64-pc-windows-msvc --target-dir "$env:TEMP\MoonBloxTests\voidpkg"
 ```
 
 On Linux, omit the Windows target and place `--target-dir` outside the checkout.
@@ -109,17 +113,7 @@ On Linux, omit the Windows target and place `--target-dir` outside the checkout.
 
 The English source strings are in `src/Voidstrap.App/Resources/Strings.resx`. Translations are in the matching `Strings.<language>.resx` files beside it. Keep placeholders, line breaks, and file-filter patterns intact. Do not replace an existing translation with an empty value.
 
-When adding visible desktop text, add the resource property and all shipped translations in the same change. Use the localization binding so the text changes when the user switches languages. Maintainers synchronize accepted language changes with Crowdin.
-
-## Repository automation
-
-The **Community triage** workflow adds platform labels to issue forms and labels pull requests by the files they change. It uses repository metadata; it does not run code from a pull request.
-
-For a recognized bug or feature form with empty required sections, it posts one specific request for details. Later edits update that same comment. When those details are supplied, it resolves the request and removes the information label it added. Logs and screenshots remain optional. Freeform reports are left for human review.
-
-The bot does not post welcome messages, repeatedly remind people, close inactive issues, assign reviewers, approve changes, or merge pull requests. It also skips closed or locked reports. Maintainers can add `automation: off` to exclude an issue or pull request. Platform labels are managed automatically; unrelated labels and human comments are preserved.
-
-To inspect its decisions without changing an issue, maintainers can run **Community triage** from the repository's **Actions** tab and enter an issue or pull request number. Manual runs only produce a dry-run summary in the workflow log.
+When adding visible desktop text, add the resource property and all shipped translations in the same change. Use the localization binding so the text changes when the user switches languages.
 
 ## License
 
