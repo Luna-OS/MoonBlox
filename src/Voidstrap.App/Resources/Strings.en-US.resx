@@ -11409,4 +11409,19 @@ Enable RiShade?</value>
   <data name="Ui.JoinAlerts.NotificationsOff" xml:space="preserve">
     <value>MoonBlox notifications are turned off. Turn them on in Settings to get join alerts.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Closest server (Auto)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Zooms the settings pages like a browser. {0} for hotkey</value>
+  </data>
+  <data name="Ui.About.BasedOnVoidstrap" xml:space="preserve">
+    <value>Based on Voidstrap</value>
+  </data>
+  <data name="Ui.About.Credits.Voidstrap" xml:space="preserve">
+    <value>By Bratic and everyone who works on it. MoonBlox is a fork of it and keeps its license.</value>
+  </data>
+  <data name="Ui.About.LunaDescription" xml:space="preserve">
+    <value>Made MoonBlox and its moon look.</value>
+  </data>
 </root>

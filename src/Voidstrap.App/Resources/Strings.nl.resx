@@ -11413,4 +11413,10 @@ RiShade inschakelen?</value>
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Heeft MoonBlox en de maanstijl gemaakt.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Dichtstbijzijnde server (automatisch)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Zoomt de instellingenpagina's zoals in een browser. Sneltoets: {0}</value>
+  </data>
 </root>

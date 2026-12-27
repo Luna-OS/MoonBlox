@@ -11413,4 +11413,10 @@ Włączyć RiShade?</value>
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Autorka MoonBlox i jego księżycowego wyglądu.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Najbliższy serwer (automatycznie)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Powiększa strony ustawień jak w przeglądarce. Skrót: {0}</value>
+  </data>
 </root>

@@ -11411,4 +11411,10 @@ Activer RiShade ?</value>
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>A créé MoonBlox et son style lunaire.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Serveur le plus proche (auto)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Agrandit les pages de paramètres comme dans un navigateur. Raccourci : {0}</value>
+  </data>
 </root>

@@ -11413,4 +11413,10 @@ MoonBlox блокирует программы, другие папки и Ва�
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Создала MoonBlox и его лунный стиль.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Ближайший сервер (авто)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Масштабирует страницы настроек, как в браузере. Сочетание: {0}</value>
+  </data>
 </root>

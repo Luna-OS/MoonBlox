@@ -11412,4 +11412,10 @@ Ejemplo:
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Creó MoonBlox y su aspecto lunar.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Servidor más cercano (automático)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Amplía las páginas de ajustes como en un navegador. Atajo: {0}</value>
+  </data>
 </root>

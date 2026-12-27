@@ -11411,4 +11411,10 @@ Aktivera RiShade?</value>
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Har gjort MoonBlox och dess månstil.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Närmaste server (automatiskt)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Zoomar inställningssidorna som i en webbläsare. Kortkommando: {0}</value>
+  </data>
 </root>

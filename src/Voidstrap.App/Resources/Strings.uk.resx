@@ -11412,4 +11412,10 @@ MoonBlox блокує програми, інші папки та Ваш вхід
   <data name="Ui.About.LunaDescription" xml:space="preserve">
     <value>Створила MoonBlox і його місячний стиль.</value>
   </data>
+  <data name="Ui.Home.ClosestServerAuto" xml:space="preserve">
+    <value>Найближчий сервер (авто)</value>
+  </data>
+  <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
+    <value>Масштабує сторінки налаштувань, як у браузері. Сполучення: {0}</value>
+  </data>
 </root>
