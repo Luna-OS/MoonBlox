@@ -963,7 +963,7 @@ public partial class MusicPlayerViewModel : INotifyPropertyChanged, IDisposable
                 return;
             }
             _showRpcConnectedMessage = !isAutoReconnect;
-            _rpcClient = Voidstrap.Integrations.DiscordIpc.CreateClient("1375529225230094507", pipe);
+            _rpcClient = Voidstrap.Integrations.DiscordIpc.CreateClient(App.DiscordApplicationId, pipe);
             _rpcClient.OnReady += RpcClient_OnReady;
             _rpcClient.OnError += RpcClient_OnError;
             _rpcClient.Initialize();
