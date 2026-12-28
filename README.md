@@ -13,6 +13,8 @@
 - **Eigenes Icon**: Mondsichel mit Block, in allen Größen.
 - **Umzug aus Voidstrap**: MoonBlox übernimmt Einstellungen, FastFlags, Mods, Themes und Hintergründe aus einem vorhandenen Voidstrap. Voidstrap selbst bleibt unverändert, vorhandene Dateien werden nicht überschrieben. Konten werden nicht mitkopiert, da meldest du dich neu an.
 - **Läuft neben Voidstrap**: eigener Ordner, eigener Eintrag unter „Apps“, eigene Updates aus diesem Repository. Roblox-Links öffnet der Launcher, der zuletzt eingerichtet wurde.
+- **Testspiele**: Eigener Tab in der Bibliothek mit den noch nicht öffentlichen Spielen, die du testen darfst.
+- **Eigene Mods**: Spielnotizen, Pausen-Erinnerung und Robux-Rechner, mit einem Klick installiert unter **MoonBlox Mods → Von MoonBlox**.
 - **Eigene Neuigkeiten**: Die News-Seite liest [`assets/news/feed.json`](assets/news/feed.json).
 
 Alles andere kommt von Voidstrap 2.0: FastFlag-Editor, Mods, Kontoverwaltung, Avatar-Editor, Servervorschau, Discord-Status und mehr.
