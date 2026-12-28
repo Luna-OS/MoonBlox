@@ -1,0 +1,7 @@
+{
+  "name": "moon-notes",
+  "version": "1.0.0",
+  "description": "Keeps codes, tasks and bugs for every game you play and reminds you when you join",
+  "network": ["games.roblox.com"],
+  "tags": ["tools", "utility", "games"]
+}

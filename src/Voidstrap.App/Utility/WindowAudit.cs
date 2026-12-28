@@ -172,6 +172,7 @@ internal static class WindowAudit
         AuditLogRegressions();
         AuditModReload();
         AuditModMedia();
+        AuditMoonMods();
         AuditLinuxWindowModes();
         try
         {
@@ -193,6 +194,7 @@ internal static class WindowAudit
         AuditRosemaryAccountStorage();
         AuditLaunchAccountSelector();
         AuditLibraryLoading();
+        AuditTestGames();
         AuditTextFlowScenarios();
         AuditProgressMarquee();
         PrepareFixtures();
@@ -1073,6 +1075,45 @@ internal static class WindowAudit
         }
     }
 
+    private static void AuditTestGames()
+    {
+        bool links =
+            Integrations.RobloxTestGames.ReadLink("https://www.roblox.com/games/1818/Crossroads").Places.Contains(1818)
+            && Integrations.RobloxTestGames.ReadLink("1818").Places.Contains(1818)
+            && Integrations.RobloxTestGames.TryReadShareLink("https://www.roblox.com/share?code=1&type=Server", out _, out _)
+            && !Integrations.RobloxTestGames.TryReadShareLink("https://example.com/share?code=1&type=Server", out _, out _);
+        Voidstrap.UI.Elements.Controls.LibraryTestGamesControl view = new();
+        Window window = new()
+        {
+            Width = 900,
+            Height = 500,
+            ShowInTaskbar = false,
+            Content = view,
+        };
+        window.Show();
+        Pump();
+        Integrations.RobloxTestGames.TestGame game = new()
+        {
+            UniverseId = 1,
+            PlaceId = 1818,
+            Name = "Audit test game",
+            CreatorName = "Audit group",
+            Updated = DateTime.UtcNow,
+        };
+        view.Show(new Integrations.RobloxTestGames.ScanResult([game], true, true));
+        Pump();
+        bool listed = view.GamesList.Items.Count == 1 && view.StatusText.Visibility == Visibility.Collapsed;
+        view.Show(new Integrations.RobloxTestGames.ScanResult([], false, true));
+        Pump();
+        bool signedOut = view.GamesList.Items.Count == 0 && view.StatusText.Text == Strings.Library_TestGames_SignIn;
+        window.Close();
+        Emit(
+            links && listed && signedOut
+                ? "test games audit: PASS, links are read and the list follows the account"
+                : $"test games audit: FAIL, links={links} listed={listed} signedOut={signedOut}"
+        );
+    }
+
     private static void AuditOwnedDialogs()
     {
         Window owner = new()
@@ -1457,6 +1498,7 @@ internal static class WindowAudit
 				  on('session.start', ($, e, next) => { $.state.set('starts', ($.state.get('starts') || 0) + 1); return next(e); });
 				  on('ui.render', { component: 'Widget', requestId: 'probe' }, $ => h('Canvas', { hitTestVisible: false },
 				    h('Text', { text: String($.state.get('position') || 0), left: $.state.get('position') || 0, tooltip: String(++renders) })));
+				  on('ui.render', { component: 'Page', requestId: 'probe' }, $ => h('Button', { onClick: () => $.state.set('presses', ($.state.get('presses') || 0) + 1) }));
 				};
 				"""
             );
@@ -1540,6 +1582,19 @@ internal static class WindowAudit
             {
                 surface.Close();
             }
+            string? DrawButton() =>
+                Integrations.Plugins.PluginHost.RenderCustomPage("runtime-probe", "probe")?["props"]?["onClick"]?["$handler"]?.ToString();
+            string? shown = DrawButton();
+            DrawButton();
+            Integrations.Plugins.PluginHost.InvokeHandler(shown ?? "", null);
+            string? replacedPresses = Integrations.Plugins.PluginHost.GetState("runtime-probe", "presses");
+            DrawButton();
+            Integrations.Plugins.PluginHost.InvokeHandler(shown ?? "", null);
+            Emit(
+                replacedPresses == "1" && Integrations.Plugins.PluginHost.GetState("runtime-probe", "presses") == "1"
+                    ? "mod click audit: PASS, a click still counts while the next drawing is on its way"
+                    : "mod click audit: FAIL, a redraw lost a click or kept old handlers"
+            );
             System.IO.File.AppendAllText(module, "\n");
             Reload();
             Emit(
@@ -1586,6 +1641,52 @@ internal static class WindowAudit
             Integrations.Plugins.PluginHost.Shutdown();
             pluginsPath.SetValue(null, plugins);
             App.Settings.Prop.PluginConsent = consent;
+            if (System.IO.Directory.Exists(root))
+                System.IO.Directory.Delete(root, true);
+        }
+    }
+
+    private static void AuditMoonMods()
+    {
+        string root = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "VoidstrapMoonMods_" + Guid.NewGuid().ToString("N"));
+        string plugins = Paths.Plugins;
+        PropertyInfo pluginsPath = typeof(Paths).GetProperty(nameof(Paths.Plugins))!;
+        try
+        {
+            pluginsPath.SetValue(null, System.IO.Path.Combine(root, "AppMods"));
+            foreach (Integrations.Plugins.MoonMods.MoonMod mod in Integrations.Plugins.MoonMods.All)
+            {
+                bool absent = Integrations.Plugins.MoonMods.GetState(mod) == Integrations.Plugins.ModLibrary.InstallState.NotInstalled;
+                Integrations.Plugins.MoonMods.Install(mod);
+                bool installed = Integrations.Plugins.MoonMods.GetState(mod) == Integrations.Plugins.ModLibrary.InstallState.Installed;
+                string folder = System.IO.Path.Combine(Paths.Plugins, mod.Name);
+                using System.IO.StringWriter output = new();
+                bool loads = Integrations.Plugins.ModTools.Validate(folder, output) == 0;
+                bool tested = Integrations.Plugins.ModTools.Test(folder, output) == 0;
+                bool described = mod.Title.Length > 0 && mod.Description.Length > 0;
+                Emit(
+                    absent && installed && loads && tested && described
+                        ? "included mod audit: PASS, " + mod.Name + " installs, loads and passes its tests"
+                        : $"included mod audit: FAIL, {mod.Name} absent={absent} installed={installed} described={described} {output}"
+                );
+            }
+            Integrations.Plugins.PluginStore settings = new("store-probe");
+            Integrations.Plugins.PluginStore session = new("store-probe");
+            settings.Set("first", "1");
+            session.Set("second", "2");
+            settings.Set("third", "3");
+            bool shared = settings.Get("second") == "2" && session.Get("first") == "1" && session.Get("third") == "3";
+            session.Remove("first");
+            shared &= settings.Get("first") == null && settings.Keys().Count == 2;
+            Emit(
+                shared
+                    ? "mod store audit: PASS, the settings window and a running session keep each other's data"
+                    : "mod store audit: FAIL, one process overwrote the data of another"
+            );
+        }
+        finally
+        {
+            pluginsPath.SetValue(null, plugins);
             if (System.IO.Directory.Exists(root))
                 System.IO.Directory.Delete(root, true);
         }
@@ -9801,6 +9902,16 @@ internal static class WindowAudit
                     CursorManager.ClearImage(CursorSlot.ShiftLock);
                     return written ? "shift lock image written and cleared" : null;
                 }
+            );
+            AuditModStep(
+                "mods cursor format",
+                () =>
+                    Voidstrap.Models.SettingTasks.CursorPresetTask
+                        .CreateMap()
+                        .Values.SelectMany(static files => files)
+                        .All(static file => CursorManager.IsRgbaPng(CursorManager.RenderForMods(Voidstrap.Resource.Get(file.Value), file.Key)))
+                        ? "every built in cursor is written as an RGBA image"
+                        : null
             );
             AuditModStep(
                 "mods cursor sets",

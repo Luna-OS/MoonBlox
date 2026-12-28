@@ -339,9 +339,10 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<EmbeddedResource Visible="false" Include="..\Voidstrap.App\Resources\**\*" Exclude="..\Voidstrap.App\Resources\**\*.cs;..\Voidstrap.App\Resources\**\*.ico;..\Voidstrap.App\Resources\**\*.jpg;..\Voidstrap.App\Resources\**\*.png;..\Voidstrap.App\Resources\Fonts\Montserrat-*.ttf;..\Voidstrap.App\Resources\Fonts\NotoSansThai-*.ttf;..\Voidstrap.App\Resources\Fonts\Rubik-*.ttf">
+		<EmbeddedResource Visible="false" Include="..\Voidstrap.App\Resources\**\*" Exclude="..\Voidstrap.App\Resources\**\*.cs;..\Voidstrap.App\Resources\**\*.ico;..\Voidstrap.App\Resources\**\*.jpg;..\Voidstrap.App\Resources\**\*.png;..\Voidstrap.App\Resources\Fonts\Montserrat-*.ttf;..\Voidstrap.App\Resources\Fonts\NotoSansThai-*.ttf;..\Voidstrap.App\Resources\Fonts\Rubik-*.ttf;..\Voidstrap.App\Resources\MoonMods\**\*">
 			<Link>Resources\%(RecursiveDir)%(Filename)%(Extension)</Link>
 		</EmbeddedResource>
+		<EmbeddedResource Visible="false" Include="..\Voidstrap.App\Resources\MoonMods\**\*" LogicalName="MoonMods/%(RecursiveDir)%(Filename)%(Extension)" />
 		<EmbeddedResource Visible="false" Include="..\Voidstrap.App\Resources\Mods\Cursor\**\*.png">
 			<Link>Resources\Mods\Cursor\%(RecursiveDir)%(Filename)%(Extension)</Link>
 		</EmbeddedResource>

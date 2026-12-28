@@ -11345,4 +11345,67 @@ Enable RiShade?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Zooms the settings pages like a browser. {0} for hotkey</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Test games</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Games that are not public yet and that your Roblox account can already play. MoonBlox checks your communities, favorites, played games and Roblox notifications.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>A game is missing? Paste its link or PlaceId here</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Add game</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Looking for test games. This can take a moment.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>No test games found. If someone invited you, paste the link to the game above.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Sign in to Roblox in MoonBlox to see your test games.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox did not answer every request, so some games may be missing. Try again in a minute.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox did not answer. Try again in a moment.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} is now in your list.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} is already public, so it does not belong in this list.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Your account cannot play {0} yet. It will show up here once you have access.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Made by MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>From the community</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>Update &quot;{0}&quot;? Changes you made to its files are replaced, what you saved in it stays.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Game notes</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Codes, tasks and bugs for every game. Tells you when you join a game with open entries.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Break reminder</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Reminds you to take a break while you play. Can also ask before Roblox starts late at night.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robux calculator</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Shows what is left after the Roblox fee, which price you need and how to split it with a team.</value>
+  </data>
 </root>

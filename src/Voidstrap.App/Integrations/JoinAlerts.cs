@@ -202,7 +202,7 @@ internal static class JoinAlerts
         App.Logger.WriteLine(LOG_IDENT, joined.Count.ToString(CultureInfo.InvariantCulture) + " watched user(s) joined an experience");
     }
 
-    private static async Task ShowOnScreenAsync(SessionNote note)
+    internal static async Task ShowOnScreenAsync(SessionNote note)
     {
         const string LOG_IDENT = "JoinAlerts::ShowOnScreenAsync";
         if (!App.Settings.Prop.NotificationWindowShow)

@@ -339,6 +339,7 @@
     app: {
       readonly version: string;
       readonly platform: 'windows' | 'linux' | 'macos';
+      readonly language: string;
       texts(): Record<string, string>;
       icons(): string[];
       setText(target: string, text: string): string;

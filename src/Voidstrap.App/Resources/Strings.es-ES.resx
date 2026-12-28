@@ -11418,4 +11418,67 @@ Ejemplo:
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Amplía las páginas de ajustes como en un navegador. Atajo: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Juegos de prueba</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Juegos que aún no son públicos y que tu cuenta de Roblox ya puede jugar. MoonBlox revisa tus comunidades, favoritos, juegos jugados y notificaciones de Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>¿Falta un juego? Pega aquí su enlace o PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Añadir juego</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Buscando juegos de prueba. Puede tardar un momento.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>No se han encontrado juegos de prueba. Si alguien te ha invitado, pega arriba el enlace del juego.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Inicia sesión en Roblox en MoonBlox para ver tus juegos de prueba.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox no respondió a todas las solicitudes, por lo que pueden faltar juegos. Inténtalo de nuevo en un minuto.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox no respondió. Inténtalo de nuevo en un momento.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} ya está en tu lista.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} ya es público, así que no pertenece a esta lista.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Tu cuenta aún no puede jugar a {0}. Aparecerá aquí cuando tengas acceso.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>De MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>De la comunidad</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>¿Actualizar &quot;{0}&quot;? Se reemplazan los cambios que hiciste en sus archivos, lo que guardaste se conserva.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Notas de juego</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Códigos, tareas y errores de cada juego. Te avisa cuando entras en un juego con entradas abiertas.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Recordatorio de descanso</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Te recuerda hacer una pausa mientras juegas. También puede preguntar antes de abrir Roblox a altas horas de la noche.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Calculadora de Robux</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Muestra lo que queda tras la comisión de Roblox, qué precio necesitas y cómo repartirlo en equipo.</value>
+  </data>
 </root>

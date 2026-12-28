@@ -1,7 +1,7 @@
 ﻿<Project>
 
 	<PropertyGroup>
-		<VoidstrapVersion>2.0.0.0</VoidstrapVersion>
+		<VoidstrapVersion>2.0.0.1</VoidstrapVersion>
 	</PropertyGroup>
 
 	<PropertyGroup>

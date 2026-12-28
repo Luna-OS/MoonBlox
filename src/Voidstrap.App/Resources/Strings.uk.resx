@@ -11418,4 +11418,67 @@ MoonBlox блокує програми, інші папки та Ваш вхід
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Масштабує сторінки налаштувань, як у браузері. Сполучення: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Тестові ігри</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Ігри, які ще не опубліковані, але вже доступні вашому акаунту Roblox. MoonBlox перевіряє ваші спільноти, обране, зіграні ігри та сповіщення Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Бракує гри? Вставте сюди посилання або PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Додати гру</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Пошук тестових ігор. Це може тривати деякий час.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Тестових ігор не знайдено. Якщо вас хтось запросив, вставте посилання на гру вище.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Увійдіть у Roblox у MoonBlox, щоб побачити свої тестові ігри.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox відповів не на всі запити, тому деяких ігор може бракувати. Спробуйте ще раз за хвилину.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox не відповів. Спробуйте ще раз трохи згодом.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} тепер у вашому списку.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} уже у відкритому доступі, тому не належить до цього списку.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Ваш акаунт поки не може грати в {0}. Гра з’явиться тут, щойно ви отримаєте доступ.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Від MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Від спільноти</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>Оновити &quot;{0}&quot;? Ваші зміни у файлах буде замінено, збережені записи залишаться.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Нотатки до ігор</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Коди, завдання та помилки для кожної гри. Повідомляє, коли ви заходите в гру з відкритими записами.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Нагадування про перерву</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Нагадує зробити перерву під час гри. Може також запитати перед запуском Roblox пізно вночі.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Калькулятор Robux</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Показує, скільки лишається після комісії Roblox, яка ціна потрібна та як поділити її в команді.</value>
+  </data>
 </root>

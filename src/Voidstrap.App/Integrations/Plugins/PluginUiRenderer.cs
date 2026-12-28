@@ -58,6 +58,12 @@ internal static class PluginUiRenderer
         }
     }
 
+    public static async Task WaitForReleaseAsync(UIElement surface)
+    {
+        while (Mouse.Captured is Visual captured && surface.IsAncestorOf(captured))
+            await Task.Delay(15);
+    }
+
     public static void FlushPendingInputs()
     {
         foreach (Wpf.Ui.Controls.TextBox input in LiveInputs.ToArray())

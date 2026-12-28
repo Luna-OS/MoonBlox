@@ -42,6 +42,7 @@ public static partial class PluginHost
 			    app: Object.freeze({
 			      version: host.version,
 			      platform: host.platform,
+			      language: host.language,
 			      texts: () => parse(host.appTextList()),
 			      icons: () => parse(host.appIconList()),
 			      setText: (target, text) => host.appTextSet(String(target), text === undefined || text === null ? '' : String(text)),
@@ -236,6 +237,8 @@ public static partial class PluginHost
 
         private int _handlerCounter;
 
+        private readonly Dictionary<string, int> _drawnBefore = new(StringComparer.Ordinal);
+
         private int _timerCounter;
 
         private int _pending;
@@ -367,6 +370,7 @@ public static partial class PluginHost
             JsObject host = new(_engine);
             host.Set("version", App.Version);
             host.Set("platform", Voidstrap.Utility.Platform.IsWindows ? "windows" : Voidstrap.Utility.Platform.IsMacOS ? "macos" : "linux");
+            host.Set("language", _sandbox ? "en" : Locale.CurrentCulture.TwoLetterISOLanguageName);
             host.Set("modName", Name);
             host.Set("modVersion", Manifest.Version);
             host.Set(
@@ -412,8 +416,13 @@ public static partial class PluginHost
                     "toast",
                     a =>
                     {
-                        if (!_sandbox)
-                            Voidstrap.Utility.AppNotifications.RecordInfo("mod." + Name, Arg(a, 0), Arg(a, 1));
+                        if (_sandbox)
+                            return JsValue.Undefined;
+                        string title = Arg(a, 0);
+                        string text = Arg(a, 1);
+                        Voidstrap.Utility.AppNotifications.RecordInfo("mod." + Name, title, text);
+                        if (App.LaunchSettings.WatcherFlag.Active)
+                            _ = JoinAlerts.ShowOnScreenAsync(new SessionNote { Title = title, Text = text });
                         return JsValue.Undefined;
                     }
                 )
@@ -1769,8 +1778,11 @@ public static partial class PluginHost
                 if (scope != null)
                 {
                     string prefix = Name + "|" + scope + "|";
+                    int replaced = _drawnBefore.GetValueOrDefault(scope);
                     foreach (string key in _handlers.Keys.Where(key => key.StartsWith(prefix, StringComparison.Ordinal)).ToList())
-                        _handlers.Remove(key);
+                        if (!int.TryParse(key.AsSpan(prefix.Length), out int number) || number <= replaced)
+                            _handlers.Remove(key);
+                    _drawnBefore[scope] = _handlerCounter;
                 }
                 ClrFunction nextFunction = new(
                     _engine,

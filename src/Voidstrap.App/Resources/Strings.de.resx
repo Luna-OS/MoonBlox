@@ -2761,13 +2761,13 @@ Gib den unten angezeigten Satz genau ein, um diese Einschränkungen zu akzeptier
     <value>Eigene Mauszeiger-Sets</value>
   </data>
   <data name="Ui.Mods.CustomCursorSize" xml:space="preserve">
-    <value>Cursor size</value>
+    <value>Mauszeigergröße</value>
   </data>
   <data name="Ui.Mods.CustomCursorSizeDescription" xml:space="preserve">
     <value>Wähle, wie groß der Mauszeiger ist. Standard sind 64 px.</value>
   </data>
   <data name="Ui.Mods.CustomCursorSizeDefault" xml:space="preserve">
-    <value>Default: 64 px</value>
+    <value>Standard: 64 px</value>
   </data>
   <data name="Ui.Mods.CustomCursorPreviewEmpty" xml:space="preserve">
     <value>Wähle einen Zeigerstil oder ein eigenes Bild, um die Vorschau zu sehen.</value>
@@ -11647,5 +11647,68 @@ RiShade aktivieren?</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Vergrößert die Einstellungen wie im Browser. Tastenkürzel: {0}</value>
+  </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Testspiele</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Spiele, die noch nicht öffentlich sind und die dein Roblox-Konto schon spielen darf. MoonBlox schaut dafür in deine Gruppen, Favoriten, gespielten Spiele und Roblox-Benachrichtigungen.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Fehlt ein Spiel? Füge hier den Link oder die PlaceId ein</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Spiel hinzufügen</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Testspiele werden gesucht. Das kann einen Moment dauern.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Keine Testspiele gefunden. Wenn dich jemand eingeladen hat, füge oben den Link zum Spiel ein.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Melde dich in MoonBlox bei Roblox an, um deine Testspiele zu sehen.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox hat nicht auf alle Anfragen geantwortet, daher können Spiele fehlen. Versuche es in einer Minute noch einmal.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox hat nicht geantwortet. Versuche es gleich noch einmal.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} steht jetzt in deiner Liste.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} ist schon öffentlich und gehört deshalb nicht in diese Liste.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Dein Konto darf {0} noch nicht spielen. Sobald du Zugriff hast, erscheint es hier.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Von MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Aus der Community</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>&quot;{0}&quot; aktualisieren? Änderungen an den Dateien des Mods werden ersetzt, deine gespeicherten Einträge bleiben.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Spielnotizen</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Codes, Aufgaben und Bugs zu jedem Spiel. Meldet sich, wenn du einem Spiel mit offenen Einträgen beitrittst.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Pausen-Erinnerung</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Erinnert dich beim Spielen an eine Pause. Fragt auf Wunsch auch nach, bevor Roblox spät abends startet.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robux-Rechner</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Zeigt, was nach der Roblox-Gebühr übrig bleibt, welchen Preis du brauchst und wie du im Team teilst.</value>
   </data>
 </root>

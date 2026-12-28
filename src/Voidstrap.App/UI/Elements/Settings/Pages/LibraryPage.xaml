@@ -1039,6 +1039,15 @@
       </TabItem.Header>
       <controls:LibraryGamesControl x:Name="GamesView" Margin="12,10,6,0" />
     </TabItem>
+    <TabItem x:Name="TestGamesTab">
+      <TabItem.Header>
+        <StackPanel Orientation="Horizontal">
+          <ui:SymbolIcon Margin="0,0,6,0" VerticalAlignment="Center" Symbol="Beaker24" />
+          <TextBlock VerticalAlignment="Center" Text="{resources:Loc Library_TestGames_Title}" />
+        </StackPanel>
+      </TabItem.Header>
+      <controls:LibraryTestGamesControl x:Name="TestGamesView" Margin="12,10,6,0" />
+    </TabItem>
     <TabItem x:Name="CommunityTab">
       <TabItem.Header>
         <StackPanel Orientation="Horizontal">

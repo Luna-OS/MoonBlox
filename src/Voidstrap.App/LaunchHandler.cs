@@ -570,6 +570,7 @@ public static class LaunchHandler
             if (launch["cancel"] is System.Text.Json.Nodes.JsonValue cancel && cancel.TryGetValue(out bool cancelled) && cancelled)
             {
                 App.Logger.WriteLine("LaunchHandler::LaunchRoblox", "A plugin cancelled the Roblox launch");
+                EndCancelledLaunch();
                 return;
             }
             if (launch["args"] is System.Text.Json.Nodes.JsonValue args && args.TryGetValue(out string? rewritten) && rewritten != null)
@@ -732,6 +733,19 @@ public static class LaunchHandler
             );
         bootstrapperDialog?.ShowBootstrapper();
         App.Logger.WriteLine("LaunchHandler::LaunchRoblox", "Exiting");
+    }
+
+    private static void EndCancelledLaunch()
+    {
+        if (PortableSessionActive || Volatile.Read(ref _residentActive) != 0)
+            return;
+        if (
+            Application.Current is { Dispatcher.HasShutdownStarted: false } application
+            && application.Dispatcher.Invoke(() => application.Windows.OfType<UI.Elements.Settings.MainWindow>().Any())
+        )
+            return;
+        Watcher.ReopenHomeIfEnabled("Roblox launch cancelled");
+        App.SoftTerminate(ErrorCode.ERROR_CANCELLED);
     }
 
     internal static bool ShouldKeepCurrentSettingsWindow()

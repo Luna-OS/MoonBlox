@@ -673,6 +673,8 @@ internal sealed class PluginStore
             File.Delete(path);
     }
 
+    private static readonly TimeSpan LockTimeout = TimeSpan.FromSeconds(1);
+
     public IReadOnlyList<string> Keys()
     {
         lock (_gate)
@@ -683,11 +685,10 @@ internal sealed class PluginStore
     {
         lock (_gate)
         {
-            if (!Values().Remove(key))
-                return;
-            Directory.CreateDirectory(Path.GetDirectoryName(_path)!);
-            File.WriteAllText(_path + ".tmp", Values().ToJsonString());
-            File.Move(_path + ".tmp", _path, true);
+            using Voidstrap.Utility.InterProcessLock shared = new(_lockName, LockTimeout);
+            JsonObject values = Load();
+            if (values.Remove(key))
+                Save(values.ToJsonString());
         }
     }
 
@@ -697,18 +698,49 @@ internal sealed class PluginStore
 
     private readonly string _path;
 
+    private readonly string _lockName;
+
     private JsonObject? _values;
+
+    private (DateTime Written, long Length) _stamp;
 
     public PluginStore(string plugin)
     {
         string parent = Path.GetDirectoryName(Paths.Plugins) ?? Paths.Plugins;
         _path = Path.Combine(parent, "AppModData", plugin + ".json");
+        _lockName = "ModStore-" + plugin;
+    }
+
+    private (DateTime Written, long Length) ReadStamp()
+    {
+        FileInfo file = new(_path);
+        return file.Exists ? (file.LastWriteTimeUtc, file.Length) : default;
+    }
+
+    private void Save(string text)
+    {
+        Directory.CreateDirectory(Path.GetDirectoryName(_path)!);
+        string temporary = _path + ".tmp";
+        File.WriteAllText(temporary, text);
+        File.Move(temporary, _path, true);
+        _stamp = ReadStamp();
     }
 
     private JsonObject Values()
     {
-        if (_values != null)
+        if (_values != null && ReadStamp() == _stamp)
             return _values;
+        using Voidstrap.Utility.InterProcessLock shared = new(_lockName, LockTimeout);
+        return Load();
+    }
+
+    private JsonObject Load()
+    {
+        (DateTime Written, long Length) stamp = ReadStamp();
+        if (_values != null && stamp == _stamp)
+            return _values;
+        _values = null;
+        _stamp = stamp;
         try
         {
             _values = File.Exists(_path) ? JsonNode.Parse(File.ReadAllText(_path)) as JsonObject : null;
@@ -734,7 +766,8 @@ internal sealed class PluginStore
     {
         lock (_gate)
         {
-            JsonObject values = Values();
+            using Voidstrap.Utility.InterProcessLock shared = new(_lockName, LockTimeout);
+            JsonObject values = Load();
             bool existed = values.TryGetPropertyValue(key, out JsonNode? previous);
             values[key] = JsonNode.Parse(json);
             string text = values.ToJsonString();
@@ -745,10 +778,7 @@ internal sealed class PluginStore
                     values[key] = previous;
                 throw new InvalidOperationException("the mod store is limited to 1 MB");
             }
-            Directory.CreateDirectory(Path.GetDirectoryName(_path)!);
-            string temporary = _path + ".tmp";
-            File.WriteAllText(temporary, text);
-            File.Move(temporary, _path, true);
+            Save(text);
         }
     }
 }
@@ -1942,7 +1972,14 @@ internal static class PluginDialogManager
                 void OnInvalidated(string invalidatedPlugin)
                 {
                     if (string.Equals(invalidatedPlugin, plugin, StringComparison.Ordinal))
-                        win.Dispatcher.BeginInvoke(new Action(() => RenderDialogContent(win, plugin, id)));
+                        win.Dispatcher.BeginInvoke(
+                            new Action(async () =>
+                            {
+                                await PluginUiRenderer.WaitForReleaseAsync(bodyHost);
+                                if (win.IsLoaded)
+                                    RenderDialogContent(win, plugin, id);
+                            })
+                        );
                 }
                 PluginHost.PaneInvalidated += OnInvalidated;
                 win.Closed += (_, _) =>

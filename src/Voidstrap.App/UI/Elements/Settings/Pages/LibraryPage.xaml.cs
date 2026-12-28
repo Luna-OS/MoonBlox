@@ -278,6 +278,7 @@ public partial class LibraryPage : UiPage
 
         _viewModel.InvalidateSessionCounts();
         _ = _viewModel.RefreshSessionCountsAsync();
+        TestGamesView.ReloadForAccount();
     }
 
     private void AllGames_SizeChanged(object sender, SizeChangedEventArgs e)
@@ -362,6 +363,8 @@ public partial class LibraryPage : UiPage
             _openGameRequest?.Cancel();
         if (e.OriginalSource == RootTabs && GamesView != null && GamesTab != null)
             GamesView.SetActive(GamesTab.IsSelected);
+        if (e.OriginalSource == RootTabs && TestGamesView != null && TestGamesTab != null)
+            TestGamesView.SetActive(TestGamesTab.IsSelected);
         if (e.OriginalSource == RootTabs && CommunityView != null && CommunityTab != null)
             CommunityView.SetActive(CommunityTab.IsSelected);
         if (e.OriginalSource == RootTabs)
@@ -387,6 +390,7 @@ public partial class LibraryPage : UiPage
     {
         _openGameRequest?.Cancel();
         GamesView.SetActive(false);
+        TestGamesView.SetActive(false);
         CommunityView.SetActive(false);
         _viewModel.PropertyChanged -= ViewModel_PropertyChanged;
         SavedAccounts.Changed -= LibraryAccountChanged;
