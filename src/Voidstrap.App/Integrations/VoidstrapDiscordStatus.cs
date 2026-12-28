@@ -9,8 +9,6 @@ namespace Voidstrap.Integrations;
 
 internal static class VoidstrapDiscordStatus
 {
-    private const string ApplicationId = "1459679943498661910";
-
     private const string LogIdent = "DiscordRPC";
 
     private static readonly TimeSpan SettleDelay = TimeSpan.FromSeconds(1);
@@ -195,7 +193,7 @@ internal static class VoidstrapDiscordStatus
 
         DiscordRpcLogger logger = new DiscordRpcLogger("DiscordRichPresence::App") { Level = LogLevel.Warning };
         DiscordRpcClient client = DiscordIpc.CreateClient(
-            ApplicationId,
+            App.DiscordStatusApplicationId,
             pipe,
             static () => Voidstrap.Utility.Branding.Name + " " + VoidstrapPresence.PlatformName,
             logger

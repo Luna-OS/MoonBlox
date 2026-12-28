@@ -1948,7 +1948,9 @@ public partial class Bootstrapper
             _launchMode == LaunchMode.Player
             && Voidstrap.Utility.Platform.SupportsInputHooks
             && (App.Settings?.Prop.SnapTapEnabled ?? false);
-        bool shouldManageFullscreen = _launchMode == LaunchMode.Player && Watcher.FullscreenModeActive;
+        bool shouldManageFullscreen =
+            _launchMode == LaunchMode.Player
+            && (Watcher.FullscreenModeActive || Voidstrap.Integrations.Fullscreen.RobloxTitleBarGuard.Enabled);
         bool shouldHostHotkeys = _launchMode == LaunchMode.Player && Watcher.NeedsInGameHotkeys;
         bool controllerFeedbackSupported = _launchMode == LaunchMode.Player && Voidstrap.Utility.Platform.IsWindows;
         bool shouldManageController = controllerFeedbackSupported && DualSenseFeedback.ReadPresets(App.Settings?.Prop).Enabled;
