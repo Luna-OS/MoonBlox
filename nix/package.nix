@@ -72,7 +72,7 @@ let
 in
 buildDotnetModule (finalAttrs: {
   pname = "voidstrap";
-  version = "2.0.0.1";
+  version = "2.0.0.2";
 
   src = fetchFromGitHub {
     owner = "KloBraticc";

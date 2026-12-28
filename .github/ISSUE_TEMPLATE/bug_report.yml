@@ -24,7 +24,7 @@ body:
     attributes:
       label: MoonBlox version
       description: Find this on the About page in MoonBlox.
-      placeholder: 2.0.0.1
+      placeholder: 2.0.0.2
     validations:
       required: true
   - type: dropdown
