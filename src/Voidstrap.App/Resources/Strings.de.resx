@@ -11648,4 +11648,40 @@ RiShade aktivieren?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Vergrößert die Einstellungen wie im Browser. Tastenkürzel: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Testspiele</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Spiele, die noch nicht öffentlich sind und die dein Roblox-Konto schon spielen darf. MoonBlox schaut dafür in deine Gruppen, Favoriten, gespielten Spiele und Roblox-Benachrichtigungen.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Fehlt ein Spiel? Füge hier den Link oder die PlaceId ein</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Spiel hinzufügen</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Testspiele werden gesucht. Das kann einen Moment dauern.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Keine Testspiele gefunden. Wenn dich jemand eingeladen hat, füge oben den Link zum Spiel ein.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Melde dich in MoonBlox bei Roblox an, um deine Testspiele zu sehen.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox hat nicht auf alle Anfragen geantwortet, daher können Spiele fehlen. Versuche es in einer Minute noch einmal.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox hat nicht geantwortet. Versuche es gleich noch einmal.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} steht jetzt in deiner Liste.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} ist schon öffentlich und gehört deshalb nicht in diese Liste.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Dein Konto darf {0} noch nicht spielen. Sobald du Zugriff hast, erscheint es hier.</value>
+  </data>
 </root>

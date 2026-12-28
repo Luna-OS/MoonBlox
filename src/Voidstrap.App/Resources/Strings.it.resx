@@ -11419,4 +11419,40 @@ Attivare RiShade?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Ingrandisce le pagine delle impostazioni come in un browser. Scorciatoia: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Giochi in prova</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Giochi non ancora pubblici a cui il tuo account Roblox può già giocare. MoonBlox controlla le tue comunità, i preferiti, i giochi già giocati e le notifiche di Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Manca un gioco? Incolla qui il link o il PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Aggiungi gioco</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Ricerca dei giochi in prova. Può richiedere un momento.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Nessun gioco in prova trovato. Se qualcuno ti ha invitato, incolla sopra il link del gioco.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Accedi a Roblox in MoonBlox per vedere i tuoi giochi in prova.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox non ha risposto a tutte le richieste, quindi alcuni giochi potrebbero mancare. Riprova tra un minuto.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox non ha risposto. Riprova tra un momento.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} è ora nel tuo elenco.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} è già pubblico, quindi non appartiene a questo elenco.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Il tuo account non può ancora giocare a {0}. Comparirà qui quando avrai accesso.</value>
+  </data>
 </root>

@@ -11419,4 +11419,40 @@ MoonBlox блокирует программы, другие папки и Ва�
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Масштабирует страницы настроек, как в браузере. Сочетание: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Тестовые игры</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Игры, которые ещё не опубликованы, но уже доступны вашему аккаунту Roblox. MoonBlox проверяет ваши сообщества, избранное, сыгранные игры и уведомления Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Не хватает игры? Вставьте сюда ссылку или PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Добавить игру</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Поиск тестовых игр. Это может занять некоторое время.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Тестовые игры не найдены. Если вас кто-то пригласил, вставьте ссылку на игру выше.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Войдите в Roblox в MoonBlox, чтобы увидеть свои тестовые игры.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox ответил не на все запросы, поэтому некоторых игр может не хватать. Повторите попытку через минуту.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox не ответил. Повторите попытку чуть позже.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} теперь в вашем списке.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} уже в открытом доступе, поэтому не входит в этот список.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Ваш аккаунт пока не может играть в {0}. Игра появится здесь, когда вы получите доступ.</value>
+  </data>
 </root>

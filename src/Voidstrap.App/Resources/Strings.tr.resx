@@ -11418,4 +11418,40 @@ RiShade etkinleştirilsin mi?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Ayar sayfalarını tarayıcıdaki gibi yakınlaştırır. Kısayol: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Test oyunları</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Henüz herkese açık olmayan ama Roblox hesabının şimdiden oynayabildiği oyunlar. MoonBlox topluluklarına, favorilerine, oynadığın oyunlara ve Roblox bildirimlerine bakar.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Bir oyun mu eksik? Bağlantısını veya PlaceId değerini buraya yapıştır</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Oyun ekle</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Test oyunları aranıyor. Bu biraz sürebilir.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Test oyunu bulunamadı. Biri seni davet ettiyse oyunun bağlantısını yukarıya yapıştır.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Test oyunlarını görmek için MoonBlox içinde Roblox hesabına giriş yap.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox tüm isteklere yanıt vermedi, bu yüzden bazı oyunlar eksik olabilir. Bir dakika sonra tekrar dene.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox yanıt vermedi. Birazdan tekrar dene.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} artık listende.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} zaten herkese açık, bu yüzden bu listeye ait değil.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Hesabın henüz {0} oyununu oynayamıyor. Erişimin olduğunda burada görünecek.</value>
+  </data>
 </root>

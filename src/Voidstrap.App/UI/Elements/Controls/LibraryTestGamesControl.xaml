@@ -1,0 +1,76 @@
+<UserControl x:Class="Voidstrap.UI.Elements.Controls.LibraryTestGamesControl" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:util="clr-namespace:Voidstrap.Utility" xmlns:resources="clr-namespace:Voidstrap.Resources">
+  <UserControl.Resources>
+    <DataTemplate x:Key="TestGameTemplate">
+      <Border x:Name="Card" Margin="0,0,0,8" Padding="12" CornerRadius="8" BorderThickness="1" BorderBrush="{DynamicResource CardStrokeColorDefaultBrush}" Background="{DynamicResource ControlFillColorDefaultBrush}" Cursor="Hand" MouseLeftButtonUp="Card_Click">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+          </Grid.ColumnDefinitions>
+          <Border Width="56" Height="56" CornerRadius="8" util:RoundedClip.Radius="8" Background="{DynamicResource ControlFillColorSecondaryBrush}">
+            <Image Stretch="UniformToFill" RenderOptions.BitmapScalingMode="Linear" util:DynamicRenderSystem.LazyImageSource="{Binding IconUrl}" />
+          </Border>
+          <StackPanel Grid.Column="1" Margin="14,0,14,0" VerticalAlignment="Center">
+            <TextBlock FontSize="14" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" Text="{Binding Name}" ToolTip="{Binding Name}" Foreground="{DynamicResource TextFillColorPrimaryBrush}" />
+            <TextBlock Margin="0,3,0,0" FontSize="12" TextTrimming="CharacterEllipsis" Text="{Binding Details}" ToolTip="{Binding Details}" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+          </StackPanel>
+          <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+            <ui:Button Appearance="Secondary" Icon="Link24" ToolTip="{resources:Loc Library_CopyGameLink}" AutomationProperties.Name="{resources:Loc Library_CopyGameLink}" Click="CopyLink_Click" />
+            <ui:Button Margin="8,0,0,0" Appearance="Primary" Icon="Play24" Content="{resources:Loc Ui_Pages_Play}" Click="Play_Click" />
+          </StackPanel>
+        </Grid>
+      </Border>
+      <DataTemplate.Triggers>
+        <Trigger SourceName="Card" Property="IsMouseOver" Value="True">
+          <Setter TargetName="Card" Property="Background" Value="{DynamicResource ControlFillColorSecondaryBrush}" />
+        </Trigger>
+      </DataTemplate.Triggers>
+    </DataTemplate>
+  </UserControl.Resources>
+  <Grid>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+    <Grid Margin="2,6,0,0">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="Auto" />
+      </Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock FontSize="18" FontWeight="SemiBold" Text="{resources:Loc Library_TestGames_Title}" Foreground="{DynamicResource TextFillColorPrimaryBrush}" />
+        <TextBlock Margin="0,4,16,0" FontSize="13" TextWrapping="Wrap" Text="{resources:Loc Library_TestGames_Description}" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+        <ProgressBar x:Name="LoadingBar" Width="120" Height="4" Margin="0,0,10,0" VerticalAlignment="Center" IsIndeterminate="True" Visibility="Collapsed" />
+        <ui:Button x:Name="RefreshButton" Appearance="Secondary" Icon="ArrowClockwise24" Content="{resources:Loc Common_Refresh}" Click="Refresh_Click" />
+      </StackPanel>
+    </Grid>
+    <Grid Grid.Row="1" Margin="0,14,0,0">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="Auto" />
+      </Grid.ColumnDefinitions>
+      <ui:TextBox x:Name="LinkBox" PlaceholderText="{resources:Loc Library_TestGames_LinkHint}" PreviewKeyDown="LinkBox_PreviewKeyDown" />
+      <ui:Button x:Name="AddButton" Grid.Column="1" Margin="8,0,0,0" Icon="Add24" Content="{resources:Loc Library_TestGames_Add}" Click="Add_Click" />
+    </Grid>
+    <TextBlock x:Name="StatusText" Grid.Row="2" Margin="2,10,0,0" FontSize="13" TextWrapping="Wrap" Visibility="Collapsed" Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
+    <ItemsControl x:Name="GamesList" Grid.Row="3" Margin="0,14,0,0" Focusable="False" ItemTemplate="{StaticResource TestGameTemplate}" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" VirtualizingPanel.ScrollUnit="Pixel">
+      <ItemsControl.Template>
+        <ControlTemplate TargetType="ItemsControl">
+          <ui:DynamicScrollViewer CanContentScroll="True" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <ItemsPresenter Margin="0,0,10,0" />
+          </ui:DynamicScrollViewer>
+        </ControlTemplate>
+      </ItemsControl.Template>
+      <ItemsControl.ItemsPanel>
+        <ItemsPanelTemplate>
+          <VirtualizingStackPanel />
+        </ItemsPanelTemplate>
+      </ItemsControl.ItemsPanel>
+    </ItemsControl>
+  </Grid>
+</UserControl>

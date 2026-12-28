@@ -11419,4 +11419,40 @@ Włączyć RiShade?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Powiększa strony ustawień jak w przeglądarce. Skrót: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Gry testowe</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Gry, które nie są jeszcze publiczne, a w które Twoje konto Roblox może już grać. MoonBlox sprawdza Twoje społeczności, ulubione, rozegrane gry i powiadomienia Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Brakuje gry? Wklej tutaj jej link lub PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Dodaj grę</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Szukanie gier testowych. To może chwilę potrwać.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Nie znaleziono gier testowych. Jeśli ktoś Cię zaprosił, wklej powyżej link do gry.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Zaloguj się do Roblox w MoonBlox, aby zobaczyć swoje gry testowe.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox nie odpowiedział na wszystkie zapytania, więc może brakować gier. Spróbuj ponownie za minutę.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox nie odpowiedział. Spróbuj ponownie za chwilę.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} jest teraz na Twojej liście.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} jest już grą publiczną, więc nie należy do tej listy.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Twoje konto nie może jeszcze grać w {0}. Gra pojawi się tutaj, gdy uzyskasz dostęp.</value>
+  </data>
 </root>

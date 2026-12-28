@@ -11417,4 +11417,40 @@ Aktivera RiShade?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Zoomar inställningssidorna som i en webbläsare. Kortkommando: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Testspel</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Spel som inte är offentliga än men som ditt Roblox-konto redan kan spela. MoonBlox tittar i dina communityn, favoriter, spelade spel och Roblox-aviseringar.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Saknas ett spel? Klistra in länken eller PlaceId här</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Lägg till spel</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Letar efter testspel. Det kan ta en stund.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Inga testspel hittades. Om någon har bjudit in dig klistrar du in länken till spelet ovan.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Logga in på Roblox i MoonBlox för att se dina testspel.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox svarade inte på alla förfrågningar, så spel kan saknas. Försök igen om en minut.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox svarade inte. Försök igen om en stund.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} finns nu i din lista.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} är redan offentligt och hör därför inte hemma i listan.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Ditt konto kan inte spela {0} än. Spelet visas här när du får åtkomst.</value>
+  </data>
 </root>

@@ -11419,4 +11419,40 @@ Ativar o RiShade?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Amplia as páginas de configurações como em um navegador. Atalho: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Jogos em teste</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Jogos que ainda não são públicos e que sua conta Roblox já pode jogar. O MoonBlox verifica suas comunidades, favoritos, jogos jogados e notificações do Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Falta algum jogo? Cole aqui o link ou o PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Adicionar jogo</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Procurando jogos em teste. Isso pode levar um momento.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Nenhum jogo em teste encontrado. Se alguém convidou você, cole o link do jogo acima.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Entre no Roblox pelo MoonBlox para ver seus jogos em teste.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>O Roblox não respondeu a todas as solicitações, então alguns jogos podem estar faltando. Tente de novo em um minuto.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>O Roblox não respondeu. Tente de novo em instantes.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} agora está na sua lista.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} já é público, então não faz parte desta lista.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Sua conta ainda não pode jogar {0}. Ele aparecerá aqui quando você tiver acesso.</value>
+  </data>
 </root>

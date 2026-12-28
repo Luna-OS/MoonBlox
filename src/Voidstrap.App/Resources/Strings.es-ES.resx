@@ -11418,4 +11418,40 @@ Ejemplo:
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Amplía las páginas de ajustes como en un navegador. Atajo: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Juegos de prueba</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Juegos que aún no son públicos y que tu cuenta de Roblox ya puede jugar. MoonBlox revisa tus comunidades, favoritos, juegos jugados y notificaciones de Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>¿Falta un juego? Pega aquí su enlace o PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Añadir juego</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Buscando juegos de prueba. Puede tardar un momento.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>No se han encontrado juegos de prueba. Si alguien te ha invitado, pega arriba el enlace del juego.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Inicia sesión en Roblox en MoonBlox para ver tus juegos de prueba.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox no respondió a todas las solicitudes, por lo que pueden faltar juegos. Inténtalo de nuevo en un minuto.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox no respondió. Inténtalo de nuevo en un momento.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} ya está en tu lista.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} ya es público, así que no pertenece a esta lista.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Tu cuenta aún no puede jugar a {0}. Aparecerá aquí cuando tengas acceso.</value>
+  </data>
 </root>

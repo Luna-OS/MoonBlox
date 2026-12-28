@@ -11419,4 +11419,40 @@ RiShade inschakelen?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Zoomt de instellingenpagina's zoals in een browser. Sneltoets: {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Testgames</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Games die nog niet openbaar zijn en die je Roblox-account al kan spelen. MoonBlox kijkt in je community’s, favorieten, gespeelde games en Roblox-meldingen.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Ontbreekt er een game? Plak hier de link of PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Game toevoegen</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Testgames worden gezocht. Dit kan even duren.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Geen testgames gevonden. Als iemand je heeft uitgenodigd, plak dan hierboven de link naar de game.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Log in MoonBlox in bij Roblox om je testgames te zien.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox heeft niet op alle verzoeken gereageerd, dus er kunnen games ontbreken. Probeer het over een minuut opnieuw.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox heeft niet gereageerd. Probeer het zo opnieuw.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} staat nu in je lijst.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} is al openbaar en hoort dus niet in deze lijst.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Je account kan {0} nog niet spelen. De game verschijnt hier zodra je toegang hebt.</value>
+  </data>
 </root>

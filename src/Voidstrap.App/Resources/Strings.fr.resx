@@ -11417,4 +11417,40 @@ Activer RiShade ?</value>
   <data name="Installer.Appearance.PageZoom.Description" xml:space="preserve">
     <value>Agrandit les pages de paramètres comme dans un navigateur. Raccourci : {0}</value>
   </data>
+  <data name="Library.TestGames.Title" xml:space="preserve">
+    <value>Jeux en test</value>
+  </data>
+  <data name="Library.TestGames.Description" xml:space="preserve">
+    <value>Des jeux pas encore publics auxquels votre compte Roblox peut déjà jouer. MoonBlox vérifie vos communautés, vos favoris, vos jeux joués et vos notifications Roblox.</value>
+  </data>
+  <data name="Library.TestGames.LinkHint" xml:space="preserve">
+    <value>Il manque un jeu ? Collez ici son lien ou son PlaceId</value>
+  </data>
+  <data name="Library.TestGames.Add" xml:space="preserve">
+    <value>Ajouter le jeu</value>
+  </data>
+  <data name="Library.TestGames.Searching" xml:space="preserve">
+    <value>Recherche des jeux en test. Cela peut prendre un moment.</value>
+  </data>
+  <data name="Library.TestGames.Empty" xml:space="preserve">
+    <value>Aucun jeu en test trouvé. Si quelqu’un vous a invité, collez le lien du jeu ci-dessus.</value>
+  </data>
+  <data name="Library.TestGames.SignIn" xml:space="preserve">
+    <value>Connectez-vous à Roblox dans MoonBlox pour voir vos jeux en test.</value>
+  </data>
+  <data name="Library.TestGames.Incomplete" xml:space="preserve">
+    <value>Roblox n’a pas répondu à toutes les demandes, il peut donc manquer des jeux. Réessayez dans une minute.</value>
+  </data>
+  <data name="Library.TestGames.Failed" xml:space="preserve">
+    <value>Roblox n’a pas répondu. Réessayez dans un instant.</value>
+  </data>
+  <data name="Library.TestGames.Added" xml:space="preserve">
+    <value>{0} est maintenant dans votre liste.</value>
+  </data>
+  <data name="Library.TestGames.AlreadyPublic" xml:space="preserve">
+    <value>{0} est déjà public et n’a donc pas sa place dans cette liste.</value>
+  </data>
+  <data name="Library.TestGames.NoAccess" xml:space="preserve">
+    <value>Votre compte ne peut pas encore jouer à {0}. Le jeu apparaîtra ici dès que vous y aurez accès.</value>
+  </data>
 </root>

@@ -193,6 +193,7 @@ internal static class WindowAudit
         AuditRosemaryAccountStorage();
         AuditLaunchAccountSelector();
         AuditLibraryLoading();
+        AuditTestGames();
         AuditTextFlowScenarios();
         AuditProgressMarquee();
         PrepareFixtures();
@@ -1071,6 +1072,45 @@ internal static class WindowAudit
         {
             Emit("library loading audit FAIL " + ex.GetType().Name + ": " + ex.Message.Split('\n')[0]);
         }
+    }
+
+    private static void AuditTestGames()
+    {
+        bool links =
+            Integrations.RobloxTestGames.ReadLink("https://www.roblox.com/games/1818/Crossroads").Places.Contains(1818)
+            && Integrations.RobloxTestGames.ReadLink("1818").Places.Contains(1818)
+            && Integrations.RobloxTestGames.TryReadShareLink("https://www.roblox.com/share?code=1&type=Server", out _, out _)
+            && !Integrations.RobloxTestGames.TryReadShareLink("https://example.com/share?code=1&type=Server", out _, out _);
+        Voidstrap.UI.Elements.Controls.LibraryTestGamesControl view = new();
+        Window window = new()
+        {
+            Width = 900,
+            Height = 500,
+            ShowInTaskbar = false,
+            Content = view,
+        };
+        window.Show();
+        Pump();
+        Integrations.RobloxTestGames.TestGame game = new()
+        {
+            UniverseId = 1,
+            PlaceId = 1818,
+            Name = "Audit test game",
+            CreatorName = "Audit group",
+            Updated = DateTime.UtcNow,
+        };
+        view.Show(new Integrations.RobloxTestGames.ScanResult([game], true, true));
+        Pump();
+        bool listed = view.GamesList.Items.Count == 1 && view.StatusText.Visibility == Visibility.Collapsed;
+        view.Show(new Integrations.RobloxTestGames.ScanResult([], false, true));
+        Pump();
+        bool signedOut = view.GamesList.Items.Count == 0 && view.StatusText.Text == Strings.Library_TestGames_SignIn;
+        window.Close();
+        Emit(
+            links && listed && signedOut
+                ? "test games audit: PASS, links are read and the list follows the account"
+                : $"test games audit: FAIL, links={links} listed={listed} signedOut={signedOut}"
+        );
     }
 
     private static void AuditOwnedDialogs()
