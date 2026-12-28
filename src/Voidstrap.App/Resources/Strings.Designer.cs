@@ -8756,6 +8756,15 @@ namespace Voidstrap.Resources {
         public static string Library_TestGames_Added => ResourceManager.GetString("Library.TestGames.Added", resourceCulture);
         public static string Library_TestGames_AlreadyPublic => ResourceManager.GetString("Library.TestGames.AlreadyPublic", resourceCulture);
         public static string Library_TestGames_NoAccess => ResourceManager.GetString("Library.TestGames.NoAccess", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonMods => ResourceManager.GetString("Ui.VoidstrapMods.MoonMods", resourceCulture);
+        public static string Ui_VoidstrapMods_CommunityMods => ResourceManager.GetString("Ui.VoidstrapMods.CommunityMods", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonModUpdatePrompt => ResourceManager.GetString("Ui.VoidstrapMods.MoonModUpdatePrompt", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonNotesTitle => ResourceManager.GetString("Ui.VoidstrapMods.MoonNotesTitle", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonNotesDescription => ResourceManager.GetString("Ui.VoidstrapMods.MoonNotesDescription", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonBreakTitle => ResourceManager.GetString("Ui.VoidstrapMods.MoonBreakTitle", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonBreakDescription => ResourceManager.GetString("Ui.VoidstrapMods.MoonBreakDescription", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonRobuxTitle => ResourceManager.GetString("Ui.VoidstrapMods.MoonRobuxTitle", resourceCulture);
+        public static string Ui_VoidstrapMods_MoonRobuxDescription => ResourceManager.GetString("Ui.VoidstrapMods.MoonRobuxDescription", resourceCulture);
         public static string Library_LoadFailed => ResourceManager.GetString("Library.LoadFailed", resourceCulture);
         public static string Ui_Integrations_RobloxTheme => ResourceManager.GetString("Ui.Integrations.RobloxTheme", resourceCulture);
         public static string Ui_Integrations_RobloxTheme_Description => ResourceManager.GetString("Ui.Integrations.RobloxTheme.Description", resourceCulture);

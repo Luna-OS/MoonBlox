@@ -42,6 +42,7 @@ public partial class VoidstrapModsPage : UiPage
         PluginHost.ModsChanged -= OnModsChanged;
         PluginHost.ModsChanged += OnModsChanged;
         EnsureRenderTimer();
+        RenderMoonMods();
         RenderTimer_Tick(null, EventArgs.Empty);
         RenderAll();
         RenderStatus();
@@ -161,6 +162,7 @@ public partial class VoidstrapModsPage : UiPage
                 EmptyText.Visibility = items.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
                 foreach (ModRenderItem item in items)
                     ModsHost.Items.Add(BuildInstalledModCard(item));
+                RenderMoonMods();
             }
             _ = FillModIconsAsync(pendingIcons, generation);
         }
@@ -295,7 +297,10 @@ public partial class VoidstrapModsPage : UiPage
             );
         text.Children.Add(title);
 
-        System.Windows.Controls.TextBlock summary = StyledText("RowSummary", mod.Description);
+        System.Windows.Controls.TextBlock summary = StyledText(
+            "RowSummary",
+            (libraryMod == null ? MoonMods.Find(mod.Name)?.Description : null) ?? mod.Description
+        );
         summary.MaxHeight = 40;
         text.Children.Add(summary);
 
@@ -494,14 +499,17 @@ public partial class VoidstrapModsPage : UiPage
                 Stretch = Stretch.Uniform,
                 Margin = new Thickness(8),
             };
-        return new SymbolIcon
+        return MakeModSymbol((libraryMod == null ? MoonMods.Find(mod.Name)?.Icon : null) ?? SymbolRegular.PuzzlePiece24);
+    }
+
+    private static SymbolIcon MakeModSymbol(SymbolRegular symbol) =>
+        new()
         {
-            Symbol = SymbolRegular.PuzzlePiece24,
+            Symbol = symbol,
             FontSize = 34,
             HorizontalAlignment = HorizontalAlignment.Center,
             VerticalAlignment = VerticalAlignment.Center,
         };
-    }
 
     private void NewMod_Click(object sender, RoutedEventArgs e)
     {
@@ -818,7 +826,11 @@ public partial class VoidstrapModsPage : UiPage
 
     private void LibraryOpenGitHub_Click(object sender, RoutedEventArgs e) => Utilities.OpenWebLink(ModLibrary.RepositoryUrl);
 
-    private void LibrarySearch_TextChanged(object sender, TextChangedEventArgs e) => RenderLibrary();
+    private void LibrarySearch_TextChanged(object sender, TextChangedEventArgs e)
+    {
+        RenderMoonMods();
+        RenderLibrary();
+    }
 
     private async Task LoadLibraryAsync(bool refresh)
     {
@@ -1034,7 +1046,12 @@ public partial class VoidstrapModsPage : UiPage
 
     private static void ApplyInstallButton(Wpf.Ui.Controls.Button button, ModLibrary.LibraryMod mod)
     {
-        ModLibrary.InstallState state = ModLibrary.GetState(mod);
+        ApplyInstallState(button, ModLibrary.GetState(mod));
+        button.Tag = mod;
+    }
+
+    private static void ApplyInstallState(Wpf.Ui.Controls.Button button, ModLibrary.InstallState state)
+    {
         button.Content = InstallLabel(state);
         button.Icon =
             state == ModLibrary.InstallState.UpdateAvailable ? SymbolRegular.ArrowSync24
@@ -1044,7 +1061,6 @@ public partial class VoidstrapModsPage : UiPage
             ? ControlAppearance.Primary
             : ControlAppearance.Secondary;
         button.IsEnabled = state is ModLibrary.InstallState.NotInstalled or ModLibrary.InstallState.UpdateAvailable;
-        button.Tag = mod;
     }
 
     private static System.Windows.Controls.TextBlock StyledText(string style, string text)
@@ -1844,6 +1860,9 @@ public partial class VoidstrapModsPage : UiPage
     private async void RenderAll()
     {
         int generation = ++_panesGeneration;
+        await PluginUiRenderer.WaitForReleaseAsync(PanesHost);
+        if (generation != _panesGeneration)
+            return;
         IReadOnlyList<PluginHost.PaneInfo> panes = PluginHost.Panes;
         ActivePanesHeader.Visibility = panes.Count == 0 ? Visibility.Collapsed : Visibility.Visible;
         List<(PluginHost.PaneInfo Pane, JsonNode? Tree)> rendered = [];
@@ -1863,6 +1882,7 @@ public partial class VoidstrapModsPage : UiPage
                 return;
             rendered.Add((pane, tree));
         }
+        await PluginUiRenderer.WaitForReleaseAsync(PanesHost);
         if (generation != _panesGeneration)
             return;
         Dictionary<string, UIElement> previous = PanesHost

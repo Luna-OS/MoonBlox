@@ -11684,4 +11684,31 @@ RiShade aktivieren?</value>
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Dein Konto darf {0} noch nicht spielen. Sobald du Zugriff hast, erscheint es hier.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Von MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Aus der Community</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>&quot;{0}&quot; aktualisieren? Änderungen an den Dateien des Mods werden ersetzt, deine gespeicherten Einträge bleiben.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Spielnotizen</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Codes, Aufgaben und Bugs zu jedem Spiel. Meldet sich, wenn du einem Spiel mit offenen Einträgen beitrittst.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Pausen-Erinnerung</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Erinnert dich beim Spielen an eine Pause. Fragt auf Wunsch auch nach, bevor Roblox spät abends startet.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robux-Rechner</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Zeigt, was nach der Roblox-Gebühr übrig bleibt, welchen Preis du brauchst und wie du im Team teilst.</value>
+  </data>
 </root>

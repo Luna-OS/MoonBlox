@@ -11455,4 +11455,31 @@ Attivare RiShade?</value>
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Il tuo account non può ancora giocare a {0}. Comparirà qui quando avrai accesso.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Da MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Dalla community</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>Aggiornare &quot;{0}&quot;? Le modifiche fatte ai suoi file vengono sostituite, i dati salvati restano.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Note di gioco</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Codici, attività e bug per ogni gioco. Ti avvisa quando entri in un gioco con voci aperte.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Promemoria pausa</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Ti ricorda di fare una pausa mentre giochi. Può anche chiedere conferma prima di avviare Roblox a tarda notte.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Calcolatrice Robux</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Mostra cosa resta dopo la commissione di Roblox, quale prezzo ti serve e come dividerlo in squadra.</value>
+  </data>
 </root>

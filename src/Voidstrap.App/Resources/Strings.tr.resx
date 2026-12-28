@@ -11454,4 +11454,31 @@ RiShade etkinleştirilsin mi?</value>
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Hesabın henüz {0} oyununu oynayamıyor. Erişimin olduğunda burada görünecek.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>MoonBlox'tan</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Topluluktan</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>&quot;{0}&quot; güncellensin mi? Dosyalarda yaptığın değişiklikler silinir, kaydettiklerin kalır.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Oyun notları</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Her oyun için kodlar, görevler ve hatalar. Açık kaydı olan bir oyuna girdiğinde haber verir.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Mola hatırlatıcı</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Oynarken mola vermeni hatırlatır. İstersen gece geç saatte Roblox açılmadan önce de sorar.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robux hesaplayıcı</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Roblox kesintisinden sonra ne kaldığını, hangi fiyatın gerektiğini ve ekip payını gösterir.</value>
+  </data>
 </root>

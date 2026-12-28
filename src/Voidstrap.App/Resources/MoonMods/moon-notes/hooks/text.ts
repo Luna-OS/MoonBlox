@@ -1,0 +1,58 @@
+import type { Engine } from 'voidstrap';
+import type { Kind } from './data';
+
+const en = {
+  title: 'Game notes',
+  intro: 'Codes, tasks and bugs for every game. Games you join appear here on their own.',
+  general: 'General',
+  unknown: (id: number) => 'Game ' + id,
+  gameTitle: 'Game',
+  newGame: 'Add a game by its name',
+  add: 'Add',
+  removeGame: 'Remove game',
+  removeAsk: (name: string) => 'Remove "' + name + '" and all of its entries?',
+  entryTitle: 'New entry',
+  hint: { note: 'What do you want to remember?', code: 'Code, and what it gives you', todo: 'What do you still want to do?', bug: 'What happens, and how can it be repeated?' } as Record<Kind, string>,
+  save: 'Save',
+  kinds: { note: 'Note', code: 'Code', todo: 'Task', bug: 'Bug' } as Record<Kind, string>,
+  many: { note: 'Notes', code: 'Codes', todo: 'Tasks', bug: 'Bugs' } as Record<Kind, string>,
+  done: 'Done',
+  reopen: 'Reopen',
+  remove: 'Delete',
+  undo: 'Undo delete',
+  showDone: 'Show finished entries',
+  empty: 'Nothing open here.',
+  textTitle: 'Everything as text',
+  textHint: 'Select and copy it, for example to send bugs to the developer.',
+  date: (d: Date) => (d.getMonth() + 1) + '/' + d.getDate() + '/' + d.getFullYear(),
+  joined: (count: number) => (count === 1 ? 'You have 1 open entry here.' : 'You have ' + count + ' open entries here.'),
+};
+
+const de: typeof en = {
+  title: 'Spielnotizen',
+  intro: 'Codes, Aufgaben und Bugs zu jedem Spiel. Spiele, denen du beitrittst, tauchen hier von selbst auf.',
+  general: 'Allgemein',
+  unknown: (id: number) => 'Spiel ' + id,
+  gameTitle: 'Spiel',
+  newGame: 'Spiel mit Namen hinzufügen',
+  add: 'Hinzufügen',
+  removeGame: 'Spiel entfernen',
+  removeAsk: (name: string) => '„' + name + '“ mit allen Einträgen entfernen?',
+  entryTitle: 'Neuer Eintrag',
+  hint: { note: 'Was willst du dir merken?', code: 'Code und was er bringt', todo: 'Was willst du noch machen?', bug: 'Was passiert, und wie kann man es wiederholen?' },
+  save: 'Speichern',
+  kinds: { note: 'Notiz', code: 'Code', todo: 'Aufgabe', bug: 'Bug' },
+  many: { note: 'Notizen', code: 'Codes', todo: 'Aufgaben', bug: 'Bugs' },
+  done: 'Erledigt',
+  reopen: 'Wieder öffnen',
+  remove: 'Löschen',
+  undo: 'Löschen rückgängig',
+  showDone: 'Erledigte zeigen',
+  empty: 'Hier ist gerade nichts offen.',
+  textTitle: 'Alles als Text',
+  textHint: 'Markieren und kopieren, zum Beispiel um Bugs an die Entwickler zu schicken.',
+  date: (d: Date) => d.getDate() + '.' + (d.getMonth() + 1) + '.' + d.getFullYear(),
+  joined: (count: number) => (count === 1 ? 'Du hast hier 1 offenen Eintrag.' : 'Du hast hier ' + count + ' offene Einträge.'),
+};
+
+export const words = ($: Engine) => ($.app.language === 'de' ? de : en);

@@ -11455,4 +11455,31 @@ RiShade inschakelen?</value>
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Je account kan {0} nog niet spelen. De game verschijnt hier zodra je toegang hebt.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Van MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Uit de community</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>&quot;{0}&quot; bijwerken? Wijzigingen in de bestanden worden vervangen, wat je hebt opgeslagen blijft.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Spelnotities</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Codes, taken en bugs voor elk spel. Meldt het als je een spel met open items opent.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Pauzeherinnering</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Herinnert je tijdens het spelen aan een pauze. Kan ook vragen voordat Roblox laat op de avond start.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robux-rekenmachine</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Laat zien wat er na de Roblox-kosten overblijft, welke prijs je nodig hebt en hoe je met een team deelt.</value>
+  </data>
 </root>

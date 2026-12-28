@@ -11454,4 +11454,31 @@ Ejemplo:
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Tu cuenta aún no puede jugar a {0}. Aparecerá aquí cuando tengas acceso.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>De MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>De la comunidad</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>¿Actualizar &quot;{0}&quot;? Se reemplazan los cambios que hiciste en sus archivos, lo que guardaste se conserva.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Notas de juego</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Códigos, tareas y errores de cada juego. Te avisa cuando entras en un juego con entradas abiertas.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Recordatorio de descanso</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Te recuerda hacer una pausa mientras juegas. También puede preguntar antes de abrir Roblox a altas horas de la noche.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Calculadora de Robux</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Muestra lo que queda tras la comisión de Roblox, qué precio necesitas y cómo repartirlo en equipo.</value>
+  </data>
 </root>

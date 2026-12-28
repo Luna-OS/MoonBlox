@@ -1,0 +1,7 @@
+{
+  "name": "moon-robux",
+  "version": "1.0.0",
+  "description": "Shows how many Robux are left after the Roblox fee and which price you need",
+  "network": [],
+  "tags": ["tools", "utility", "roblox"]
+}

@@ -11454,4 +11454,31 @@ MoonBlox блокує програми, інші папки та Ваш вхід
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Ваш акаунт поки не може грати в {0}. Гра з’явиться тут, щойно ви отримаєте доступ.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Від MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Від спільноти</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>Оновити &quot;{0}&quot;? Ваші зміни у файлах буде замінено, збережені записи залишаться.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Нотатки до ігор</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Коди, завдання та помилки для кожної гри. Повідомляє, коли ви заходите в гру з відкритими записами.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Нагадування про перерву</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Нагадує зробити перерву під час гри. Може також запитати перед запуском Roblox пізно вночі.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Калькулятор Robux</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Показує, скільки лишається після комісії Roblox, яка ціна потрібна та як поділити її в команді.</value>
+  </data>
 </root>

@@ -11453,4 +11453,31 @@ Aktivera RiShade?</value>
   <data name="Library.TestGames.NoAccess" xml:space="preserve">
     <value>Ditt konto kan inte spela {0} än. Spelet visas här när du får åtkomst.</value>
   </data>
+  <data name="Ui.VoidstrapMods.MoonMods" xml:space="preserve">
+    <value>Från MoonBlox</value>
+  </data>
+  <data name="Ui.VoidstrapMods.CommunityMods" xml:space="preserve">
+    <value>Från communityn</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonModUpdatePrompt" xml:space="preserve">
+    <value>Uppdatera &quot;{0}&quot;? Ändringar du gjort i filerna ersätts, det du har sparat finns kvar.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesTitle" xml:space="preserve">
+    <value>Spelanteckningar</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonNotesDescription" xml:space="preserve">
+    <value>Koder, uppgifter och buggar för varje spel. Säger till när du går med i ett spel med öppna poster.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakTitle" xml:space="preserve">
+    <value>Pauspåminnelse</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonBreakDescription" xml:space="preserve">
+    <value>Påminner dig om en paus medan du spelar. Kan också fråga innan Roblox startar sent på kvällen.</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxTitle" xml:space="preserve">
+    <value>Robuxräknare</value>
+  </data>
+  <data name="Ui.VoidstrapMods.MoonRobuxDescription" xml:space="preserve">
+    <value>Visar vad som blir kvar efter Roblox avgift, vilket pris du behöver och hur du delar det i ett team.</value>
+  </data>
 </root>
