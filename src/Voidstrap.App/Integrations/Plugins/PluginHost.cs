@@ -328,9 +328,13 @@ public static partial class PluginHost
             waiting.Wait();
             return;
         }
-        System.Windows.Threading.DispatcherFrame frame = new();
-        waiting.ContinueWith(_ => frame.Continue = false, TaskScheduler.Default);
-        System.Windows.Threading.Dispatcher.PushFrame(frame);
+        while (!waiting.IsCompleted)
+        {
+            System.Windows.Threading.DispatcherFrame frame = new();
+            waiting.ContinueWith(_ => frame.Continue = false, TaskScheduler.Default);
+            System.Windows.Threading.Dispatcher.PushFrame(frame);
+            waiting.Wait(15);
+        }
     }
 
     public static void Shutdown()

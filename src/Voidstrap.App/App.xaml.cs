@@ -1178,6 +1178,7 @@ public partial class App : Application
             TryStartup("Portable animation parity", LinuxAnimationParity.Apply);
             TryStartup("Portable animation frames", MacAnimationPump.Install);
             TryStartup("Portable popup animations", PortablePopupAnimations.Install);
+            TryStartup("Portable text input", PortableTextInput.Install);
         }
         TryStartup("Roblox app storage", () => Voidstrap.Integrations.RobloxAppStorage.Apply());
         TryStartup("Roblox global settings repair", () => GlobalSettings.RepairFile());
@@ -1202,6 +1203,7 @@ public partial class App : Application
                 TryStartup("Linux animation parity", LinuxAnimationParity.Apply);
                 TryStartup("Portable animation frames", MacAnimationPump.Install);
                 TryStartup("Portable popup animations", PortablePopupAnimations.Install);
+                TryStartup("Portable text input", PortableTextInput.Install);
                 TryStartup("Linux screen metrics", LinuxScreenMetrics.Apply);
                 TryStartup("Linux window state", LinuxWindowState.Install);
             }
@@ -1210,6 +1212,7 @@ public partial class App : Application
                 TryStartup("macOS animation parity", LinuxAnimationParity.Apply);
                 TryStartup("Portable animation frames", MacAnimationPump.Install);
                 TryStartup("Portable popup animations", PortablePopupAnimations.Install);
+                TryStartup("Portable text input", PortableTextInput.Install);
             }
             InitializeWatcherServices();
             InitializeLanguage();
@@ -1936,6 +1939,7 @@ public partial class App : Application
             TryStartup("Linux animation parity", LinuxAnimationParity.Apply);
             TryStartup("Linux animation frames", MacAnimationPump.Install);
             TryStartup("Portable popup animations", PortablePopupAnimations.Install);
+            TryStartup("Portable text input", PortableTextInput.Install);
             TryStartup("Linux screen metrics", LinuxScreenMetrics.Apply);
             TryStartup("Linux window state", LinuxWindowState.Install);
             TryStartup(
@@ -1963,6 +1967,7 @@ public partial class App : Application
             TryStartup("macOS animation parity", LinuxAnimationParity.Apply);
             TryStartup("macOS animation frames", MacAnimationPump.Install);
             TryStartup("Portable popup animations", PortablePopupAnimations.Install);
+            TryStartup("Portable text input", PortableTextInput.Install);
             TryStartup("macOS Dock presence", MacDockPresence.Install);
             TryStartup(
                 "Render loop warm up",

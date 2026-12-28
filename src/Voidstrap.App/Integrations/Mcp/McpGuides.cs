@@ -241,8 +241,9 @@ public static class McpGuides
 
 		$ API
 		  $.log(text)                                   write to the MoonBlox log.
-		  $.ui.toast(title, text)                       system notification.
+		  $.ui.toast(title, text)                       entry in the MoonBlox inbox, also shown on screen while a game is open.
 		  $.app.version, $.app.platform                 app version and windows, linux or macos.
+		  $.app.language                                two letter code of the interface language such as en or de.
 		  $.app.texts()                                 every active text override as { 'text:Hello': 'Hi' }.
 		  $.app.setText(target, text)                   override any UI text. target is 'text:<exact original>' or 'name:<element>'.
 		                                                Empty text removes the override. Persists across restarts.

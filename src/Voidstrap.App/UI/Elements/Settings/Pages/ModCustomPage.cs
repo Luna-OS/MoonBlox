@@ -97,6 +97,9 @@ public sealed class ModCustomPage : UiPage
     public async void RenderPage()
     {
         int generation = ++_pageRenderGeneration;
+        await PluginUiRenderer.WaitForReleaseAsync(_host);
+        if (generation != _pageRenderGeneration)
+            return;
         string dir = Path.Combine(Paths.Plugins, _info.Plugin);
         JsonNode? tree = null;
         try
@@ -107,6 +110,7 @@ public sealed class ModCustomPage : UiPage
         {
             PluginHost.Problem(_info.Plugin, "the page " + _info.Id + " could not be drawn: " + PluginHost.Describe(ex));
         }
+        await PluginUiRenderer.WaitForReleaseAsync(_host);
         if (generation != _pageRenderGeneration || !IsLoaded)
             return;
         try
