@@ -381,6 +381,8 @@ public partial class Watcher : IDisposable
         _notifyIcon?.RefreshGameJoinSubscription();
         WindowController?.ApplySettings();
         Voidstrap.Integrations.Overlays.OverlayHub.Refresh();
+        if (Voidstrap.Integrations.Fullscreen.RobloxTitleBarGuard.Enabled)
+            RunOnApplicationDispatcher(Voidstrap.Integrations.Fullscreen.RobloxTitleBarGuard.Start);
         RunOnApplicationDispatcher(ReconcileRuntimeSessionWindows);
         MenuContainer.SyncClipperHotkey();
         ClipperService.ApplySettings();

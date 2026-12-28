@@ -1644,6 +1644,7 @@ public partial class App : Application
         FoldKeystrokesScalePreset();
         ResetServerInfoInTitleOnce();
         ResetClockOverlayOnce();
+        HideFullscreenTitleBarOnce();
         LegacyInstallArchives.RestoreAll();
         Voidstrap.Integrations.TextureSwaps.LegacyTextureMods.CleanUp();
     }
@@ -1745,6 +1746,18 @@ public partial class App : Application
         Settings.Prop.ClockOverlayResetVersion = ClockOverlayResetVersion;
         Settings.Save();
         Logger.WriteLine("App::ResetClockOverlayOnce", "Clock overlay reset to off");
+    }
+
+    private const int FullscreenTitleBarResetVersion = 1;
+
+    private static void HideFullscreenTitleBarOnce()
+    {
+        if (Settings.Prop.FullscreenTitleBarResetVersion >= FullscreenTitleBarResetVersion)
+            return;
+        Settings.Prop.HideFullscreenTitleBar = true;
+        Settings.Prop.FullscreenTitleBarResetVersion = FullscreenTitleBarResetVersion;
+        Settings.Save();
+        Logger.WriteLine("App::HideFullscreenTitleBarOnce", "Hide the fullscreen title bar set to on");
     }
 
     private void StartDeferredServices()

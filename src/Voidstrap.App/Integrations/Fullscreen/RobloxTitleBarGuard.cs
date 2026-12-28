@@ -21,6 +21,8 @@ namespace Voidstrap.Integrations.Fullscreen
 
         private const uint LLMHF_INJECTED = 0x00000001;
 
+        private const uint MONITOR_DEFAULTTONULL = 0;
+
         private static readonly nint PerMonitorAwareV2 = -4;
 
         private static readonly TimeSpan CheckInterval = TimeSpan.FromMilliseconds(500);
@@ -44,6 +46,8 @@ namespace Voidstrap.Integrations.Fullscreen
         private static int _right;
 
         private static int _limit;
+
+        private static nint _monitor;
 
         private static bool _loggedBlock;
 
@@ -146,10 +150,11 @@ namespace Voidstrap.Integrations.Fullscreen
             IntPtr hwnd = RobloxWindowTracker.Current.Hwnd;
             nint previous = SetThreadDpiAwarenessContext(PerMonitorAwareV2);
             RECT monitor = default;
+            IntPtr monitorHandle = IntPtr.Zero;
             bool fullscreen;
             try
             {
-                fullscreen = hwnd != IntPtr.Zero && IsWindow(hwnd) && !IsIconic(hwnd) && GetForegroundWindow() == hwnd && TryGetFullscreenMonitor(hwnd, out monitor);
+                fullscreen = hwnd != IntPtr.Zero && IsWindow(hwnd) && !IsIconic(hwnd) && GetForegroundWindow() == hwnd && TryGetFullscreenMonitor(hwnd, out monitorHandle, out monitor);
             }
             finally
             {
@@ -165,6 +170,7 @@ namespace Voidstrap.Integrations.Fullscreen
             _left = monitor.Left;
             _right = monitor.Right;
             _limit = monitor.Top + GuardPixels;
+            _monitor = monitorHandle;
             Volatile.Write(ref _guardHwnd, hwnd);
             StartHook();
             if (!_loggedBlock)
@@ -211,7 +217,7 @@ namespace Voidstrap.Integrations.Fullscreen
             {
                 nint hwnd = Volatile.Read(ref _guardHwnd);
                 MouseHook* info = (MouseHook*)lParam;
-                if (hwnd != 0 && info->Y < _limit && (info->Flags & LLMHF_INJECTED) == 0 && GetForegroundWindow() == hwnd && GetCursorPos(out Point cursor) && cursor.X >= _left && cursor.X < _right)
+                if (hwnd != 0 && info->Y < _limit && (info->Flags & LLMHF_INJECTED) == 0 && GetForegroundWindow() == hwnd && GetCursorPos(out Point cursor) && cursor.X >= _left && cursor.X < _right && !IsOnOtherMonitor(info->X, info->Y))
                 {
                     _ = SetCursorPos(Math.Clamp(info->X, _left, _right - 1), _limit);
                     return 1;
@@ -220,12 +226,19 @@ namespace Voidstrap.Integrations.Fullscreen
             return CallNextHookEx(0, code, wParam, lParam);
         }
 
-        private static bool TryGetFullscreenMonitor(IntPtr hwnd, out RECT bounds)
+        private static bool IsOnOtherMonitor(int x, int y)
         {
+            nint target = MonitorFromPoint(new Point { X = x, Y = y }, MONITOR_DEFAULTTONULL);
+            return target != 0 && target != _monitor;
+        }
+
+        private static bool TryGetFullscreenMonitor(IntPtr hwnd, out IntPtr monitor, out RECT bounds)
+        {
+            monitor = IntPtr.Zero;
             bounds = default;
             if (!GetWindowRect(hwnd, out RECT window))
                 return false;
-            IntPtr monitor = Interop.MonitorFromWindow(hwnd, Interop.MONITOR_DEFAULTTONEAREST);
+            monitor = Interop.MonitorFromWindow(hwnd, Interop.MONITOR_DEFAULTTONEAREST);
             if (monitor == IntPtr.Zero)
                 return false;
             var info = new Interop.MONITORINFOEXW { cbSize = (uint)Marshal.SizeOf<Interop.MONITORINFOEXW>() };
@@ -301,6 +314,9 @@ namespace Voidstrap.Integrations.Fullscreen
 
         [LibraryImport("kernel32.dll", EntryPoint = "GetModuleHandleW", StringMarshalling = StringMarshalling.Utf16)]
         private static partial nint GetModuleHandleW(string? moduleName);
+
+        [LibraryImport("user32.dll")]
+        private static partial nint MonitorFromPoint(Point point, uint flags);
 
         [LibraryImport("user32.dll")]
         [return: MarshalAs(UnmanagedType.Bool)]
