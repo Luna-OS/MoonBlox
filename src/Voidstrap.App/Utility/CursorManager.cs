@@ -593,7 +593,7 @@ internal static class CursorManager
         return RenderForMods(File.ReadAllBytes(sourcePath), Path.GetFileName(sourcePath));
     }
 
-    private static byte[] RenderForMods(byte[] source, string label)
+    internal static byte[] RenderForMods(byte[] source, string label)
     {
         try
         {
@@ -601,7 +601,7 @@ internal static class CursorManager
             int longest = Math.Max(image.Width, image.Height);
             int size = CustomCursorSize;
             if (longest == size)
-                return source;
+                return IsRgbaPng(source) ? source : image.EncodePng();
             double scale = size / (double)longest;
             int width = Math.Max(1, (int)Math.Round(image.Width * scale));
             int height = Math.Max(1, (int)Math.Round(image.Height * scale));
@@ -612,6 +612,17 @@ internal static class CursorManager
             App.Logger.WriteLine("CursorManager", "Could not resize " + label + ", using the original image: " + ex.Message);
             return source;
         }
+    }
+
+    internal static bool IsRgbaPng(byte[] bytes)
+    {
+        const int BitDepthOffset = 24;
+        const int ColorTypeOffset = 25;
+        const byte RgbaColorType = 6;
+        return bytes.Length > ColorTypeOffset
+            && bytes.AsSpan().StartsWith(PngSignature)
+            && bytes[BitDepthOffset] == 8
+            && bytes[ColorTypeOffset] == RgbaColorType;
     }
 
     private static void WriteIfChanged(string destination, byte[] bytes)
@@ -722,7 +733,9 @@ internal static class CursorManager
                         list = new List<byte[]>();
                         hashes[key] = list;
                     }
-                    list.Add(SHA256.HashData(Resource.Get(resourceName)));
+                    byte[] source = Resource.Get(resourceName);
+                    list.Add(SHA256.HashData(source));
+                    list.Add(SHA256.HashData(RenderForMods(source, resourceName)));
                 }
                 catch (Exception ex)
                 {

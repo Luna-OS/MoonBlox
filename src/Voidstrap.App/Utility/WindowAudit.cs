@@ -9803,6 +9803,16 @@ internal static class WindowAudit
                 }
             );
             AuditModStep(
+                "mods cursor format",
+                () =>
+                    Voidstrap.Models.SettingTasks.CursorPresetTask
+                        .CreateMap()
+                        .Values.SelectMany(static files => files)
+                        .All(static file => CursorManager.IsRgbaPng(CursorManager.RenderForMods(Voidstrap.Resource.Get(file.Value), file.Key)))
+                        ? "every built in cursor is written as an RGBA image"
+                        : null
+            );
+            AuditModStep(
                 "mods cursor sets",
                 () =>
                 {
