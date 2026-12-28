@@ -119,9 +119,9 @@ public partial class App : Application
 
     internal const long FfmpegMaxDownloadBytes = 419430400L;
 
-    public const string DiscordApplicationId = "1375529225230094507";
+    public const string DiscordApplicationId = "1587196105496600678";
 
-    public const string DiscordStatusApplicationId = "1459679943498661910";
+    public const string DiscordStatusApplicationId = "1587196573639778327";
 
     public const string RobloxStudioAppName = "RobloxStudioBeta";
 
